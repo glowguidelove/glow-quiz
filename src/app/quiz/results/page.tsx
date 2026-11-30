@@ -21,10 +21,12 @@ export async function generateMetadata({ searchParams }: ResultsPageProps): Prom
 
   const title = `${routine.title} — Your GlowGuide Routine`;
   const description = routine.subtitle + ". " + routine.description.slice(0, 120) + "...";
+  const canonical = `${process.env.NEXT_PUBLIC_SITE_URL || "https://glowguide.love"}/routines/${routine.id}`;
 
   return {
     title,
     description,
+    alternates: { canonical },
     openGraph: {
       title,
       description,

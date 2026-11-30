@@ -135,7 +135,7 @@ export default function Quiz() {
   const handleAnalysisComplete = useCallback(() => {
     if (pendingRoutineId) {
       clearProgress();
-      router.push(`/quiz/results?r=${pendingRoutineId}`);
+      router.push(`/routines/${pendingRoutineId}`);
     }
   }, [pendingRoutineId, router]);
 

@@ -51,14 +51,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  const resultPages: MetadataRoute.Sitemap = routineProfiles.map(
-    (profile) => ({
-      url: `${BASE_URL}/quiz/results?r=${profile.id}`,
+  const routinePages: MetadataRoute.Sitemap = [
+    {
+      url: `${BASE_URL}/routines`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    ...routineProfiles.map((profile) => ({
+      url: `${BASE_URL}/routines/${profile.id}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.7,
-    })
-  );
+    })),
+  ];
 
-  return [...staticPages, ...guidePages, ...resultPages];
+  return [...staticPages, ...guidePages, ...routinePages];
 }

@@ -10,12 +10,18 @@ export default function Header() {
             GlowGuide
           </span>
         </Link>
-        <nav className="flex items-center gap-6">
+        <nav className="flex flex-wrap items-center justify-end gap-x-4 gap-y-1">
           <Link
             href="/quiz"
             className="text-sm font-medium text-muted hover:text-primary transition-colors"
           >
             Take the Quiz
+          </Link>
+          <Link
+            href="/routines"
+            className="text-sm font-medium text-muted hover:text-primary transition-colors"
+          >
+            Routines
           </Link>
           <Link
             href="/guides"

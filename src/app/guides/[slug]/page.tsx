@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getGuide, guides } from "@/data/guides";
 
+const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://glowguide.love";
+
 interface GuidePageProps {
   params: Promise<{ slug: string }>;
 }
@@ -21,10 +23,12 @@ export async function generateMetadata({
   return {
     title: `${guide.title} — GlowGuide`,
     description: guide.description,
+    alternates: { canonical: `${SITE}/guides/${guide.slug}` },
     openGraph: {
       title: guide.title,
       description: guide.description,
       type: "article",
+      url: `${SITE}/guides/${guide.slug}`,
       siteName: "GlowGuide",
     },
   };
@@ -51,6 +55,27 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <p className="mt-5 text-lg text-foreground/80 leading-relaxed">
           {guide.intro}
         </p>
+        <a
+          href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/guides/${guide.slug}`)}&description=${encodeURIComponent(`${guide.title}. Take the free GlowGuide quiz.`)}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex text-sm font-semibold text-primary hover:underline"
+        >
+          Save this guide on Pinterest
+        </a>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Article",
+              headline: guide.title,
+              description: guide.description,
+              mainEntityOfPage: `${SITE}/guides/${guide.slug}`,
+              publisher: { "@type": "Organization", name: "GlowGuide", url: SITE },
+            }),
+          }}
+        />
 
         <div className="mt-10 space-y-8">
           {guide.sections.map((section) => (
@@ -84,7 +109,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             {guide.routines.map((routine) => (
               <Link
                 key={routine.id}
-                href={`/quiz/results?r=${routine.id}`}
+                href={`/routines/${routine.id}`}
                 className="block p-5 rounded-2xl bg-card border border-border hover:border-primary/40 transition-colors"
               >
                 <h3 className="font-bold text-foreground">{routine.title}</h3>
