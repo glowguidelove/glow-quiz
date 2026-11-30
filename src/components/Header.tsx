@@ -18,6 +18,12 @@ export default function Header() {
             Take the Quiz
           </Link>
           <Link
+            href="/guides"
+            className="text-sm font-medium text-muted hover:text-primary transition-colors"
+          >
+            Guides
+          </Link>
+          <Link
             href="/about"
             className="text-sm font-medium text-muted hover:text-primary transition-colors"
           >

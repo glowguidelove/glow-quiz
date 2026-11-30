@@ -136,7 +136,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://amzn.to/3Q35Pzt",
         imageUrl: "/products/obagi-vitamin-c.jpg",
         whyThisProduct:
-          "Clinical-strength vitamin C that brightens, firms, and protects against environmental damage. The 40% commission makes this our highest-value recommendation.",
+          "Clinical-strength vitamin C that brightens and firms. Apply it in the morning, then moisturizer and sunscreen.",
       },
       {
         step: "Treatment",

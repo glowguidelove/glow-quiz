@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Script from "next/script";
+import { guides } from "@/data/guides";
 
 const stats = [
   { value: "50,000+", label: "Routines Created" },
@@ -232,6 +233,32 @@ export default function Home() {
                   </div>
                 </div>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 px-4 bg-white/40">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center text-foreground">
+            Read the routine, then shop it
+          </h2>
+          <p className="mt-3 text-center text-muted text-lg max-w-2xl mx-auto">
+            Guides for acne, dry skin, sensitivity, dark spots, and a routine
+            under $50.
+          </p>
+          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {guides.map((guide) => (
+              <Link
+                key={guide.slug}
+                href={`/guides/${guide.slug}`}
+                className="p-5 rounded-2xl bg-card border border-border hover:border-primary/40 transition-colors"
+              >
+                <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+                  {guide.eyebrow}
+                </p>
+                <h3 className="mt-2 font-bold text-foreground">{guide.title}</h3>
+              </Link>
             ))}
           </div>
         </div>

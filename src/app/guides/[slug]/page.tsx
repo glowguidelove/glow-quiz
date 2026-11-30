@@ -1,0 +1,122 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { getGuide, guides } from "@/data/guides";
+
+interface GuidePageProps {
+  params: Promise<{ slug: string }>;
+}
+
+export function generateStaticParams() {
+  return guides.map((guide) => ({ slug: guide.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: GuidePageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const guide = getGuide(slug);
+  if (!guide) return { title: "Guide — GlowGuide" };
+
+  return {
+    title: `${guide.title} — GlowGuide`,
+    description: guide.description,
+    openGraph: {
+      title: guide.title,
+      description: guide.description,
+      type: "article",
+      siteName: "GlowGuide",
+    },
+  };
+}
+
+export default async function GuidePage({ params }: GuidePageProps) {
+  const { slug } = await params;
+  const guide = getGuide(slug);
+  if (!guide) notFound();
+
+  return (
+    <article className="py-16 sm:py-20 px-4">
+      <div className="max-w-3xl mx-auto">
+        <Link
+          href="/guides"
+          className="text-sm text-muted hover:text-primary transition-colors"
+        >
+          &larr; All guides
+        </Link>
+        <p className="mt-6 text-sm font-semibold text-primary">{guide.eyebrow}</p>
+        <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
+          {guide.title}
+        </h1>
+        <p className="mt-5 text-lg text-foreground/80 leading-relaxed">
+          {guide.intro}
+        </p>
+
+        <div className="mt-10 space-y-8">
+          {guide.sections.map((section) => (
+            <section key={section.heading}>
+              <h2 className="text-2xl font-bold text-foreground">
+                {section.heading}
+              </h2>
+              <div className="mt-3 space-y-4">
+                {section.paragraphs.map((paragraph) => (
+                  <p
+                    key={paragraph}
+                    className="text-foreground/80 leading-relaxed"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+
+        <section className="mt-12">
+          <h2 className="text-2xl font-bold text-foreground">
+            Routines you can shop
+          </h2>
+          <p className="mt-2 text-sm text-muted">
+            These are affiliate links on the next page. The price you pay is
+            the same either way.
+          </p>
+          <div className="mt-5 flex flex-col gap-4">
+            {guide.routines.map((routine) => (
+              <Link
+                key={routine.id}
+                href={`/quiz/results?r=${routine.id}`}
+                className="block p-5 rounded-2xl bg-card border border-border hover:border-primary/40 transition-colors"
+              >
+                <h3 className="font-bold text-foreground">{routine.title}</h3>
+                <p className="mt-1 text-sm text-muted">{routine.blurb}</p>
+                <p className="mt-3 text-sm font-semibold text-primary">
+                  See the products →
+                </p>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <section className="mt-12 p-6 rounded-2xl bg-primary-light/40 text-center">
+          <h2 className="text-xl font-bold text-foreground">
+            Not sure which one fits?
+          </h2>
+          <p className="mt-2 text-sm text-foreground/70">
+            Seven questions. You see the product list immediately.
+          </p>
+          <Link
+            href="/quiz"
+            className="mt-5 inline-flex items-center px-6 py-3 rounded-xl bg-primary text-white font-semibold hover:bg-primary-dark transition-colors"
+          >
+            Take the quiz
+          </Link>
+        </section>
+
+        <p className="mt-8 text-xs text-muted">
+          General information, not a diagnosis or a personal treatment plan.
+          See a dermatologist for anything painful, spreading, or not improving.
+        </p>
+      </div>
+    </article>
+  );
+}

@@ -4,14 +4,14 @@ import { useState, useCallback, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { quizQuestions } from "@/data/questions";
 import { matchRoutine } from "@/lib/scoring";
-import { trackEvent, trackCustomEvent, generateEventId } from "@/lib/pixel";
-import { getUtmParams, buildFbc, getFbp } from "@/lib/utm";
+import { trackCustomEvent, generateEventId } from "@/lib/pixel";
+import { buildFbc, getFbp } from "@/lib/utm";
 import type { QuizAnswers } from "@/types";
+import { saveQuizAnswers } from "@/lib/quiz-session";
 import ProgressBar from "./ProgressBar";
-import EmailCapture from "./EmailCapture";
 import AnalyzingScreen from "./AnalyzingScreen";
 
-type Phase = "quiz" | "email" | "submitting" | "analyzing";
+type Phase = "quiz" | "analyzing";
 
 const STORAGE_KEY = "gq_quiz_progress";
 
@@ -83,7 +83,10 @@ export default function Quiz() {
           }, 150);
         } else {
           clearProgress();
-          setPhase("email");
+          const fullAnswers = newAnswers as QuizAnswers;
+          saveQuizAnswers(fullAnswers);
+          setPendingRoutineId(matchRoutine(fullAnswers).id);
+          setPhase("analyzing");
           const quizCompleteEventId = generateEventId();
           trackCustomEvent(
             "QuizComplete",
@@ -129,62 +132,6 @@ export default function Quiz() {
     }
   }, [currentStep, animating]);
 
-  const handleEmailSubmit = useCallback(
-    async (email: string, firstName?: string) => {
-      setPhase("submitting");
-
-      const fullAnswers = answers as QuizAnswers;
-      const routine = matchRoutine(fullAnswers);
-      const eventId = generateEventId();
-
-      trackEvent("Lead", { content_name: "quiz_email_capture" }, { eventID: eventId });
-
-      try {
-        const res = await fetch("/api/quiz/submit", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            answers: fullAnswers,
-            email,
-            firstName: firstName ?? undefined,
-            routineId: routine.id,
-            eventId,
-            utm: getUtmParams(),
-            fbc: buildFbc(),
-            fbp: getFbp(),
-          }),
-        });
-        const data = (await res.json()) as {
-          kitSubscribed?: boolean;
-          kitError?: string;
-          kitDetail?: string;
-          kitHttpStatus?: number;
-        };
-        if (data.kitSubscribed === false) {
-          console.warn(
-            "GlowGuide: Kit subscribe failed.",
-            data.kitError ?? "?",
-            data.kitHttpStatus != null ? `HTTP ${data.kitHttpStatus}` : "",
-            data.kitDetail ?? ""
-          );
-        }
-      } catch {
-        // Non-blocking — still show results even if API call fails
-      }
-
-      setPendingRoutineId(routine.id);
-      setPhase("analyzing");
-    },
-    [answers]
-  );
-
-  const handleSkipEmail = useCallback(() => {
-    const fullAnswers = answers as QuizAnswers;
-    const routine = matchRoutine(fullAnswers);
-    setPendingRoutineId(routine.id);
-    setPhase("analyzing");
-  }, [answers]);
-
   const handleAnalysisComplete = useCallback(() => {
     if (pendingRoutineId) {
       clearProgress();
@@ -204,19 +151,6 @@ export default function Quiz() {
     return (
       <div className="w-full max-w-xl mx-auto px-4 py-16">
         <AnalyzingScreen onComplete={handleAnalysisComplete} />
-      </div>
-    );
-  }
-
-  if (phase === "email" || phase === "submitting") {
-    return (
-      <div className="w-full max-w-xl mx-auto px-4">
-        <ProgressBar current={totalSteps} total={totalSteps} />
-        <EmailCapture
-          onSubmit={handleEmailSubmit}
-          onSkip={handleSkipEmail}
-          isLoading={phase === "submitting"}
-        />
       </div>
     );
   }

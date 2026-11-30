@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { trackCustomEvent } from "@/lib/pixel";
 import type { RoutineProfile } from "@/types";
 import ProductCard from "./ProductCard";
+import SaveRoutine from "./SaveRoutine";
 import ShareButtons from "./ShareButtons";
 
 interface ResultsDisplayProps {
@@ -88,6 +89,8 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
           </p>
         </div>
 
+        <SaveRoutine routineId={routine.id} />
+
         {/* Share section */}
         <div className="mt-10 p-6 bg-card rounded-2xl border border-border">
           <ShareButtons routineTitle={routine.title} routineId={routine.id} />
@@ -109,13 +112,13 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
         <a
           href={firstProductUrl}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="sponsored noopener noreferrer"
           onClick={() =>
             trackCustomEvent("StickyBarClick", { routine_id: routine.id })
           }
           className="block w-full text-center px-6 py-3 rounded-xl bg-primary text-white font-semibold hover:bg-primary-dark transition-colors shadow-lg"
         >
-          Shop Your Routine — ${totalPrice.toFixed(0)}
+          Shop step 1 — {routine.products[0]?.name ?? "your cleanser"}
         </a>
       </div>
     </>

@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { guides } from "@/data/guides";
 import { routineProfiles } from "@/data/products";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://glowguide.love";
@@ -16,6 +17,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/guides`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
     },
     {
       url: `${BASE_URL}/about`,
@@ -37,6 +44,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  const guidePages: MetadataRoute.Sitemap = guides.map((guide) => ({
+    url: `${BASE_URL}/guides/${guide.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
   const resultPages: MetadataRoute.Sitemap = routineProfiles.map(
     (profile) => ({
       url: `${BASE_URL}/quiz/results?r=${profile.id}`,
@@ -46,5 +60,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  return [...staticPages, ...resultPages];
+  return [...staticPages, ...guidePages, ...resultPages];
 }

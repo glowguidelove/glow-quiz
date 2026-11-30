@@ -15,6 +15,9 @@ export default function Footer() {
             <Link href="/quiz" className="hover:text-primary transition-colors">
               Skin Quiz
             </Link>
+            <Link href="/guides" className="hover:text-primary transition-colors">
+              Guides
+            </Link>
             <Link href="/about" className="hover:text-primary transition-colors">
               About
             </Link>
