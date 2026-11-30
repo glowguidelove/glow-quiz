@@ -31,13 +31,13 @@ These keys were updated because the prior Amazon listing was often **unavailable
 
 | Product key | Brand | Product (quiz name) | Canonical PDP / merchant | Your affiliate URL |
 |-------------|-------|---------------------|--------------------------|--------------------|
-| `paulas-choice-bha` | Paula's Choice | BHA Liquid Exfoliant | `https://www.amazon.com/dp/B00949CTQQ` | |
+| `paulas-choice-bha` | Paula's Choice | BHA Liquid Exfoliant | `https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201.html` | CJ 7% |
 | `ordinary-niacinamide` | The Ordinary | Niacinamide 10% + Zinc 1% | `https://www.amazon.com/dp/B01MDTVZTZ` | |
 | `tula-247-moisturizer` | TULA | Probiotics & Green Tea Moisturizer | `https://www.amazon.com/dp/B07XCYBCCN` | |
 | `eltamd-uv-clear` | EltaMD | UV Clear Broad-Spectrum SPF 46 | `https://www.amazon.com/dp/B002MSN3QQ` | |
 | `tula-cult-classic-cleanser` | TULA | Purifying Face Cleanser (Cult Classic) | `https://www.amazon.com/dp/B01BQQUFQU` | |
 | `ordinary-salicylic-2` | The Ordinary | Salicylic Acid 2% Anhydrous Solution *(replaces TULA Clear Up in Gentle Clarifier)* | `https://www.amazon.com/dp/B09NGJ1PRP` · The Ordinary: `https://theordinary.com/en-us/salicylic-acid-2-anhydrous-solution-exfoliator-100442.html` | |
-| `glow-recipe-pink-juice` | Glow Recipe | Watermelon Glow Pink Juice Moisturizer | `https://www.amazon.com/dp/B0CQ3S66MW` (50 ml; travel `https://www.amazon.com/dp/B07G25KZ5J`) | |
+| `glow-recipe-pink-juice` | Glow Recipe | Watermelon Glow Pink Juice Moisturizer | `https://www.glowrecipe.com/products/watermelon-glow-pink-juice-oil-free-refillable-moisturizer` | Awin 7% |
 | `tula-protect-glow-spf30` | TULA | Protect + Glow SPF 30 | `https://www.amazon.com/dp/B086RGJT4F` | |
 | `obagi-gentle-cleanser` | Obagi | Gentle Cleanser | `https://www.amazon.com/dp/B00F6XZNLM` | |
 | `obagi-professional-c-15` | Obagi | Professional-C Serum 15% | `https://www.amazon.com/dp/B00F6XZVHS` | |
@@ -49,13 +49,13 @@ These keys were updated because the prior Amazon listing was often **unavailable
 | `fresh-soy-cleanser` | Fresh | Soy Makeup Removing Face Wash | `https://www.amazon.com/dp/B00AU9EBTC` (~150 ml; confirm size on PDP) | |
 | `herbivore-bakuchiol` | Herbivore | Bakuchiol Retinol Alternative Serum | `https://www.amazon.com/dp/B07YZNT3RV` | |
 | `drunk-elephant-protini` | Drunk Elephant | Protini Polypeptide Cream | `https://www.amazon.com/dp/B07934S6WK` (full size; alt `B07DVYKN1K`) | |
-| `supergoop-unseen-spf40` | Supergoop! | Unseen Sunscreen SPF 40 | `https://www.amazon.com/dp/B08CFVM1TT` | |
-| `paulas-choice-clear-cleanser` | Paula's Choice | CLEAR Pore Normalizing Cleanser | `https://www.amazon.com/dp/B06ZYNQZKF` | |
-| `paulas-choice-aha-peel` | Paula's Choice | 25% AHA + 2% BHA Exfoliant Peel | `https://www.amazon.com/dp/B07C5SS6YD` | |
-| `paulas-choice-c15-booster` | Paula's Choice | C15 Super Booster | `https://www.amazon.com/dp/B00EYVSOKY` | |
+| `supergoop-unseen-spf40` | Supergoop! | Unseen Sunscreen SPF 50 *(SPF 40 page is gone)* | `https://supergoop.com/products/unseen-sunscreen-spf-50` | Rakuten 10% |
+| `paulas-choice-clear-cleanser` | Paula's Choice | CLEAR Pore Normalizing Cleanser | `https://www.paulaschoice.com/clear-pore-normalizing-cleanser/600.html` | CJ 7% |
+| `paulas-choice-aha-peel` | Paula's Choice | 25% AHA + 2% BHA Exfoliant Peel | `https://www.paulaschoice.com/skin-perfecting-25pct-aha-and-2pct-bha-exfoliant-peel/9560.html` | CJ 7% |
+| `paulas-choice-c15-booster` | Paula's Choice | C15 Super Booster | `https://www.paulaschoice.com/c15-brightening-super-booster/808.html` | CJ 7% |
 | `ptr-water-drench` | Peter Thomas Roth | Water Drench Cloud Cream | `https://www.amazon.com/dp/B00YP4XGOO` | |
 | `ordinary-azelaic-10` | The Ordinary | Azelaic Acid Suspension 10% | `https://www.amazon.com/dp/B06WD5J8KY` | |
-| `paulas-choice-calm-moisturizer` | Paula's Choice | CLEAR Oil-Free Moisturizer *(replaces CALM weightless for Amazon availability)* | `https://www.amazon.com/dp/B07HZWXGJ7` · PC: `https://www.paulaschoice.com/clear-oil-free-moisturizer/380-3800.html` | |
+| `paulas-choice-calm-moisturizer` | Paula's Choice | CLEAR Oil-Free Moisturizer | `https://www.paulaschoice.com/clear-oil-free-moisturizer/380.html` | CJ 7% |
 | `eltamd-uv-physical-41` | EltaMD | UV Physical Broad-Spectrum SPF 41 | `https://www.amazon.com/dp/B00C8FVZZY` | |
 | `ordinary-ha-b5` | The Ordinary | Hyaluronic Acid 2% + B5 **(with ceramides)** | `https://www.amazon.com/dp/B01MYEZPC8` | |
 | `ordinary-alpha-arbutin` | The Ordinary | Alpha Arbutin 2% + HA | `https://www.amazon.com/dp/B06XCZFCFZ` | |
@@ -72,13 +72,13 @@ These keys were updated because the prior Amazon listing was often **unavailable
 Paste your URL between the quotes. Keys match the table above.
 
 ```text
-paulas-choice-bha: "https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20"
+paulas-choice-bha: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html"
 ordinary-niacinamide: "https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20"
 tula-247-moisturizer: "https://www.amazon.com/dp/B07XCYBCCN?tag=glowguidelove-20"
 eltamd-uv-clear: "https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20"
 tula-cult-classic-cleanser: "https://www.amazon.com/dp/B01BQQUFQU?tag=glowguidelove-20"
 ordinary-salicylic-2: "https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20"
-glow-recipe-pink-juice: "https://www.amazon.com/dp/B0CQ3S66MW?tag=glowguidelove-20"
+glow-recipe-pink-juice: "https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-pink-juice-oil-free-refillable-moisturizer"
 tula-protect-glow-spf30: "https://www.amazon.com/dp/B086RGJT4F?tag=glowguidelove-20"
 obagi-gentle-cleanser: "https://www.amazon.com/dp/B00F6XZNLM?tag=glowguidelove-20"
 obagi-professional-c-15: "https://www.amazon.com/dp/B00F6XZVHS?tag=glowguidelove-20"
@@ -90,13 +90,13 @@ obagi-elastiderm-eye: "https://www.amazon.com/dp/B00303GLXY?tag=glowguidelove-20
 fresh-soy-cleanser: "https://www.amazon.com/dp/B00AU9EBTC?tag=glowguidelove-20"
 herbivore-bakuchiol: "https://www.amazon.com/dp/B07YZNT3RV?tag=glowguidelove-20"
 drunk-elephant-protini: "https://www.amazon.com/dp/B07934S6WK?tag=glowguidelove-20"
-supergoop-unseen-spf40: "https://www.amazon.com/dp/B08CFVM1TT?tag=glowguidelove-20"
-paulas-choice-clear-cleanser: "https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20"
-paulas-choice-aha-peel: "https://www.amazon.com/dp/B07C5SS6YD?tag=glowguidelove-20"
-paulas-choice-c15-booster: "https://www.amazon.com/dp/B00EYVSOKY?tag=glowguidelove-20"
+supergoop-unseen-spf40: "https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426"
+paulas-choice-clear-cleanser: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-pore-normalizing-cleanser%2F600.html"
+paulas-choice-aha-peel: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-25pct-aha-and-2pct-bha-exfoliant-peel%2F9560.html"
+paulas-choice-c15-booster: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fc15-brightening-super-booster%2F808.html"
 ptr-water-drench: "https://www.amazon.com/dp/B00YP4XGOO?tag=glowguidelove-20"
 ordinary-azelaic-10: "https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20"
-paulas-choice-calm-moisturizer: "https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20"
+paulas-choice-calm-moisturizer: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html"
 eltamd-uv-physical-41: "https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20"
 ordinary-ha-b5: "https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20"
 ordinary-alpha-arbutin: "https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20"

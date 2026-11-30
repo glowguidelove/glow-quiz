@@ -1,11 +1,10 @@
 import { RoutineProfile } from "@/types";
 
-// Affiliate URLs use Amazon Associates store ID glowguidelove-20.
-// Synced with docs/affiliate-links-template.md.
-//
-// High-commission targets:
-//   Obagi (40%), TULA (15%), Paula's Choice (7-15%), IMAGE (12%),
-//   Dermstore (10%), The Ordinary (10%), Sephora (5-8%)
+// Affiliate URLs. Synced with docs/affiliate-links-template.md.
+// Paula's Choice: CJ, 7% (Beauty on Amazon is 3%).
+// Glow Recipe: Awin, 7%.
+// Supergoop: Rakuten, 10%.
+// Everything else still uses Amazon Associates store ID glowguidelove-20.
 
 export const routineProfiles: RoutineProfile[] = [
   // ──────────────────────────── OILY / ACNE ────────────────────────────
@@ -22,7 +21,8 @@ export const routineProfiles: RoutineProfile[] = [
         name: "BHA Liquid Exfoliant",
         brand: "Paula's Choice",
         price: "$37",
-        affiliateUrl: "https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20",
+        affiliateUrl:
+          "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html",
         imageUrl: "/products/paulas-choice-bha.jpg",
         whyThisProduct:
           "The gold standard for unclogging pores. 2% salicylic acid dissolves oil and dead skin inside your pores without harsh scrubbing.",
@@ -41,11 +41,12 @@ export const routineProfiles: RoutineProfile[] = [
         step: "Moisturizer",
         name: "CLEAR Oil-Free Moisturizer",
         brand: "Paula's Choice",
-        price: "$35",
-        affiliateUrl: "https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20",
+        price: "$42",
+        affiliateUrl:
+          "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html",
         imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
-          "Oil-free gel-cream with niacinamide and ceramides — hydrates acne-prone skin without clogging pores. Pairs with your BHA and niacinamide steps for a full clinical routine you can buy on Amazon.",
+          "Oil-free gel-cream with niacinamide and ceramides — hydrates acne-prone skin without clogging pores. Pairs with your BHA and niacinamide steps.",
       },
       {
         step: "SPF",
@@ -91,8 +92,9 @@ export const routineProfiles: RoutineProfile[] = [
         step: "Moisturizer",
         name: "Watermelon Glow Pink Juice Moisturizer",
         brand: "Glow Recipe",
-        price: "$40",
-        affiliateUrl: "https://www.amazon.com/dp/B0CQ3S66MW?tag=glowguidelove-20",
+        price: "$59",
+        affiliateUrl:
+          "https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-pink-juice-oil-free-refillable-moisturizer",
         imageUrl: "/products/glow-recipe-moisturizer.jpg",
         whyThisProduct:
           "Oil-free gel moisturizer with watermelon and hyaluronic acid — lightweight hydration without extra shine for breakout-prone skin.",
@@ -211,10 +213,11 @@ export const routineProfiles: RoutineProfile[] = [
       },
       {
         step: "SPF",
-        name: "Unseen Sunscreen SPF 40",
+        name: "Unseen Sunscreen SPF 50",
         brand: "Supergoop!",
         price: "$38",
-        affiliateUrl: "https://www.amazon.com/dp/B08CFVM1TT?tag=glowguidelove-20",
+        affiliateUrl:
+          "https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426",
         imageUrl: "/products/supergoop-unseen.jpg",
         whyThisProduct:
           "Invisible, weightless SPF that works perfectly under makeup. Clean formula with no white cast.",
@@ -235,8 +238,9 @@ export const routineProfiles: RoutineProfile[] = [
         step: "Cleanser",
         name: "CLEAR Pore Normalizing Cleanser",
         brand: "Paula's Choice",
-        price: "$24",
-        affiliateUrl: "https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20",
+        price: "$28",
+        affiliateUrl:
+          "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-pore-normalizing-cleanser%2F600.html",
         imageUrl: "/products/paulas-choice-cleanser.jpg",
         whyThisProduct:
           "Gently balances combination skin by removing excess oil in the T-zone without over-drying cheeks.",
@@ -245,18 +249,20 @@ export const routineProfiles: RoutineProfile[] = [
         step: "Exfoliant",
         name: "25% AHA + 2% BHA Exfoliant Peel",
         brand: "Paula's Choice",
-        price: "$45",
-        affiliateUrl: "https://www.amazon.com/dp/B07C5SS6YD?tag=glowguidelove-20",
+        price: "$49",
+        affiliateUrl:
+          "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-25pct-aha-and-2pct-bha-exfoliant-peel%2F9560.html",
         imageUrl: "/products/paulas-choice-aha-peel.jpg",
         whyThisProduct:
-          "Rinse-off weekly peel with a high-strength AHA blend plus salicylic acid—same slot as The Ordinary’s famous red peel, but easier to find on Amazon. Use 1x per week to start; don’t layer with retinol the same night.",
+          "Rinse-off weekly peel with a high-strength AHA blend plus salicylic acid. Use 1x per week to start; don’t layer with retinol the same night.",
       },
       {
         step: "Serum",
         name: "C15 Super Booster",
         brand: "Paula's Choice",
-        price: "$55",
-        affiliateUrl: "https://www.amazon.com/dp/B00EYVSOKY?tag=glowguidelove-20",
+        price: "$59",
+        affiliateUrl:
+          "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fc15-brightening-super-booster%2F808.html",
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
           "15% vitamin C + vitamin E brightens dark spots and protects against environmental damage. Lightweight for combo skin.",
@@ -317,8 +323,9 @@ export const routineProfiles: RoutineProfile[] = [
         step: "Moisturizer",
         name: "CLEAR Oil-Free Moisturizer",
         brand: "Paula's Choice",
-        price: "$35",
-        affiliateUrl: "https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20",
+        price: "$42",
+        affiliateUrl:
+          "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html",
         imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
           "Lightweight gel-cream with niacinamide and ceramides that hydrates reactive skin without clogging pores — easier to find in stock than older CALM SKUs.",
@@ -377,10 +384,11 @@ export const routineProfiles: RoutineProfile[] = [
       },
       {
         step: "SPF",
-        name: "Unseen Sunscreen SPF 40",
+        name: "Unseen Sunscreen SPF 50",
         brand: "Supergoop!",
         price: "$38",
-        affiliateUrl: "https://www.amazon.com/dp/B08CFVM1TT?tag=glowguidelove-20",
+        affiliateUrl:
+          "https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426",
         imageUrl: "/products/supergoop-unseen.jpg",
         whyThisProduct:
           "Invisible protection that layers perfectly under makeup or on bare skin. The best daily SPF.",
@@ -401,8 +409,9 @@ export const routineProfiles: RoutineProfile[] = [
         step: "Cleanser",
         name: "CLEAR Pore Normalizing Cleanser",
         brand: "Paula's Choice",
-        price: "$24",
-        affiliateUrl: "https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20",
+        price: "$28",
+        affiliateUrl:
+          "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-pore-normalizing-cleanser%2F600.html",
         imageUrl: "/products/paulas-choice-cleanser.jpg",
         whyThisProduct:
           "Clean canvas for your actives. Gentle enough for daily use without interfering with your treatment products.",
@@ -421,8 +430,9 @@ export const routineProfiles: RoutineProfile[] = [
         step: "Treatment",
         name: "C15 Super Booster",
         brand: "Paula's Choice",
-        price: "$55",
-        affiliateUrl: "https://www.amazon.com/dp/B00EYVSOKY?tag=glowguidelove-20",
+        price: "$59",
+        affiliateUrl:
+          "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fc15-brightening-super-booster%2F808.html",
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
           "15% L-ascorbic acid brightens dark spots and adds antioxidant protection against UV-triggered pigmentation.",
