@@ -1,6 +1,7 @@
 import { RoutineProfile } from "@/types";
 
-// Affiliate URLs: synced with docs/affiliate-links-template.md (paste-friendly block).
+// Affiliate URLs use Amazon Associates store ID glowguidelove-20.
+// Synced with docs/affiliate-links-template.md.
 //
 // High-commission targets:
 //   Obagi (40%), TULA (15%), Paula's Choice (7-15%), IMAGE (12%),
@@ -21,7 +22,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "BHA Liquid Exfoliant",
         brand: "Paula's Choice",
         price: "$37",
-        affiliateUrl: "https://amzn.to/41qA1qF",
+        affiliateUrl: "https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20",
         imageUrl: "/products/paulas-choice-bha.jpg",
         whyThisProduct:
           "The gold standard for unclogging pores. 2% salicylic acid dissolves oil and dead skin inside your pores without harsh scrubbing.",
@@ -31,7 +32,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Niacinamide 10% + Zinc 1%",
         brand: "The Ordinary",
         price: "$6",
-        affiliateUrl: "https://amzn.to/3OtaIkS",
+        affiliateUrl: "https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-niacinamide.jpg",
         whyThisProduct:
           "Controls oil production and visibly minimizes pores. At this price, it's the best value active serum on the market.",
@@ -41,7 +42,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "CLEAR Oil-Free Moisturizer",
         brand: "Paula's Choice",
         price: "$35",
-        affiliateUrl: "https://amzn.to/4vCmJp0",
+        affiliateUrl: "https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20",
         imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
           "Oil-free gel-cream with niacinamide and ceramides — hydrates acne-prone skin without clogging pores. Pairs with your BHA and niacinamide steps for a full clinical routine you can buy on Amazon.",
@@ -51,7 +52,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "UV Clear Broad-Spectrum SPF 46",
         brand: "EltaMD",
         price: "$41",
-        affiliateUrl: "https://amzn.to/4vmZz5M",
+        affiliateUrl: "https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20",
         imageUrl: "/products/eltamd-spf.jpg",
         whyThisProduct:
           "Dermatologist #1 pick for acne-prone skin. Oil-free, won't clog pores, and contains niacinamide to calm breakouts.",
@@ -71,7 +72,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Purifying Face Cleanser",
         brand: "TULA",
         price: "$30",
-        affiliateUrl: "https://amzn.to/4dFlZJc",
+        affiliateUrl: "https://www.amazon.com/dp/B01BQQUFQU?tag=glowguidelove-20",
         imageUrl: "/products/tula-cleanser.jpg",
         whyThisProduct:
           "Probiotic-powered cleanser that removes excess oil and makeup without stripping your skin barrier.",
@@ -81,7 +82,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Salicylic Acid 2% Anhydrous Solution",
         brand: "The Ordinary",
         price: "$8",
-        affiliateUrl: "https://amzn.to/3Q0XtZi",
+        affiliateUrl: "https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-salicylic.jpg",
         whyThisProduct:
           "2% salicylic acid in a gentle anhydrous base to exfoliate inside pores and calm blemish-prone skin — widely stocked on Amazon and pairs cleanly with the rest of this routine.",
@@ -91,7 +92,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Watermelon Glow Pink Juice Moisturizer",
         brand: "Glow Recipe",
         price: "$40",
-        affiliateUrl: "https://amzn.to/4suD3Fw",
+        affiliateUrl: "https://www.amazon.com/dp/B0CQ3S66MW?tag=glowguidelove-20",
         imageUrl: "/products/glow-recipe-moisturizer.jpg",
         whyThisProduct:
           "Oil-free gel moisturizer with watermelon and hyaluronic acid — lightweight hydration without extra shine for breakout-prone skin.",
@@ -101,7 +102,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Protect + Glow SPF 30",
         brand: "TULA",
         price: "$38",
-        affiliateUrl: "https://amzn.to/47P0eTt",
+        affiliateUrl: "https://www.amazon.com/dp/B086RGJT4F?tag=glowguidelove-20",
         imageUrl: "/products/tula-spf.jpg",
         whyThisProduct:
           "Clean mineral sunscreen that doubles as a primer. Gives a dewy glow without clogging pores.",
@@ -123,7 +124,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Gentle Cleanser",
         brand: "Obagi",
         price: "$55",
-        affiliateUrl: "https://amzn.to/4cB3ggL",
+        affiliateUrl: "https://www.amazon.com/dp/B00F6XZNLM?tag=glowguidelove-20",
         imageUrl: "/products/obagi-cleanser.jpg",
         whyThisProduct:
           "Medical-grade cleanser that removes impurities without stripping moisture. Formulated for dry, aging skin.",
@@ -133,7 +134,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Professional-C Serum 15%",
         brand: "Obagi",
         price: "$130",
-        affiliateUrl: "https://amzn.to/3Q35Pzt",
+        affiliateUrl: "https://www.amazon.com/dp/B00F6XZVHS?tag=glowguidelove-20",
         imageUrl: "/products/obagi-vitamin-c.jpg",
         whyThisProduct:
           "Clinical-strength vitamin C that brightens and firms. Apply it in the morning, then moisturizer and sunscreen.",
@@ -143,7 +144,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Retinol 1.0",
         brand: "Obagi",
         price: "$90",
-        affiliateUrl: "https://amzn.to/4cjrLOn",
+        affiliateUrl: "https://www.amazon.com/dp/B00IBDCYWK?tag=glowguidelove-20",
         imageUrl: "/products/obagi-retinol.jpg",
         whyThisProduct:
           "Prescription-level retinol that accelerates cell turnover to smooth fine lines and even skin tone. Use at night only.",
@@ -153,7 +154,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Hydrate Luxe Moisture-Rich Cream",
         brand: "Obagi",
         price: "$85",
-        affiliateUrl: "https://amzn.to/4dzLnjr",
+        affiliateUrl: "https://www.amazon.com/dp/B00GR835AG?tag=glowguidelove-20",
         imageUrl: "/products/obagi-hydrate.jpg",
         whyThisProduct:
           "Ultra-rich cream with shea butter and mango that locks in moisture for 8+ hours. Designed for dry, mature skin.",
@@ -163,7 +164,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Sun Shield Mineral Broad Spectrum SPF 50",
         brand: "Obagi",
         price: "$60",
-        affiliateUrl: "https://amzn.to/4vrCrTO",
+        affiliateUrl: "https://www.amazon.com/dp/B017T7B08M?tag=glowguidelove-20",
         imageUrl: "/products/obagi-spf.jpg",
         whyThisProduct:
           "All-mineral zinc + titanium SPF 50 that Obagi keeps stocked more reliably than the Matte formula. Sheer finish; essential when using retinol.",
@@ -183,7 +184,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Soy Makeup Removing Face Wash",
         brand: "Fresh",
         price: "$42",
-        affiliateUrl: "https://amzn.to/47URifk",
+        affiliateUrl: "https://www.amazon.com/dp/B00AU9EBTC?tag=glowguidelove-20",
         imageUrl: "/products/fresh-soy-cleanser.jpg",
         whyThisProduct:
           "Amino acid-rich cleanser that melts away makeup while conditioning dry skin. Leaves face soft, never tight.",
@@ -193,7 +194,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Bakuchiol Retinol Alternative Serum",
         brand: "Herbivore",
         price: "$54",
-        affiliateUrl: "https://amzn.to/3OxaiKf",
+        affiliateUrl: "https://www.amazon.com/dp/B07YZNT3RV?tag=glowguidelove-20",
         imageUrl: "/products/herbivore-bakuchiol.jpg",
         whyThisProduct:
           "Plant-based retinol alternative that smooths fine lines without irritation. Perfect for sensitive or dry skin.",
@@ -203,7 +204,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Protini Polypeptide Cream",
         brand: "Drunk Elephant",
         price: "$68",
-        affiliateUrl: "https://amzn.to/41mHLKr",
+        affiliateUrl: "https://www.amazon.com/dp/B07934S6WK?tag=glowguidelove-20",
         imageUrl: "/products/drunk-elephant-protini.jpg",
         whyThisProduct:
           "Peptide-packed moisturizer that improves firmness and elasticity. Clean formula, no fragrance or essential oils.",
@@ -213,7 +214,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Unseen Sunscreen SPF 40",
         brand: "Supergoop!",
         price: "$38",
-        affiliateUrl: "https://amzn.to/41YbrgZ",
+        affiliateUrl: "https://www.amazon.com/dp/B08CFVM1TT?tag=glowguidelove-20",
         imageUrl: "/products/supergoop-unseen.jpg",
         whyThisProduct:
           "Invisible, weightless SPF that works perfectly under makeup. Clean formula with no white cast.",
@@ -235,7 +236,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "CLEAR Pore Normalizing Cleanser",
         brand: "Paula's Choice",
         price: "$24",
-        affiliateUrl: "https://amzn.to/3Qv0BfW",
+        affiliateUrl: "https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20",
         imageUrl: "/products/paulas-choice-cleanser.jpg",
         whyThisProduct:
           "Gently balances combination skin by removing excess oil in the T-zone without over-drying cheeks.",
@@ -245,7 +246,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "25% AHA + 2% BHA Exfoliant Peel",
         brand: "Paula's Choice",
         price: "$45",
-        affiliateUrl: "https://amzn.to/4cdw1i7",
+        affiliateUrl: "https://www.amazon.com/dp/B07C5SS6YD?tag=glowguidelove-20",
         imageUrl: "/products/paulas-choice-aha-peel.jpg",
         whyThisProduct:
           "Rinse-off weekly peel with a high-strength AHA blend plus salicylic acid—same slot as The Ordinary’s famous red peel, but easier to find on Amazon. Use 1x per week to start; don’t layer with retinol the same night.",
@@ -255,7 +256,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "C15 Super Booster",
         brand: "Paula's Choice",
         price: "$55",
-        affiliateUrl: "https://amzn.to/3PZiWlf",
+        affiliateUrl: "https://www.amazon.com/dp/B00EYVSOKY?tag=glowguidelove-20",
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
           "15% vitamin C + vitamin E brightens dark spots and protects against environmental damage. Lightweight for combo skin.",
@@ -265,7 +266,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Water Drench Cloud Cream",
         brand: "Peter Thomas Roth",
         price: "$54",
-        affiliateUrl: "https://amzn.to/4eek5PQ",
+        affiliateUrl: "https://www.amazon.com/dp/B00YP4XGOO?tag=glowguidelove-20",
         imageUrl: "/products/ptr-water-drench.jpg",
         whyThisProduct:
           "Hyaluronic acid-infused gel-cream that hydrates without heaviness. Balances combo skin perfectly.",
@@ -275,7 +276,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "UV Clear Broad-Spectrum SPF 46",
         brand: "EltaMD",
         price: "$41",
-        affiliateUrl: "https://amzn.to/4vmZz5M",
+        affiliateUrl: "https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20",
         imageUrl: "/products/eltamd-spf.jpg",
         whyThisProduct:
           "Lightweight, oil-free SPF with niacinamide that won't make your T-zone shiny or your cheeks flaky.",
@@ -297,7 +298,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Purifying Face Cleanser",
         brand: "TULA",
         price: "$30",
-        affiliateUrl: "https://amzn.to/4dFlZJc",
+        affiliateUrl: "https://www.amazon.com/dp/B01BQQUFQU?tag=glowguidelove-20",
         imageUrl: "/products/tula-cleanser.jpg",
         whyThisProduct:
           "pH-balanced, probiotic cleanser that removes impurities without triggering redness or irritation.",
@@ -307,7 +308,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Azelaic Acid Suspension 10%",
         brand: "The Ordinary",
         price: "$8",
-        affiliateUrl: "https://amzn.to/3NSNZi4",
+        affiliateUrl: "https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-azelaic.jpg",
         whyThisProduct:
           "Calms redness and rosacea while gently evening skin tone. One of the few actives safe for very sensitive skin.",
@@ -317,7 +318,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "CLEAR Oil-Free Moisturizer",
         brand: "Paula's Choice",
         price: "$35",
-        affiliateUrl: "https://amzn.to/4vCmJp0",
+        affiliateUrl: "https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20",
         imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
           "Lightweight gel-cream with niacinamide and ceramides that hydrates reactive skin without clogging pores — easier to find in stock than older CALM SKUs.",
@@ -327,7 +328,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "UV Physical Broad-Spectrum SPF 41",
         brand: "EltaMD",
         price: "$48",
-        affiliateUrl: "https://amzn.to/4tCOcoz",
+        affiliateUrl: "https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20",
         imageUrl: "/products/eltamd-physical.jpg",
         whyThisProduct:
           "100% mineral sunscreen (zinc oxide + titanium dioxide). No chemical filters that could trigger sensitivity.",
@@ -349,7 +350,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Soy Makeup Removing Face Wash",
         brand: "Fresh",
         price: "$42",
-        affiliateUrl: "https://amzn.to/47URifk",
+        affiliateUrl: "https://www.amazon.com/dp/B00AU9EBTC?tag=glowguidelove-20",
         imageUrl: "/products/fresh-soy-cleanser.jpg",
         whyThisProduct:
           "Gentle amino acid cleanser that maintains your skin's natural balance while thoroughly cleansing.",
@@ -359,7 +360,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Hyaluronic Acid 2% + B5 (with Ceramides)",
         brand: "The Ordinary",
         price: "$10",
-        affiliateUrl: "https://amzn.to/4ecibz8",
+        affiliateUrl: "https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-ha.jpg",
         whyThisProduct:
           "Multi-depth hyaluronic acid plus barrier-supporting ceramides — same hydration role as the classic HA serum, often better stocked on Amazon US.",
@@ -369,7 +370,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "24-7 Moisture Hydrating Day & Night Cream",
         brand: "TULA",
         price: "$58",
-        affiliateUrl: "https://amzn.to/4dzwH3Q",
+        affiliateUrl: "https://www.amazon.com/dp/B07XCYBCCN?tag=glowguidelove-20",
         imageUrl: "/products/tula-moisturizer.jpg",
         whyThisProduct:
           "Balanced hydration with prebiotics and hyaluronic acid to keep your skin microbiome healthy and your complexion clear.",
@@ -379,7 +380,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Unseen Sunscreen SPF 40",
         brand: "Supergoop!",
         price: "$38",
-        affiliateUrl: "https://amzn.to/41YbrgZ",
+        affiliateUrl: "https://www.amazon.com/dp/B08CFVM1TT?tag=glowguidelove-20",
         imageUrl: "/products/supergoop-unseen.jpg",
         whyThisProduct:
           "Invisible protection that layers perfectly under makeup or on bare skin. The best daily SPF.",
@@ -401,7 +402,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "CLEAR Pore Normalizing Cleanser",
         brand: "Paula's Choice",
         price: "$24",
-        affiliateUrl: "https://amzn.to/3Qv0BfW",
+        affiliateUrl: "https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20",
         imageUrl: "/products/paulas-choice-cleanser.jpg",
         whyThisProduct:
           "Clean canvas for your actives. Gentle enough for daily use without interfering with your treatment products.",
@@ -411,7 +412,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Alpha Arbutin 2% + HA",
         brand: "The Ordinary",
         price: "$11",
-        affiliateUrl: "https://amzn.to/4cG2NJh",
+        affiliateUrl: "https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-arbutin.jpg",
         whyThisProduct:
           "Targets melanin production at the source. Fades existing dark spots and prevents new ones from forming.",
@@ -421,7 +422,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "C15 Super Booster",
         brand: "Paula's Choice",
         price: "$55",
-        affiliateUrl: "https://amzn.to/3PZiWlf",
+        affiliateUrl: "https://www.amazon.com/dp/B00EYVSOKY?tag=glowguidelove-20",
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
           "15% L-ascorbic acid brightens dark spots and adds antioxidant protection against UV-triggered pigmentation.",
@@ -431,7 +432,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "ILUMA Intense Brightening Crème",
         brand: "IMAGE Skincare",
         price: "$101",
-        affiliateUrl: "https://amzn.to/4vklsm6",
+        affiliateUrl: "https://www.amazon.com/dp/B00KFXILRG?tag=glowguidelove-20",
         imageUrl: "/products/image-brightening.jpg",
         whyThisProduct:
           "Clinical-grade brightening moisturizer with bearberry and licorice extract that targets stubborn discoloration.",
@@ -441,7 +442,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "DAILY PREVENTION Sheer Matte Moisturizer SPF 30",
         brand: "IMAGE Skincare",
         price: "$54",
-        affiliateUrl: "https://amzn.to/4cAiSB3",
+        affiliateUrl: "https://www.amazon.com/dp/B09Q9LL6RL?tag=glowguidelove-20",
         imageUrl: "/products/image-spf.jpg",
         whyThisProduct:
           "SPF is non-negotiable for dark spots — UV exposure makes them worse. Sheer matte finish controls shine and is easier to source than older Prevention+ Amazon listings.",
@@ -463,7 +464,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Squalane Cleanser",
         brand: "The Ordinary",
         price: "$10",
-        affiliateUrl: "https://amzn.to/3OtcRgq",
+        affiliateUrl: "https://www.amazon.com/dp/B07PSKR85S?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-squalane-cleanser.jpg",
         whyThisProduct:
           "Gentle, non-stripping cleanser that dissolves makeup and impurities. Works for every skin type.",
@@ -473,7 +474,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Niacinamide 10% + Zinc 1%",
         brand: "The Ordinary",
         price: "$6",
-        affiliateUrl: "https://amzn.to/3OtaIkS",
+        affiliateUrl: "https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-niacinamide.jpg",
         whyThisProduct:
           "The most versatile serum in skincare. Reduces pores, controls oil, brightens, and strengthens your skin barrier.",
@@ -483,7 +484,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Natural Moisturizing Factors + HA",
         brand: "The Ordinary",
         price: "$10",
-        affiliateUrl: "https://amzn.to/4cczOwc",
+        affiliateUrl: "https://www.amazon.com/dp/B07N74F8NP?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-nmf.jpg",
         whyThisProduct:
           "Mimics your skin's natural moisture system. No frills, just effective hydration at an unbeatable price.",
@@ -493,7 +494,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Ultra Gentle Daily Facial Moisturizer SPF 30",
         brand: "Neutrogena",
         price: "$22",
-        affiliateUrl: "https://amzn.to/4eeOduk",
+        affiliateUrl: "https://www.amazon.com/dp/B0GHD8QSJM?tag=glowguidelove-20",
         imageUrl: "/products/neutrogena-ultra-gentle-spf.jpg",
         whyThisProduct:
           "Broad-spectrum SPF 30, fragrance-free, non-comedogenic, and formulated for sensitive and acne-prone skin — usually easy to buy on Amazon (listing is the 3.4 fl oz twin pack). Reapply every 2 hours in direct sun.",
@@ -515,7 +516,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Gentle Cleanser",
         brand: "Obagi",
         price: "$55",
-        affiliateUrl: "https://amzn.to/4cB3ggL",
+        affiliateUrl: "https://www.amazon.com/dp/B00F6XZNLM?tag=glowguidelove-20",
         imageUrl: "/products/obagi-cleanser.jpg",
         whyThisProduct:
           "Medical-grade cleansing that prepares your skin to absorb high-performance actives without irritation.",
@@ -525,7 +526,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Professional-C Serum 20%",
         brand: "Obagi",
         price: "$155",
-        affiliateUrl: "https://amzn.to/4eejptM",
+        affiliateUrl: "https://www.amazon.com/dp/B00F6XZZMY?tag=glowguidelove-20",
         imageUrl: "/products/obagi-vitamin-c-20.jpg",
         whyThisProduct:
           "Maximum-strength vitamin C serum. Clinically proven to stimulate collagen production and dramatically brighten skin.",
@@ -535,7 +536,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Retinol 1.0",
         brand: "Obagi",
         price: "$90",
-        affiliateUrl: "https://amzn.to/4cjrLOn",
+        affiliateUrl: "https://www.amazon.com/dp/B00IBDCYWK?tag=glowguidelove-20",
         imageUrl: "/products/obagi-retinol.jpg",
         whyThisProduct:
           "The most effective over-the-counter retinol available. Reduces wrinkle depth by up to 34% in clinical trials.",
@@ -545,7 +546,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Elastiderm Eye Cream",
         brand: "Obagi",
         price: "$130",
-        affiliateUrl: "https://amzn.to/4tmC6jX",
+        affiliateUrl: "https://www.amazon.com/dp/B00303GLXY?tag=glowguidelove-20",
         imageUrl: "/products/obagi-eye.jpg",
         whyThisProduct:
           "Targets crow's feet and under-eye crepiness with a patented bi-mineral complex. Visible results in 2 weeks.",
@@ -555,7 +556,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Hydrate Luxe Moisture-Rich Cream",
         brand: "Obagi",
         price: "$85",
-        affiliateUrl: "https://amzn.to/4dzLnjr",
+        affiliateUrl: "https://www.amazon.com/dp/B00GR835AG?tag=glowguidelove-20",
         imageUrl: "/products/obagi-hydrate.jpg",
         whyThisProduct:
           "Ultra-luxe cream that locks in all your treatment products and provides 8-hour moisture.",
@@ -565,7 +566,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Sun Shield Mineral Broad Spectrum SPF 50",
         brand: "Obagi",
         price: "$60",
-        affiliateUrl: "https://amzn.to/4vrCrTO",
+        affiliateUrl: "https://www.amazon.com/dp/B017T7B08M?tag=glowguidelove-20",
         imageUrl: "/products/obagi-spf.jpg",
         whyThisProduct:
           "Critical protection when using retinol and vitamin C. Mineral formula is easier to source than Matte SPF 50 when listings go dark.",
