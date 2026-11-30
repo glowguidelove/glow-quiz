@@ -30,6 +30,14 @@ export async function generateMetadata({
       type: "article",
       url: `${SITE}/guides/${guide.slug}`,
       siteName: "GlowGuide",
+      images: [
+        {
+          url: `${SITE}/pins/${guide.slug}.png`,
+          width: 1000,
+          height: 1500,
+          alt: guide.title,
+        },
+      ],
     },
   };
 }
@@ -52,11 +60,18 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
           {guide.title}
         </h1>
+        <img
+          src={`/pins/${guide.slug}.png`}
+          alt={guide.title}
+          width={1000}
+          height={1500}
+          className="mt-8 w-full max-w-sm rounded-2xl"
+        />
         <p className="mt-5 text-lg text-foreground/80 leading-relaxed">
           {guide.intro}
         </p>
         <a
-          href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/guides/${guide.slug}`)}&description=${encodeURIComponent(`${guide.title}. Take the free GlowGuide quiz.`)}`}
+          href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/guides/${guide.slug}`)}&media=${encodeURIComponent(`${SITE}/pins/${guide.slug}.png`)}&description=${encodeURIComponent(`${guide.title}. Take the free GlowGuide quiz.`)}`}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-6 inline-flex text-sm font-semibold text-primary hover:underline"
@@ -71,6 +86,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               "@type": "Article",
               headline: guide.title,
               description: guide.description,
+              image: `${SITE}/pins/${guide.slug}.png`,
               mainEntityOfPage: `${SITE}/guides/${guide.slug}`,
               publisher: { "@type": "Organization", name: "GlowGuide", url: SITE },
             }),

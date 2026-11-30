@@ -35,6 +35,14 @@ export async function generateMetadata({
       type: "article",
       url: `${SITE}/routines/${routine.id}`,
       siteName: "GlowGuide",
+      images: [
+        {
+          url: `${SITE}/pins/${routine.id}.png`,
+          width: 1000,
+          height: 1500,
+          alt: title,
+        },
+      ],
     },
   };
 }
@@ -53,6 +61,13 @@ export default async function RoutinePage({ params }: RoutinePageProps) {
         >
           &larr; All routines
         </Link>
+        <img
+          src={`/pins/${routine.id}.png`}
+          alt={`${routine.title}: ${routine.subtitle}`}
+          width={1000}
+          height={1500}
+          className="mt-6 w-full max-w-sm rounded-2xl"
+        />
       </div>
       <ResultsDisplay routine={routine} />
     </section>
