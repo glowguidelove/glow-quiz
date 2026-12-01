@@ -244,8 +244,8 @@ export default function Home() {
             Read the routine, then shop it
           </h2>
           <p className="mt-3 text-center text-muted text-lg max-w-2xl mx-auto">
-            Guides for acne, dry skin, sensitivity, dark spots, and a routine
-            under $50.
+            Guides for product order, acne, dry skin, sensitivity, dark spots,
+            and a routine under $50.
           </p>
           <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {guides.map((guide) => (

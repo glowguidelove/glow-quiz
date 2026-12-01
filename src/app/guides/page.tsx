@@ -5,7 +5,7 @@ import { guides } from "@/data/guides";
 export const metadata: Metadata = {
   title: "Skincare routine guides — GlowGuide",
   description:
-    "Plain-language routines for acne, dry skin, sensitivity, dark spots, and a budget starter set. Then take the quiz if you want a matched product list.",
+    "What order to apply skincare, plus plain-language routines for acne, dry skin, sensitivity, dark spots, and a budget starter set.",
 };
 
 export default function GuidesPage() {

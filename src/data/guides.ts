@@ -21,6 +21,56 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "skincare-routine-order",
+    title: "What order to apply skincare",
+    description:
+      "The morning and night order for cleanser, serum, moisturizer, and sunscreen, and where a retinoid fits if you are just starting.",
+    eyebrow: "Routine order",
+    intro:
+      "Skincare works when the thin, watery steps go on first and the creams go on last. Sunscreen is the last step in the morning. Most irritation comes from using two strong treatments on the same night, not from getting the order slightly wrong.",
+    sections: [
+      {
+        heading: "Morning order",
+        paragraphs: [
+          "Cleanser first, or just a water rinse if your skin is dry and you cleansed well the night before. Pat dry. Do not rub until the face feels squeaky.",
+          "A treatment serum goes on next, if you use one. Vitamin C or niacinamide belongs here. If you are new, pick one. You do not need both on day one.",
+          "Moisturizer third. Skipping it does not make oily skin less oily. It makes the sunscreen pill or sting.",
+          "Sunscreen last, on the whole face, including the nose and hairline. Makeup goes over it. Do not put moisturizer on top of sunscreen.",
+        ],
+      },
+      {
+        heading: "Night order",
+        paragraphs: [
+          "Cleanse once to take off sunscreen and the day. A second cleanse is only useful if you wore a water-resistant sunscreen or long-wear makeup and the first pass did not remove it.",
+          "Treatment goes on next, before moisturizer. A retinoid or a leave-on exfoliant, such as salicylic acid, is the usual choice. Use one of those, not both, on the nights you are still learning your skin.",
+          "Moisturizer last. There is no sunscreen step at night. An eye cream is optional. It does not replace the retinoid if lines are the reason you started one.",
+        ],
+      },
+      {
+        heading: "If your skin stings",
+        paragraphs: [
+          "Add one new product at a time and give it a week. Three new bottles on Monday means you cannot tell which one caused Thursday's flush.",
+          "A strong active can go on after moisturizer if your skin is reactive. That makes the treatment milder. It is a better first month than a raw face.",
+          "Stinging that fades in a minute can be the product. Stinging that lasts, or a rash, means stop that product. Painful cysts, a changing spot, or acne that has not moved after a couple of months of a consistent routine are reasons to see a dermatologist.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb:
+          "The four-step order above: cleanser, niacinamide, moisturizer, and a daily SPF, priced as a starter set.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb:
+          "The same short order, with a mineral sunscreen, if a lot of products sting.",
+      },
+    ],
+  },
+  {
     slug: "acne-skincare-routine",
     title: "A simple skincare routine for acne-prone skin",
     description:
