@@ -58,6 +58,7 @@ export default function RootLayout({
           content="01e6a7b3-31c5-44ac-b588-f324eb5a0a55"
         />
         <meta name="fo-verify" content="276265ee-ef07-4b5f-865d-d5ba0d939741" />
+        <meta name="p:domain_verify" content="83d4bc45c6dacb17385b5a2e73447436" />
         <link rel="dns-prefetch" href="https://www.paulaschoice.com" />
         <link rel="dns-prefetch" href="https://theordinary.com" />
         <link rel="dns-prefetch" href="https://www.tula.com" />
