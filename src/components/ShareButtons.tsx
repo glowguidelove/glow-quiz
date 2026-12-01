@@ -10,7 +10,7 @@ interface ShareButtonsProps {
 export default function ShareButtons({ routineTitle, routineId }: ShareButtonsProps) {
   const shareUrl = typeof window !== "undefined"
     ? window.location.href
-    : `https://glowguide.love/routines/${routineId}`;
+    : `https://www.glowguide.love/routines/${routineId}`;
 
   const shareText = `I just found my perfect skincare routine: "${routineTitle}" — take the free quiz!`;
 

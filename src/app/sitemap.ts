@@ -1,8 +1,9 @@
 import { MetadataRoute } from "next";
 import { guides } from "@/data/guides";
 import { routineProfiles } from "@/data/products";
+import { siteOrigin } from "@/lib/site";
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://glowguide.love";
+const BASE_URL = siteOrigin();
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [

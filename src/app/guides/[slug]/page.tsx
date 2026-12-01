@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getGuide, guides } from "@/data/guides";
+import { siteOrigin } from "@/lib/site";
 
-const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://glowguide.love";
+const SITE = siteOrigin();
 
 interface GuidePageProps {
   params: Promise<{ slug: string }>;
@@ -78,6 +79,18 @@ export default async function GuidePage({ params }: GuidePageProps) {
         >
           Save this guide on Pinterest
         </a>
+        {guide.slug !== "skincare-routine-order" && (
+          <p className="mt-4 text-foreground/80 leading-relaxed">
+            The steps only work in the right order.{" "}
+            <Link
+              href="/guides/skincare-routine-order"
+              className="font-semibold text-primary hover:underline"
+            >
+              See what to apply first
+            </Link>
+            .
+          </p>
+        )}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

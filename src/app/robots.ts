@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
+import { siteOrigin } from "@/lib/site";
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://glowguide.love";
+const BASE_URL = siteOrigin();
 
 export default function robots(): MetadataRoute.Robots {
   return {

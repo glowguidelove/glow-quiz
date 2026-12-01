@@ -4,8 +4,9 @@ import { notFound } from "next/navigation";
 import ResultsDisplay from "@/components/ResultsDisplay";
 import { routineProfiles } from "@/data/products";
 import { getRoutineById } from "@/lib/scoring";
+import { siteOrigin } from "@/lib/site";
 
-const SITE = process.env.NEXT_PUBLIC_SITE_URL || "https://glowguide.love";
+const SITE = siteOrigin();
 
 interface RoutinePageProps {
   params: Promise<{ id: string }>;

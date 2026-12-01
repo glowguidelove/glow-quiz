@@ -7,6 +7,7 @@ import MetaPixel from "@/components/MetaPixel";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import CookieConsent from "@/components/CookieConsent";
 import UtmCapture from "@/components/UtmCapture";
+import { siteOrigin } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   title: "GlowGuide — Find Your Perfect Skincare Routine",
   description:
     "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget. Free, science-backed recommendations.",
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://glowguide.love"),
+  metadataBase: new URL(siteOrigin()),
   openGraph: {
     title: "GlowGuide — Find Your Perfect Skincare Routine",
     description:

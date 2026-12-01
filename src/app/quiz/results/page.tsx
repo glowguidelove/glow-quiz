@@ -3,6 +3,7 @@ import { getRoutineById } from "@/lib/scoring";
 import { routineProfiles } from "@/data/products";
 import ResultsDisplay from "@/components/ResultsDisplay";
 import Link from "next/link";
+import { siteOrigin } from "@/lib/site";
 
 interface ResultsPageProps {
   searchParams: Promise<{ r?: string }>;
@@ -21,7 +22,7 @@ export async function generateMetadata({ searchParams }: ResultsPageProps): Prom
 
   const title = `${routine.title} — Your GlowGuide Routine`;
   const description = routine.subtitle + ". " + routine.description.slice(0, 120) + "...";
-  const canonical = `${process.env.NEXT_PUBLIC_SITE_URL || "https://glowguide.love"}/routines/${routine.id}`;
+  const canonical = `${siteOrigin()}/routines/${routine.id}`;
 
   return {
     title,
