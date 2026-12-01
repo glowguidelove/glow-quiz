@@ -1,9 +1,34 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { guides } from "@/data/guides";
 import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
+
+export const metadata: Metadata = {
+  title: "GlowGuide — Find Your Perfect Skincare Routine",
+  description:
+    "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget. Free, science-backed recommendations.",
+  alternates: {
+    canonical: `${SITE}/`,
+  },
+  openGraph: {
+    title: "GlowGuide — Find Your Perfect Skincare Routine",
+    description:
+      "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget.",
+    type: "website",
+    url: `${SITE}/`,
+    siteName: "GlowGuide",
+    images: [
+      {
+        url: `${SITE}/og-image.png`,
+        width: 1200,
+        height: 630,
+        alt: "GlowGuide - Find Your Perfect Skincare Routine",
+      },
+    ],
+  },
+};
 
 const features = [
   { value: "7 Questions", label: "Quick Quiz" },
@@ -284,8 +309,7 @@ export default function Home() {
           </div>
         </div>
 
-        <Script
-          id="faq-jsonld"
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
@@ -302,8 +326,7 @@ export default function Home() {
             }),
           }}
         />
-        <Script
-          id="organization-jsonld"
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({

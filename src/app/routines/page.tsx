@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import { routineProfiles } from "@/data/products";
 import { siteOrigin } from "@/lib/site";
 
@@ -56,8 +55,7 @@ export default function RoutinesPage() {
           </Link>
         </div>
         
-        <Script
-          id="routines-list-jsonld"
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
