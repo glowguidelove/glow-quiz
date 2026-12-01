@@ -1,11 +1,25 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { guides } from "@/data/guides";
+import { siteOrigin } from "@/lib/site";
+
+const SITE = siteOrigin();
 
 export const metadata: Metadata = {
   title: "Skincare routine guides — GlowGuide",
   description:
     "What order to apply skincare, plus plain-language routines for acne, dry skin, sensitivity, dark spots, and a budget starter set.",
+  alternates: {
+    canonical: `${SITE}/guides`,
+  },
+  openGraph: {
+    title: "Skincare Guides — GlowGuide",
+    description:
+      "Learn how to build effective skincare routines for acne, dry skin, sensitivity, dark spots, and more. Evidence-based guidance without the marketing.",
+    type: "website",
+    url: `${SITE}/guides`,
+    siteName: "GlowGuide",
+  },
 };
 
 export default function GuidesPage() {

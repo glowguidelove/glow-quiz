@@ -1,10 +1,24 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { siteOrigin } from "@/lib/site";
+
+const SITE = siteOrigin();
 
 export const metadata: Metadata = {
   title: "About — GlowGuide",
   description:
     "GlowGuide helps you find the perfect skincare routine matched to your unique skin. Free, personalized, science-backed.",
+  alternates: {
+    canonical: `${SITE}/about`,
+  },
+  openGraph: {
+    title: "About GlowGuide",
+    description:
+      "Learn about GlowGuide's mission to simplify skincare with personalized, research-backed product recommendations.",
+    type: "website",
+    url: `${SITE}/about`,
+    siteName: "GlowGuide",
+  },
 };
 
 export default function AboutPage() {
@@ -22,16 +36,15 @@ export default function AboutPage() {
             routine feels impossible.
           </p>
           <p>
-            GlowGuide was built to solve that. Our skin quiz uses a
-            dermatologist-informed algorithm to match you with products that
-            actually work for{" "}
+            GlowGuide was built to solve that. Our skin quiz matches you with
+            products suited to{" "}
             <em>your</em> skin type, concerns, sensitivity, and budget.
           </p>
           <p>
             We research and recommend products from trusted brands — from
-            affordable options like The Ordinary to clinical-grade lines like
-            Obagi and Paula&apos;s Choice. Every recommendation is based on
-            ingredient efficacy, not hype.
+            affordable options like The Ordinary to premium lines like
+            Obagi and Paula&apos;s Choice. Every recommendation considers
+            ingredient research and formulation quality.
           </p>
 
           <h2 className="text-xl font-bold text-foreground pt-4">

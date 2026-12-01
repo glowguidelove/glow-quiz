@@ -1,11 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { routineProfiles } from "@/data/products";
+import { siteOrigin } from "@/lib/site";
+
+const SITE = siteOrigin();
 
 export const metadata: Metadata = {
   title: "Skincare routines you can shop — GlowGuide",
   description:
     "Ready-made routines for acne, oily skin, dryness, dark spots, sensitivity, and a budget starter set. Each list links to the products.",
+  alternates: {
+    canonical: `${SITE}/routines`,
+  },
+  openGraph: {
+    title: "Browse Skincare Routines — GlowGuide",
+    description:
+      "Complete skincare routines for every skin type and concern. Shop ready-made routines or take our quiz for personalized recommendations.",
+    type: "website",
+    url: `${SITE}/routines`,
+    siteName: "GlowGuide",
+  },
 };
 
 export default function RoutinesPage() {
@@ -40,6 +55,30 @@ export default function RoutinesPage() {
             Take the quiz
           </Link>
         </div>
+        
+        <Script
+          id="routines-list-jsonld"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "ItemList",
+              name: "Skincare Routines",
+              description: "Complete skincare routines for every skin type and concern",
+              itemListElement: routineProfiles.map((routine, index) => ({
+                "@type": "ListItem",
+                position: index + 1,
+                item: {
+                  "@type": "Article",
+                  "@id": `${SITE}/routines/${routine.id}`,
+                  name: routine.title,
+                  description: routine.subtitle,
+                  url: `${SITE}/routines/${routine.id}`,
+                },
+              })),
+            }),
+          }}
+        />
       </div>
     </section>
   );
