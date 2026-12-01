@@ -1,6 +1,7 @@
 "use client";
 
 import { trackCustomEvent } from "@/lib/pixel";
+import { trackAffiliateClick } from "@/lib/gtag";
 import type { Product } from "@/types";
 
 interface ProductCardProps {
@@ -21,6 +22,26 @@ export default function ProductCard({
       product_step: product.step,
       routine_id: routineId,
       product_price: product.price,
+    });
+    
+    // GA4 affiliate click tracking
+    const retailer = product.affiliateUrl.includes("amazon.com")
+      ? "Amazon"
+      : product.affiliateUrl.includes("paulaschoice.com")
+      ? "Paula's Choice"
+      : product.affiliateUrl.includes("glowrecipe.com")
+      ? "Glow Recipe"
+      : product.affiliateUrl.includes("supergoop.com")
+      ? "Supergoop"
+      : "Direct";
+    
+    trackAffiliateClick({
+      product: product.name,
+      brand: product.brand,
+      retailer,
+      page: `/routines/${routineId}`,
+      routine_id: routineId,
+      price: product.price,
     });
   };
 
@@ -68,7 +89,7 @@ export default function ProductCard({
         <a
           href={product.affiliateUrl}
           target="_blank"
-          rel="sponsored noopener noreferrer"
+          rel="sponsored nofollow noopener"
           onClick={handleClick}
           className="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white text-sm font-semibold hover:bg-primary-dark transition-colors shadow-sm hover:shadow-md"
         >

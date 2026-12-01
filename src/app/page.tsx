@@ -1,11 +1,14 @@
 import Link from "next/link";
 import Script from "next/script";
 import { guides } from "@/data/guides";
+import { siteOrigin } from "@/lib/site";
 
-const stats = [
-  { value: "50,000+", label: "Routines Created" },
-  { value: "60 sec", label: "Quick Quiz" },
+const SITE = siteOrigin();
+
+const features = [
+  { value: "7 Questions", label: "Quick Quiz" },
   { value: "100%", label: "Free Forever" },
+  { value: "Brand Independent", label: "Honest Recs" },
 ];
 
 const steps = [
@@ -35,26 +38,23 @@ const brands = [
   "TULA",
 ];
 
-const testimonials = [
+const howItHelps = [
   {
-    quote: "I've spent hundreds on products that didn't work. GlowGuide recommended a routine that actually cleared my skin in 3 weeks.",
-    name: "Sarah M.",
-    detail: "Oily / Acne-prone",
-    initials: "SM",
+    icon: "🎯",
+    title: "Matched to Your Skin",
+    description: "The quiz analyzes your skin type, concerns, sensitivity level, and budget to recommend products that fit your specific needs.",
     color: "bg-rose-100 text-rose-600",
   },
   {
-    quote: "As someone with super sensitive skin, I was scared to try new products. Every recommendation was gentle and perfect for me.",
-    name: "Jessica L.",
-    detail: "Sensitive / Redness",
-    initials: "JL",
+    icon: "🔬",
+    title: "Ingredient-Focused",
+    description: "We prioritize products with proven active ingredients backed by research, not marketing claims or packaging.",
     color: "bg-violet-100 text-violet-600",
   },
   {
-    quote: "The quiz took 60 seconds and saved me hours of research. My dark spots have visibly faded after 6 weeks.",
-    name: "Priya K.",
-    detail: "Combination / Dark Spots",
-    initials: "PK",
+    icon: "🛡️",
+    title: "Brand Independent",
+    description: "Unlike brand-owned quizzes, we recommend across 10+ trusted brands to find what works best for your skin.",
     color: "bg-amber-100 text-amber-600",
   },
 ];
@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: "How do you choose the products you recommend?",
-    a: "We curate products based on dermatologist-backed ingredients, thousands of verified reviews, and real-world testing data. We match them to your specific skin type, concerns, sensitivity level, and budget.",
+    a: "We curate products based on ingredient research, formulation quality, and user reviews across multiple sources. We match them to your specific skin type, concerns, sensitivity level, and budget.",
   },
   {
     q: "Do I need to create an account?",
@@ -97,7 +97,7 @@ export default function Home() {
           </h1>
           <p className="mt-6 text-lg sm:text-xl text-muted max-w-2xl mx-auto leading-relaxed">
             Stop guessing which products to buy. Take our quick skin quiz and get
-            a dermatologist-informed routine tailored to your skin type, concerns,
+            a personalized routine matched to your skin type, concerns,
             and budget.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -127,15 +127,15 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Social Proof Strip */}
+      {/* Key Features Strip */}
       <section className="py-8 border-y border-border bg-white/50">
         <div className="max-w-4xl mx-auto px-4 flex flex-wrap justify-center gap-12">
-          {stats.map((stat) => (
-            <div key={stat.label} className="text-center">
+          {features.map((feature) => (
+            <div key={feature.label} className="text-center">
               <p className="text-2xl sm:text-3xl font-bold text-foreground">
-                {stat.value}
+                {feature.value}
               </p>
-              <p className="text-sm text-muted mt-1">{stat.label}</p>
+              <p className="text-sm text-muted mt-1">{feature.label}</p>
             </div>
           ))}
         </div>
@@ -189,49 +189,33 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Testimonials */}
+      {/* How GlowGuide Helps */}
       <section className="py-20 px-4 bg-white/50 border-y border-border">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl sm:text-4xl font-bold text-center text-foreground">
-            Real Results
+            How GlowGuide Helps
           </h2>
           <p className="mt-3 text-center text-muted text-lg">
-            Join thousands who found their glow.
+            Evidence-based recommendations, not marketing hype.
           </p>
 
           <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
-            {testimonials.map((t) => (
+            {howItHelps.map((item) => (
               <div
-                key={t.name}
+                key={item.title}
                 className="p-6 rounded-2xl bg-card border border-border"
               >
-                <div className="flex gap-1 text-accent mb-4">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <svg
-                      key={i}
-                      className="w-5 h-5 fill-current"
-                      viewBox="0 0 20 20"
-                    >
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                    </svg>
-                  ))}
+                <div
+                  className={`w-12 h-12 rounded-full flex items-center justify-center text-2xl ${item.color} mb-4`}
+                >
+                  {item.icon}
                 </div>
+                <h3 className="font-bold text-lg text-foreground mb-2">
+                  {item.title}
+                </h3>
                 <p className="text-foreground/80 leading-relaxed text-sm">
-                  &ldquo;{t.quote}&rdquo;
+                  {item.description}
                 </p>
-                <div className="mt-4 pt-4 border-t border-border flex items-center gap-3">
-                  <div
-                    className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold ${t.color}`}
-                  >
-                    {t.initials}
-                  </div>
-                  <div>
-                    <p className="font-semibold text-sm text-foreground">
-                      {t.name}
-                    </p>
-                    <p className="text-xs text-muted">{t.detail}</p>
-                  </div>
-                </div>
               </div>
             ))}
           </div>
@@ -315,6 +299,23 @@ export default function Home() {
                   text: faq.a,
                 },
               })),
+            }),
+          }}
+        />
+        <Script
+          id="organization-jsonld"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "GlowGuide",
+              url: SITE,
+              logo: `${SITE}/logo.png`,
+              description: "Free personalized skincare routine recommendations matched to your skin type, concerns, and budget.",
+              sameAs: [
+                "https://www.pinterest.com/glowguidelove/"
+              ],
             }),
           }}
         />

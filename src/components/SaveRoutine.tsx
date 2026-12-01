@@ -6,6 +6,7 @@ import { getRoutineById } from "@/lib/scoring";
 import { answersFromRoutine, loadQuizAnswers } from "@/lib/quiz-session";
 import { generateEventId, trackEvent } from "@/lib/pixel";
 import { buildFbc, getFbp, getUtmParams } from "@/lib/utm";
+import { trackEmailSignup } from "@/lib/gtag";
 
 export default function SaveRoutine({ routineId }: { routineId: string }) {
   const [email, setEmail] = useState("");
@@ -30,6 +31,7 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
     const answers = loadQuizAnswers() ?? answersFromRoutine(routine);
     const eventId = generateEventId();
     trackEvent("Lead", { content_name: "results_email_capture" }, { eventID: eventId });
+    trackEmailSignup("results_page"); // GA4 event
 
     try {
       await fetch("/api/quiz/submit", {

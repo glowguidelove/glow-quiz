@@ -6,6 +6,7 @@ import { quizQuestions } from "@/data/questions";
 import { matchRoutine } from "@/lib/scoring";
 import { trackCustomEvent, generateEventId } from "@/lib/pixel";
 import { buildFbc, getFbp } from "@/lib/utm";
+import { trackQuizStart, trackQuizComplete } from "@/lib/gtag";
 import type { QuizAnswers } from "@/types";
 import { saveQuizAnswers } from "@/lib/quiz-session";
 import ProgressBar from "./ProgressBar";
@@ -71,6 +72,7 @@ export default function Quiz() {
 
         if (currentStep === 0) {
           trackCustomEvent("QuizStart");
+          trackQuizStart(); // GA4 event
         }
 
         if (currentStep < totalSteps - 1) {
@@ -96,6 +98,8 @@ export default function Quiz() {
             },
             { eventID: quizCompleteEventId }
           );
+          // GA4 event
+          trackQuizComplete(newAnswers.skinType, newAnswers.concern);
           // CAPI duplicate so Meta can attribute quiz completes to ads (fbc/fbp + dedupe with Pixel).
           void fetch("/api/pixel/event", {
             method: "POST",

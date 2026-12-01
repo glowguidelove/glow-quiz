@@ -1,15 +1,39 @@
 import type { Metadata } from "next";
 import Quiz from "@/components/Quiz";
+import { siteOrigin } from "@/lib/site";
+
+const SITE = siteOrigin();
 
 export const metadata: Metadata = {
   title: "Skin Quiz — GlowGuide",
   description:
     "Answer 7 quick questions and get a personalized skincare routine matched to your skin type, concerns, and budget.",
+  alternates: {
+    canonical: `${SITE}/quiz`,
+  },
+  openGraph: {
+    title: "Free Skincare Quiz — GlowGuide",
+    description:
+      "Take our 60-second quiz to discover your perfect skincare routine. Personalized product recommendations for every skin type.",
+    type: "website",
+    url: `${SITE}/quiz`,
+    siteName: "GlowGuide",
+  },
 };
 
 export default function QuizPage() {
   return (
     <section className="py-12 sm:py-16">
+      <div className="max-w-2xl mx-auto px-4 text-center mb-8">
+        <h1 className="text-3xl sm:text-4xl font-bold text-foreground">
+          Find Your Perfect Skincare Routine
+        </h1>
+        <p className="mt-3 text-muted leading-relaxed">
+          Our 7-question quiz analyzes your skin type, concerns, and budget to recommend 
+          products that actually work for your skin. No account required—see your personalized 
+          routine in 60 seconds.
+        </p>
+      </div>
       <Quiz />
     </section>
   );
