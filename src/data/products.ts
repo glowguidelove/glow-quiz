@@ -118,7 +118,7 @@ export const routineProfiles: RoutineProfile[] = [
     title: "The Age-Defying Ritual",
     subtitle: "Clinical-strength anti-aging for dry, mature skin",
     description:
-      "Your dry skin craves deep hydration, and you want serious anti-aging results. This routine combines medical-grade retinol, peptides, and hyaluronic acid to smooth wrinkles and restore moisture.",
+      "Your dry skin craves deep hydration, and you want serious anti-aging results. This routine combines high-strength retinol, peptides, and hyaluronic acid to smooth wrinkles and restore moisture.",
     tags: ["dry", "aging", "clinical", "75-150", "150-plus"],
     products: [
       {
@@ -129,7 +129,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B00F6XZNLM?tag=glowguidelove-20",
         imageUrl: "/products/obagi-cleanser.jpg",
         whyThisProduct:
-          "Medical-grade cleanser that removes impurities without stripping moisture. Formulated for dry, aging skin.",
+          "Professional-strength cleanser that removes impurities without stripping moisture. Formulated for dry, aging skin.",
       },
       {
         step: "Serum",
@@ -445,7 +445,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B00KFXILRG?tag=glowguidelove-20",
         imageUrl: "/products/image-brightening.jpg",
         whyThisProduct:
-          "Clinical-grade brightening moisturizer with bearberry and licorice extract that targets stubborn discoloration.",
+          "Professional-strength brightening moisturizer with bearberry and licorice extract that targets stubborn discoloration.",
       },
       {
         step: "SPF",
@@ -516,9 +516,9 @@ export const routineProfiles: RoutineProfile[] = [
   {
     id: "any-aging-premium-luxury",
     title: "The Luxury Reset",
-    subtitle: "Premium, clinically proven anti-aging for transformative results",
+    subtitle: "High-performance anti-aging for transformative results",
     description:
-      "You want the best of the best. This routine combines medical-grade formulations with luxurious textures for visible, dramatic anti-aging results.",
+      "You want the best of the best. This routine combines high-performance formulations with luxurious textures for visible anti-aging results.",
     tags: ["aging", "150-plus", "75-150", "clinical"],
     products: [
       {
@@ -529,7 +529,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B00F6XZNLM?tag=glowguidelove-20",
         imageUrl: "/products/obagi-cleanser.jpg",
         whyThisProduct:
-          "Medical-grade cleansing that prepares your skin to absorb high-performance actives without irritation.",
+          "Professional-strength cleansing that prepares your skin to absorb high-performance actives without irritation.",
       },
       {
         step: "Serum",
@@ -539,7 +539,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B00F6XZZMY?tag=glowguidelove-20",
         imageUrl: "/products/obagi-vitamin-c-20.jpg",
         whyThisProduct:
-          "Maximum-strength vitamin C serum. Clinically proven to stimulate collagen production and dramatically brighten skin.",
+          "Maximum-strength vitamin C serum that helps brighten and even skin tone over time.",
       },
       {
         step: "Treatment",
