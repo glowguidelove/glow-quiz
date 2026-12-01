@@ -90,7 +90,7 @@ export const guides: Guide[] = [
       {
         heading: "When this is not enough",
         paragraphs: [
-          "Painful cysts, scarring, or acne that has not moved after a couple of months of a consistent routine are reasons to see a dermatologist. A quiz can match over-the-counter products. It cannot diagnose your skin.",
+          "Painful cysts, scarring, or acne that has not moved after a couple of months of a consistent routine are reasons to see a dermatologist. A quiz can match over-the-counter products. It cannot diagnose your skin. If your breakouts look like tiny, uniform, itchy bumps, they might be fungal acne, not bacterial acne. Some people layer benzoyl peroxide and retinol to clear stubborn acne, but they need to be used carefully to avoid irritation.",
         ],
       },
     ],
@@ -151,7 +151,7 @@ export const guides: Guide[] = [
         heading: "How to add anything new",
         paragraphs: [
           "Add one new product at a time and give it a week. If you add three things on Monday, you will not know which one caused the flush on Thursday.",
-          "Niacinamide at a modest strength is a reasonable first treatment for redness. Strong retinoids, high-percentage vitamin C, and physical scrubs can wait.",
+          "Niacinamide at a modest strength is a reasonable first treatment for redness. Strong retinoids, high-percentage vitamin C, and physical scrubs can wait. If your skin is very reactive, a ceramide moisturizer can help rebuild your barrier before you add any actives.",
           "Mineral sunscreens (zinc oxide, titanium dioxide) are the safer default if chemical filters sting. A white cast is annoying. A broken barrier is worse.",
         ],
       },
@@ -177,7 +177,7 @@ export const guides: Guide[] = [
         heading: "What actually moves the needle",
         paragraphs: [
           "Wear a broad-spectrum SPF 30 or higher on the face every day you go outside, including cloudy days and errands. Reapply if you are outside for hours. This is the step that keeps new spots from forming while older ones fade.",
-          "Ingredients with a track record for uneven tone include vitamin C, azelaic acid, and alpha arbutin. Use one, not all three at full strength on night one.",
+          "Ingredients with a track record for uneven tone include vitamin C, azelaic acid, and alpha arbutin. Use one, not all three at full strength on night one. If you are adding vitamin C, drugstore options can work if they use a stable form in protective packaging.",
           "Spots that are new, irregular, or changing shape should be looked at by a dermatologist before you try to bleach them at home.",
         ],
       },
@@ -227,7 +227,7 @@ export const guides: Guide[] = [
       {
         heading: "Morning and night",
         paragraphs: [
-          "Morning: cleanse, apply niacinamide if pores and shine are the complaint, then an oil-free moisturizer and sunscreen. Skipping moisturizer does not make you less oily. It makes the skin feel tight, and a lot of people then blot and pile on powder.",
+          "Morning: cleanse, apply niacinamide if pores and shine are the complaint, then an oil-free moisturizer and sunscreen. Skipping moisturizer does not make you less oily. It makes the skin feel tight, and a lot of people then blot and pile on powder. If your skin is oily and also feels tight, that is dehydrated oily skin, not just oily skin.",
           "Night: cleanse again. If you also get clogged pores, use a salicylic acid treatment a few nights a week instead of every night. If you only get shine and almost no breakouts, niacinamide is enough and you can skip the acid.",
           "Blotting papers are fine. Apricot scrub is not. The grit does not reach oil inside the pore, and it leaves the surface irritated.",
         ],
@@ -286,7 +286,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Night, on the nights you use it: cleanse, let the face dry, apply a pea-sized amount of retinol, then moisturizer. Dry skin first reduces the sting. Moisturizer after reduces the peel.",
           "Morning: cleanser or a rinse, moisturizer, and sunscreen. Sunscreen is not optional on a retinol routine. The skin is easier to burn, and sun exposure works against the reason you started.",
-          "Do not also start a strong acid and a vitamin C serum in the same week. If your face burns, skip the retinol until it feels normal, then go back to twice a week. A plant alternative such as bakuchiol is the slower option if retinol is too much.",
+          "Do not also start a strong acid and a vitamin C serum in the same week. If your face burns, skip the retinol until it feels normal, then go back to twice a week. A plant alternative such as bakuchiol is the slower option if retinol is too much. If you are treating acne with retinol and benzoyl peroxide, they can be layered carefully, but not at first.",
         ],
       },
     ],
@@ -377,7 +377,7 @@ export const guides: Guide[] = [
       {
         heading: "Morning and night",
         paragraphs: [
-          "Morning: cleanse or rinse, vitamin C if you use it, moisturizer, sunscreen. Sunscreen prevents the lines you are trying to fade from being rewritten by the sun the same day.",
+          "Morning: cleanse or rinse, vitamin C if you use it, moisturizer, sunscreen. Sunscreen prevents the lines you are trying to fade from being rewritten by the sun the same day. If you are adding vitamin C, see which drugstore serums work.",
           "Night: cleanse, retinoid on the nights you tolerate it, then a cream that does not sting. Dry skin needs the cream more than oily skin does. Start the retinoid twice a week.",
           "Eye creams are optional. The retinoid, used carefully and kept off the eyelids, does more than a tiny jar of the same moisturizer. See a dermatologist for anything that is a changing spot rather than a line.",
         ],
@@ -843,6 +843,433 @@ export const guides: Guide[] = [
         id: "oily-acne-clean-budget",
         title: "The Gentle Clarifier",
         blurb: "A clean routine with salicylic acid and probiotics for breakout-prone skin that reacts to harsh formulas.",
+      },
+    ],
+  },
+  {
+    slug: "best-drugstore-vitamin-c-serum",
+    title: "Best drugstore vitamin C serum",
+    description:
+      "How to pick an affordable vitamin C serum that works: the right form of vitamin C, packaging that protects it, and what to pair it with.",
+    eyebrow: "Vitamin C",
+    intro:
+      "Vitamin C serums brighten dull skin, fade dark spots, and protect against environmental damage. The best drugstore options use stable forms of vitamin C in packaging that keeps the product from oxidizing. This guide covers what to look for, which products work, and how to use them without irritation. If you are building a full routine around vitamin C, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What makes a good vitamin C serum",
+        paragraphs: [
+          "The form of vitamin C matters. L-ascorbic acid is the most researched form and the most effective for brightening and protecting skin. It needs to be at a concentration between 10% and 20% to work, and it needs to be at a pH of 3.5 or lower to penetrate the skin. That low pH is why some vitamin C serums sting when you first apply them. The sting is not a bad reaction. It is the product working at the pH it needs to work at.",
+          "Packaging protects the product. Vitamin C oxidizes when it is exposed to air and light. That means a serum in a clear bottle or a jar that you open and close will turn yellow or brown within a few weeks of opening. Once it oxidizes, it stops working. Look for vitamin C serums in opaque or dark glass bottles with a dropper or pump. Those keep air and light out and help the serum stay effective longer.",
+          "Some serums use other forms of vitamin C that are more stable but less researched. Sodium ascorbyl phosphate, magnesium ascorbyl phosphate, and ascorbyl glucoside are all derivatives of L-ascorbic acid. They are gentler and more stable, so they work better in drugstore formulas that sit on shelves for months. They are also less irritating, which makes them a good choice if your skin is sensitive. The trade-off is that they are not as well-studied as L-ascorbic acid, so the evidence for how well they work is not as strong.",
+          "A good drugstore vitamin C serum should cost between ten and thirty dollars, use a stable form of vitamin C, come in protective packaging, and not have a long ingredient list full of fragrance and unnecessary extras. Simple formulas work better than complicated ones when it comes to vitamin C.",
+        ],
+      },
+      {
+        heading: "Drugstore options that work",
+        paragraphs: [
+          "The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% is a budget pick that uses L-ascorbic acid at a lower strength. The 8% concentration is gentler than the usual 10% to 20%, which makes it a good starting point if you have never used vitamin C before. It also includes alpha arbutin, which is a brightening ingredient that pairs well with vitamin C. The texture is slightly gritty because L-ascorbic acid does not dissolve smoothly in water-based serums, but it absorbs within a minute or two. This is widely available on Amazon.",
+          "CeraVe Skin Renewing Vitamin C Serum uses a stabilized form of vitamin C along with ceramides and hyaluronic acid. It is gentler than pure L-ascorbic acid and less likely to sting. The packaging is opaque, which protects the serum from light. It is a good option if you want a vitamin C serum that also hydrates and supports your skin barrier. The price is usually around twenty to thirty dollars at drugstores.",
+          "Neutrogena Rapid Tone Repair Vitamin C Serum Capsules come in single-use capsules that keep the serum fresh until you use it. That solves the oxidation problem because you are not opening and closing the same bottle for weeks. Each capsule has enough serum for one application. The form of vitamin C is not disclosed on the label, but the capsule format keeps it stable. This is a good option if you are concerned about your serum oxidizing before you finish the bottle.",
+          "The Inkey List 15% Vitamin C and EGF Serum uses a stable form of vitamin C along with epidermal growth factor. It is in a pump bottle that limits air exposure. The texture is smooth and absorbs quickly. It is priced around fifteen dollars, which makes it one of the more affordable options that still uses a reasonable concentration of vitamin C.",
+        ],
+      },
+      {
+        heading: "How to use vitamin C serum",
+        paragraphs: [
+          "Use it in the morning after cleansing and before moisturizer. Vitamin C is an antioxidant, and antioxidants protect your skin from environmental damage during the day. That makes morning the ideal time to use it. Cleanse your face, pat it mostly dry, apply a few drops of the vitamin C serum, wait for it to absorb, then follow with moisturizer and sunscreen.",
+          "If your serum stings, that is usually the low pH, not an allergy. The sting should fade within a minute or two. If it burns for longer than that, or if your face turns red and stays red, that is irritation. Wash it off and try again the next day with a smaller amount or a layer of moisturizer underneath. If it still burns, switch to a gentler form of vitamin C like sodium ascorbyl phosphate.",
+          "Start using it every other day for the first week. If you see no irritation, you can move to daily use in week two. If your skin is sensitive, stay at every other day for another week before you increase. Some people can use vitamin C morning and night. Some people can only tolerate it once a day. Test slowly and watch for signs of irritation: redness, flaking, or tightness.",
+          "Do not use it at the same time as a BHA, AHA, or retinoid in the first month. Vitamin C can work with other actives, but it requires a stable barrier and a tolerance you do not have in week one. Use vitamin C in the morning and your other active at night. After a month of that schedule, if your skin tolerates it, you can consider layering them. But start simple.",
+        ],
+      },
+      {
+        heading: "What to expect",
+        paragraphs: [
+          "The first week usually shows no visible change. Vitamin C is a slow-acting ingredient. By week three or four, you might notice a brighter, more even complexion. Your skin looks less dull and more awake. That is the vitamin C working as an antioxidant and a mild exfoliant.",
+          "Dark spots take longer to fade. Most people see improvement in six to eight weeks of consistent use. The spots do not disappear. They lighten gradually. If you stop using the serum, the spots can come back, so sunscreen every morning is not optional. Sunscreen is what keeps new pigment from forming while the vitamin C fades the old pigment.",
+          "Some people see no results even after two months. That can happen if the serum oxidized before you finished the bottle, if the form of vitamin C is too weak to penetrate your skin, or if your skin barrier is compromised and cannot absorb the product. If you are using a serum that turned yellow or brown, it is oxidized and you need a fresh bottle. If the serum is still clear but you see no results, try a different form of vitamin C or see a dermatologist.",
+          "If your skin gets worse, that is usually over-exfoliation or irritation. Vitamin C does not cause purging. If you are breaking out more than usual, it might be a reaction to another ingredient in the serum, or you might be using too many actives at once. Pull back to basics and reintroduce the vitamin C slowly once your skin calms down.",
+        ],
+      },
+      {
+        heading: "Common mistakes with vitamin C",
+        paragraphs: [
+          "Using an oxidized serum is the most common mistake. If your vitamin C serum is yellow, orange, or brown, it is oxidized and no longer effective. Clear or very pale yellow is fresh. Dark yellow, orange, or brown means it is time for a new bottle. Do not keep using an oxidized serum thinking it still works. It does not. Throw it out and buy a new one.",
+          "Storing it in the bathroom is another mistake. Heat and humidity speed up oxidation. Store your vitamin C serum in a cool, dry place, like a drawer in your bedroom or a cabinet away from the shower. Some people store it in the refrigerator to keep it fresh longer. That is fine, but not required. Just keep it out of the bathroom.",
+          "Layering it with other acids on the same morning is a third error. If you are using a vitamin C serum in the morning and a salicylic acid toner right before it, you are over-exfoliating your skin. That leads to irritation, not better results. Use the vitamin C alone in the morning, or use it on days when you skip your other actives. Do not stack acids unless your skin is very tolerant and you have been using actives for months.",
+          "Not wearing sunscreen after vitamin C is the biggest mistake. Vitamin C makes your skin more sensitive to the sun, and skipping SPF will cause more sun damage than you would get without the vitamin C. Apply sunscreen as the last step of your morning routine, after the vitamin C and moisturizer have absorbed. Use at least SPF 30, and reapply if you are outside for hours.",
+        ],
+      },
+      {
+        heading: "Who should use vitamin C",
+        paragraphs: [
+          "If you have dull, tired-looking skin, vitamin C can help brighten your complexion. It works as a mild exfoliant and an antioxidant, which means it clears away dead skin cells and protects your skin from environmental damage. That combination makes your skin look fresher and more even.",
+          "If you have dark spots or post-inflammatory hyperpigmentation from old acne, vitamin C can help fade those marks faster than they would fade on their own. It inhibits melanin production, which is what causes the dark spots. Pairing it with daily sunscreen is what makes the fading happen. Vitamin C alone without sunscreen will not work.",
+          "If you are concerned about aging and want to prevent damage before it shows up, vitamin C is a good preventive step. It is an antioxidant, which means it neutralizes free radicals that break down collagen and cause lines. That makes it a useful addition to a morning routine even if you do not have visible aging yet.",
+          "If you have very sensitive skin or rosacea, vitamin C might be too irritating. The low pH of L-ascorbic acid can sting and redden reactive skin. If that is you, try a gentler derivative like sodium ascorbyl phosphate or magnesium ascorbyl phosphate. Those are less acidic and less likely to cause a flare. Or skip vitamin C entirely and focus on niacinamide, which brightens without the irritation risk.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use vitamin C at night? Yes, but morning is better. Vitamin C protects your skin from environmental damage during the day, so using it in the morning gives you that protection when you need it most. If you prefer to use it at night, that is fine. It will still brighten your skin. But you are losing the daytime antioxidant benefit.",
+          "Can I use it with niacinamide? Yes. The old claim that vitamin C and niacinamide do not work together has been debunked. They can be layered in the same routine without any negative interaction. Use the vitamin C first, wait for it to absorb, then apply the niacinamide. Or use one in the morning and the other at night.",
+          "Can I use it with a retinoid? Yes, but not at first. Start the vitamin C alone and give your skin four to six weeks to adjust. Once you are using it every day without irritation, you can add a retinoid at night. If that works well for a few weeks, you can try using the vitamin C in the morning and the retinoid at night. Some people can tolerate both. Some cannot. Test slowly.",
+          "What if I am pregnant or nursing? Most dermatologists say that topical vitamin C is safe during pregnancy and breastfeeding, but check with your doctor first. Every pregnancy is different, and your doctor knows your situation better than a skincare guide does.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "A routine with vitamin C for dull, uneven skin that needs brightening.",
+      },
+      {
+        id: "dry-aging-clinical-premium",
+        title: "The Age-Defying Ritual",
+        blurb: "Vitamin C, retinol, and a heavier cream for dry skin that wants to address lines and dullness.",
+      },
+    ],
+  },
+  {
+    slug: "dehydrated-oily-skin-routine",
+    title: "Skincare routine for dehydrated oily skin",
+    description:
+      "How to fix skin that is oily and tight at the same time: the right cleanser, hydration without heaviness, and what to avoid.",
+    eyebrow: "Dehydrated oily",
+    intro:
+      "Dehydrated oily skin is oily on the surface but tight and uncomfortable underneath. It happens when your skin is producing oil to compensate for a lack of water. The fix is not stronger cleansers or skipping moisturizer. It is gentle hydration that rebuilds your barrier without adding more oil. This guide covers what works. If you are building a full routine, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What dehydrated oily skin looks like",
+        paragraphs: [
+          "Your skin feels tight and uncomfortable, especially after cleansing, but it also gets shiny by midday. That combination is confusing because tight usually means dry, and shiny usually means oily. What is actually happening is that your skin is dehydrated, which is a lack of water, not a lack of oil. Your skin is producing oil to protect itself from the water loss, but the oil is not fixing the dehydration. It is just sitting on the surface.",
+          "You might see fine lines or a rough texture that was not there before, along with enlarged pores and a shiny T-zone. Your skin looks dull and feels tight, but it also breaks out or gets congested. That is because your barrier is weak, which makes your skin reactive and prone to both dehydration and breakouts.",
+          "Dehydrated oily skin is not a skin type. It is a temporary condition caused by over-cleansing, skipping moisturizer, using too many actives, or living in a dry climate. It can happen to anyone, even people who usually have oily skin. The good news is that it is fixable. The fix is rebuilding your barrier with gentle hydration and stopping the habits that caused the dehydration in the first place.",
+        ],
+      },
+      {
+        heading: "The routine that fixes it",
+        paragraphs: [
+          "Morning: rinse with water or use a very gentle, non-foaming cleanser. Skip the cleanser entirely if your skin feels tight in the morning. Pat your face mostly dry, then apply a lightweight hydrating serum with hyaluronic acid or glycerin. Follow that with an oil-free gel or gel-cream moisturizer. Finish with sunscreen. That is the full morning routine. No toner, no astringent, no clay mask.",
+          "Night: cleanse once with a gentle, non-foaming cleanser to remove sunscreen and the day. If you wore heavy makeup, use a gentle oil cleanser or micellar water first, then the milky cleanser. Pat dry, apply the same hydrating serum, then the same oil-free moisturizer. If your skin is very dehydrated, you can add a thin layer of a lightweight occlusive like squalane oil or a sleeping mask over your moisturizer. That seals in the hydration overnight.",
+          "The goal is to hydrate without adding more oil. You are not trying to strip the oil or dry out your skin. You are trying to rebuild the water content in your skin so your oil glands can calm down. A gentle routine with layers of water-based hydration is what fixes dehydrated oily skin, not a harsh routine that strips everything off.",
+        ],
+      },
+      {
+        heading: "Ingredients that help",
+        paragraphs: [
+          "Hyaluronic acid pulls water into your skin without adding oil. It is a humectant, which means it binds to water molecules and holds them in your skin. Look for a serum with hyaluronic acid or sodium hyaluronate, and apply it to damp skin. That gives the hyaluronic acid water to bind to. If you apply it to completely dry skin, it can pull water out of your skin instead of into it, which makes the dehydration worse.",
+          "Glycerin is another humectant that hydrates without heaviness. It is in a lot of drugstore moisturizers, and it works well for dehydrated oily skin because it is lightweight and non-greasy. If your moisturizer has glycerin high on the ingredient list, that is a good sign.",
+          "Niacinamide helps regulate oil production and strengthens your barrier. It is a water-soluble vitamin, so it hydrates without adding oil. Look for a serum or moisturizer with niacinamide at 2% to 5%. Higher strengths like 10% can work, but they can also sting on dehydrated skin. Start with a lower strength and increase if your skin tolerates it.",
+          "Ceramides rebuild your barrier, which is usually weak when your skin is dehydrated. Look for a moisturizer with ceramides 1, 3, and 6-II, plus cholesterol and fatty acids. CeraVe PM Facial Moisturizing Lotion is a good budget option. It has ceramides, niacinamide, and hyaluronic acid in a lightweight lotion that works for oily skin.",
+        ],
+      },
+      {
+        heading: "What to avoid",
+        paragraphs: [
+          "Skip all foaming cleansers, especially ones with sulfates. They strip your skin of its natural oils and water, which makes the dehydration worse. If your cleanser makes your face feel squeaky clean and tight, it is too harsh. Switch to a milky or creamy cleanser that rinses off without leaving your skin feeling dry.",
+          "Avoid alcohol-based toners and astringents. They feel refreshing in the moment, but they dry out your skin and make your oil glands produce more oil to compensate. That is the opposite of what you want. If you like the feeling of a toner, use a hydrating one with hyaluronic acid or glycerin, not an astringent one with alcohol.",
+          "Do not use clay masks or charcoal masks while your skin is dehydrated. Those absorb oil on the surface, but they also pull water out of your skin. That makes the dehydration worse. Once your skin is hydrated and your barrier is strong, you can add a clay mask back in once a week if you want it. But not now.",
+          "Skip heavy oils and thick creams. Dehydrated oily skin needs water, not more oil. A heavy face oil or a rich night cream will just sit on your skin and make you shinier without fixing the dehydration. Use lightweight, water-based products that hydrate without adding oil.",
+        ],
+      },
+      {
+        heading: "How long it takes",
+        paragraphs: [
+          "Most people see improvement in one to two weeks. The tightness eases, the shine decreases, and your skin starts to feel comfortable again. Full repair takes four to six weeks of consistent use. If you go back to harsh cleansers or skipping moisturizer before your barrier is solid, you will start the cycle again.",
+          "Once your skin feels normal, you can slowly reintroduce actives if you were using them before. Start with one product, once or twice a week, and give it a week to show you how your skin responds. If you see no tightness or increased shine, you can increase to every other night. If your face feels tight again, pull back and give it another week of basics.",
+          "If your skin does not improve after a month of this routine, or if it gets worse, see a dermatologist. You might have a condition like seborrheic dermatitis or rosacea that needs prescription treatment, not just a better moisturizer.",
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [
+          "Over-cleansing is the most common mistake. Washing your face three or four times a day does not fix oily skin. It just strips your barrier and makes your skin produce more oil to compensate. Cleanse once in the morning and once at night, and use a gentle, non-foaming cleanser. If your face feels tight after cleansing, your cleanser is too harsh.",
+          "Skipping moisturizer because your skin is oily is another mistake. Dehydrated oily skin needs moisturizer more than any other skin type. The moisturizer is what rebuilds your barrier and tells your oil glands to calm down. Use an oil-free, lightweight moisturizer, and do not skip it even if your face is shiny.",
+          "Using too many actives at once is a third error. If you are using a salicylic acid toner, a retinoid, and a vitamin C serum all in the same week, you are over-exfoliating your skin and wrecking your barrier. That makes the dehydration worse. Pull back to basics until your skin feels normal, then reintroduce actives one at a time.",
+          "Not drinking enough water is a myth. Drinking more water does not hydrate your skin. Your skin gets its hydration from the products you put on it and from the water your barrier holds in. Drinking water is good for your overall health, but it will not fix dehydrated skin. Use hydrating products and rebuild your barrier. That is what works.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use a face oil? Yes, but only a lightweight one like squalane, and only as the last step over your moisturizer. Do not use a heavy oil like coconut oil or argan oil. Those will make you shinier without fixing the dehydration. A thin layer of squalane over your moisturizer at night can help seal in hydration, but it is optional. The hydrating serum and moisturizer are what fix the dehydration. The oil is just extra.",
+          "Can I use blotting papers? Yes. Blotting papers absorb surface oil without stripping your skin or making the dehydration worse. Use them during the day if you get shiny, and do not feel guilty about it. Blotting is not the same as over-cleansing.",
+          "Can I wear makeup? Yes, but keep it light. Use a lightweight, hydrating foundation or a tinted moisturizer, and avoid anything with a matte finish or powder. Matte makeup can make dehydrated skin look flaky and emphasize the tightness. If you need to set your makeup, use a setting spray instead of powder.",
+          "What if I live in a dry climate? You might need a richer moisturizer at night or a humidifier in your bedroom. Dry air pulls water out of your skin faster than your barrier can replace it. A humidifier adds moisture to the air, which helps your skin hold onto its hydration. That is especially helpful in the winter or if you live in a desert.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "A lightweight routine for skin that is oily in some areas and needs hydration.",
+      },
+      {
+        id: "normal-maintenance-any",
+        title: "The Everyday Glow",
+        blurb: "A simple, hydrating routine for skin that is mostly balanced but needs a gentle reset.",
+      },
+    ],
+  },
+  {
+    slug: "fungal-acne-safe-routine",
+    title: "Fungal acne safe routine",
+    description:
+      "What a fungal acne safe routine looks like, which ingredients to avoid, and how to build a routine that does not feed yeast. Not a diagnosis or treatment plan.",
+    eyebrow: "Fungal acne",
+    intro:
+      "Fungal acne is not acne. It is a yeast overgrowth that looks like small, uniform bumps. If your breakouts do not respond to regular acne treatments, they might be fungal. A fungal acne safe routine avoids ingredients that feed yeast and uses products that keep your skin balanced. This guide is not a diagnosis or a treatment plan. If you think you have fungal acne, see a dermatologist for confirmation and prescription treatment. If you are building a routine while you treat it, our quiz can help match your steps.",
+    sections: [
+      {
+        heading: "What fungal acne looks like",
+        paragraphs: [
+          "Fungal acne shows up as small, uniform bumps that are usually the same size and clustered together. They often appear on the forehead, chest, and back. Unlike bacterial acne, which has whiteheads, blackheads, and cysts of different sizes, fungal acne looks like a rash of tiny, identical bumps. They are itchy, especially when you sweat, and they do not respond to salicylic acid or benzoyl peroxide.",
+          "Fungal acne is caused by an overgrowth of yeast, usually Malassezia. That yeast is normally on your skin in small amounts, but it can overgrow when conditions are warm, humid, and oily. That is why fungal acne often gets worse in the summer, after workouts, or when you wear occlusive products that trap heat and moisture on your skin.",
+          "If you think you have fungal acne, see a dermatologist. It looks similar to bacterial acne, closed comedones, and even rosacea, and you cannot diagnose it yourself from photos online. A dermatologist can look at your skin, ask about your symptoms, and sometimes take a scraping to confirm whether it is yeast. They can also prescribe an antifungal treatment, which is what clears fungal acne. Over-the-counter products alone are not enough.",
+        ],
+      },
+      {
+        heading: "What a fungal acne safe routine avoids",
+        paragraphs: [
+          "Malassezia yeast feeds on oils and fatty acids. That means a fungal acne safe routine avoids products with oils high on the ingredient list. Coconut oil, olive oil, and most plant oils feed yeast and make fungal acne worse. Lightweight oils like squalane and mineral oil are considered safe because they do not feed Malassezia, but it is easier to avoid oils entirely while you are treating fungal acne.",
+          "Fatty acids and esters also feed yeast. Ingredients like stearic acid, oleic acid, lauric acid, and myristic acid are in a lot of moisturizers and cleansers, and they can make fungal acne worse. Checking every ingredient list is tedious, but it matters if you are trying to build a fungal acne safe routine. Some people use ingredient checkers online to filter products, but those tools are not perfect.",
+          "Fermented ingredients can also be a problem. Galactomyces, saccharomyces, and other ferments are popular in Korean skincare, and they can feed yeast. If your routine includes a lot of fermented products and your fungal acne is not improving, those might be the issue.",
+          "This does not mean you can never use oils or fatty acids again. It means you avoid them while you are treating fungal acne. Once your skin is clear and you are maintaining it with an antifungal treatment, you can slowly reintroduce products and see how your skin responds.",
+        ],
+      },
+      {
+        heading: "Fungal acne safe product options",
+        paragraphs: [
+          "Vanicream Gentle Facial Cleanser is a simple, fungal acne safe cleanser. It has no oils, no fatty acids, and no ferments. It is gentle enough for sensitive skin and rinses off without leaving a film. It is widely available at drugstores and online.",
+          "Neutrogena Hydro Boost Water Gel is a lightweight, oil-free moisturizer with hyaluronic acid. It has no oils or heavy fatty acids, and it absorbs quickly without leaving a greasy finish. It is fungal acne safe and works well for oily or combination skin.",
+          "EltaMD UV Clear SPF 46 is an oil-free sunscreen with niacinamide. It is fungal acne safe, does not clog pores, and works well under makeup. It is more expensive than drugstore sunscreens, but it is worth it if you are struggling with fungal acne and need a sunscreen that will not make it worse.",
+          "The Ordinary Niacinamide 10% + Zinc 1% is a fungal acne safe serum that helps control oil and calm inflammation. Niacinamide is good for fungal acne because it regulates sebum production, which makes your skin less hospitable to yeast. Apply it after cleansing and before moisturizer.",
+        ],
+      },
+      {
+        heading: "What to pair with antifungal treatment",
+        paragraphs: [
+          "If your dermatologist prescribes an antifungal, that is the treatment. The fungal acne safe routine is what you use around it to avoid feeding the yeast while the antifungal clears it. Use the antifungal as directed, and keep the rest of your routine simple and free of oils and fatty acids.",
+          "Some people use over-the-counter antifungal products like Nizoral shampoo or Lotrimin cream as a short-term treatment while they wait for a dermatologist appointment. Those can help, but they are not a long-term solution. Nizoral shampoo has ketoconazole, which is an antifungal, and you can use it as a face wash for a few minutes before rinsing it off. Lotrimin cream has clotrimazole, which is another antifungal, and you can apply a thin layer to the affected areas. But see a dermatologist for a proper diagnosis and prescription if the over-the-counter options do not work within a few weeks.",
+          "Avoid all regular acne treatments while you are treating fungal acne. Benzoyl peroxide, salicylic acid, and retinoids do not work on fungal acne because they target bacteria and dead skin cells, not yeast. Using them will not help, and they might irritate your skin while you are using an antifungal. Keep the routine simple: cleanser, antifungal, moisturizer, sunscreen.",
+        ],
+      },
+      {
+        heading: "How to prevent fungal acne from coming back",
+        paragraphs: [
+          "Change your pillowcase and towels frequently. Yeast can live on fabric, and reusing the same pillowcase night after night can reinfect your skin. Change your pillowcase at least twice a week, and use a clean towel every time you wash your face.",
+          "Shower after you sweat. Yeast thrives in warm, moist environments, so letting sweat sit on your skin after a workout is a setup for fungal acne. Shower as soon as you can after exercising, and change out of sweaty clothes immediately. If you cannot shower right away, at least change your shirt and wipe down your face, chest, and back with a clean towel.",
+          "Avoid occlusive products that trap heat and moisture. Heavy face oils, thick creams, and anything that sits on your skin without absorbing can create an environment that yeast loves. Use lightweight, oil-free products, and skip the slug life if you are prone to fungal acne. Slugging with Vaseline or Aquaphor can make fungal acne worse.",
+          "If you are prone to fungal acne, you might need to use an antifungal product once or twice a week even after your skin clears. Some people use Nizoral shampoo as a face wash once a week to keep yeast levels in check. That is a maintenance step, not a daily treatment. Talk to your dermatologist about what maintenance looks like for your skin.",
+        ],
+      },
+      {
+        heading: "What fungal acne is not",
+        paragraphs: [
+          "Fungal acne is not the same as bacterial acne. Bacterial acne is caused by C. acnes bacteria and responds to salicylic acid, benzoyl peroxide, and retinoids. Fungal acne is caused by Malassezia yeast and needs an antifungal to clear. If you have been using acne treatments for months and your bumps are not improving, it might be fungal acne, not bacterial acne.",
+          "Fungal acne is not the same as closed comedones. Closed comedones are clogged pores with no opening. Fungal acne is a yeast overgrowth that looks like a rash of tiny, itchy bumps. Closed comedones are not itchy, and they respond to salicylic acid. Fungal acne does not.",
+          "Fungal acne is not a skin type or a permanent condition. It is an overgrowth of yeast that can be treated and prevented. Once you clear it with an antifungal, you can keep it from coming back by avoiding products that feed yeast, showering after you sweat, and maintaining good hygiene. Some people are more prone to it than others, but it is manageable.",
+        ],
+      },
+      {
+        heading: "Important disclaimer",
+        paragraphs: [
+          "This guide is general information, not a diagnosis or a treatment plan. You cannot diagnose fungal acne yourself from photos or descriptions online. If you think you have fungal acne, see a dermatologist. They can confirm whether it is yeast, prescribe the right antifungal, and rule out other conditions that look similar.",
+          "Do not use prescription antifungals without a doctor. Some antifungals are available over the counter, like Lotrimin cream and Nizoral shampoo, and those are fine to try for a few weeks. But if your skin does not improve, or if it gets worse, see a dermatologist. Persistent fungal acne can be a sign of an underlying issue, like a weakened immune system or an imbalance that needs medical treatment.",
+          "General information, not a diagnosis or a personal treatment plan. See a dermatologist for anything painful, spreading, or not improving.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use a retinoid? No, not while you are treating fungal acne. Retinoids do not work on yeast, and they can irritate your skin while you are using an antifungal. Wait until your fungal acne is clear before you add a retinoid back into your routine.",
+          "Can I use niacinamide? Yes. Niacinamide is fungal acne safe and helps regulate oil production. That makes your skin less hospitable to yeast. Use it in the morning after cleansing and before moisturizer.",
+          "Can I use hyaluronic acid? Yes. Hyaluronic acid is fungal acne safe and hydrates without adding oil. Apply it to damp skin after cleansing, then follow with your moisturizer.",
+          "What if my fungal acne does not clear after treatment? See your dermatologist. Persistent fungal acne can mean the antifungal is not strong enough, the diagnosis is wrong, or there is an underlying issue that needs medical treatment. Do not keep trying over-the-counter products for months if they are not working.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Oil-free products that work for breakout-prone skin. Swap the BHA for an antifungal if you are treating fungal acne.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A gentle, simple routine with ceramides and a mineral sunscreen for reactive skin.",
+      },
+    ],
+  },
+  {
+    slug: "benzoyl-peroxide-and-retinol",
+    title: "Can you use benzoyl peroxide and retinol together",
+    description:
+      "Whether benzoyl peroxide and retinol can be used in the same routine, how to layer them without irritation, and what to avoid.",
+    eyebrow: "Layering actives",
+    intro:
+      "Benzoyl peroxide kills acne bacteria. Retinol speeds up cell turnover and prevents clogged pores. Both are effective acne treatments, but using them together can irritate your skin if you do not layer them correctly. This guide covers whether you can use them in the same routine, how to do it without wrecking your barrier, and when to keep them separate. If you are building a full acne routine, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "Yes, you can use benzoyl peroxide and retinol together, but not at the same time and not right away. The safest approach is to use benzoyl peroxide in the morning and retinol at night, or to use them on alternating nights. If you apply both to your face at the same time, they can irritate your skin and cancel each other out. Benzoyl peroxide can degrade some forms of retinol, which makes the retinol less effective.",
+          "If you are new to both products, do not start them in the same week. Add one, give your skin four to six weeks to adjust, then add the other. If you start both at once and your skin gets irritated, you will not know which product is the problem. Layering strong actives requires a stable barrier and a tolerance you do not have in week one.",
+          "Some people can use benzoyl peroxide in the morning and retinol at night without any issues. Some people cannot. It depends on how strong your products are, how sensitive your skin is, and how long you have been using actives. Test slowly, watch for signs of over-exfoliation, and pull back if your skin starts to sting or flake.",
+        ],
+      },
+      {
+        heading: "How to layer them safely",
+        paragraphs: [
+          "The easiest way to use both is to separate them by time of day. Use benzoyl peroxide in the morning after cleansing, wait for it to dry, then follow with moisturizer and sunscreen. Use retinol at night after cleansing, wait for it to dry, then follow with moisturizer. That keeps them separated by twelve hours, which reduces the risk of irritation and degradation.",
+          "If you prefer to use both at night, alternate them. Use benzoyl peroxide on Monday, Wednesday, and Friday nights, and retinol on Tuesday, Thursday, and Saturday nights. Take Sunday off. That gives your skin time to recover between strong actives and reduces the risk of over-exfoliation. If your skin tolerates that schedule for a month, you can try using one in the morning and the other at night.",
+          "Some people apply benzoyl peroxide as a short-contact treatment, also called contact therapy. You apply it to clean skin, leave it on for five to ten minutes, then rinse it off before you apply your retinol. That reduces irritation because the benzoyl peroxide is not sitting on your skin all night, but it still kills bacteria. If you have sensitive skin, this is a good way to use both without wrecking your barrier.",
+          "Do not layer them directly on top of each other. If you apply benzoyl peroxide, wait for it to dry, then apply retinol on top, the benzoyl peroxide can degrade the retinol and reduce its effectiveness. Even if you do not see irritation, you are wasting the retinol. Keep them separated by time or rinse the benzoyl peroxide off before you apply the retinol.",
+        ],
+      },
+      {
+        heading: "Signs you are using them wrong",
+        paragraphs: [
+          "If your skin is red, flaky, or stinging all the time, you are over-exfoliating. That can happen when you use benzoyl peroxide and retinol too often or too close together. Pull back to basics: gentle cleanser, moisturizer, sunscreen, and nothing else for a week. Once your skin feels normal, reintroduce the actives one at a time, starting with every other night.",
+          "If your acne is getting worse instead of better, you might be irritating your skin to the point where your barrier is compromised. A weak barrier makes your skin more prone to breakouts, not less. That is the opposite of what you want. Reduce the frequency of your actives, add a barrier-repair moisturizer with ceramides, and give your skin time to heal.",
+          "If your face burns when you apply moisturizer or sunscreen, your barrier is damaged. That burn is not normal, and it is a sign that you are using too many actives or using them too often. Stop the actives for a few days, focus on hydration and barrier repair, then restart slowly once your skin can tolerate a simple moisturizer without stinging.",
+        ],
+      },
+      {
+        heading: "What to pair them with",
+        paragraphs: [
+          "Use a gentle, non-foaming cleanser. If you are using benzoyl peroxide and retinol, your skin is already getting exfoliated twice. You do not need a cleanser that strips your skin on top of that. Use a milky or creamy cleanser that removes sunscreen and the day without leaving your face feeling tight.",
+          "Use an oil-free moisturizer with ceramides. Benzoyl peroxide and retinol can both dry out your skin, so you need a moisturizer that rebuilds your barrier without clogging your pores. CeraVe PM Facial Moisturizing Lotion is a good budget pick. It has ceramides, niacinamide, and hyaluronic acid in a lightweight lotion.",
+          "Use sunscreen every morning. Both benzoyl peroxide and retinol make your skin more sensitive to the sun. If you skip sunscreen, you are undoing the work your actives did overnight and causing more sun damage. Use at least SPF 30, and reapply if you are outside for hours.",
+          "Do not add a third active unless your skin is very tolerant and you have been using actives for months. Layering benzoyl peroxide, retinol, and salicylic acid or vitamin C in the same routine is a recipe for over-exfoliation. Keep the routine simple: cleanser, one or two actives, moisturizer, sunscreen.",
+        ],
+      },
+      {
+        heading: "Who should use this combination",
+        paragraphs: [
+          "If you have persistent acne that has not responded to benzoyl peroxide alone or retinol alone, using both might help. Benzoyl peroxide kills the bacteria that cause acne, and retinol prevents pores from clogging in the first place. That one-two punch can clear acne that neither product can clear on its own.",
+          "If you are dealing with both active breakouts and clogged pores, this combination makes sense. Benzoyl peroxide targets the active breakouts, and retinol clears the clogged pores that would become breakouts in a few days. Used together, they can reduce both current and future acne.",
+          "If your skin is very sensitive or you have rosacea, this combination might be too irritating. Benzoyl peroxide and retinol are both strong actives, and layering them can inflame reactive skin. If redness and sensitivity are your main concerns, skip this combination and use a gentler active like azelaic acid or low-strength niacinamide instead.",
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [
+          "Starting both products at the same time is the most common mistake. If you have never used benzoyl peroxide or retinol before, do not start both in the same week. Add one, give your skin a month to adjust, then add the other. If you start both at once and your skin gets irritated, you will not know which product to stop.",
+          "Using both every single night is another mistake. Even people with tolerant skin usually cannot use benzoyl peroxide and retinol every night without irritation. Start with every other night, or use one in the morning and the other at night, and give your skin time to adjust before you increase the frequency.",
+          "Skipping moisturizer because your skin is oily is a third error. Benzoyl peroxide and retinol can both dry out your skin and damage your barrier. If you skip moisturizer, your skin will produce more oil to compensate, and you will end up oilier than you started. Use an oil-free moisturizer after your actives, even if your face is shiny.",
+          "Not wearing sunscreen is the biggest mistake. Both benzoyl peroxide and retinol make your skin more sensitive to UV. If you use them and skip sunscreen, you are causing more sun damage than you would get without the actives. Apply sunscreen as the last step of your morning routine, after your benzoyl peroxide and moisturizer have absorbed.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use them at the same time? Not recommended. Benzoyl peroxide can degrade retinol, which makes the retinol less effective. It is safer to use benzoyl peroxide in the morning and retinol at night, or to alternate them on different nights.",
+          "Can I use tretinoin instead of retinol? Yes, the same rules apply. Tretinoin is a prescription retinoid, and it is stronger than retinol. If you are using tretinoin and benzoyl peroxide, keep them separated by time of day or use them on alternating nights. The risk of irritation is even higher with tretinoin than with retinol, so start slowly.",
+          "What if I am already using both and my skin is fine? Then keep doing what you are doing. Some people have tolerant skin and can use benzoyl peroxide in the morning and retinol at night without any issues. If your skin is not red, flaky, or stinging, and your acne is improving, you do not need to change anything.",
+          "What if my skin gets irritated? Pull back to basics. Stop the actives for a few days, use a gentle cleanser, a barrier-repair moisturizer with ceramides, and sunscreen. Once your skin feels normal, reintroduce the actives one at a time, starting with every other night. If your skin gets irritated again, reduce the frequency or the strength of your products.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A routine with salicylic acid and niacinamide. You can swap the BHA for benzoyl peroxide if that works better for your acne.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A clean routine for breakout-prone skin that reacts to harsh formulas.",
+      },
+    ],
+  },
+  {
+    slug: "best-ceramide-moisturizer-for-sensitive-skin",
+    title: "Best ceramide moisturizer for sensitive skin",
+    description:
+      "How to pick a ceramide moisturizer for reactive skin: the right ceramide ratio, fragrance-free formulas, and what to avoid.",
+    eyebrow: "Ceramides",
+    intro:
+      "Ceramides are the lipids your skin barrier needs to hold itself together. If your skin is sensitive, reactive, or prone to redness, a ceramide moisturizer can help rebuild your barrier and calm your skin. The best options for sensitive skin are fragrance-free, have the right ceramide ratio, and do not include unnecessary irritants. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What ceramides do",
+        paragraphs: [
+          "Ceramides are lipids that make up about half of your skin barrier. They sit between skin cells and hold them together, like the mortar between bricks. When your barrier is strong, it keeps water in and irritants out. When your barrier is weak, water evaporates faster and your skin reacts to things it used to tolerate. That is when you get redness, stinging, and sensitivity.",
+          "A ceramide moisturizer replenishes the lipids your barrier needs. It does not just sit on top of your skin like an occlusive. It actually rebuilds the structure of your barrier over time. That makes ceramide moisturizers different from regular moisturizers, which only hydrate without repairing.",
+          "The best ceramide moisturizers have ceramides 1, 3, and 6-II, plus cholesterol and fatty acids. That combination is called the physiological lipid ratio, and it is what your skin barrier needs to repair itself. Some moisturizers only have one or two ceramides, and those are not as effective. Look for a product that lists all three ceramides on the label.",
+        ],
+      },
+      {
+        heading: "Best ceramide moisturizers for sensitive skin",
+        paragraphs: [
+          "CeraVe Moisturizing Cream is the gold standard. It has ceramides 1, 3, and 6-II, plus cholesterol, hyaluronic acid, and niacinamide. It is fragrance-free, non-comedogenic, and comes in a tub or a pump bottle. The pump is more hygienic, but the tub gives you more product for the price. It is thick but absorbs well, and it works for both face and body. This is widely available at drugstores and on Amazon.",
+          "La Roche-Posay Toleriane Double Repair Face Moisturizer is another strong option. It has ceramides, niacinamide, and glycerin in a lightweight lotion. It is fragrance-free, paraben-free, and formulated for sensitive skin. It absorbs faster than CeraVe and works well under makeup. The price is higher, but the formula is gentler if CeraVe feels too heavy.",
+          "Cetaphil Redness Relieving Daily Facial Moisturizer SPF 20 has ceramides, niacinamide, and licorice root extract, which calms redness. It also has SPF 20, so it works as a daytime moisturizer and sunscreen in one. The SPF is not strong enough to be your only sun protection, but it is a good base layer. This is a good option if redness is your main concern.",
+          "Aveeno Eczema Therapy Daily Moisturizing Cream has colloidal oatmeal and ceramides. It is fragrance-free, steroid-free, and formulated for very sensitive, eczema-prone skin. It is thicker than the other options and works well for nighttime or for very dry, irritated skin. If your skin is so reactive that even gentle products sting, this is the one to try.",
+        ],
+      },
+      {
+        heading: "What to avoid",
+        paragraphs: [
+          "Skip any moisturizer with fragrance, even if it has ceramides. Fragrance is one of the most common irritants in skincare, and it has no benefit for your skin. If a ceramide moisturizer smells like flowers or citrus, that is added fragrance, and it can inflame sensitive skin. Look for products labeled fragrance-free, not unscented. Unscented can still have masking fragrances.",
+          "Avoid essential oils like lavender, tea tree, peppermint, and eucalyptus. Those are marketed as natural, but they are irritants for a lot of people with sensitive skin. They can cause redness, stinging, and allergic reactions. If a ceramide moisturizer has essential oils high on the ingredient list, skip it.",
+          "Skip products with alcohol denat high on the ingredient list. Alcohol denat dries out your skin and disrupts your barrier. Some moisturizers use it to make the product absorb faster, but it is not worth it if your skin is sensitive. Fatty alcohols like cetyl alcohol and stearyl alcohol are fine. They are emollients, not drying agents.",
+          "Avoid ceramide moisturizers with a long list of actives. If a moisturizer has ceramides plus retinol plus vitamin C plus a bunch of acids, it is trying to do too much at once. Sensitive skin needs simple, boring formulas. The ceramides should be the star, not one ingredient in a list of twenty.",
+        ],
+      },
+      {
+        heading: "How to use a ceramide moisturizer",
+        paragraphs: [
+          "Apply it to damp skin. After you cleanse, pat your face with a towel until it is about 70% dry, then apply your ceramide moisturizer. Damp skin absorbs moisturizer better than completely dry skin, and the water on your face gives humectants like hyaluronic acid something to bind to.",
+          "Use it morning and night. Ceramide moisturizers are not just for nighttime. They work best when you use them twice a day, every day, until your barrier is repaired. Once your skin feels normal, you can keep using it as a maintenance step or switch to a lighter moisturizer if you prefer. But during the repair phase, consistency matters.",
+          "Layer it over your treatment if you are using an active. If you are using a retinoid or a BHA at night, apply that first, wait for it to dry, then apply your ceramide moisturizer. The moisturizer buffers the active and reduces irritation without eliminating the effect. If your treatment stings, you can even apply the moisturizer first and the treatment on top. That is called buffering, and it makes the active gentler.",
+          "Do not skip sunscreen in the morning. A ceramide moisturizer rebuilds your barrier, but it does not protect you from UV damage. Apply sunscreen as the last step of your morning routine, after your ceramide moisturizer has absorbed. Use at least SPF 30, and reapply if you are outside for hours.",
+        ],
+      },
+      {
+        heading: "How long it takes to work",
+        paragraphs: [
+          "Most people see improvement in one to two weeks. The tightness eases, products stop stinging, and the redness fades. Full barrier repair takes four to six weeks of consistent use. If you go back to harsh products or over-exfoliating before your barrier is solid, you will start the cycle again.",
+          "Once your skin feels normal, you can slowly reintroduce actives if you were using them before. Start with one product, once or twice a week, and give it a week to show you how your skin responds. If you see no irritation, increase to every other night. If your face stings again, pull back and give it another week of basics.",
+          "If your skin does not improve after a month of using a ceramide moisturizer, or if it gets worse, see a dermatologist. You might have a condition like rosacea, eczema, or perioral dermatitis that needs prescription treatment, not just a better moisturizer.",
+        ],
+      },
+      {
+        heading: "Who should use a ceramide moisturizer",
+        paragraphs: [
+          "If your skin feels tight, stings easily, or reacts to products that used to work, you probably have a damaged barrier. A ceramide moisturizer can help rebuild it. That tight feeling is not normal, and it is a sign that your skin is losing water faster than it can replace it.",
+          "If you have eczema, rosacea, or very dry skin, a ceramide moisturizer is a good maintenance step even when your skin is not actively irritated. Those conditions are all linked to a weak barrier, and ceramides help keep your barrier strong so flare-ups are less frequent.",
+          "If you are using strong actives like retinoids, acids, or prescription treatments, a ceramide moisturizer can help buffer the irritation and keep your barrier intact. That lets you use your actives consistently without damaging your skin. Consistency is what clears acne and fades dark spots, not using the strongest product you can tolerate.",
+          "If your skin is oily and you think you do not need moisturizer, you might still need ceramides. Oily skin can have a weak barrier too, and skipping moisturizer just makes your skin produce more oil to compensate. Use a lightweight ceramide moisturizer like La Roche-Posay Toleriane Double Repair, and do not skip it even if your face is shiny.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use a ceramide moisturizer if I have oily skin? Yes. Use a lightweight one like La Roche-Posay Toleriane Double Repair or CeraVe PM Facial Moisturizing Lotion. Those are oil-free and absorb quickly without leaving a greasy finish.",
+          "Can I use it with a retinoid? Yes. Apply the retinoid first, wait for it to dry, then apply the ceramide moisturizer on top. That buffers the retinoid and reduces irritation without eliminating the effect. If your retinoid stings, you can even apply the moisturizer first and the retinoid on top.",
+          "Can I use it around my eyes? Yes, most ceramide moisturizers are safe for the eye area. CeraVe and La Roche-Posay are both gentle enough to use around your eyes. Just avoid getting it in your eyes, and do not use a separate eye cream unless you want to. The ceramide moisturizer is enough for most people.",
+          "What if CeraVe breaks me out? Try La Roche-Posay Toleriane Double Repair or Cetaphil Redness Relieving. Some people react to one of the inactive ingredients in CeraVe, and switching to a different ceramide moisturizer solves the problem. If you break out with every ceramide moisturizer you try, see a dermatologist. You might have a sensitivity to one of the ceramides or another ingredient.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short, gentle routine with ceramides and a mineral sunscreen for reactive skin.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A richer routine with ceramides and a retinol alternative for dry, mature skin.",
       },
     ],
   },
