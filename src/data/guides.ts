@@ -444,6 +444,32 @@ export const guides: Guide[] = [
           "Avoid layering it with vitamin C, retinol, or other acids in the same step. Those combinations can work, but they require a stable barrier and a tolerance you do not have in week one. Add complexity slowly.",
         ],
       },
+      {
+        heading: "Common mistakes to avoid",
+        paragraphs: [
+          "The biggest mistake is using too much too fast. Starting with nightly use from day one is how most people end up with a peeling, irritated face by week two. Your skin needs time to build tolerance to chemical exfoliation, even a relatively gentle one like salicylic acid at 2%. If you have never used a BHA before, twice a week for the first week is not being cautious. It is being smart.",
+          "Another common error is applying it to wet skin. Water dilutes the product and can push the acid deeper into your skin than intended, which increases irritation. Pat your face until it is mostly dry before you apply the BHA. If your skin is very dry or sensitive, you can even wait until your face is completely dry. That will slow down how fast the acid works, but it also reduces the risk of stinging.",
+          "Skipping moisturizer after the BHA is a third mistake. Some people think that if they are treating oily, clogged skin, they do not need to hydrate. That is backwards. Exfoliating without moisturizing damages your barrier, and a damaged barrier makes your oil glands produce more sebum to protect the skin. The result is a face that looks worse, not better. Even oily skin needs a lightweight, oil-free moisturizer after a leave-on exfoliant.",
+          "Finally, do not expect instant results. Salicylic acid works by dissolving the debris inside your pores, and that process takes time. Most people see the first signs of improvement around week three or four. If you quit after one week because nothing has changed, you stopped right before it was about to work. Consistency over six to eight weeks is what clears clogged pores, not using the product every single night from the start.",
+        ],
+      },
+      {
+        heading: "Who should not use this product",
+        paragraphs: [
+          "If you are pregnant or nursing, check with your doctor before you start any salicylic acid product. Most dermatologists say that topical BHA at 2% is considered safe, but guidelines vary, and your doctor knows your situation better than a skincare guide does.",
+          "If you have rosacea or very reactive skin, salicylic acid might be too irritating. Some people with rosacea can tolerate it, but many cannot. If redness and flushing are your main concerns, azelaic acid or a low-strength niacinamide is usually a safer first active. Paula's Choice also makes a 1% BHA that is gentler, though it is less widely available than the 2% version.",
+          "If you have an active skin infection, open wounds, or a severe acne breakout with painful cysts, see a dermatologist before you start a new over-the-counter treatment. BHA can help with surface congestion and mild acne, but it is not strong enough for severe cystic acne that requires prescription treatment.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use this in the morning? Yes, but most people use it at night. If you want to use it in the morning, apply it after cleansing, wait for it to dry, then follow with moisturizer and sunscreen. Do not skip the sunscreen. BHA makes your skin more sensitive to UV, and morning use without SPF will cause more sun damage than you would get without the BHA.",
+          "Can I use it around my eyes? No. The skin around your eyes is thinner and more sensitive than the rest of your face. Keep the BHA on your forehead, nose, cheeks, and chin, and stop at least half an inch away from your eyes. If you get it too close and it stings, rinse it off immediately.",
+          "Can I use it with a retinoid? Yes, but not at first. Start the BHA alone and give your skin four to six weeks to adjust. Once you are using it three or four nights a week without irritation, you can add a retinoid on alternating nights. If that works well for a few weeks, you can try using the BHA in the morning and the retinoid at night. Some people can tolerate both in the same routine. Some cannot. Test slowly and watch for signs of over-exfoliation: redness, flaking, tightness, or new breakouts in places you do not usually get them.",
+          "What if my skin gets worse before it gets better? A mild purge is normal. If you have clogged pores, the BHA will bring that congestion to the surface faster than it would have surfaced on its own. That can look like a cluster of small whiteheads or a rough texture for a week or two. That is not a bad reaction. It is the product working. If you get large, painful cysts, a spreading rash, or severe redness, stop using it and see a dermatologist. That is not a purge. That is irritation or an allergy.",
+        ],
+      },
     ],
     routines: [
       {
@@ -497,6 +523,42 @@ export const guides: Guide[] = [
           "Most people see improvement in one to two weeks. The tightness eases, products stop stinging, and the redness fades. Full repair takes four to six weeks of consistent use. If you go back to harsh products or over-exfoliating before your barrier is solid, you will start the cycle again.",
           "Once your skin feels normal, you can slowly reintroduce actives. Start with one product, once or twice a week, and give it a week to show you how your skin responds. If you see no irritation, increase to every other night. If your face stings again, pull back and give it another week of basics.",
           "If your barrier does not improve after a month of this routine, or if you see worsening redness, pain, or a rash, see a dermatologist. You might have a condition like rosacea or eczema that needs prescription treatment, not just a better moisturizer.",
+        ],
+      },
+      {
+        heading: "What makes a barrier weak",
+        paragraphs: [
+          "Physical exfoliation is one of the fastest ways to damage your barrier. Scrubs with walnut shells, apricot kernels, or microbeads scratch the surface of your skin. That feels like deep cleaning, but it actually thins the outer layer and makes it easier for water to escape and irritants to get in. Even gentle scrubs with jojoba beads can be too much if you use them every day. If your skin is already compromised, skip all physical exfoliation until your barrier is repaired.",
+          "Chemical over-exfoliation is just as damaging but harder to recognize. Using an AHA toner, a BHA serum, a retinoid, and a vitamin C product in the same week is a common routine on social media. It is also a recipe for a wrecked barrier. Your skin can only handle so much exfoliation at once. If you are using multiple actives, you need to space them out carefully and watch for signs of irritation. Stinging, flaking, and redness are all signals to pull back, not push through.",
+          "Hot water and harsh cleansers strip the natural oils your barrier needs to stay intact. If your cleanser foams heavily or your face feels squeaky clean and tight after washing, you are using something too strong. That tight feeling is not clean. It is stripped. Switch to a milky or creamy cleanser that rinses off without leaving your skin feeling dry. And turn down the water temperature. Hot showers feel good, but they weaken your barrier over time.",
+          "Environmental factors like cold, dry air and indoor heating also stress your barrier. Winter is when most people notice their skin getting tight and reactive. The cold air outside and the heated air inside both pull moisture out of your skin faster than it can replace it. If your barrier is already weak, those conditions make it worse. A heavier moisturizer or an occlusive layer at night can help, but it does not replace the need for a barrier-repair routine.",
+        ],
+      },
+      {
+        heading: "Products to avoid during repair",
+        paragraphs: [
+          "Skip all retinoids, including retinol, adapalene, tretinoin, and bakuchiol. They increase cell turnover, which is useful when your barrier is healthy. When your barrier is damaged, that turnover just makes the irritation worse. Wait until your skin feels normal for at least two weeks before you reintroduce a retinoid, and start slowly when you do.",
+          "Avoid all acids: glycolic acid, lactic acid, salicylic acid, mandelic acid, and azelaic acid. Even gentle acids like lactic acid at a low percentage can slow down barrier repair. Your skin needs to focus on rebuilding, not exfoliating. You can add acids back in once your skin can tolerate your regular moisturizer without stinging.",
+          "Do not use vitamin C serums, especially L-ascorbic acid at a high percentage. Vitamin C is acidic and can sting compromised skin. If you want antioxidant protection during repair, look for a moisturizer with niacinamide or green tea extract. Those are both calming and do not have the same irritation risk as vitamin C.",
+          "Skip any product with fragrance, essential oils, or alcohol denat high on the ingredient list. Fragrance is a common irritant, and essential oils like lavender, tea tree, and peppermint can inflame reactive skin. Alcohol denat dries the skin and disrupts the barrier. If you are repairing, your product list should be short and bland. Exciting ingredients can wait.",
+        ],
+      },
+      {
+        heading: "Signs your barrier is healing",
+        paragraphs: [
+          "Your skin stops feeling tight within a few days of starting the repair routine. That is the first sign that the moisture loss is slowing down. Products that used to sting now go on without burning. That means the outer layer is starting to hold itself together again, and fewer irritants are getting through.",
+          "Redness fades gradually over the first two weeks. If your cheeks or forehead were red and inflamed, they start to look calmer and more even. That inflammation was your skin reacting to everything it touched. As the barrier rebuilds, that reactivity decreases. The redness might not disappear completely in two weeks, but it should be noticeably better.",
+          "Flaking and rough texture smooth out. If your skin was peeling or felt rough to the touch, those patches heal as the lipid layer fills back in. Healthy skin has a smooth, even surface. Damaged skin looks and feels uneven. The transition from rough to smooth is a clear sign that the repair is working.",
+          "Your skin tolerates your moisturizer without any reaction. At the start of the repair routine, even a gentle moisturizer might have stung a little. Once your barrier is solid, your moisturizer should feel soothing and comfortable, not irritating. That is when you know it is safe to start thinking about reintroducing other products.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I wear makeup while repairing my barrier? Yes, but keep it simple. Use a lightweight, non-comedogenic foundation or tinted moisturizer, and avoid anything with fragrance or long-wear claims. Long-wear makeup usually requires a stronger cleanser to remove, and that can re-damage your barrier. If your skin is very irritated, skipping makeup for a week or two gives it the best chance to heal.",
+          "Do I need to use an occlusive at night? Not always. If your skin is very dry and flaky, an occlusive like Vaseline or Aquaphor over your moisturizer can help seal in moisture. That technique is called slugging. If your skin is only mildly compromised, a good ceramide moisturizer is enough. Try it without the occlusive first. If you wake up with tight, dry skin, add the occlusive the next night.",
+          "Can I use a face oil instead of a moisturizer? No. Face oils do not contain ceramides, cholesterol, or the other lipids your barrier needs to repair itself. Oils can sit on top of your skin and slow water loss, but they do not rebuild the barrier structure. Use a ceramide moisturizer as your main product, and add an oil on top only if your skin is very dry and the moisturizer alone is not enough.",
+          "How do I know if I have a damaged barrier or something else? If your skin started reacting suddenly after a new product or a period of heavy exfoliation, and it feels tight and stings with most products, that is usually a damaged barrier. If you have had red, sensitive skin for months or years, or if you have patches that are scaly and do not respond to moisturizer, that might be rosacea, eczema, or another condition. See a dermatologist if the barrier-repair routine does not improve things within four weeks.",
         ],
       },
     ],
@@ -554,6 +616,32 @@ export const guides: Guide[] = [
           "Avoid thick body lotions on your face. They are formulated for body skin, which is less prone to clogging. The same goes for heavy night creams and anything marketed as ultra-rich or deeply nourishing. Those are for very dry skin, not acne-prone skin.",
           "Skip products with high concentrations of oils, especially coconut oil, which is highly comedogenic. Some oils like squalane and jojoba are less likely to clog pores, but if you are actively breaking out, it is safer to stick with oil-free until your skin clears.",
           "Do not use a moisturizer with active ingredients like retinol or acids if you are already using a separate treatment. That doubles up on the active and increases irritation without improving results. Keep the moisturizer simple and let your treatment do the work.",
+        ],
+      },
+      {
+        heading: "Common moisturizer mistakes",
+        paragraphs: [
+          "The most common mistake is using too little. A pea-sized amount is not enough for your whole face. You need about a nickel-sized amount, and more if your skin is dry. Skimping on moisturizer because you think it will make you less oily does not work. It just leaves your barrier weak, and a weak barrier makes your skin produce more oil to compensate. Use enough to cover your whole face in a thin, even layer.",
+          "Another mistake is applying moisturizer to dry skin when you should be applying it to damp skin. Damp skin absorbs moisturizer better, and the water on your face gives hyaluronic acid something to bind to. After you cleanse, pat your face with a towel until it is about 70% dry, then apply your moisturizer. That locks in more moisture than waiting until your face is completely dry.",
+          "Waiting too long after your treatment before applying moisturizer is a third mistake. If you use salicylic acid or a retinoid at night, you should apply your moisturizer within a minute or two of the treatment drying. Waiting ten or fifteen minutes gives the active more time to irritate your skin without any extra benefit. The active does not work better on bare skin. It works better on skin that can tolerate it long enough to see results.",
+          "Using a moisturizer that is too heavy for daytime is another error. A rich night cream under makeup and sunscreen can pill or make your face look greasy by noon. Use a lightweight, oil-free moisturizer in the morning and save the heavier cream for night if you need it. Your morning and night moisturizers do not have to be the same product.",
+        ],
+      },
+      {
+        heading: "How to test a new moisturizer",
+        paragraphs: [
+          "Start by patch-testing on your jawline for two nights. If you see no irritation or new breakouts in that area, you can move to your whole face. Patch-testing does not guarantee that a product will work for your whole face, but it catches obvious irritants before you have them all over your skin.",
+          "When you try a new moisturizer, do not change anything else in your routine for at least a week. If you start a new moisturizer, a new cleanser, and a new treatment all in the same week, you will not know which product caused a problem if one shows up. Change one thing at a time and give it a week to show you how your skin responds.",
+          "If your skin breaks out after starting a new moisturizer, wait a week before you blame the moisturizer. Acne takes a few days to form under the surface, so a breakout on day two or three might not be from the new product. If you are still breaking out in new places after a full week of consistent use, that is when you can say the moisturizer is clogging your pores. Stop using it and go back to what was working.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Do I need a separate day and night moisturizer? Not necessarily. If your skin is oily and you are using a lightweight gel-cream, you can use the same product morning and night. If your skin is dry or you are using strong treatments at night, you might want a richer cream at night and a lighter one in the morning. The choice depends on how your skin feels, not on marketing.",
+          "Can I skip moisturizer if I am using an oil? No. Facial oils do not replace a moisturizer. Oils sit on top of your skin and slow water loss, but they do not hydrate your skin or provide the lipids your barrier needs to stay intact. Use your moisturizer first, then add an oil on top if your skin is very dry. Do not use the oil alone.",
+          "What if my moisturizer pills under my sunscreen? That is usually a compatibility issue between the moisturizer and the sunscreen. Try waiting a full two minutes for your moisturizer to absorb before you apply sunscreen. If it still pills, switch to a different sunscreen or a different moisturizer. Gel-based moisturizers tend to pill less than cream-based ones.",
+          "Can I use a moisturizer with SPF as my only moisturizer? You can, but most dermatologists recommend using a separate moisturizer and sunscreen. Moisturizers with SPF usually do not have enough sun protection unless you apply the full recommended amount, which is about a quarter teaspoon for your face. Most people do not use that much moisturizer, so they end up under-protected. It is safer to use a lightweight moisturizer and a separate SPF 30 or higher sunscreen on top.",
         ],
       },
     ],
@@ -619,6 +707,33 @@ export const guides: Guide[] = [
           "Avoid layering it with vitamin C, retinol, or other acids in the same step during the first month. Those combinations can work, but they require a stable barrier and a tolerance you do not have in week one. Add complexity slowly, one product at a time, with a week between each addition.",
         ],
       },
+      {
+        heading: "Common mistakes when using azelaic acid",
+        paragraphs: [
+          "Using too much too fast is the most common mistake. Some people think that if 10% is good, using it twice a day from day one is better. That just irritates your skin and makes you quit before the product has time to work. Start every other night and give your skin a week to adjust before you increase. If you see tingling that lasts more than a few minutes, you are using it too often or applying too much.",
+          "Applying it to wet skin is another error. Water increases penetration, and increased penetration with an acid means increased irritation. Pat your face dry after cleansing, wait a minute if your skin is very damp, then apply the azelaic acid. If you have sensitive skin, you can wait until your face is completely dry. That will make the product work more slowly, but it also reduces the risk of stinging.",
+          "Stopping too soon because you do not see results in the first week is a third mistake. Azelaic acid is not a fast-acting product. It takes three to four weeks to see any visible change, and six to eight weeks for dark spots to start fading. If you quit after one week because nothing has changed, you stopped right before it was about to work. Consistency over two months is what fades pigment and calms redness, not using the product every single night from the start.",
+          "Not wearing sunscreen is the biggest mistake of all. Azelaic acid makes your skin more sensitive to UV, and UV is what causes the dark spots and uneven tone you are trying to fix. If you use azelaic acid at night and skip sunscreen the next morning, you are undoing the work the product did overnight. Sunscreen is not optional. It is the step that keeps new pigment from forming while the old pigment fades.",
+        ],
+      },
+      {
+        heading: "Who should use azelaic acid",
+        paragraphs: [
+          "If you have rosacea or persistent redness, azelaic acid is one of the few actives that can help without making the redness worse. It is anti-inflammatory, so it calms the skin instead of irritating it. That makes it safer than salicylic acid or retinoids if redness is your main concern. Some dermatologists prescribe 15% or 20% azelaic acid for rosacea, but the 10% over-the-counter version can still make a difference if used consistently.",
+          "If you have post-inflammatory hyperpigmentation from old acne, azelaic acid can help fade those dark marks faster than they would fade on their own. It inhibits the enzyme that produces melanin, so it lightens the spots without bleaching the surrounding skin. That makes it safer than hydroquinone, which can cause rebound darkening if used for too long. Azelaic acid does not have that risk.",
+          "If you have mild acne and reactive skin, azelaic acid is a good middle-ground option. It is not as strong as salicylic acid or benzoyl peroxide, but it is also less drying and less irritating. If you have tried those stronger treatments and ended up with red, flaky skin, azelaic acid might be the active you can actually tolerate long enough to see results.",
+          "If you have melasma or stubborn dark spots that have not responded to other treatments, azelaic acid is worth trying, but set your expectations realistically. It is not as strong as prescription treatments like tretinoin or hydroquinone, and it will not work as fast. But it is safer for long-term use, and some people see good results after a few months of consistent use. If you see no improvement after three months, see a dermatologist for a prescription option.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use azelaic acid with a retinoid? Yes, but not at first. Start the azelaic acid alone and give your skin four to six weeks to adjust. Once you are using it three or four nights a week without irritation, you can add a retinoid on alternating nights. If that works well for a few weeks, you can try using the azelaic acid in the morning and the retinoid at night. Some people can tolerate both in the same routine. Some cannot. Test slowly and watch for signs of over-exfoliation.",
+          "Can I use it around my eyes? No. The skin around your eyes is thinner and more sensitive. Keep the azelaic acid on your forehead, nose, cheeks, and chin, and stop at least half an inch away from your eyes. If you get it too close and it stings, rinse it off immediately.",
+          "Can I use it if I am pregnant or nursing? Azelaic acid is generally considered safe during pregnancy and breastfeeding, but check with your doctor first. Every pregnancy is different, and your doctor knows your situation better than a skincare guide does. Most dermatologists say that topical azelaic acid at 10% is fine, but it is always better to confirm.",
+          "What if my skin gets worse before it gets better? A mild purge is possible. If you have clogged pores, the azelaic acid might bring that congestion to the surface faster than it would have surfaced on its own. That can look like a cluster of small whiteheads or a rough texture for a week or two. That is not a bad reaction. It is the product working. If you get large, painful cysts, a spreading rash, or severe redness, stop using it and see a dermatologist. That is not a purge. That is irritation or an allergy.",
+        ],
+      },
     ],
     routines: [
       {
@@ -680,6 +795,41 @@ export const guides: Guide[] = [
           "Keep the routine simple while you are clearing the bumps. Use a gentle cleanser, the salicylic acid at night, a light moisturizer, and sunscreen in the morning. That is it. No extra serums, no toners, no clay masks. The more you add, the harder it is to tell what is helping.",
           "If your skin is oily, you can add niacinamide in the morning to control sebum production. The Ordinary's Niacinamide 10% + Zinc 1% is the budget pick. Apply it after cleansing and before moisturizer. Do not use it at the same time as the salicylic acid. Morning niacinamide and night BHA is the safer split.",
           "Sunscreen is not optional. Salicylic acid makes your skin more sensitive to the sun, and skipping SPF can lead to dark marks where the bumps were. Use a lightweight, oil-free sunscreen like EltaMD UV Clear SPF 46 or a drugstore option like Neutrogena Clear Face SPF 55.",
+        ],
+      },
+      {
+        heading: "Why closed comedones are stubborn",
+        paragraphs: [
+          "Closed comedones are harder to treat than other types of acne because they are sealed under a layer of skin. That means the clog cannot be manually extracted the way a whitehead or blackhead can. If you try to squeeze a closed comedone, you are just pressing on skin with no opening. That does not clear the pore. It just irritates the surface and can turn a painless bump into an inflamed breakout.",
+          "They are also stubborn because they are often caused by ongoing habits that keep clogging the pores. If you are using a heavy face cream at night or a silicone-heavy primer under your makeup during the day, you can be treating the closed comedones with salicylic acid at night and re-clogging them every morning. The treatment works, but the product that is causing the problem is still in your routine, so the bumps come back as fast as they clear.",
+          "Another reason they persist is inconsistent use of the salicylic acid. Most people start strong, use the BHA every night for a week, see no results, and quit. Or they use it twice, their skin feels tight, and they stop. Closed comedones take three to four weeks of consistent use to clear because the salicylic acid has to dissolve the clog slowly from the inside out. If you use it sporadically, you are not giving it enough time to work.",
+          "Finally, closed comedones are stubborn because people often mistake them for other skin issues and treat them with the wrong products. If you think they are dry skin patches, you might be using a heavy moisturizer to fix them, which makes them worse. If you think they are texture from aging, you might be using a retinoid, which can help but is not as targeted as salicylic acid for this specific problem. Knowing what you are treating is half the battle.",
+        ],
+      },
+      {
+        heading: "How to prevent them from coming back",
+        paragraphs: [
+          "Once your closed comedones are clear, the goal is to keep them clear. That means continuing to use salicylic acid a few nights a week, even when your skin looks smooth. If you stop completely, the pores can clog again, especially if you are prone to them. Three to four nights a week is usually enough for maintenance. That is not over-exfoliating. That is preventing the problem from coming back.",
+          "Check your other products. If your moisturizer, sunscreen, or makeup is heavy or silicone-rich, it could be clogging your pores. Look for oil-free, non-comedogenic products, and avoid anything with coconut oil, shea butter, or cocoa butter high on the ingredient list. Those are fine for body skin, but they can be too heavy for facial skin that is prone to clogged pores.",
+          "Do not over-cleanse. Washing your face three or four times a day does not prevent closed comedones. It just strips your barrier, and a stripped barrier makes your skin produce more oil to compensate. That extra oil can then clog your pores. Cleanse once in the morning and once at night, and use a gentle, non-foaming cleanser. If your face feels tight after cleansing, your cleanser is too harsh.",
+          "Keep your hands off your face. Touching your face transfers oil, dirt, and bacteria from your hands to your skin. That can clog pores and make closed comedones worse. If you have a habit of resting your chin on your hand or picking at your skin, that habit is working against your treatment. Be aware of it and stop.",
+        ],
+      },
+      {
+        heading: "When to see a dermatologist",
+        paragraphs: [
+          "If your closed comedones have not improved after two months of consistent salicylic acid use, see a dermatologist. It might not be closed comedones. It could be fungal acne, which looks similar but is caused by yeast, not bacteria, and needs an antifungal treatment. Or it could be milia, which are tiny cysts filled with keratin that need professional extraction. A dermatologist can look at your skin and tell you what you are dealing with.",
+          "If your closed comedones are getting worse despite treatment, that is also a reason to see a dermatologist. Worsening bumps could mean that the product you are using is clogging your pores, or that you have an underlying hormonal issue that needs prescription treatment. Persistent, spreading closed comedones are not something you should keep trying to fix on your own after two months.",
+          "If you have closed comedones along with painful cysts, severe redness, or scarring, that is another reason to see a dermatologist. Closed comedones on their own are a cosmetic issue, but if they are part of a larger acne problem, you might need prescription treatment like tretinoin, spironolactone, or isotretinoin. Over-the-counter salicylic acid is not strong enough for severe acne.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use salicylic acid in the morning? Yes, but most people use it at night. If you want to use it in the morning, apply it after cleansing, wait for it to dry, then follow with moisturizer and sunscreen. Do not skip the sunscreen. Salicylic acid makes your skin more sensitive to UV, and morning use without SPF will cause more sun damage.",
+          "Can I use it with a retinoid? Yes, but not at first. Start the salicylic acid alone and give your skin four to six weeks to adjust. Once you are using it three or four nights a week without irritation, you can add a retinoid on alternating nights. If that works well for a few weeks, you can try using the salicylic acid in the morning and the retinoid at night. Some people can tolerate both in the same routine. Some cannot. Test slowly.",
+          "What if my skin purges? A mild purge is normal. If you have clogged pores, the salicylic acid will bring that congestion to the surface faster than it would have surfaced on its own. That can look like a cluster of small whiteheads or a rough texture for a week or two. That is not a bad reaction. It is the product working. If you get large, painful cysts, a spreading rash, or severe redness, stop using it and see a dermatologist. That is not a purge. That is irritation or an allergy.",
+          "Can I use a clay mask to speed up the process? Clay masks can help absorb excess oil on the surface, but they do not reach the clog inside a closed comedone. If you want to use a clay mask once a week as a maintenance step after your skin clears, that is fine. But do not use it as a treatment while you are trying to clear the bumps. The salicylic acid is the treatment. The mask is optional.",
         ],
       },
     ],
