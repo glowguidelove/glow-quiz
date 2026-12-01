@@ -396,6 +396,306 @@ export const guides: Guide[] = [
       },
     ],
   },
+  {
+    slug: "how-to-use-paulas-choice-2-percent-bha",
+    title: "How to use Paula's Choice 2% BHA liquid",
+    description:
+      "The right way to apply Paula's Choice 2% BHA Liquid Exfoliant: how often, in what order, and when to expect results on clogged pores.",
+    eyebrow: "Product guide",
+    intro:
+      "Paula's Choice 2% BHA Liquid Exfoliant is one of the most recommended leave-on exfoliants for clogged pores and uneven texture. This guide covers how to use it in your routine, how often to start, and what to expect as your skin adjusts. If you are building a full routine around it, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What it does",
+        paragraphs: [
+          "The 2% salicylic acid (BHA) in this formula dissolves oil and dead skin inside your pores. That makes it effective for blackheads, whiteheads, and the rough texture that comes from buildup. It also has a mild anti-inflammatory effect, which is why some people see redness calm down after consistent use.",
+          "This is not a cleanser. You are not rinsing it off. It stays on your skin and works over hours, which is why a leave-on liquid beats a wash-off scrub for most concerns.",
+        ],
+      },
+      {
+        heading: "Where it fits in your routine",
+        paragraphs: [
+          "Use it at night after cleansing and before moisturizer. Cleanse first, pat your face until it is mostly dry, then apply the BHA with a cotton pad or your clean hands. Wait a minute or two for it to dry, then follow with your moisturizer. The wait gives the acid time to settle at the right pH.",
+          "If you are using a retinoid or prescription treatment, start the BHA on the nights you do not use that product. Many people cannot tolerate both on the same night, especially in the first month. Once your skin has adjusted, you can consider using the BHA in the morning and the retinoid at night, but that step requires testing and patience.",
+          "Do not use a physical scrub on the same night. The BHA is already exfoliating, and layering it with grit can irritate. If your cleanser has beads or a grainy texture, switch to a simple gel or cream cleanser on BHA nights.",
+        ],
+      },
+      {
+        heading: "How often to use it",
+        paragraphs: [
+          "Start twice a week. Apply it after cleansing on Monday and Thursday, for example, and give your skin a week to show you how it responds. If you see no flaking or stinging, move to every other night after the first week. If your face feels tight or looks red, stay at twice a week for another week before you increase.",
+          "Most people work up to nightly use, but that is not required for results. Three to four nights a week is enough for maintenance once your pores have cleared. If you are on a retinoid, alternating nights is a reasonable long-term plan.",
+          "More is not better. Using it twice a day does not make your pores clear twice as fast. It just irritates the skin and can damage your barrier, which then makes your pores look worse because oil production goes up to compensate.",
+        ],
+      },
+      {
+        heading: "What to expect",
+        paragraphs: [
+          "The first week usually shows no visible change. That is normal. The acid is working inside the pore, and it takes time for the loosened debris to surface. By week two or three, you might see small whiteheads or dry patches as the buildup clears. That is not a bad reaction. It is the product doing its job.",
+          "Full results take six to eight weeks of consistent use. If your pores are still clogged after two months, the issue might not be surface buildup. It could be hormonal acne, a reaction to another product, or a need for a prescription. A dermatologist can help sort that out.",
+          "If your face stings, burns, or turns red and stays that way for more than a few minutes, stop using it and let your skin recover. Try again in a few days with a smaller amount or a thicker layer of moisturizer underneath. If it still stings, the product is not the right fit for your skin right now.",
+        ],
+      },
+      {
+        heading: "What to pair it with",
+        paragraphs: [
+          "A simple routine is the best routine when you are starting a new active. Use a gentle cleanser, the BHA, a basic moisturizer, and sunscreen in the morning. BHA makes your skin more sensitive to the sun, so skipping SPF is not an option.",
+          "If your skin is oily and you want to add something for oil control, niacinamide in the morning pairs well with BHA at night. The Ordinary's Niacinamide 10% + Zinc 1% is the budget pick. Apply it after cleansing and before your morning moisturizer.",
+          "Avoid layering it with vitamin C, retinol, or other acids in the same step. Those combinations can work, but they require a stable barrier and a tolerance you do not have in week one. Add complexity slowly.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A complete routine built around Paula's Choice BHA, niacinamide, and an oil-free SPF.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A milder option if fragrance-heavy or harsh formulas bother you.",
+      },
+    ],
+  },
+  {
+    slug: "skin-barrier-repair-routine",
+    title: "Skin barrier repair routine",
+    description:
+      "How to fix a damaged skin barrier: the routine that rebuilds it, the ingredients that help, and how long it takes.",
+    eyebrow: "Barrier repair",
+    intro:
+      "A damaged barrier shows up as tight skin, stinging products, redness that does not fade, and sudden sensitivity to things that used to work. The fix is not a new serum. It is pulling back to basics: a gentle cleanser, a ceramide-rich moisturizer, and a few weeks of no strong actives. This guide walks through the routine that lets your skin rebuild itself. If you are starting from scratch, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What a damaged barrier looks like",
+        paragraphs: [
+          "Your skin feels tight even after moisturizer. Products that never stung before now burn or itch. You see redness, flaking, or a rough texture that showed up suddenly. Your face looks dull or older than it did a month ago. Acne that was under control comes back, or you start breaking out in places you usually do not.",
+          "The barrier is the outer layer of your skin that keeps water in and irritants out. It is made of skin cells held together by lipids, mostly ceramides, cholesterol, and fatty acids. When that layer is compromised, water evaporates faster and your skin reacts to things it used to tolerate.",
+          "Common causes include over-exfoliation, using too many actives at once, skipping moisturizer, harsh cleansers, and very dry or cold weather. Fixing it requires stopping the damage and giving your skin the lipids it needs to repair itself.",
+        ],
+      },
+      {
+        heading: "The repair routine, in order",
+        paragraphs: [
+          "Morning: rinse with water or use a very gentle, non-foaming cleanser. Skip the cleanser entirely if your skin feels tight. Pat dry gently, then apply a ceramide moisturizer to damp skin. Finish with sunscreen. That is the full morning routine. No serum, no toner, no extra steps.",
+          "Night: cleanse once with a milky or creamy cleanser to remove sunscreen and the day. If you wore heavy makeup, a gentle oil cleanser or micellar water first, then the milky cleanser. Pat dry, apply the same ceramide moisturizer, and stop. No retinoid, no acids, no treatments. If your skin is very dry or flaky, add a thin layer of a plain occlusive like Vaseline or Aquaphor over the moisturizer on the driest areas. That is called slugging, and it seals the moisture in overnight.",
+          "The goal is to hydrate and protect. You are not correcting, brightening, or exfoliating. You are rebuilding. A boring routine is the right routine for the next few weeks.",
+        ],
+      },
+      {
+        heading: "Ingredients that help",
+        paragraphs: [
+          "Ceramides are the lipids your barrier needs to hold itself together. Look for a moisturizer with ceramides 1, 3, and 6-II, plus cholesterol and fatty acids. CeraVe Moisturizing Cream is the budget pick. It has the right lipid ratio and is widely available. La Roche-Posay Toleriane Double Repair Face Moisturizer is another solid option with ceramides and niacinamide.",
+          "Niacinamide at a low strength can help rebuild the barrier without irritation. It increases ceramide production and calms inflammation. If your moisturizer already has it, you do not need a separate serum. If you want to add one, start at 5% and use it once a day. The Ordinary's Niacinamide 10% + Zinc 1% can sting on a compromised barrier, so test it first or dilute it with moisturizer.",
+          "Avoid fragrance, essential oils, alcohol denat, strong acids, retinoids, and physical scrubs while you are repairing. Even gentle exfoliants like lactic acid can slow the process. Save those for later.",
+        ],
+      },
+      {
+        heading: "How long it takes",
+        paragraphs: [
+          "Most people see improvement in one to two weeks. The tightness eases, products stop stinging, and the redness fades. Full repair takes four to six weeks of consistent use. If you go back to harsh products or over-exfoliating before your barrier is solid, you will start the cycle again.",
+          "Once your skin feels normal, you can slowly reintroduce actives. Start with one product, once or twice a week, and give it a week to show you how your skin responds. If you see no irritation, increase to every other night. If your face stings again, pull back and give it another week of basics.",
+          "If your barrier does not improve after a month of this routine, or if you see worsening redness, pain, or a rash, see a dermatologist. You might have a condition like rosacea or eczema that needs prescription treatment, not just a better moisturizer.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short, gentle routine with ceramides and a mineral sunscreen for reactive skin.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A richer routine for dry, mature skin that needs barrier support and a mild retinol alternative.",
+      },
+    ],
+  },
+  {
+    slug: "best-moisturizer-for-acne-prone-skin",
+    title: "Best moisturizer for acne-prone skin",
+    description:
+      "How to pick a face moisturizer that hydrates without clogging pores, and what to look for in the ingredient list.",
+    eyebrow: "Moisturizer",
+    intro:
+      "Skipping moisturizer does not make acne-prone skin less oily. It just leaves the barrier weak, which then tells your oil glands to produce more sebum to compensate. The right moisturizer for breakout-prone skin is light, oil-free, and pairs with your treatment actives instead of fighting them. This guide covers what to look for and which products work. If you are building a full acne routine, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What to look for",
+        paragraphs: [
+          "Look for oil-free or non-comedogenic on the label. That is not a guarantee, but it is a useful filter. The texture should be a gel, gel-cream, or lightweight lotion that sinks in within a minute. If it sits on your skin or leaves a greasy film, it is too heavy for your face.",
+          "Ingredients that help include niacinamide, hyaluronic acid, ceramides, and glycerin. Niacinamide controls oil and reduces inflammation. Hyaluronic acid pulls water into your skin without adding oil. Ceramides rebuild the barrier, which matters if you are using a retinoid or salicylic acid. Glycerin is a simple humectant that holds moisture.",
+          "Avoid heavy oils like coconut oil, shea butter, and cocoa butter. Those can clog pores on acne-prone skin. Also avoid fragrance and essential oils if your skin is reactive. Many acne treatments already irritate the skin, and fragrance just adds to that load.",
+          "The right moisturizer lets you use your acne treatments consistently without flaking or stinging. That consistency is what clears the skin, not skipping the moisturizer.",
+        ],
+      },
+      {
+        heading: "Where it fits in your routine",
+        paragraphs: [
+          "Moisturizer goes after your treatment and before sunscreen in the morning. At night, it goes after your treatment and is the last step. If you are using a leave-on exfoliant like salicylic acid or a retinoid, cleanse first, apply the treatment, wait a minute or two for it to dry, then apply moisturizer.",
+          "If your treatment stings, you can apply the moisturizer first and then the treatment on top. That is called buffering, and it reduces irritation without eliminating the effect. It makes the active slightly less strong, but that is fine in the first month when your skin is still adjusting.",
+          "Do not skip it on the nights you use a strong active, thinking your skin does not need it. That is when you need it most. The moisturizer keeps your barrier intact so you can keep using the treatment long enough to see results.",
+        ],
+      },
+      {
+        heading: "Product picks",
+        paragraphs: [
+          "Paula's Choice CLEAR Oil-Free Moisturizer is the top pick for oily, acne-prone skin. It is a lightweight gel-cream with niacinamide, ceramides, and hyaluronic acid. It pairs cleanly with BHA and retinoids without clogging pores. The price is higher than drugstore, but the formula is worth it if your budget allows.",
+          "CeraVe PM Facial Moisturizing Lotion is the budget pick. It has niacinamide, ceramides, and hyaluronic acid in a lightweight lotion. It is oil-free, non-comedogenic, and widely available. The pump bottle is more hygienic than a jar, which matters if you are using it after touching your face.",
+          "Neutrogena Hydro Boost Water Gel is another lightweight option. It is a gel texture with hyaluronic acid and no added oils. It sinks in fast and works well under makeup and sunscreen. It does not have ceramides, so it is best as a morning moisturizer when you are not using a strong treatment at night.",
+          "If your acne routine is leaving your skin dry and flaky, any of these will help. If they are not enough, add a richer cream only on the dry patches, not the whole face. The T-zone can usually take the lighter layer.",
+        ],
+      },
+      {
+        heading: "What not to use",
+        paragraphs: [
+          "Avoid thick body lotions on your face. They are formulated for body skin, which is less prone to clogging. The same goes for heavy night creams and anything marketed as ultra-rich or deeply nourishing. Those are for very dry skin, not acne-prone skin.",
+          "Skip products with high concentrations of oils, especially coconut oil, which is highly comedogenic. Some oils like squalane and jojoba are less likely to clog pores, but if you are actively breaking out, it is safer to stick with oil-free until your skin clears.",
+          "Do not use a moisturizer with active ingredients like retinol or acids if you are already using a separate treatment. That doubles up on the active and increases irritation without improving results. Keep the moisturizer simple and let your treatment do the work.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A targeted acne routine with salicylic acid, niacinamide, an oil-free moisturizer, and a lightweight SPF.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A clean, probiotic-powered routine for breakout-prone skin that reacts to harsh formulas.",
+      },
+    ],
+  },
+  {
+    slug: "azelaic-acid-routine-for-beginners",
+    title: "Azelaic acid routine for beginners",
+    description:
+      "How to start using azelaic acid for acne, redness, or uneven tone: the right strength, how often, and where it fits in your routine.",
+    eyebrow: "Azelaic acid",
+    intro:
+      "Azelaic acid is a multi-tasking active that helps with acne, redness, and dark spots without the irritation of stronger acids or retinoids. It is gentler than salicylic acid and less drying than benzoyl peroxide, which makes it a good first treatment if your skin is reactive. This guide covers how to use it, what to expect, and what to pair it with. If you are building a full routine, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What it does",
+        paragraphs: [
+          "Azelaic acid works in three ways. First, it is a mild exfoliant that unclogs pores and clears dead skin, which helps with acne and rough texture. Second, it has anti-inflammatory properties, which is why it calms redness and rosacea. Third, it inhibits melanin production, which fades dark spots and evens out skin tone.",
+          "The strength you will find in over-the-counter products is 10%. Prescription azelaic acid is 15% or 20%, but those need a dermatologist. For most people starting out, 10% is enough to see results without irritation.",
+          "It is slower than stronger actives, but it is also less likely to wreck your barrier. That makes it the right choice if you have tried salicylic acid or retinoids and had too much flaking or stinging.",
+        ],
+      },
+      {
+        heading: "Where it fits in your routine",
+        paragraphs: [
+          "Use it once a day, usually at night, after cleansing and before moisturizer. Cleanse, pat your face dry, apply a thin layer of azelaic acid to your whole face or just the areas that need it, and wait a minute for it to dry. Then follow with moisturizer.",
+          "Some people use it in the morning under sunscreen, especially if they are treating redness and want the calming effect throughout the day. That works, but start at night first so you can see how your skin responds without worrying about how it layers under SPF.",
+          "If you are using a retinoid, azelaic acid can go on the same night after the retinoid has dried, or it can go in the morning while the retinoid stays at night. That second option is safer if your skin is sensitive. Do not start both in the same week. Add one, give it a few weeks, then add the other if your skin tolerates it.",
+        ],
+      },
+      {
+        heading: "How often to use it",
+        paragraphs: [
+          "Start every other night for the first week. If you see no stinging, flaking, or redness, move to nightly use in week two. If your skin feels tight or looks irritated, stay at every other night for another week before you increase.",
+          "Most people work up to daily use, but that is not required. Three to four nights a week is enough for maintenance once your skin clears. Some people use it only on breakouts or dark spots as a spot treatment, which is also fine. There is no rule that says you have to use it everywhere, every night.",
+          "It can cause a mild tingling or warmth when you first apply it. That is normal and should fade in a few minutes. If it burns, stings, or turns your face red for more than five minutes, wash it off and try again the next night with a smaller amount or a layer of moisturizer underneath.",
+        ],
+      },
+      {
+        heading: "What to expect",
+        paragraphs: [
+          "The first week usually shows no visible change. By week three or four, you might see a reduction in redness and a smoother texture. Dark spots take longer, usually six to eight weeks of consistent use before they start to fade. If you stop using it, the spots can come back, so sunscreen every morning is not optional.",
+          "Some people see an initial purge, where small breakouts surface in the first two weeks. That is the product clearing out clogged pores, not a bad reaction. If you get large, painful cysts or a spreading rash, stop using it and see a dermatologist.",
+          "If you see no improvement after two months, the issue might not be surface buildup or pigment. It could be hormonal acne, a reaction to another product, or a condition like melasma that needs prescription treatment.",
+        ],
+      },
+      {
+        heading: "What to pair it with",
+        paragraphs: [
+          "A simple routine is the best routine when you are starting a new active. Use a gentle cleanser, the azelaic acid, a basic moisturizer, and sunscreen in the morning. Azelaic acid makes your skin more sensitive to the sun, so skipping SPF will undo the brightening effect.",
+          "If you want to add something for hydration, a hyaluronic acid serum or niacinamide in the morning pairs well with azelaic acid at night. The Ordinary's Hyaluronic Acid 2% + B5 or Niacinamide 10% + Zinc 1% are both budget picks. Apply after cleansing and before your morning moisturizer.",
+          "Avoid layering it with vitamin C, retinol, or other acids in the same step during the first month. Those combinations can work, but they require a stable barrier and a tolerance you do not have in week one. Add complexity slowly, one product at a time, with a week between each addition.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A routine built around salicylic acid and niacinamide. Azelaic acid can replace the BHA if you prefer a gentler option.",
+      },
+      {
+        id: "any-darkspots-clinical",
+        title: "The Spot Eraser",
+        blurb: "A brightening routine paired with a daily sunscreen for uneven tone and dark spots.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-rid-of-closed-comedones",
+    title: "How to get rid of closed comedones",
+    description:
+      "What closed comedones are, why regular cleansing does not clear them, and the routine that actually works: salicylic acid, patience, and a light moisturizer.",
+    eyebrow: "Closed comedones",
+    intro:
+      "Closed comedones are the small, flesh-colored bumps that do not hurt, do not come to a head, and do not go away with regular cleansing. They are clogged pores with a layer of skin over them, which is why scrubbing harder does not help. The fix is a leave-on exfoliant, a light moisturizer, and a few weeks of consistency. This guide covers what works. If you are building a full routine, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What they are",
+        paragraphs: [
+          "Closed comedones are clogged pores where dead skin cells and oil get trapped under the surface. Unlike whiteheads, which have a visible white center, closed comedones are covered by a layer of skin. They show up as small, raised bumps, usually on the forehead, chin, or cheeks. They do not hurt and they do not turn red, but they make the skin look bumpy and uneven.",
+          "They form when your skin sheds dead cells faster than they can be cleared, or when oil production is high and the pore opening is small. Makeup, heavy moisturizers, and humid weather can make them worse. They are not caused by dirt or poor hygiene. Washing your face more often does not fix them.",
+          "The only way to clear them is to exfoliate inside the pore with a leave-on chemical exfoliant. Physical scrubs do not reach the buildup under the skin. They just irritate the surface.",
+        ],
+      },
+      {
+        heading: "What works",
+        paragraphs: [
+          "Salicylic acid is the most effective treatment for closed comedones. It is oil-soluble, which means it can get inside the pore and dissolve the oil and dead skin that are clogging it. Use a 2% salicylic acid leave-on treatment, not a cleanser. Cleansers rinse off too fast to do much.",
+          "Paula's Choice 2% BHA Liquid Exfoliant is the most recommended product for this. Apply it at night after cleansing, before moisturizer. Use a cotton pad or clean hands, and let it dry before you move to the next step. Start with twice a week for the first week, then move to every other night if your skin tolerates it.",
+          "A gentle cleanser in the morning and at night is enough. You do not need a scrub or a foaming wash that makes your face feel tight. That tightness is your barrier being stripped, and a weak barrier makes the bumps worse because your skin overproduces oil to compensate.",
+        ],
+      },
+      {
+        heading: "What to avoid",
+        paragraphs: [
+          "Do not use a physical scrub or a cleansing brush. The grit and friction do not reach the clog, and they can push bacteria deeper into the pore or damage the skin barrier. If you have been scrubbing for weeks and the bumps are still there, that is why.",
+          "Avoid heavy moisturizers, thick face oils, and products with coconut oil or shea butter. Those can sit on the skin and block the pore opening, which makes closed comedones worse. Use a lightweight, oil-free moisturizer like a gel or gel-cream. CeraVe PM Facial Moisturizing Lotion or Neutrogena Hydro Boost Water Gel are both good options.",
+          "Do not pick or squeeze them. Closed comedones do not have an opening, so there is nothing to extract. Picking just irritates the skin and can turn a painless bump into an inflamed breakout or a scar.",
+        ],
+      },
+      {
+        heading: "How long it takes",
+        paragraphs: [
+          "Most people see improvement in three to four weeks of consistent use. The bumps do not disappear overnight. They surface as small whiteheads or flake off as the salicylic acid loosens the clog. That is not a bad reaction. It is the product working.",
+          "If you see no change after six weeks, the issue might not be closed comedones. It could be fungal acne, which looks similar but needs a different treatment, or milia, which are tiny cysts that need professional extraction. A dermatologist can tell the difference.",
+          "Once your skin clears, you can drop back to using the salicylic acid three or four nights a week for maintenance. If you stop completely, the closed comedones can come back, especially if you are prone to them.",
+        ],
+      },
+      {
+        heading: "What to pair it with",
+        paragraphs: [
+          "Keep the routine simple while you are clearing the bumps. Use a gentle cleanser, the salicylic acid at night, a light moisturizer, and sunscreen in the morning. That is it. No extra serums, no toners, no clay masks. The more you add, the harder it is to tell what is helping.",
+          "If your skin is oily, you can add niacinamide in the morning to control sebum production. The Ordinary's Niacinamide 10% + Zinc 1% is the budget pick. Apply it after cleansing and before moisturizer. Do not use it at the same time as the salicylic acid. Morning niacinamide and night BHA is the safer split.",
+          "Sunscreen is not optional. Salicylic acid makes your skin more sensitive to the sun, and skipping SPF can lead to dark marks where the bumps were. Use a lightweight, oil-free sunscreen like EltaMD UV Clear SPF 46 or a drugstore option like Neutrogena Clear Face SPF 55.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A complete routine with Paula's Choice BHA, niacinamide, an oil-free moisturizer, and a lightweight SPF.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A clean routine with salicylic acid and probiotics for breakout-prone skin that reacts to harsh formulas.",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
