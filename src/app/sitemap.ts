@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { guides } from "@/data/guides";
 import { routineProfiles } from "@/data/products";
+import { getAllSeoPairs } from "@/lib/ingredient-checker";
 import { siteOrigin } from "@/lib/site";
 
 const BASE_URL = siteOrigin();
@@ -32,6 +33,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${BASE_URL}/tools`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: `${BASE_URL}/tools/ingredient-checker`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${BASE_URL}/about`,
       lastModified: new Date(),
       changeFrequency: "monthly",
@@ -50,6 +63,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
   ];
+
+  const toolPairPages: MetadataRoute.Sitemap = getAllSeoPairs().map((pair) => ({
+    url: `${BASE_URL}/tools/ingredient-checker/${pair.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.75,
+  }));
 
   const guidePages: MetadataRoute.Sitemap = guides.map((guide) => ({
     url: `${BASE_URL}/guides/${guide.slug}`,
@@ -73,5 +93,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  return [...staticPages, ...guidePages, ...routinePages];
+  return [...staticPages, ...toolPairPages, ...guidePages, ...routinePages];
 }

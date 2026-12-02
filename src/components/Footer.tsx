@@ -21,6 +21,9 @@ export default function Footer() {
             <Link href="/routines" className="hover:text-primary transition-colors">
               Routines
             </Link>
+            <Link href="/tools" className="hover:text-primary transition-colors">
+              Tools
+            </Link>
             <Link href="/about" className="hover:text-primary transition-colors">
               About
             </Link>
