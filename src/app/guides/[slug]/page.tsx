@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import GuideRichText from "@/components/GuideRichText";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
 import SolviCta from "@/components/SolviCta";
 import { getGuide, guides } from "@/data/guides";
@@ -84,9 +85,10 @@ export default async function GuidePage({ params }: GuidePageProps) {
           height={1500}
           className="mt-8 w-full max-w-sm rounded-2xl"
         />
-        <p className="mt-5 text-lg text-foreground/80 leading-relaxed">
-          {guide.intro}
-        </p>
+        <GuideRichText
+          text={guide.intro}
+          className="mt-5 text-lg text-foreground/80 leading-relaxed"
+        />
         <a
           href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/guides/${guide.slug}`)}&media=${encodeURIComponent(`${SITE}/pins/${guide.slug}.png`)}&description=${encodeURIComponent(`${guide.title}. Take the free GlowGuide quiz.`)}`}
           target="_blank"
@@ -130,17 +132,39 @@ export default async function GuidePage({ params }: GuidePageProps) {
               </h2>
               <div className="mt-3 space-y-4">
                 {section.paragraphs.map((paragraph) => (
-                  <p
+                  <GuideRichText
                     key={paragraph}
+                    text={paragraph}
                     className="text-foreground/80 leading-relaxed"
-                  >
-                    {paragraph}
-                  </p>
+                  />
                 ))}
               </div>
             </section>
           ))}
         </div>
+
+        {guide.relatedGuides && guide.relatedGuides.length > 0 && (
+          <section className="mt-12">
+            <h2 className="text-2xl font-bold text-foreground">
+              Related guides
+            </h2>
+            <p className="mt-2 text-sm text-muted">
+              More reading matched to the same skin concern.
+            </p>
+            <ul className="mt-5 flex flex-col gap-3">
+              {guide.relatedGuides.map((related) => (
+                <li key={related.slug}>
+                  <Link
+                    href={`/guides/${related.slug}`}
+                    className="font-semibold text-primary hover:underline"
+                  >
+                    {related.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section className="mt-12">
           <h2 className="text-2xl font-bold text-foreground">

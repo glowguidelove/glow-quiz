@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { guides } from "@/data/guides";
 import { routineProfiles } from "@/data/products";
 import { getAllSeoPairs } from "@/lib/ingredient-checker";
+import { allResultSlugs } from "@/lib/share-result";
 import { siteOrigin } from "@/lib/site";
 
 const BASE_URL = siteOrigin();
@@ -93,5 +94,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  return [...staticPages, ...toolPairPages, ...guidePages, ...routinePages];
+  const resultPages: MetadataRoute.Sitemap = allResultSlugs().map((slug) => ({
+    url: `${BASE_URL}/result/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [
+    ...staticPages,
+    ...toolPairPages,
+    ...guidePages,
+    ...routinePages,
+    ...resultPages,
+  ];
 }

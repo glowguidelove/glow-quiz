@@ -9,6 +9,11 @@ export interface GuideSection {
   paragraphs: string[];
 }
 
+export interface GuideRelatedLink {
+  slug: string;
+  label: string;
+}
+
 export interface Guide {
   slug: string;
   title: string;
@@ -17,6 +22,8 @@ export interface Guide {
   intro: string;
   sections: GuideSection[];
   routines: GuideRoutineLink[];
+  /** Optional concern-matched guides shown as real internal links. */
+  relatedGuides?: GuideRelatedLink[];
 }
 
 export const guides: Guide[] = [
@@ -145,13 +152,13 @@ export const guides: Guide[] = [
       "A short routine for redness and stingy products, built around mineral sunscreen and one calming active.",
     eyebrow: "Sensitive skin",
     intro:
-      "Reactive skin does better with fewer products, not a longer list of soothing serums. Fragrance, essential oils, and strong acids are the usual triggers. Start with a cleanser that does not foam hard, a simple moisturizer, and a mineral sunscreen.",
+      "Reactive skin does better with fewer products, not a longer list of soothing serums. Fragrance, essential oils, and strong acids are the usual triggers. Start with a cleanser that does not foam hard, a simple moisturizer, and a mineral sunscreen. For a full no-perfume shelf map, see the [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin).",
     sections: [
       {
         heading: "How to add anything new",
         paragraphs: [
-          "Add one new product at a time and give it a week. If you add three things on Monday, you will not know which one caused the flush on Thursday. When in doubt, patch test first.",
-          "Niacinamide at a modest strength is a reasonable first treatment for redness. Strong retinoids, high-percentage vitamin C, and physical scrubs can wait. If your skin is very reactive, a ceramide moisturizer can help rebuild your barrier before you add any actives.",
+          "Add one new product at a time and give it a week. If you add three things on Monday, you will not know which one caused the flush on Thursday. When in doubt, patch test first. Mid-flare, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin) before adding anything new.",
+          "Niacinamide at a modest strength is a reasonable first treatment for redness — or compare [centella vs niacinamide for redness](/guides/centella-vs-niacinamide-for-redness) if you want a soothing ampoule path. Strong retinoids, high-percentage vitamin C, and physical scrubs can wait. If your skin is very reactive, a ceramide moisturizer can help rebuild your barrier before you add any actives.",
           "Mineral sunscreens (zinc oxide, titanium dioxide) are the safer default if chemical filters sting. A white cast is annoying. A broken barrier is worse.",
         ],
       },
@@ -171,13 +178,13 @@ export const guides: Guide[] = [
       "Why sunscreen does more for dark spots than another brightening serum, and a routine that uses both.",
     eyebrow: "Dark spots",
     intro:
-      "Dark spots fade slowly, and they come back if the skin keeps getting UV. A brightening serum without daily sunscreen is how people spend a year seeing no change. The routine is sunscreen every morning, a pigment-focused serum, and patience measured in weeks.",
+      "Dark spots fade slowly, and they come back if the skin keeps getting UV. A brightening serum without daily sunscreen is how people spend a year seeing no change. The routine is sunscreen every morning, a pigment-focused serum, and patience measured in weeks. Stubborn mask-like patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home).",
     sections: [
       {
         heading: "What actually moves the needle",
         paragraphs: [
-          "Wear a broad-spectrum SPF 30 or higher on the face every day you go outside, including cloudy days and errands. Reapply if you are outside for hours. This is the step that keeps new spots from forming while older ones fade. For marks left after pimples, a focused plan for acne dark spots adds patience and one brightening step on top of SPF.",
-          "Ingredients with a track record for uneven tone include vitamin C, azelaic acid, and alpha arbutin. Use one, not all three at full strength on night one. If you are adding vitamin C, drugstore options can work if they use a stable form in protective packaging. For the arbutin versus tranexamic fork, see tranexamic acid vs alpha arbutin. Daily SPF habits are covered in best sunscreen for dark spots.",
+          "Wear a broad-spectrum SPF 30 or higher on the face every day you go outside, including cloudy days and errands. Reapply if you are outside for hours. This is the step that keeps new spots from forming while older ones fade. When pigment is the main goal, see the [best sunscreen for dark spots](/guides/best-sunscreen-for-dark-spots). For marks left after pimples, a focused plan for acne dark spots adds patience and one brightening step on top of SPF.",
+          "Ingredients with a track record for uneven tone include vitamin C, azelaic acid, and alpha arbutin — compare [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin) if you are choosing a pigment serum fork. Use one, not all three at full strength on night one. If you are adding vitamin C, drugstore options can work if they use a stable form in protective packaging. For the arbutin versus tranexamic fork, see tranexamic acid vs alpha arbutin. Daily SPF habits are covered in best sunscreen for dark spots.",
           "Spots that are new, irregular, or changing shape should be looked at by a dermatologist before you try to bleach them at home.",
         ],
       },
@@ -222,7 +229,7 @@ export const guides: Guide[] = [
       "How to cut midday shine without stripping your face, using a cleanser, niacinamide, a light moisturizer, and sunscreen.",
     eyebrow: "Oily skin",
     intro:
-      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. For moisturizer shopping alone, see best lightweight moisturizer for oily skin. For zone habits, see how to control an oily T-zone. For serum focus, see niacinamide for oily skin and pores.",
+      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. For moisturizer shopping alone, see the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin). For zone habits, see [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). For serum focus, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores).",
     sections: [
       {
         heading: "Morning and night",
@@ -258,8 +265,8 @@ export const guides: Guide[] = [
       {
         heading: "One routine, two amounts",
         paragraphs: [
-          "Use the same gentle cleanser everywhere. Put the treatment serum everywhere too, unless a cheek stings. Then use a light moisturizer on the T-zone and a bit more of the same cream on the cheeks. Choosing that one cream is easier when you know what to look for in a combination-skin moisturizer.",
-          "If the face looks dull rather than oily, a vitamin C serum in the morning is a reasonable single active. Do not add an acid on the same morning.",
+          "Use the same gentle cleanser everywhere. Put the treatment serum everywhere too, unless a cheek stings. Then use a light moisturizer on the T-zone and a bit more of the same cream on the cheeks — [oily T-zone control tips](/guides/how-to-control-an-oily-t-zone) help if the center still glistens. Choosing that one cream is easier when you know what to look for in a combination-skin moisturizer.",
+          "If the face looks dull rather than oily, a vitamin C serum in the morning is a reasonable single active — or follow [how to fix dull skin](/guides/how-to-fix-dull-skin) for a short reset before adding acids. Do not add an acid on the same morning.",
           "Sunscreen goes on the whole face. A matte sunscreen on dry cheeks looks chalky. A dewy sunscreen on an oily nose looks greasy by noon. A lightweight facial SPF is the compromise. Clear, primer-like options such as Supergoop Unseen are one finish many combination and oily faces try.",
         ],
       },
@@ -279,7 +286,7 @@ export const guides: Guide[] = [
       "When to use a retinol, how often to start, and which step it replaces. Not a medical prescription.",
     eyebrow: "Retinol",
     intro:
-      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both. Beginners over 40 can start with the best retinol for beginners over 40 guide, and compare CeraVe Resurfacing retinol vs Paula's Choice 1% retinol before jumping to a strong CLINICAL formula.",
+      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are over 40 and want a gentler first bottle, see the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both. Beginners over 40 can start with the best retinol for beginners over 40 guide, and compare CeraVe Resurfacing retinol vs Paula's Choice 1% retinol before jumping to a strong CLINICAL formula.",
     sections: [
       {
         heading: "The order",
@@ -310,12 +317,12 @@ export const guides: Guide[] = [
       "Where niacinamide fits for pores, oil, and uneven tone, and the rest of the routine around it.",
     eyebrow: "Niacinamide",
     intro:
-      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both. For oily pore goals specifically, see niacinamide for oily skin and pores. For dullness forks, see vitamin C vs niacinamide for dull skin.",
+      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both. For oily pore goals specifically, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). For dullness forks, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin).",
     sections: [
       {
         heading: "How to use it",
         paragraphs: [
-          "After cleansing, apply a few drops and wait until it is dry before moisturizer. Ten percent is the common strength in inexpensive serums. If it itches, use it once a day or switch to a lower strength. Itching is a reason to stop, not a sign that it is working. If you also use vitamin C, learn how to layer niacinamide and vitamin C without overdoing both.",
+          "After cleansing, apply a few drops and wait until it is dry before moisturizer. Ten percent is the common strength in inexpensive serums. If it itches, use it once a day or switch to a lower strength. Shine-heavy T-zones can pair this with [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). Itching is a reason to stop, not a sign that it is working. If you also use vitamin C, learn how to layer niacinamide and vitamin C without overdoing both.",
           "It pairs with sunscreen in the morning and with a plain moisturizer at night. You do not need a second niacinamide product in the moisturizer if the serum is already there.",
           "For clogged pores, salicylic acid a few nights a week does the clearing. Niacinamide is the daily step. They can live in the same routine if they are not stacked in the same minute on a face that stings.",
         ],
@@ -346,7 +353,7 @@ export const guides: Guide[] = [
       {
         heading: "What to look for",
         paragraphs: [
-          "Choose a facial sunscreen, not a thick body lotion. Look for broad spectrum SPF 30 or higher, and a finish that is not a heavy oil. Oil-free and non-comedogenic on the label are useful filters, not guarantees.",
+          "Choose a facial sunscreen, not a thick body lotion. Look for broad spectrum SPF 30 or higher, and a finish that is not a heavy oil. Oil-free and non-comedogenic on the label are useful filters, not guarantees. Sensitive or flush-prone faces may prefer the [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin) breakdown.arantees.",
           "Apply it last in the morning, after moisturizer, on the whole face including the nose and the hairline. A dab on each cheek is not a face.",
           "If every chemical sunscreen stings, switch to a mineral sunscreen with zinc oxide. It can leave a white cast. That is still better than skipping it. If your skin is sensitive, see which mineral sunscreens work for reactive skin. If chemical filters feel fine and you want a clear oily-skin finish, Unseen-style SPF textures are another path. Reapply if you are outside for hours.",
         ],
@@ -372,13 +379,13 @@ export const guides: Guide[] = [
       "The morning and night order for fine lines: vitamin C or a retinoid, a cream, and sunscreen. Not a ten-step shelf.",
     eyebrow: "Anti-aging",
     intro:
-      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic.",
+      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Shoppers over 40 who want a true beginner bottle can start with the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic.",
     sections: [
       {
         heading: "Morning and night",
         paragraphs: [
           "Morning: cleanse or rinse, vitamin C if you use it, moisturizer, sunscreen. Sunscreen prevents the lines you are trying to fade from being rewritten by the sun the same day. If you are adding vitamin C, see which drugstore serums work.",
-          "Night: cleanse, retinoid on the nights you tolerate it, then a cream that does not sting. Dry skin needs the cream more than oily skin does. Start the retinoid twice a week.",
+          "Night: cleanse, retinoid on the nights you tolerate it, then a cream that does not sting. Dry skin needs the cream more than oily skin does. When you outgrow a baby strength, compare [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol). Start the retinoid twice a week.",
           "Eye creams are optional. The retinoid, used carefully and kept off the eyelids, does more than a tiny jar of the same moisturizer. See a dermatologist for anything that is a changing spot rather than a line.",
         ],
       },
@@ -408,7 +415,7 @@ export const guides: Guide[] = [
       {
         heading: "What it does",
         paragraphs: [
-          "The 2% salicylic acid (BHA) in this formula dissolves oil and dead skin inside your pores. That makes it effective for blackheads, whiteheads, and the rough texture that comes from buildup. It also has a mild anti-inflammatory effect, which is why some people see redness calm down after consistent use.",
+          "The 2% salicylic acid (BHA) in this formula dissolves oil and dead skin inside your pores. That makes it effective for blackheads, whiteheads, and the rough texture that comes from buildup. If dullness is the main search, compare [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin) before you add a glycolic toner. It also has a mild anti-inflammatory effect, which is why some people see redness calm down after consistent use.",
           "This is not a cleanser. You are not rinsing it off. It stays on your skin and works over hours, which is why a leave-on liquid beats a wash-off scrub for most concerns.",
         ],
       },
@@ -491,7 +498,7 @@ export const guides: Guide[] = [
       "How to fix a damaged skin barrier: the routine that rebuilds it, the ingredients that help, and how long it takes.",
     eyebrow: "Barrier repair",
     intro:
-      "A damaged barrier shows up as tight skin, stinging products, redness that does not fade, and sudden sensitivity to things that used to work. The fix is not a new serum. It is pulling back to basics: a gentle cleanser, a ceramide-rich moisturizer, and a few weeks of no strong actives. This guide walks through the routine that lets your skin rebuild itself. If you are starting from scratch, our quiz can match the rest of your steps.",
+      "A damaged barrier shows up as tight skin, stinging products, redness that does not fade, and sudden sensitivity to things that used to work. The fix is not a new serum. It is pulling back to basics: a gentle cleanser, a ceramide-rich moisturizer, and a few weeks of no strong actives. For an acute flare week, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin).ves. This guide walks through the routine that lets your skin rebuild itself. If you are starting from scratch, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What a damaged barrier looks like",
@@ -513,7 +520,7 @@ export const guides: Guide[] = [
         heading: "Ingredients that help",
         paragraphs: [
           "Ceramides are the lipids your barrier needs to hold itself together. Look for a moisturizer with ceramides 1, 3, and 6-II, plus cholesterol and fatty acids. CeraVe Moisturizing Cream is the budget pick. It has the right lipid ratio and is widely available. La Roche-Posay Toleriane Double Repair Face Moisturizer is another solid option with ceramides and niacinamide.",
-          "Niacinamide at a low strength can help rebuild the barrier without irritation. It increases ceramide production and calms inflammation. If your moisturizer already has it, you do not need a separate serum. If you want to add one, start at 5% and use it once a day. The Ordinary's Niacinamide 10% + Zinc 1% can sting on a compromised barrier, so test it first or dilute it with moisturizer.",
+          "Niacinamide at a low strength can help rebuild the barrier without irritation. It increases ceramide production and calms inflammation. When you rebuild a full shelf, prefer a [fragrance-free routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). If your moisturizer already has it, you do not need a separate serum. If you want to add one, start at 5% and use it once a day. The Ordinary's Niacinamide 10% + Zinc 1% can sting on a compromised barrier, so test it first or dilute it with moisturizer.",
           "Avoid fragrance, essential oils, alcohol denat, strong acids, retinoids, and physical scrubs while you are repairing. Even gentle exfoliants like lactic acid can slow the process. Save those for later.",
         ],
       },
@@ -604,7 +611,7 @@ export const guides: Guide[] = [
       {
         heading: "Product picks",
         paragraphs: [
-          "Paula's Choice CLEAR Oil-Free Moisturizer is the top pick for oily, acne-prone skin. It is a lightweight gel-cream with niacinamide, ceramides, and hyaluronic acid. It pairs cleanly with BHA and retinoids without clogging pores. The price is higher than drugstore, but the formula is worth it if your budget allows.",
+          "Paula's Choice CLEAR Oil-Free Moisturizer is the top pick for oily, acne-prone skin. It is a lightweight gel-cream with niacinamide, ceramides, and hyaluronic acid. For a wider gel-cream shopping guide, see the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin). It pairs cleanly with BHA and retinoids without clogging pores. The price is higher than drugstore, but the formula is worth it if your budget allows.",
           "CeraVe PM Facial Moisturizing Lotion is the budget pick. It has niacinamide, ceramides, and hyaluronic acid in a lightweight lotion. It is oil-free, non-comedogenic, and widely available. The pump bottle is more hygienic than a jar, which matters if you are using it after touching your face.",
           "Neutrogena Hydro Boost Water Gel is another lightweight option. It is a gel texture with hyaluronic acid and no added oils. It sinks in fast and works well under makeup and sunscreen. It does not have ceramides, so it is best as a morning moisturizer when you are not using a strong treatment at night.",
           "If your acne routine is leaving your skin dry and flaky, any of these will help. If they are not enough, add a richer cream only on the dry patches, not the whole face. The T-zone can usually take the lighter layer.",
@@ -665,7 +672,7 @@ export const guides: Guide[] = [
       "How to start using azelaic acid for acne, redness, or uneven tone: the right strength, how often, and where it fits in your routine.",
     eyebrow: "Azelaic acid",
     intro:
-      "Azelaic acid is a multi-tasking active that helps with acne, redness, and dark spots without the irritation of stronger acids or retinoids. It is gentler than salicylic acid and less drying than benzoyl peroxide, which makes it a good first treatment if your skin is reactive. This guide covers how to use it, what to expect, and what to pair it with. If you are building a full routine, our quiz can match the rest of your steps. If redness is your main goal and you are choosing between actives, see azelaic acid vs niacinamide for redness.",
+      "Azelaic acid is a multi-tasking active that helps with acne, redness, and dark spots without the irritation of stronger acids or retinoids. When you are ready to pick a bottle, read [Paula's Choice azelaic acid vs The Ordinary azelaic acid](/guides/paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid). It is gentler than salicylic acid and less drying than benzoyl peroxide, which makes it a good first treatment if your skin is reactive. This guide covers how to use it, what to expect, and what to pair it with. If you are building a full routine, our quiz can match the rest of your steps. If redness is your main goal and you are choosing between actives, see azelaic acid vs niacinamide for redness.",
     sections: [
       {
         heading: "What it does",
@@ -679,7 +686,7 @@ export const guides: Guide[] = [
         heading: "Where it fits in your routine",
         paragraphs: [
           "Use it once a day, usually at night, after cleansing and before moisturizer. Cleanse, pat your face dry, apply a thin layer of azelaic acid to your whole face or just the areas that need it, and wait a minute for it to dry. Then follow with moisturizer.",
-          "Some people use it in the morning under sunscreen, especially if they are treating redness and want the calming effect throughout the day. That works, but start at night first so you can see how your skin responds without worrying about how it layers under SPF.",
+          "Some people use it in the morning under sunscreen, especially if they are treating redness and want the calming effect throughout the day — for a redness-first schedule, see [how to use azelaic acid for redness](/guides/how-to-use-azelaic-acid-for-redness). That works, but start at night first so you can see how your skin responds without worrying about how it layers under SPF.",
           "If you are using a retinoid, azelaic acid can go on the same night after the retinoid has dried, or it can go in the morning while the retinoid stays at night. That second option is safer if your skin is sensitive. Do not start both in the same week. Add one, give it a few weeks, then add the other if your skin tolerates it.",
         ],
       },
@@ -768,7 +775,7 @@ export const guides: Guide[] = [
       {
         heading: "What works",
         paragraphs: [
-          "Salicylic acid is the most effective treatment for closed comedones. It is oil-soluble, which means it can get inside the pore and dissolve the oil and dead skin that are clogging it. Use a 2% salicylic acid leave-on treatment, not a cleanser. Cleansers rinse off too fast to do much.",
+          "Salicylic acid is the most effective treatment for closed comedones. It is oil-soluble, which means it can get inside the pore and dissolve the oil and dead skin that are clogging it. Congestion that also looks flat and dull is covered in [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin). Use a 2% salicylic acid leave-on treatment, not a cleanser. Cleansers rinse off too fast to do much.",
           "Paula's Choice 2% BHA Liquid Exfoliant is the most recommended product for this. Apply it at night after cleansing, before moisturizer. Use a cotton pad or clean hands, and let it dry before you move to the next step. Start with twice a week for the first week, then move to every other night if your skin tolerates it.",
           "A gentle cleanser in the morning and at night is enough. You do not need a scrub or a foaming wash that makes your face feel tight. That tightness is your barrier being stripped, and a weak barrier makes the bumps worse because your skin overproduces oil to compensate.",
         ],
@@ -853,7 +860,7 @@ export const guides: Guide[] = [
       "How to pick an affordable vitamin C serum that works: the right form of vitamin C, packaging that protects it, and what to pair it with.",
     eyebrow: "Vitamin C",
     intro:
-      "Vitamin C serums brighten dull skin, fade dark spots, and protect against environmental damage. The best drugstore options use stable forms of vitamin C in packaging that keeps the product from oxidizing. This guide covers what to look for, which products work, and how to use them without irritation. If you are brand-new to the ingredient, start with the best vitamin C serum for beginners guide before you chase higher percentages. If you are building a full routine around vitamin C, our quiz can match the rest of your steps.",
+      "Vitamin C serums brighten dull skin, fade dark spots, and protect against environmental damage. If dullness is the whole complaint, also read [how to fix dull skin](/guides/how-to-fix-dull-skin) before stacking bottles. The best drugstore options use stable forms of vitamin C in packaging that keeps the product from oxidizing. This guide covers what to look for, which products work, and how to use them without irritation. If you are brand-new to the ingredient, start with the best vitamin C serum for beginners guide before you chase higher percentages. If you are building a full routine around vitamin C, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What makes a good vitamin C serum",
@@ -939,12 +946,12 @@ export const guides: Guide[] = [
       "How to fix skin that is oily and tight at the same time: the right cleanser, hydration without heaviness, and what to avoid.",
     eyebrow: "Dehydrated oily",
     intro:
-      "Dehydrated oily skin is oily on the surface but tight and uncomfortable underneath. It happens when your skin is producing oil to compensate for a lack of water. The fix is not stronger cleansers or skipping moisturizer. It is gentle hydration that rebuilds your barrier without adding more oil. This guide covers what works. If you are building a full routine, our quiz can match the rest of your steps.",
+      "Dehydrated oily skin is oily on the surface but tight and uncomfortable underneath. It happens when your skin is producing oil to compensate for a lack of water. The fix is not stronger cleansers or skipping moisturizer. It is gentle hydration that rebuilds your barrier without a heavy cream — start with a [lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin).dding more oil. This guide covers what works. If you are building a full routine, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What dehydrated oily skin looks like",
         paragraphs: [
-          "Your skin feels tight and uncomfortable, especially after cleansing, but it also gets shiny by midday. That combination is confusing because tight usually means dry, and shiny usually means oily. What is actually happening is that your skin is dehydrated, which is a lack of water, not a lack of oil. Your skin is producing oil to protect itself from the water loss, but the oil is not fixing the dehydration. It is just sitting on the surface.",
+          "Your skin feels tight and uncomfortable, especially after cleansing, but it also gets shiny by midday. That combination is confusing because tight usually means dry, and shiny usually means oily. Zone habits in [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone) help when only the center shines. What is actually happening is that your skin is dehydrated, which is a lack of water, not a lack of oil. Your skin is producing oil to protect itself from the water loss, but the oil is not fixing the dehydration. It is just sitting on the surface.",
           "You might see fine lines or a rough texture that was not there before, along with enlarged pores and a shiny T-zone. Your skin looks dull and feels tight, but it also breaks out or gets congested. That is because your barrier is weak, which makes your skin reactive and prone to both dehydration and breakouts.",
           "Dehydrated oily skin is not a skin type. It is a temporary condition caused by over-cleansing, skipping moisturizer, using too many actives, or living in a dry climate. It can happen to anyone, even people who usually have oily skin. The good news is that it is fixable. The fix is rebuilding your barrier with gentle hydration and stopping the habits that caused the dehydration in the first place.",
         ],
@@ -1118,7 +1125,7 @@ export const guides: Guide[] = [
       {
         heading: "The short answer",
         paragraphs: [
-          "Yes, you can use benzoyl peroxide and retinol together, but not at the same time and not right away. The safest approach is to use benzoyl peroxide in the morning and retinol at night, or to use them on alternating nights. If you apply both to your face at the same time, they can irritate your skin and cancel each other out. Benzoyl peroxide can degrade some forms of retinol, which makes the retinol less effective.",
+          "Yes, you can use benzoyl peroxide and retinol together, but not at the same time and not right away. If retinol shopping is still open, compare [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol) after your skin calms. The safest approach is to use benzoyl peroxide in the morning and retinol at night, or to use them on alternating nights. If you apply both to your face at the same time, they can irritate your skin and cancel each other out. Benzoyl peroxide can degrade some forms of retinol, which makes the retinol less effective.",
           "If you are new to both products, do not start them in the same week. Add one, give your skin four to six weeks to adjust, then add the other. If you start both at once and your skin gets irritated, you will not know which product is the problem. Layering strong actives requires a stable barrier and a tolerance you do not have in week one.",
           "Some people can use benzoyl peroxide in the morning and retinol at night without any issues. Some people cannot. It depends on how strong your products are, how sensitive your skin is, and how long you have been using actives. Test slowly, watch for signs of over-exfoliation, and pull back if your skin starts to sting or flake.",
         ],
@@ -1196,7 +1203,7 @@ export const guides: Guide[] = [
       "How to pick a ceramide moisturizer for reactive skin: the right ceramide ratio, fragrance-free formulas, and what to avoid.",
     eyebrow: "Ceramides",
     intro:
-      "Ceramides are the lipids your skin barrier needs to hold itself together. If your skin is sensitive, reactive, or prone to redness, a ceramide moisturizer can help rebuild your barrier and calm your skin. The best options for sensitive skin are fragrance-free, have the right ceramide ratio, and do not include unnecessary irritants. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps.",
+      "Ceramides are the lipids your skin barrier needs to hold itself together. If your skin is sensitive, reactive, or prone to redness, a ceramide moisturizer can help rebuild your barrier and calm your skin. Flush-prone shoppers may also want the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin). The best options for sensitive skin are fragrance-free, have the right ceramide ratio, and do not include unnecessary irritants. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What ceramides do",
@@ -1218,7 +1225,7 @@ export const guides: Guide[] = [
       {
         heading: "What to avoid",
         paragraphs: [
-          "Skip any moisturizer with fragrance, even if it has ceramides. Fragrance is one of the most common irritants in skincare, and it has no benefit for your skin. If a ceramide moisturizer smells like flowers or citrus, that is added fragrance, and it can inflame sensitive skin. Look for products labeled fragrance-free, not unscented. Unscented can still have masking fragrances.",
+          "Skip any moisturizer with fragrance, even if it has ceramides. Fragrance is one of the most common irritants in skincare, and it has no benefit for your skin. Pair this habit with a [fragrance-free sensitive-skin routine](/guides/fragrance-free-skincare-routine-for-sensitive-skin). If a ceramide moisturizer smells like flowers or citrus, that is added fragrance, and it can inflame sensitive skin. Look for products labeled fragrance-free, not unscented. Unscented can still have masking fragrances.",
           "Avoid essential oils like lavender, tea tree, peppermint, and eucalyptus. Those are marketed as natural, but they are irritants for a lot of people with sensitive skin. They can cause redness, stinging, and allergic reactions. If a ceramide moisturizer has essential oils high on the ingredient list, skip it.",
           "Skip products with alcohol denat high on the ingredient list. Alcohol denat dries out your skin and disrupts your barrier. Some moisturizers use it to make the product absorb faster, but it is not worth it if your skin is sensitive. Fatty alcohols like cetyl alcohol and stearyl alcohol are fine. They are emollients, not drying agents.",
           "Avoid ceramide moisturizers with a long list of actives. If a moisturizer has ceramides plus retinol plus vitamin C plus a bunch of acids, it is trying to do too much at once. Sensitive skin needs simple, boring formulas. The ceramides should be the star, not one ingredient in a list of twenty.",
@@ -1280,7 +1287,7 @@ export const guides: Guide[] = [
       "How to pick a mineral sunscreen for reactive skin: zinc oxide vs titanium dioxide, white cast solutions, and fragrance-free options.",
     eyebrow: "Mineral sunscreen",
     intro:
-      "Mineral sunscreens use zinc oxide or titanium dioxide to physically block UV rays. They are less likely to irritate sensitive skin than chemical sunscreens, but they can leave a white cast. The best mineral sunscreens for sensitive skin are fragrance-free, have a smooth finish, and use micronized minerals to reduce the white cast. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps.",
+      "Mineral sunscreens use zinc oxide or titanium dioxide to physically block UV rays. They are less likely to irritate sensitive skin than chemical sunscreens, but they can leave a white cast. For the full filter decision, read [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin). The best mineral sunscreens for sensitive skin are fragrance-free, have a smooth finish, and use micronized minerals to reduce the white cast. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What makes a good mineral sunscreen",
@@ -1303,7 +1310,7 @@ export const guides: Guide[] = [
       {
         heading: "How to apply mineral sunscreen",
         paragraphs: [
-          "Apply it as the last step of your morning routine, after your moisturizer has absorbed. Use about a quarter teaspoon for your face and neck. That is more than most people use, but it is the amount you need to get the SPF protection on the label. If you use less, you are getting less protection.",
+          "Apply it as the last step of your morning routine, after your moisturizer has absorbed — and keep the cream boring if you flush easily; see the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin) when shopping that step. Use about a quarter teaspoon for your face and neck. That is more than most people use, but it is the amount you need to get the SPF protection on the label. If you use less, you are getting less protection.",
           "Rub it in gently until the white cast fades. Mineral sunscreens sit on top of your skin, so they take a minute to blend in. If you apply it and immediately move on to makeup, you will have a white, streaky base. Take your time to blend it in, and wait a minute before you apply anything on top.",
           "If your sunscreen leaves a white cast that will not fade, it might be the wrong formula for your skin tone. Try a tinted mineral sunscreen or a sunscreen with micronized zinc oxide. Those blend into darker skin tones better than thick, opaque formulas. If you are very fair, the white cast is less noticeable, so you have more options.",
           "Reapply every two hours if you are outside, or after swimming or sweating. Mineral sunscreens are more water-resistant than most chemical sunscreens, but they still need to be reapplied. If you are indoors all day, one application in the morning is usually enough. If you are outside for hours, reapply.",
@@ -1366,7 +1373,7 @@ export const guides: Guide[] = [
       "How to pick a face cleanser that removes oil without stripping your skin, and which drugstore options actually work for acne.",
     eyebrow: "Cleanser",
     intro:
-      "The right cleanser for oily, acne-prone skin removes excess oil, sunscreen, and the day without stripping your barrier or leaving your face tight. Harsh cleansers make acne worse by weakening your skin and triggering more oil production. The best options are gentle, effective, and do not cost a fortune. This guide covers what to look for and which products work. If you are stuck between two drugstore classics, see CeraVe vs Cetaphil cleanser. If you are building a full routine, our quiz can match the rest of your steps.",
+      "The right cleanser for oily, acne-prone skin removes excess oil, sunscreen, and the day without stripping your barrier or leaving your face tight. After you fix the wash, [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone) covers the rest of the day. Harsh cleansers make acne worse by weakening your skin and triggering more oil production. The best options are gentle, effective, and do not cost a fortune. This guide covers what to look for and which products work. If you are stuck between two drugstore classics, see CeraVe vs Cetaphil cleanser. If you are building a full routine, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What makes a good cleanser for acne-prone skin",
@@ -1932,7 +1939,7 @@ export const guides: Guide[] = [
       "A simple patch-test method before you put a new serum or cream on your whole face, plus what counts as a fail and what to do next.",
     eyebrow: "Patch testing",
     intro:
-      "How to patch test skincare is the habit that saves you from a full-face reaction. This guide covers where to test, how long to wait, what a fail looks like, and how to introduce products after a pass. It is general information, not a diagnosis. If you want help matching a short routine after you know what your skin tolerates, take the quiz.",
+      "How to patch test skincare is the habit that saves you from a full-face reaction. This guide covers where to test, how long to wait, what a fail looks like, and how to introduce products after a pass. After a fail, use [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin) before retrying actives. It is general information, not a diagnosis. If you want help matching a short routine after you know what your skin tolerates, take the quiz.",
     sections: [
       {
         heading: "Why patch testing matters",
@@ -2033,13 +2040,13 @@ export const guides: Guide[] = [
       "Whether you can use niacinamide and vitamin C together, what order to try, and when to separate them morning and night.",
     eyebrow: "Layering",
     intro:
-      "How to layer niacinamide and vitamin C is a common question because both show up in brightening routines. You can often use them in the same week, and many people use them in the same routine, if your skin is calm and the formulas are not both aggressively acidic. This guide covers order options, who should separate them, and product examples. For a personalized short list, take the quiz.",
+      "How to layer niacinamide and vitamin C is a common question because both show up in brightening routines. If the goal is simply less dullness, start with [how to fix dull skin](/guides/how-to-fix-dull-skin) before complex stacks. You can often use them in the same week, and many people use them in the same routine, if your skin is calm and the formulas are not both aggressively acidic. This guide covers order options, who should separate them, and product examples. For a personalized short list, take the quiz.",
     sections: [
       {
         heading: "Can you use them together?",
         paragraphs: [
           "Yes, many people use niacinamide and vitamin C in the same routine without issues. Older advice said they cancel each other out. Modern leave-on strengths and formulas are usually fine together for tolerant skin.",
-          "Together does not mean mandatory. If your skin is reactive, using vitamin C in the morning and niacinamide at night is a cleaner start. You still get both benefits without stacking two actives at once.",
+          "Together does not mean mandatory. If your skin is reactive, using vitamin C in the morning and niacinamide at night is a cleaner start. You still get both benefits. For a dullness-first decision tree, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin).its without stacking two actives at once.",
           "If either product stings alone, do not layer them. Patch test each one first, then decide on same-routine use. A how-to-patch-test habit matters more than the perfect order chart.",
           "Think of compatibility as skin comfort first. Forum chemistry debates matter less than whether your cheeks stay calm through a workweek of consistent use.",
           "If your skin is combination, you can even zone the routine: vitamin C on dull cheeks in the morning, niacinamide on an oily T-zone, and a plain cream everywhere. Zoning is optional, not required."
@@ -2130,7 +2137,7 @@ export const guides: Guide[] = [
       "A gentle, short routine for redness-prone skin: what to use, what to avoid, and how to add products without guessing.",
     eyebrow: "Redness-prone",
     intro:
-      "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. For moisturizer shopping alone, see best moisturizer for rosacea-prone skin. For flare days, see how to calm irritated red skin. For a fragrance-free rebuild, see fragrance-free skincare routine for sensitive skin. If you are choosing between azelaic acid and niacinamide as a first active, read azelaic acid vs niacinamide for redness. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
+      "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. For moisturizer shopping alone, see the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin). For flare days, see [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin). For a fragrance-free rebuild, see a [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). If you are choosing between azelaic acid and niacinamide as a first active, read azelaic acid vs niacinamide for redness. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
     sections: [
       {
         heading: "Start with fewer steps",
@@ -2341,7 +2348,7 @@ export const guides: Guide[] = [
       {
         heading: "How it behaves on oily skin",
         paragraphs: [
-          "On many oily faces, Unseen feels lighter than cream SPFs and less chalky than mineral lotions. The soft-focus finish can make pores look softer before makeup.",
+          "On many oily faces, Unseen feels lighter than cream SPFs and less chalky than mineral lotions. The soft-focus finish can make pores look softer before makeup. Pair it with a [lightweight oily-skin moisturizer](/guides/best-lightweight-moisturizer-for-oily-skin) so you are not tempted to skip cream entirely.",
           "It will not permanently stop oil production. If your T-zone gets shiny by afternoon, blotting papers or a light powder are still reasonable. Skipping moisturizer underneath can help if your skin is truly oily, but dehydrated oily skin may still want a gel moisturizer first.",
           "If Unseen pills, the usual causes are applying over wet skincare, mixing with silicone-heavy products too quickly, or using too many layers. Let serums dry, then apply sunscreen as the last skincare step.",
           "Humidity changes the experience. A formula that feels perfect in dry air can look shinier in summer. Blotting is still allowed. Reducing SPF amount is not the fix.",
@@ -2575,7 +2582,7 @@ export const guides: Guide[] = [
       {
         heading: "What combination skin needs from a cream",
         paragraphs: [
-          "Your T-zone wants light hydration without a greasy film. Your cheeks want enough seal to stop tightness. One formula that layers thin or thick by amount is easier than maintaining two full routines.",
+          "Your T-zone wants light hydration without a greasy film. Your cheeks want enough seal to stop tightness. One formula that layers thin or thick by amount is easier than maintaining two full routines. Fully oily faces may prefer the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin) lens.",
           "Look for oil-free or non-comedogenic language if pores clog easily, plus humectants like glycerin or hyaluronic acid. Skip heavy fragrance if your cheeks flush.",
           "A moisturizer cannot replace sunscreen. Morning cream goes under SPF. At night, cream is the last step unless you add an ointment on dry patches only.",
         ],
@@ -2713,7 +2720,7 @@ export const guides: Guide[] = [
       {
         heading: "Know what kind of mark you have",
         paragraphs: [
-          "Flat brown or dark marks after pimples are often post-inflammatory hyperpigmentation. They respond slowly to sunscreen and pigment-focused ingredients.",
+          "Flat brown or dark marks after pimples are often post-inflammatory hyperpigmentation. They respond slowly to sunscreen and pigment-focused ingredients. Azelaic acid is a common option — compare [Paula's Choice vs The Ordinary azelaic acid](/guides/paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid) if that is your next bottle.",
           "Purple or red flat marks are often leftover color from inflammation. Time and gentle care help; harsh scrubbing does not.",
           "Raised scars are a different problem. Over-the-counter brightening serums will not flatten true textural scars. A dermatologist can discuss procedures if that is the concern.",
           "New, irregular, or changing spots should be checked medically before you try to fade them at home.",
@@ -2722,7 +2729,7 @@ export const guides: Guide[] = [
       {
         heading: "The non-negotiable: daily sunscreen",
         paragraphs: [
-          "UV deepens marks and creates new ones. Broad-spectrum SPF 30 or higher every morning matters more than buying a third brightening serum.",
+          "UV deepens marks and creates new ones. Broad-spectrum SPF 30 or higher every morning matters more than buying a third brightening serum — start with the [best sunscreen for dark spots](/guides/best-sunscreen-for-dark-spots) if finish is why you skip SPF.",
           "Reapply if you are outside for hours. Snow, windows, and short errands still count.",
           "Pick a finish you will wear. Supergoop Unseen Sunscreen SPF 50 is a clear daily option via Supergoop and Dermstore search. MISSHA Glow Weightless Priming Sunscreen SPF50+ is another lightweight daily path on MISSHA US. Consistency beats brand prestige.",
         ],
@@ -2731,7 +2738,7 @@ export const guides: Guide[] = [
         heading: "One brightening step at a time",
         paragraphs: [
           "Niacinamide can support a more even look and barrier comfort. The Ordinary Niacinamide 10% + Zinc 1% is a budget Amazon option. Glow Recipe Watermelon Glow Niacinamide Dew Drops offer a lower-strength, glowy texture via Awin if you prefer that finish and accept light fragrance.",
-          "Alpha arbutin is another tone-focused option. The Ordinary Alpha Arbutin 2% + HA is widely available on Amazon. Use it as your single brightening serum while you learn tolerance.",
+          "Alpha arbutin is another tone-focused option. The Ordinary Alpha Arbutin 2% + HA is widely available on Amazon. For a head-to-head with another popular pigment ingredient, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). Use it as your single brightening serum while you learn tolerance.",
           "Azelaic acid is a frequent choice when marks and breakouts overlap. The Ordinary Azelaic Acid Suspension 10% is on Amazon; texture is thick and some faces sting. Patch test first.",
           "Vitamin C can sit in the morning for antioxidant support. Keep the stack short. Layering niacinamide and vitamin C is optional and should follow the separate layering guide if you attempt both.",
         ],
@@ -3274,7 +3281,7 @@ export const guides: Guide[] = [
       {
         heading: "Quick verdict",
         paragraphs: [
-          "Pick Paula's Choice 2% BHA if you want the widely discussed leave-on liquid, a watery texture that layers under moisturizer, and a formula people already know how to schedule two to three nights a week.",
+          "Pick Paula's Choice 2% BHA if you want the widely discussed leave-on liquid, a watery texture that layers under moisturizer, and a formula people already know how to schedule two to three nights a week. Surface dullness without much congestion may point to an AHA instead — see [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin).k.",
           "Pick The Ordinary Salicylic Acid 2% Anhydrous Solution if you want a lower sticker price, an oil-like anhydrous base, and you are comfortable patch testing a different texture than a classic watery BHA toner.",
           "Start with one bottle. Do not debut both BHAs in the same week. If inflamed cystic acne is the main issue, read salicylic acid vs benzoyl peroxide before you decide an exfoliant is enough.",
           "If you already own a gentle cleanser and SPF you like, either BHA can slot in without rebuilding the whole shelf. The quiz still helps when the rest of the routine is unclear.",
@@ -3515,7 +3522,7 @@ export const guides: Guide[] = [
         heading: "Quick verdict",
         paragraphs: [
           "Pick Dew Drops if you want a glowy, makeup-friendly emulsion, a gentler-feeling niacinamide level, and you accept a lightly fragranced formula after a patch test.",
-          "Pick The Ordinary Niacinamide 10% + Zinc 1% if you want a higher-strength, fragrance-free budget serum focused on oil and the look of pores, and you are willing to start slow if 10% itches.",
+          "Pick The Ordinary Niacinamide 10% + Zinc 1% if you want a higher-strength, fragrance-free budget serum focused on oil and the look of pores, and you are willing. For oily-skin scheduling around either bottle, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores) to start slow if 10% itches.",
           "Do not layer both as two niacinamide steps every morning. Pick one niacinamide source so you can judge results.",
           "Gift buyers who want a sensorial Glow Recipe experience should lean Dew Drops after a patch test. Practical oil-control shoppers should lean The Ordinary and save the difference for sunscreen you will rebuy.",
         ],
@@ -3637,7 +3644,7 @@ export const guides: Guide[] = [
       {
         heading: "Who this guide is for",
         paragraphs: [
-          "You want brighter-looking skin or help with the look of dullness and uneven tone, and you have never used vitamin C consistently.",
+          "You want brighter-looking skin or help with the look of dullness and uneven tone, and you have never used vitamin C consistently. If you are torn between vitamin C and niacinamide first, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin).",
           "Your barrier is mostly calm. If you are mid barrier repair, wait until sting and flaking settle. See the skin barrier repair routine guide first.",
           "You can commit to morning sunscreen. Vitamin C without SPF is a weak plan for tone goals.",
         ],
@@ -3791,7 +3798,7 @@ export const guides: Guide[] = [
         heading: "What actually earns a spot in your 30s",
         paragraphs: [
           "Sunscreen every morning is the non-negotiable. UV is the quiet aging accelerator you can influence daily.",
-          "A retinoid at night, introduced slowly, is the usual next lever for the look of texture and fine lines over time.",
+          "A retinoid at night, introduced slowly, is the usual next lever for the look of texture and fine lines over time. The same slow rules apply if you start later — see [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40) for gentler first bottles.",
           "Moisturizer keeps the plan wearable. Skipping cream to look more serious is backwards.",
           "Vitamin C in the morning is optional once SPF and moisturizer are consistent. See the best vitamin C serum for beginners guide if you are new.",
         ],
@@ -4127,8 +4134,8 @@ export const guides: Guide[] = [
       {
         heading: "Quick verdict",
         paragraphs: [
-          "Pick azelaic acid if uneven texture, breakouts, and the look of redness share the stage and you can tolerate a thicker suspension texture.",
-          "Pick niacinamide if you want a thinner serum aimed at the look of oil, pores, and barrier support with a usually simpler watery feel — starting slow if 10% itches.",
+          "Pick azelaic acid if uneven texture, breakouts, and the look of redness share the stage and you can tolerate a thicker suspension texture. Brand shopping next: [Paula's Choice vs The Ordinary azelaic acid](/guides/paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid).",
+          "Pick niacinamide if you want a thinner serum aimed at the look of oil, pores, and barrier support with a usually simpler watery feel — starting slow if 10% itch. For a plant-soothing fork instead, see [centella vs niacinamide for redness](/guides/centella-vs-niacinamide-for-redness)es.",
           "If skin is actively burning, stop actives and repair with cleanser, moisturizer, and mineral-leaning SPF habits first.",
           "When in doubt, choose the texture you will apply correctly rather than the ingredient with louder marketing.",
           "Your moisturizer and SPF quality will influence comfort as much as the active bottle.",
@@ -4292,7 +4299,7 @@ export const guides: Guide[] = [
       {
         heading: "Quick verdict",
         paragraphs: [
-          "Pick retinol if you want the most discussed night active for the look of aging and texture and you can go slow with moisturizer and SPF.",
+          "Pick retinol if you want the most discussed night active for the look of aging and texture and you can go slow with moisturizer and SPF. For a drugstore-versus-clinical retinol fork later, see [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol).",
           "Pick bakuchiol if you want a retinol-alternative night serum with a gentler reputation and you accept that formulas vary widely by brand.",
           "Pick neither yet if your barrier is raw — repair first.",
         ],
@@ -4690,8 +4697,8 @@ export const guides: Guide[] = [
       {
         heading: "Related reading",
         paragraphs: [
-          "A skincare routine for dark spots for the wider shelf.",
-          "How to get rid of melasma at home for careful at-home limits and when to see a dermatologist.",
+          "A [skincare routine for dark spots](/guides/dark-spots-routine) for the wider shelf.",
+          "[How to get rid of melasma at home](/guides/how-to-get-rid-of-melasma-at-home) for careful at-home limits and when to see a dermatologist.",
           "Best Korean sunscreen for daily wear if you want more K-beauty SPF texture notes.",
           "Supergoop Unseen for oily skin if finish is your only question.",
         ],
@@ -4769,6 +4776,11 @@ export const guides: Guide[] = [
         title: "The Radiance Booster",
         blurb: "Combination-friendly picks when dullness and tone travel together.",
       },
+    ],
+    relatedGuides: [
+      { slug: "dark-spots-routine", label: "A skincare routine for dark spots" },
+      { slug: "how-to-get-rid-of-melasma-at-home", label: "How to approach melasma at home" },
+      { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
     ],
   },
   {
@@ -4935,6 +4947,11 @@ export const guides: Guide[] = [
         blurb: "When dullness and discoloration show up together.",
       },
     ],
+    relatedGuides: [
+      { slug: "dark-spots-routine", label: "Dark spots routine basics" },
+      { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
+      { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
+    ],
   },
   {
     slug: "how-to-get-rid-of-melasma-at-home",
@@ -5098,6 +5115,11 @@ export const guides: Guide[] = [
         blurb: "A shorter base if your skin is reactive while you sort pigment carefully.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
+      { slug: "dark-spots-routine", label: "A skincare routine for dark spots" },
+      { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+    ],
   },
   {
     slug: "best-retinol-for-beginners-over-40",
@@ -5226,7 +5248,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Retinol routine for beginners covers the shared slow-start rules.",
           "Retinol vs bakuchiol helps if you want a plant alternative night.",
-          "CeraVe Resurfacing retinol vs Paula's Choice 1% retinol is the upgrade comparison.",
+          "[CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol) is the upgrade comparison.",
           "How to build an anti-aging routine in your 30s still applies to foundation habits in your 40s.",
         ],
       },
@@ -5260,6 +5282,11 @@ export const guides: Guide[] = [
         title: "The Nourishing Glow",
         blurb: "A clean mid-range path with daily SPF for daytime wear.",
       },
+    ],
+    relatedGuides: [
+      { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
+      { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe vs Paula's Choice retinol" },
+      { slug: "retinol-vs-bakuchiol", label: "Retinol vs bakuchiol" },
     ],
   },
   {
@@ -5328,8 +5355,8 @@ export const guides: Guide[] = [
         heading: "Related reading",
         paragraphs: [
           "Azelaic acid routine for beginners.",
-          "Azelaic acid vs niacinamide for redness.",
-          "How to fade acne dark spots if marks are post-breakout.",
+          "[Azelaic acid vs niacinamide for redness](/guides/azelaic-acid-vs-niacinamide-for-redness).",
+          "[How to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) if marks are post-breakout.",
           "Dark spots routine for wider tone shopping.",
         ],
       },
@@ -5432,6 +5459,11 @@ export const guides: Guide[] = [
         title: "The Spot Eraser",
         blurb: "When uneven tone is the primary quiz concern.",
       },
+    ],
+    relatedGuides: [
+      { slug: "azelaic-acid-routine-for-beginners", label: "Azelaic acid routine for beginners" },
+      { slug: "how-to-use-azelaic-acid-for-redness", label: "How to use azelaic acid for redness" },
+      { slug: "azelaic-acid-vs-niacinamide-for-redness", label: "Azelaic acid vs niacinamide for redness" },
     ],
   },
   {
@@ -5607,6 +5639,11 @@ export const guides: Guide[] = [
         blurb: "When texture and breakout-prone skin overlap with retinol interest.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
+      { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
+      { slug: "anti-aging-skincare-routine", label: "Anti-aging skincare routine" },
+    ],
   },
   {
     slug: "best-moisturizer-for-rosacea-prone-skin",
@@ -5615,7 +5652,7 @@ export const guides: Guide[] = [
       "How to pick a fragrance-free moisturizer when redness-prone or rosacea-prone skin is the concern: textures, ceramides, what to avoid, and shoppable options.",
     eyebrow: "Redness-prone",
     intro:
-      "The best moisturizer for rosacea-prone skin is usually a fragrance-free cream or lotion you will actually finish — not a cooling gel packed with menthol or essential oils. This guide covers what to look for, drugstore picks such as CeraVe Moisturizing Cream and La Roche-Posay Toleriane Double Repair on Amazon (tag glowguidelove-20), and how moisturizer fits a short routine. It complements the rosacea-prone skincare routine and is not a diagnosis or treatment plan. Persistent flushing, eye symptoms, or painful flares deserve a dermatologist. Take the quiz for a full match.",
+      "The best moisturizer for rosacea-prone skin is usually a fragrance-free cream or lotion you will actually finish — not a cooling gel packed with menthol or essential oils. This guide covers what to look for, drugstore picks such as CeraVe Moisturizing Cream and La Roche-Posay Toleriane Double Repair on Amazon (tag glowguidelove-20), and how moisturizer fits a short routine. It complements the rosacea-prone skincare routine and is not a diagnosis or treatment plan. When the barrier is calm enough for one treatment, see [how to use azelaic acid for redness](/guides/how-to-use-azelaic-acid-for-redness). Persistent flushing, eye symptoms, or painful flares deserve a dermatologist. Take the quiz for a full match.",
     sections: [
       {
         heading: "Start with honesty about rosacea language",
@@ -5762,6 +5799,11 @@ export const guides: Guide[] = [
         blurb: "A richer clean path when dryness travels with sensitivity.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-for-rosacea-prone-skin", label: "Rosacea-prone skincare routine" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+      { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free sensitive-skin routine" },
+    ],
   },
   {
     slug: "how-to-use-azelaic-acid-for-redness",
@@ -5845,8 +5887,8 @@ export const guides: Guide[] = [
         heading: "Related reading",
         paragraphs: [
           "Azelaic acid routine for beginners for general how-to.",
-          "Azelaic acid vs niacinamide for redness for the fork between those two actives.",
-          "How to calm irritated red skin if you are mid-flare and need to pause actives.",
+          "[Azelaic acid vs niacinamide for redness](/guides/azelaic-acid-vs-niacinamide-for-redness) for the fork between those two actives.",
+          "[How to calm irritated red skin](/guides/how-to-calm-irritated-red-skin) if you are mid-flare and need to pause actives.",
           "Skincare routine for rosacea-prone skin for the short shelf.",
         ],
       },
@@ -5914,6 +5956,11 @@ export const guides: Guide[] = [
         title: "The Spot Eraser",
         blurb: "When uneven tone overlaps with redness shopping intent.",
       },
+    ],
+    relatedGuides: [
+      { slug: "paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid", label: "Paula's Choice vs The Ordinary azelaic acid" },
+      { slug: "centella-vs-niacinamide-for-redness", label: "Centella vs niacinamide for redness" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
     ],
   },
   {
@@ -6067,6 +6114,11 @@ export const guides: Guide[] = [
         blurb: "When oil control and daily SPF still have to coexist.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-mineral-sunscreen-for-sensitive-skin", label: "Best mineral sunscreen for sensitive skin" },
+      { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free sensitive-skin routine" },
+      { slug: "sensitive-skin-routine", label: "Sensitive skin routine" },
+    ],
   },
   {
     slug: "how-to-calm-irritated-red-skin",
@@ -6151,10 +6203,10 @@ export const guides: Guide[] = [
       {
         heading: "Related reading",
         paragraphs: [
-          "Skin barrier repair routine for the longer rebuild.",
-          "Fragrance-free skincare routine for sensitive skin to prevent the next pile-on.",
+          "[Skin barrier repair routine](/guides/skin-barrier-repair-routine) for the longer rebuild.",
+          "A [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin) to prevent the next pile-on.",
           "How to patch test skincare before the next new bottle.",
-          "Best moisturizer for rosacea-prone skin if flushing is the ongoing pattern.",
+          "[Best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin) if flushing is the ongoing pattern.",
         ],
       },
       {
@@ -6230,6 +6282,11 @@ export const guides: Guide[] = [
         title: "The Nourishing Glow",
         blurb: "When dryness and sensitivity show up together after a flare.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free sensitive-skin routine" },
     ],
   },
   {
@@ -6384,6 +6441,11 @@ export const guides: Guide[] = [
         blurb: "Includes Ordinary niacinamide when oil and congestion overlap.",
       },
     ],
+    relatedGuides: [
+      { slug: "azelaic-acid-vs-niacinamide-for-redness", label: "Azelaic acid vs niacinamide for redness" },
+      { slug: "how-to-use-azelaic-acid-for-redness", label: "How to use azelaic acid for redness" },
+      { slug: "niacinamide-routine", label: "Niacinamide routine" },
+    ],
   },
   {
     slug: "fragrance-free-skincare-routine-for-sensitive-skin",
@@ -6392,7 +6454,7 @@ export const guides: Guide[] = [
       "Build a short fragrance-free routine for sensitive skin: cleanser, moisturizer, SPF, optional one active, and what to avoid.",
     eyebrow: "Sensitive skin",
     intro:
-      "A fragrance-free skincare routine for sensitive skin is mostly about what you leave out. Perfume, masking fragrance, and many essential oils are common irritants even when a bottle says natural. This guide builds a short shelf with Cetaphil or CeraVe cleansers, ceramide moisturizers, and mineral SPF options on Amazon, with Paula's Choice and Dermstore paths where they fit. It complements the sensitive skin routine and skin barrier repair routine. It is not medical advice. Take the quiz for a personalized product list.",
+      "A fragrance-free skincare routine for sensitive skin is mostly about what you leave out. For SPF filter choice on reactive skin, see [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin). Perfume, masking fragrance, and many essential oils are common irritants even when a bottle says natural. This guide builds a short shelf with Cetaphil or CeraVe cleansers, ceramide moisturizers, and mineral SPF options on Amazon, with Paula's Choice and Dermstore paths where they fit. It complements the sensitive skin routine and skin barrier repair routine. It is not medical advice. Take the quiz for a personalized product list.",
     sections: [
       {
         heading: "Why fragrance-free is the first filter",
@@ -6416,7 +6478,7 @@ export const guides: Guide[] = [
         heading: "Optional fourth step later",
         paragraphs: [
           "When calm, add one treatment: azelaic for redness, a gentle niacinamide, or a centella ampoule — not all three.",
-          "How to use azelaic acid for redness and centella vs niacinamide for redness cover those forks.",
+          "[How to use azelaic acid for redness](/guides/how-to-use-azelaic-acid-for-redness) and [centella vs niacinamide for redness](/guides/centella-vs-niacinamide-for-redness) cover those forks.",
           "Retinol waits until the fragrance-free base is boring and comfortable.",
           "MISSHA First Essence via Awin can hydrate if you want a K-beauty water layer and the formula agrees with you — introduce alone.",
         ],
@@ -6546,6 +6608,11 @@ export const guides: Guide[] = [
         title: "The Nourishing Glow",
         blurb: "When dry sensitive skin needs a richer clean mid-range path.",
       },
+    ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "Sensitive skin routine" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+      { slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin", label: "Mineral vs chemical sunscreen for sensitive skin" },
     ],
   },
   {
@@ -6707,6 +6774,11 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A cleaner mid-budget oily path with a lightweight Glow Recipe moisturizer option.",
       },
+    ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "Oily skin routine" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
+      { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
     ],
   },
   {
@@ -6884,6 +6956,11 @@ export const guides: Guide[] = [
         blurb: "When dullness and oil show up together.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
+      { slug: "glow-recipe-dew-drops-vs-ordinary-niacinamide", label: "Dew Drops vs Ordinary niacinamide" },
+    ],
   },
   {
     slug: "how-to-fix-dull-skin",
@@ -7055,6 +7132,11 @@ export const guides: Guide[] = [
         blurb: "When uneven tone is a big part of looking dull.",
       },
     ],
+    relatedGuides: [
+      { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
+      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
+      { slug: "best-drugstore-vitamin-c-serum", label: "Best drugstore vitamin C serum" },
+    ],
   },
   {
     slug: "vitamin-c-vs-niacinamide-for-dull-skin",
@@ -7213,6 +7295,11 @@ export const guides: Guide[] = [
         title: "The Breakout Fighter",
         blurb: "When oil and congestion travel with a flat, dull look.",
       },
+    ],
+    relatedGuides: [
+      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "how-to-layer-niacinamide-and-vitamin-c", label: "How to layer niacinamide and vitamin C" },
+      { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
     ],
   },
   {
@@ -7373,6 +7460,11 @@ export const guides: Guide[] = [
         title: "The Breakout Fighter",
         blurb: "BHA-forward when oil and congestion drive a dull look.",
       },
+    ],
+    relatedGuides: [
+      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "how-to-use-paulas-choice-2-percent-bha", label: "How to use Paula's Choice 2% BHA" },
+      { slug: "paulas-choice-bha-vs-ordinary-salicylic-acid", label: "Paula's Choice BHA vs Ordinary salicylic acid" },
     ],
   },
   {
@@ -7535,6 +7627,11 @@ export const guides: Guide[] = [
         title: "The Radiance Booster",
         blurb: "When the T-zone is oily and the rest of the face looks dull.",
       },
+    ],
+    relatedGuides: [
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
+      { slug: "oily-skin-routine", label: "Oily skin routine" },
     ],
   }
 ];

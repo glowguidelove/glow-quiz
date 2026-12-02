@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import { trackCustomEvent } from "@/lib/pixel";
-import type { RoutineProfile } from "@/types";
+import { answersFromRoutine, loadQuizAnswers } from "@/lib/quiz-session";
+import type { RoutineProfile, SkinConcern, SkinType } from "@/types";
 import ProductCard from "./ProductCard";
 import SaveRoutine from "./SaveRoutine";
 import ShareButtons from "./ShareButtons";
@@ -20,8 +21,40 @@ const trustBadges = [
   { icon: "🔒", label: "No data sold" },
 ];
 
+function subscribeNoop() {
+  return () => {};
+}
+
+function useShareProfile(routine: RoutineProfile): {
+  skinType: SkinType;
+  concern: SkinConcern;
+} {
+  return useSyncExternalStore(
+    subscribeNoop,
+    () => {
+      const saved = loadQuizAnswers();
+      if (saved?.skinType && saved?.concern) {
+        return { skinType: saved.skinType, concern: saved.concern };
+      }
+      const fromRoutine = answersFromRoutine(routine);
+      return {
+        skinType: fromRoutine.skinType,
+        concern: fromRoutine.concern,
+      };
+    },
+    () => {
+      const fromRoutine = answersFromRoutine(routine);
+      return {
+        skinType: fromRoutine.skinType,
+        concern: fromRoutine.concern,
+      };
+    },
+  );
+}
+
 export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
   const pathname = usePathname();
+  const { skinType, concern } = useShareProfile(routine);
 
   useEffect(() => {
     trackCustomEvent("ViewResults", {
@@ -115,7 +148,12 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
 
         {/* Share section */}
         <div className="mt-10 p-6 bg-card rounded-2xl border border-border">
-          <ShareButtons routineTitle={routine.title} routineId={routine.id} />
+          <ShareButtons
+            routineTitle={routine.title}
+            routineId={routine.id}
+            skinType={skinType}
+            concern={concern}
+          />
         </div>
 
         {/* Retake */}
