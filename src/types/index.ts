@@ -41,6 +41,7 @@ export interface Product {
   brand: string;
   price: string;
   affiliateUrl: string;
+  dermstoreUrl?: string;
   imageUrl: string;
   whyThisProduct: string;
 }
