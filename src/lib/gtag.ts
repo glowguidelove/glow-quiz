@@ -83,3 +83,22 @@ export function trackAffiliateClick(params: {
     product_price: params.price ?? "unknown",
   });
 }
+
+/**
+ * Track share of a public quiz result card
+ */
+export function trackShareResult(params: {
+  platform: string;
+  routineId: string;
+  skinType: string;
+  concern: string;
+}): void {
+  trackGaEvent("share_result", {
+    event_category: "engagement",
+    event_label: "result_card_share",
+    share_platform: params.platform,
+    routine_id: params.routineId,
+    skin_type: params.skinType,
+    concern: params.concern,
+  });
+}
