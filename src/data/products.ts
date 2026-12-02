@@ -1,5 +1,9 @@
 import { RoutineProfile } from "@/types";
-import { dermstoreSearchLink, misshaLink } from "@/lib/affiliate";
+import {
+  cjPaulasChoiceUrl,
+  dermstoreSearchLink,
+  misshaLink,
+} from "@/lib/affiliate";
 
 // Affiliate URLs. Synced with docs/affiliate-links-template.md.
 // Paula's Choice: CJ, 7% (Beauty on Amazon is 3%).
@@ -8,6 +12,9 @@ import { dermstoreSearchLink, misshaLink } from "@/lib/affiliate";
 // Supergoop: Rakuten, 10%.
 // Dermstore: Rakuten, 2% (US only) for brands carried there.
 // Everything else still uses Amazon Associates store ID glowguidelove-20.
+// Batch 7 guide products (ASINs/paths): B0CM4JVK6H Anthelios UV Hydra, B08RJ4ZHXJ Good Molecules
+// Discoloration, B07VWSN95S CeraVe Resurfacing Retinol, B077DWJ4H5 Ordinary Retinol 0.2%
+// (stock varies), PC azelaic 775.html, PC CLINICAL 1% retinol 801.html, Guava via Awin.
 
 export const routineProfiles: RoutineProfile[] = [
   // ──────────────────────────── OILY / ACNE ────────────────────────────
@@ -465,23 +472,26 @@ export const routineProfiles: RoutineProfile[] = [
       },
       {
         step: "Moisturizer",
-        name: "ILUMA Intense Brightening Crème",
-        brand: "IMAGE Skincare",
-        price: "$101",
-        affiliateUrl: "https://www.amazon.com/dp/B00KFXILRG?tag=glowguidelove-20",
-        imageUrl: "/products/image-brightening.jpg",
+        name: "CLEAR Oil-Free Moisturizer",
+        brand: "Paula's Choice",
+        price: "$42",
+        affiliateUrl: cjPaulasChoiceUrl("/clear-oil-free-moisturizer/380.html"),
+        dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Oil-Free Moisturizer"),
+        imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
-          "Professional-strength brightening moisturizer with bearberry and licorice extract that targets stubborn discoloration.",
+          "Lightweight gel-cream with niacinamide and ceramides that hydrates while you run brightening serums — and stays on an active affiliate program.",
       },
       {
         step: "SPF",
-        name: "DAILY PREVENTION Sheer Matte Moisturizer SPF 30",
-        brand: "IMAGE Skincare",
-        price: "$54",
-        affiliateUrl: "https://www.amazon.com/dp/B09Q9LL6RL?tag=glowguidelove-20",
-        imageUrl: "/products/image-spf.jpg",
+        name: "Unseen Sunscreen SPF 50",
+        brand: "Supergoop!",
+        price: "$38",
+        affiliateUrl:
+          "https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426",
+        dermstoreUrl: dermstoreSearchLink("Supergoop Unseen Sunscreen SPF 50"),
+        imageUrl: "/products/supergoop-unseen.jpg",
         whyThisProduct:
-          "SPF is non-negotiable for dark spots — UV exposure makes them worse. Sheer matte finish controls shine and is easier to source than older Prevention+ Amazon listings.",
+          "SPF is non-negotiable for dark spots — UV keeps pigment looking darker. Unseen is a clear daily finish many oily and combination faces will actually reapply.",
       },
     ],
   },
