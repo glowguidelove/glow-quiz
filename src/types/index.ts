@@ -41,6 +41,8 @@ export interface Product {
   brand: string;
   price: string;
   affiliateUrl: string;
+  /** Optional Amazon Associates PDP when the primary CTA is another network. */
+  amazonUrl?: string;
   dermstoreUrl?: string;
   imageUrl: string;
   whyThisProduct: string;

@@ -1,5 +1,6 @@
 "use client";
 
+import { AFFILIATE_REL } from "@/lib/affiliate";
 import { trackCustomEvent } from "@/lib/pixel";
 import { trackAffiliateClick } from "@/lib/gtag";
 import type { Product } from "@/types";
@@ -10,35 +11,45 @@ interface ProductCardProps {
   routineId: string;
 }
 
+function retailerFromUrl(url: string): string {
+  if (url.includes("amazon.com")) return "Amazon";
+  if (url.includes("paulaschoice.com") || url.includes("anrdoezrs.net")) {
+    return "Paula's Choice";
+  }
+  if (url.includes("glowrecipe.com") || url.includes("awinmid=64616")) {
+    return "Glow Recipe";
+  }
+  if (url.includes("supergoop.com") || url.includes("mid=45197")) {
+    return "Supergoop";
+  }
+  if (url.includes("misshaus.com") || url.includes("awinmid=94039")) {
+    return "MISSHA";
+  }
+  if (url.includes("dermstore.com") || url.includes("mid=53945")) {
+    return "Dermstore";
+  }
+  return "Direct";
+}
+
 export default function ProductCard({
   product,
   stepNumber,
   routineId,
 }: ProductCardProps) {
-  const handleClick = () => {
+  const trackClick = (url: string) => {
     trackCustomEvent("ProductClick", {
       product_name: product.name,
       product_brand: product.brand,
       product_step: product.step,
       routine_id: routineId,
       product_price: product.price,
+      retailer: retailerFromUrl(url),
     });
-    
-    // GA4 affiliate click tracking
-    const retailer = product.affiliateUrl.includes("amazon.com")
-      ? "Amazon"
-      : product.affiliateUrl.includes("paulaschoice.com")
-      ? "Paula's Choice"
-      : product.affiliateUrl.includes("glowrecipe.com")
-      ? "Glow Recipe"
-      : product.affiliateUrl.includes("supergoop.com")
-      ? "Supergoop"
-      : "Direct";
-    
+
     trackAffiliateClick({
       product: product.name,
       brand: product.brand,
-      retailer,
+      retailer: retailerFromUrl(url),
       page: `/routines/${routineId}`,
       routine_id: routineId,
       price: product.price,
@@ -57,6 +68,11 @@ export default function ProductCard({
   };
 
   const colorClass = stepColors[product.step] ?? "bg-border text-muted";
+  const primaryIsAmazon = product.affiliateUrl.includes("amazon.com");
+  const showAmazonSecondary =
+    Boolean(product.amazonUrl) &&
+    !primaryIsAmazon &&
+    product.amazonUrl !== product.affiliateUrl;
 
   return (
     <div className="bg-card rounded-2xl border border-border overflow-hidden hover:shadow-lg transition-shadow duration-300 group">
@@ -91,8 +107,8 @@ export default function ProductCard({
           <a
             href={product.affiliateUrl}
             target="_blank"
-            rel="sponsored nofollow noopener"
-            onClick={handleClick}
+            rel={AFFILIATE_REL}
+            onClick={() => trackClick(product.affiliateUrl)}
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white text-sm font-semibold hover:bg-primary-dark transition-colors shadow-sm hover:shadow-md"
           >
             Shop Now
@@ -102,6 +118,7 @@ export default function ProductCard({
               viewBox="0 0 24 24"
               stroke="currentColor"
               strokeWidth={2}
+              aria-hidden
             >
               <path
                 strokeLinecap="round"
@@ -110,28 +127,26 @@ export default function ProductCard({
               />
             </svg>
           </a>
+          {showAmazonSecondary && product.amazonUrl && (
+            <a
+              href={product.amazonUrl}
+              target="_blank"
+              rel={AFFILIATE_REL}
+              onClick={() => trackClick(product.amazonUrl!)}
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-foreground border-2 border-border text-sm font-semibold hover:border-primary/40 transition-colors"
+            >
+              Also on Amazon
+            </a>
+          )}
           {product.dermstoreUrl && (
             <a
               href={product.dermstoreUrl}
               target="_blank"
-              rel="sponsored nofollow noopener"
-              onClick={handleClick}
+              rel={AFFILIATE_REL}
+              onClick={() => trackClick(product.dermstoreUrl!)}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-primary border-2 border-primary text-sm font-semibold hover:bg-primary/5 transition-colors"
             >
               Shop at Dermstore
-              <svg
-                className="w-4 h-4 transition-transform group-hover:translate-x-0.5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
-                />
-              </svg>
             </a>
           )}
         </div>

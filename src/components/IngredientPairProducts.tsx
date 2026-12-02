@@ -45,6 +45,17 @@ export default function IngredientPairProducts({
               >
                 Shop now
               </a>
+              {product.amazonUrl &&
+                !product.affiliateUrl.includes("amazon.com") && (
+                  <a
+                    href={product.amazonUrl}
+                    target="_blank"
+                    rel={AFFILIATE_REL}
+                    className="inline-flex items-center px-5 py-2.5 rounded-xl border border-border text-sm font-semibold text-foreground hover:border-primary/40 transition-colors"
+                  >
+                    Also on Amazon
+                  </a>
+                )}
               <Link
                 href={`/routines/${routineId}`}
                 className="inline-flex items-center px-5 py-2.5 rounded-xl border border-border text-sm font-semibold text-foreground hover:border-primary/40 transition-colors"
