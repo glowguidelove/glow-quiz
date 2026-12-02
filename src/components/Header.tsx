@@ -30,6 +30,12 @@ export default function Header() {
             Guides
           </Link>
           <Link
+            href="/tools"
+            className="text-sm font-medium text-muted hover:text-primary transition-colors"
+          >
+            Tools
+          </Link>
+          <Link
             href="/about"
             className="text-sm font-medium text-muted hover:text-primary transition-colors"
           >
