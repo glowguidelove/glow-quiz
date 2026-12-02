@@ -82,7 +82,7 @@ export const guides: Guide[] = [
       {
         heading: "What to use, in order",
         paragraphs: [
-          "Morning: rinse or use a gentle cleanser, apply a niacinamide serum if oil and pores are the main issue, then an oil-free moisturizer and a sunscreen that does not clog pores. Sunscreen matters because many acne treatments make skin more sensitive to the sun.",
+          "Morning: rinse or use a gentle cleanser, apply a niacinamide serum if oil and pores are the main issue, then an oil-free moisturizer and a sunscreen that does not clog pores. Sunscreen matters because many acne treatments make skin more sensitive to the sun. If you are building from scratch, see which cleansers work for oily acne-prone skin.",
           "Night: cleanse, then a leave-on salicylic acid (BHA) treatment a few nights a week. Salicylic acid dissolves oil inside the pore. If your face stings or flakes, drop back to every other night and keep the moisturizer.",
           "Skip physical scrubs and stacking several strong acids on the same night. One active, used consistently, beats a 10-step shelf.",
         ],
@@ -120,7 +120,7 @@ export const guides: Guide[] = [
         heading: "Morning and night",
         paragraphs: [
           "Cleanse once at night to remove sunscreen and the day. In the morning, a water rinse is enough for many people with dry skin. Pat dry. Do not rub until the face feels squeaky.",
-          "Put a hydrating serum on damp skin, then a cream. If you use a retinoid or vitamin C, that goes before the cream, at the time of day that product is meant for. Retinoids are a night step. Start twice a week.",
+          "Put a hydrating serum on damp skin, then a cream. Hyaluronic acid is the usual hydrating serum, and it works best when applied to damp skin. If you use a retinoid or vitamin C, that goes before the cream, at the time of day that product is meant for. Retinoids are a night step. Start twice a week.",
           "If cheeks flake, the first thing to change is the cleanser, not to add another acid.",
         ],
       },
@@ -202,7 +202,7 @@ export const guides: Guide[] = [
       {
         heading: "Where to spend and where to save",
         paragraphs: [
-          "Spend attention on sunscreen and the one treatment that matches your concern (niacinamide for oil and pores, a retinoid alternative if you want smoother texture and your skin is not irritated). The cleanser and moisturizer can be simple.",
+          "Spend attention on sunscreen and the one treatment that matches your concern (niacinamide for oil and pores, a retinoid alternative if you want smoother texture and your skin is not irritated). The cleanser and moisturizer can be simple. If you want to go even simpler, a minimalist three-step routine is enough for most people. If you are in your 20s and building your first routine, start with the basics.",
           "Buying backups of five serums is how a budget routine stops being a budget. Finish the bottle you opened.",
         ],
       },
@@ -348,7 +348,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Choose a facial sunscreen, not a thick body lotion. Look for broad spectrum SPF 30 or higher, and a finish that is not a heavy oil. Oil-free and non-comedogenic on the label are useful filters, not guarantees.",
           "Apply it last in the morning, after moisturizer, on the whole face including the nose and the hairline. A dab on each cheek is not a face.",
-          "If every chemical sunscreen stings, switch to a mineral sunscreen with zinc oxide. It can leave a white cast. That is still better than skipping it. Reapply if you are outside for hours.",
+          "If every chemical sunscreen stings, switch to a mineral sunscreen with zinc oxide. It can leave a white cast. That is still better than skipping it. If your skin is sensitive, see which mineral sunscreens work for reactive skin. Reapply if you are outside for hours.",
         ],
       },
     ],
@@ -1270,6 +1270,427 @@ export const guides: Guide[] = [
         id: "dry-aging-clean-mid",
         title: "The Nourishing Glow",
         blurb: "A richer routine with ceramides and a retinol alternative for dry, mature skin.",
+      },
+    ],
+  },
+  {
+    slug: "best-mineral-sunscreen-for-sensitive-skin",
+    title: "Best mineral sunscreen for sensitive skin",
+    description:
+      "How to pick a mineral sunscreen for reactive skin: zinc oxide vs titanium dioxide, white cast solutions, and fragrance-free options.",
+    eyebrow: "Mineral sunscreen",
+    intro:
+      "Mineral sunscreens use zinc oxide or titanium dioxide to physically block UV rays. They are less likely to irritate sensitive skin than chemical sunscreens, but they can leave a white cast. The best mineral sunscreens for sensitive skin are fragrance-free, have a smooth finish, and use micronized minerals to reduce the white cast. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What makes a good mineral sunscreen",
+        paragraphs: [
+          "Mineral sunscreens sit on top of your skin and reflect UV rays away. That is different from chemical sunscreens, which absorb UV rays and convert them to heat. That difference is why mineral sunscreens are usually gentler for sensitive skin. They do not penetrate the skin, so there is less risk of irritation.",
+          "The active ingredients are zinc oxide and titanium dioxide. Zinc oxide is better than titanium dioxide because it blocks both UVA and UVB rays more effectively. Titanium dioxide mostly blocks UVB, so it is usually paired with zinc oxide or a chemical filter. If you see a mineral sunscreen with only titanium dioxide, it might not give you full UVA protection.",
+          "The concentration of zinc oxide matters. Most mineral sunscreens use between 10% and 25% zinc oxide. Higher concentrations give better protection but also leave a thicker white cast. If you have medium or dark skin, look for sunscreens with micronized or nano zinc oxide. Those particles are smaller, so they blend into your skin better without leaving a chalky finish.",
+          "A good mineral sunscreen for sensitive skin should be fragrance-free, alcohol-free, and free of essential oils. Fragrance is one of the most common irritants in skincare, and it has no benefit for sun protection. Look for products labeled fragrance-free, not unscented. Unscented can still have masking fragrances.",
+        ],
+      },
+      {
+        heading: "Best mineral sunscreens for sensitive skin",
+        paragraphs: [
+          "EltaMD UV Clear Broad-Spectrum SPF 46 is a top pick for sensitive, acne-prone skin. It has 9% zinc oxide, niacinamide, and hyaluronic acid. It is oil-free, fragrance-free, and dries down to a smooth, non-greasy finish. The niacinamide calms redness, which makes it good for rosacea-prone skin. It does leave a slight white cast on very dark skin, but it is minimal compared to most mineral sunscreens. This is available on Amazon.",
+          "CeraVe Hydrating Mineral Sunscreen SPF 30 has zinc oxide and titanium dioxide, plus ceramides and hyaluronic acid. It is fragrance-free, paraben-free, and formulated for sensitive skin. The texture is thicker than EltaMD, so it works better for dry or normal skin than oily skin. It leaves a mild white cast that fades within a few minutes. This is widely available at drugstores and on Amazon.",
+          "La Roche-Posay Anthelios Mineral Sunscreen SPF 50 is a lightweight, tinted mineral sunscreen with zinc oxide and titanium dioxide. The tint helps reduce the white cast, which makes it a good option if you have medium or dark skin. It is fragrance-free, paraben-free, and water-resistant for up to 40 minutes. The finish is slightly dewy, so it works for dry or normal skin. Available at drugstores and on Amazon.",
+          "Blue Lizard Sensitive Mineral Sunscreen SPF 30+ has zinc oxide and titanium dioxide in a fragrance-free, paraben-free formula. It is formulated for sensitive skin and eczema-prone skin. The texture is thick and takes a minute to blend in, but it does not leave a heavy white cast once it absorbs. It is water-resistant for up to 80 minutes, which makes it a good option for outdoor activities. Available on Amazon.",
+        ],
+      },
+      {
+        heading: "How to apply mineral sunscreen",
+        paragraphs: [
+          "Apply it as the last step of your morning routine, after your moisturizer has absorbed. Use about a quarter teaspoon for your face and neck. That is more than most people use, but it is the amount you need to get the SPF protection on the label. If you use less, you are getting less protection.",
+          "Rub it in gently until the white cast fades. Mineral sunscreens sit on top of your skin, so they take a minute to blend in. If you apply it and immediately move on to makeup, you will have a white, streaky base. Take your time to blend it in, and wait a minute before you apply anything on top.",
+          "If your sunscreen leaves a white cast that will not fade, it might be the wrong formula for your skin tone. Try a tinted mineral sunscreen or a sunscreen with micronized zinc oxide. Those blend into darker skin tones better than thick, opaque formulas. If you are very fair, the white cast is less noticeable, so you have more options.",
+          "Reapply every two hours if you are outside, or after swimming or sweating. Mineral sunscreens are more water-resistant than most chemical sunscreens, but they still need to be reapplied. If you are indoors all day, one application in the morning is usually enough. If you are outside for hours, reapply.",
+        ],
+      },
+      {
+        heading: "How to deal with white cast",
+        paragraphs: [
+          "The white cast is the most common complaint about mineral sunscreens. It happens because zinc oxide and titanium dioxide are white powders, and they sit on top of your skin instead of absorbing into it. The thicker the layer and the larger the particles, the more visible the white cast.",
+          "To reduce the white cast, look for sunscreens with micronized or nano zinc oxide. Those particles are smaller, so they scatter less visible light. That makes the sunscreen more transparent. Some people avoid nano particles because of concerns about penetration, but most dermatologists say that nano zinc oxide does not penetrate healthy skin and is safe for sensitive skin.",
+          "Tinted mineral sunscreens are another solution. The tint is usually iron oxides, which give the sunscreen a beige or tan color. That color blends into most skin tones better than pure white. If you have very fair skin, the tint might look too dark. If you have very dark skin, the tint might still leave a slight cast. Test a sample if you can before you buy a full bottle.",
+          "If you are very pale, the white cast is less of an issue, and you can use thicker, more protective formulas without worrying about looking chalky. If you have medium or dark skin, you will need to try a few options to find one that blends into your skin tone. It is frustrating, but once you find one that works, stick with it.",
+        ],
+      },
+      {
+        heading: "Common mistakes with mineral sunscreen",
+        paragraphs: [
+          "Using too little is the most common mistake. Most people use about half the amount they need, which means they are getting half the SPF protection on the label. Use a quarter teaspoon for your face and neck, and do not skimp. If the white cast is very visible with that amount, you need a different sunscreen, not less sunscreen.",
+          "Applying it over a wet moisturizer is another mistake. If your moisturizer has not absorbed yet, the mineral sunscreen will pill or streak. Wait a full minute after your moisturizer before you apply sunscreen. If you are in a hurry, blot your face gently with a tissue to remove excess moisture, then apply the sunscreen.",
+          "Not shaking the bottle is a third error. Mineral sunscreens separate in the bottle, and the zinc oxide or titanium dioxide settles at the bottom. If you do not shake it, you are applying a layer with less active ingredient than the label says. Shake the bottle for ten seconds before each use.",
+          "Layering it under a chemical sunscreen is a fourth mistake. Some people think that using both types gives better protection, but layering them can cause pilling and reduce the effectiveness of both. Use one or the other, not both. If you want extra protection, use a higher SPF or reapply more often.",
+        ],
+      },
+      {
+        heading: "Who should use mineral sunscreen",
+        paragraphs: [
+          "If you have sensitive skin, rosacea, or eczema, mineral sunscreen is usually safer than chemical sunscreen. Chemical filters like avobenzone and oxybenzone can sting and redden reactive skin. Mineral filters sit on top of your skin and do not penetrate, so there is less risk of irritation.",
+          "If you are pregnant or nursing, most dermatologists recommend mineral sunscreen over chemical sunscreen. The safety data for chemical filters during pregnancy is limited, and some filters have been detected in blood and breast milk. Mineral filters do not penetrate the skin, so they are considered safer. Check with your doctor if you are unsure.",
+          "If you have acne-prone skin, look for a mineral sunscreen that is oil-free and non-comedogenic. EltaMD UV Clear is the top pick for this because it has niacinamide, which helps control oil and calm breakouts. CeraVe Hydrating Mineral Sunscreen is another good option if your skin is not very oily.",
+          "If you have very oily skin or very dark skin, mineral sunscreen can be frustrating because of the white cast and the heavier texture. You might prefer a lightweight chemical sunscreen or a tinted mineral sunscreen. The right sunscreen is the one you will actually wear every day, so if mineral sunscreens make you skip SPF, try a different type.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use mineral sunscreen under makeup? Yes. Apply the sunscreen first, wait for it to blend in and dry, then apply your makeup. If your sunscreen leaves a white cast, use a tinted one or set it with a light powder before you apply foundation.",
+          "Can I use it around my eyes? Yes. Mineral sunscreen is safer around the eyes than chemical sunscreen because it does not sting if it gets in your eyes. Apply it gently around the orbital bone, but do not get it on your eyelids or in your eyes.",
+          "What if my mineral sunscreen pills? That usually means your moisturizer has not absorbed yet, or your sunscreen has separated in the bottle. Wait a full minute after moisturizer, shake the sunscreen bottle, and apply it gently without rubbing too hard. If it still pills, try a different moisturizer or sunscreen.",
+          "What is the difference between SPF 30 and SPF 50? SPF 30 blocks about 97% of UVB rays. SPF 50 blocks about 98%. That difference is small, but SPF 50 gives you a little more room for error if you apply less than the recommended amount. Use at least SPF 30, and go higher if you burn easily or spend a lot of time outside.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A gentle routine with a mineral sunscreen for reactive, redness-prone skin.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Oil-free products including a mineral sunscreen option that works for acne-prone skin.",
+      },
+    ],
+  },
+  {
+    slug: "best-cleanser-for-oily-acne-prone-skin",
+    title: "Best cleanser for oily acne prone skin",
+    description:
+      "How to pick a face cleanser that removes oil without stripping your skin, and which drugstore options actually work for acne.",
+    eyebrow: "Cleanser",
+    intro:
+      "The right cleanser for oily, acne-prone skin removes excess oil, sunscreen, and the day without stripping your barrier or leaving your face tight. Harsh cleansers make acne worse by weakening your skin and triggering more oil production. The best options are gentle, effective, and do not cost a fortune. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What makes a good cleanser for acne-prone skin",
+        paragraphs: [
+          "A good cleanser for oily, acne-prone skin should remove oil and dirt without leaving your face feeling tight or squeaky. That tight, squeaky feeling is not clean. It is stripped. When you strip your skin, your oil glands produce more sebum to compensate, and you end up oilier than you started. The goal is clean, not bare.",
+          "The texture matters. Gel cleansers are usually better for oily skin than cream or oil cleansers. They foam lightly and rinse off without leaving a film. Foaming cleansers that lather heavily can be too harsh, especially if they have sulfates like sodium lauryl sulfate. A light foam is good. A thick, bubbly lather is usually too much.",
+          "Some cleansers have active ingredients like salicylic acid or benzoyl peroxide. Those can help with acne, but they are not required in a cleanser. Most acne treatments work better as leave-on products because they stay on your skin long enough to do something. A cleanser rinses off in a minute, so the active ingredient does not have much time to work. It is not useless, but it is not as effective as a leave-on treatment.",
+          "A good cleanser should be fragrance-free and free of essential oils. Fragrance does not help your skin, and it can irritate acne-prone skin. Essential oils like tea tree oil are marketed as natural acne fighters, but they are more likely to inflame your skin than clear your acne. Skip them.",
+        ],
+      },
+      {
+        heading: "Best cleansers for oily acne-prone skin",
+        paragraphs: [
+          "CeraVe Foaming Facial Cleanser is a top pick for oily, acne-prone skin. It has ceramides, niacinamide, and hyaluronic acid, and it foams lightly without stripping your skin. It is fragrance-free, non-comedogenic, and rinses off cleanly. It is gentle enough to use twice a day, and it works well with leave-on acne treatments. This is widely available at drugstores and on Amazon.",
+          "La Roche-Posay Effaclar Purifying Foaming Gel is a gel cleanser formulated for oily, acne-prone skin. It has zinc pidolate, which helps control oil, and it foams lightly without drying your skin. It is fragrance-free, paraben-free, and soap-free. It is slightly more expensive than CeraVe, but the formula is gentler if your skin is very reactive. Available at drugstores and on Amazon.",
+          "Neutrogena Oil-Free Acne Wash is a budget option with 2% salicylic acid. The salicylic acid helps with breakouts, but most of it rinses off before it can do much. This is best as a second cleanser if you wore water-resistant sunscreen or heavy makeup, or as a one-minute mask that you leave on for a minute before rinsing. It is fragrance-free and widely available. On Amazon.",
+          "Vanicream Gentle Facial Cleanser is the gentlest option. It is a creamy, non-foaming cleanser with no actives, no fragrance, and no irritants. It is formulated for very sensitive skin, but it works for oily skin that has been over-stripped by harsh cleansers. If your skin is tight, red, or stinging, this is the cleanser to use while your barrier repairs. Once your skin feels normal, you can switch to a foaming cleanser if you prefer. Available on Amazon.",
+        ],
+      },
+      {
+        heading: "How to cleanse oily acne-prone skin",
+        paragraphs: [
+          "Cleanse twice a day: once in the morning and once at night. In the morning, rinse with water or use a gentle cleanser to remove oil that built up overnight. At night, cleanse to remove sunscreen, oil, and the day. If you wore water-resistant sunscreen or heavy makeup, you might need to cleanse twice at night: first with an oil cleanser or micellar water, then with your regular cleanser.",
+          "Wet your face with lukewarm water, apply a dime-sized amount of cleanser, and massage it gently into your skin for 30 to 60 seconds. Do not scrub. Scrubbing irritates your skin and does not clean it better. Rinse thoroughly with lukewarm water, pat your face dry with a clean towel, and move on to the rest of your routine.",
+          "If your face feels tight after cleansing, your cleanser is too harsh. Switch to a gentler one like Vanicream or CeraVe. If your face still feels oily after cleansing, that is normal for oily skin. The cleaner does not make you less oily. It just removes surface oil. Your leave-on treatments are what regulate oil production, not your cleanser.",
+          "Do not cleanse more than twice a day. Washing your face three or four times a day strips your barrier and makes your skin produce more oil to compensate. That is the opposite of what you want. Cleanse morning and night, and blot with a tissue or blotting paper during the day if you get shiny. Do not wash.",
+        ],
+      },
+      {
+        heading: "Common cleanser mistakes",
+        paragraphs: [
+          "Using hot water is a mistake. Hot water feels good, but it strips your skin and makes your oil glands work harder to replace what you lost. Use lukewarm water, and turn the temperature down if your face is red after cleansing.",
+          "Using a washcloth or cleansing brush every day is another mistake. Those add friction, and friction can irritate acne-prone skin and spread bacteria. Use your clean hands to apply and rinse your cleanser. If you like the feeling of a washcloth, use it once a week, not every day.",
+          "Skipping cleanser in the morning because your skin is oily is a third mistake. Oil that built up overnight mixes with your morning skincare and can clog your pores. A quick rinse or a gentle cleanse in the morning keeps your skin balanced. If your face feels tight in the morning, rinse with water instead of using a cleanser.",
+          "Using a cleanser with a long list of actives is a fourth error. If your cleanser has salicylic acid, glycolic acid, retinol, vitamin C, and ten plant extracts, it is trying to do too much. The cleanser is on your skin for one minute. It does not need to treat your acne, fade your dark spots, and prevent aging. Keep the cleanser simple and let your leave-on treatments do the work.",
+        ],
+      },
+      {
+        heading: "What to pair with your cleanser",
+        paragraphs: [
+          "After cleansing, apply a leave-on treatment if you use one. For oily, acne-prone skin, that is usually a salicylic acid serum or a benzoyl peroxide treatment. Apply it to clean, dry skin, wait for it to dry, then follow with moisturizer. The treatment is what clears your acne, not the cleanser.",
+          "Use an oil-free moisturizer after your treatment. Even oily skin needs moisturizer. Skipping it does not make you less oily. It just leaves your barrier weak, and a weak barrier makes your skin produce more oil. CeraVe PM Facial Moisturizing Lotion or Neutrogena Hydro Boost Water Gel are both good options.",
+          "Use sunscreen every morning. Many acne treatments make your skin more sensitive to the sun, and skipping SPF will cause more sun damage than you would get without the treatment. Use a lightweight, oil-free sunscreen like EltaMD UV Clear SPF 46 or Neutrogena Clear Face SPF 55.",
+        ],
+      },
+      {
+        heading: "When to see a dermatologist",
+        paragraphs: [
+          "If your acne has not improved after three months of a consistent routine with a gentle cleanser, a leave-on treatment, a moisturizer, and sunscreen, see a dermatologist. Over-the-counter products work for mild to moderate acne, but they are not strong enough for severe acne. Painful cysts, scarring, or acne that is spreading are all reasons to see a dermatologist sooner.",
+          "If your skin is getting worse instead of better, that is another reason to see a dermatologist. Worsening acne can mean that your products are too harsh, that you have an underlying hormonal issue, or that you need prescription treatment. Do not keep trying over-the-counter products for months if they are not working.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Should I use a cleanser with salicylic acid? It can help, but it is not required. Salicylic acid works better as a leave-on treatment because it stays on your skin long enough to get inside your pores. If you like a salicylic acid cleanser, use it, but do not expect it to replace your leave-on treatment.",
+          "Can I use an oil cleanser if I have oily skin? Yes, but only as a first cleanse to remove sunscreen or makeup. Follow it with a foaming cleanser to remove any residue. Oil cleansers alone can leave a film that clogs pores on oily skin.",
+          "What if my cleanser makes me break out? Stop using it. Some cleansers have ingredients that clog pores, especially if they are cream-based or have heavy oils. Switch to a simple, foaming cleanser like CeraVe Foaming Facial Cleanser or Vanicream Gentle Facial Cleanser.",
+          "Can I use bar soap? No. Bar soaps are too harsh for facial skin, and they usually have a high pH that disrupts your skin barrier. Use a facial cleanser formulated for your face, not a bar of soap.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A complete routine starting with a gentle cleanser, BHA, oil-free moisturizer, and SPF.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A clean, probiotic-powered routine for breakout-prone skin that reacts to harsh formulas.",
+      },
+    ],
+  },
+  {
+    slug: "minimalist-3-step-skincare-routine",
+    title: "Minimalist 3 step skincare routine",
+    description:
+      "The simplest effective routine: cleanser, moisturizer, sunscreen. What you need, what you can skip, and when to add more.",
+    eyebrow: "Minimalist",
+    intro:
+      "A minimalist skincare routine is three steps: cleanser, moisturizer, sunscreen. That is enough for most people most of the time. Everything else is optional. This guide covers what each step does, how to pick products that work, and when to add a fourth step if you need one. If you want help matching products to your skin, our quiz can do that.",
+    sections: [
+      {
+        heading: "The three steps",
+        paragraphs: [
+          "Step one is cleanser. You need it to remove sunscreen, oil, and the day. Use a gentle, non-foaming cleanser if your skin is dry or sensitive. Use a light foaming cleanser if your skin is oily or combination. Cleanse once at night. In the morning, rinse with water or use a gentle cleanser if your face feels oily. That is it. No double cleanse, no toner, no extra steps.",
+          "Step two is moisturizer. You need it to hydrate your skin and keep your barrier intact. Use a lightweight gel or lotion if your skin is oily. Use a cream if your skin is dry. Apply it after cleansing, morning and night. Do not skip it because your skin is oily. Oily skin needs hydration too. Skipping moisturizer just makes your oil glands produce more sebum to compensate.",
+          "Step three is sunscreen. You need it every morning to protect your skin from UV damage. Use at least SPF 30, and apply it as the last step of your morning routine. Mineral sunscreens sit on top of your skin and reflect UV rays. Chemical sunscreens absorb UV rays and convert them to heat. Both work. Use the one you will actually wear every day.",
+          "That is the routine. Cleanser at night. Moisturizer morning and night. Sunscreen every morning. If your skin is healthy and you have no specific concerns, you do not need anything else. No serum, no toner, no mask, no oil. Just those three steps.",
+        ],
+      },
+      {
+        heading: "What you can skip",
+        paragraphs: [
+          "Toner is optional. It was originally used to restore your skin's pH after harsh, high-pH cleansers, but modern cleansers are already pH-balanced. If you like the feeling of a toner, use a hydrating one with hyaluronic acid or glycerin. Skip astringent toners with alcohol. They dry out your skin and do not help with oil or pores.",
+          "Serum is optional. It is a concentrated treatment for a specific concern, like dark spots or lines. If you have no specific concern, you do not need a serum. If you want to add one later, that is fine. But it is not required for a minimalist routine.",
+          "Eye cream is optional. The skin around your eyes is thinner and more delicate, but most moisturizers are gentle enough to use on your eye area. If you have dark circles, puffiness, or lines, an eye cream might help. But it is not required. You can use your regular moisturizer around your eyes.",
+          "Exfoliant is optional. Chemical exfoliants like salicylic acid or glycolic acid can help with clogged pores, rough texture, or dark spots. But they are not required for a minimalist routine. If your skin is smooth and clear, you do not need to exfoliate. If you want to add an exfoliant later, start slowly and watch for signs of over-exfoliation.",
+          "Masks, oils, and treatments are optional. They are nice to have, but they are not necessary. A minimalist routine is about what you need, not what is nice to have. If your skin is healthy with just cleanser, moisturizer, and sunscreen, you do not need anything else.",
+        ],
+      },
+      {
+        heading: "How to pick products",
+        paragraphs: [
+          "For cleanser, look for fragrance-free, gentle formulas that rinse off without leaving your face tight. CeraVe Hydrating Facial Cleanser is a good budget pick for dry or normal skin. CeraVe Foaming Facial Cleanser is a good pick for oily or combination skin. Both are fragrance-free, non-comedogenic, and widely available on Amazon.",
+          "For moisturizer, look for fragrance-free, oil-free formulas if your skin is oily, or richer creams if your skin is dry. CeraVe PM Facial Moisturizing Lotion is a good budget pick for oily or combination skin. CeraVe Moisturizing Cream is a good pick for dry or normal skin. Both have ceramides and hyaluronic acid, and they are widely available.",
+          "For sunscreen, look for at least SPF 30, broad-spectrum protection, and a finish that works for your skin type. EltaMD UV Clear SPF 46 is a top pick for oily, acne-prone skin. CeraVe Hydrating Mineral Sunscreen SPF 30 is a good pick for dry or sensitive skin. Both are fragrance-free and available on Amazon. If those are out of your budget, Neutrogena and La Roche-Posay have good drugstore options.",
+        ],
+      },
+      {
+        heading: "When to add a fourth step",
+        paragraphs: [
+          "If you have acne, add a leave-on treatment with salicylic acid or benzoyl peroxide. Apply it after cleansing and before moisturizer, a few nights a week to start. Paula's Choice 2% BHA Liquid Exfoliant is a good option for salicylic acid. It is available on Amazon and through the Paula's Choice affiliate program.",
+          "If you have dark spots or uneven tone, add a vitamin C serum in the morning or a niacinamide serum morning or night. Apply it after cleansing and before moisturizer. The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% is a budget vitamin C pick. The Ordinary Niacinamide 10% + Zinc 1% is a budget niacinamide pick. Both are on Amazon.",
+          "If you have dry, tight skin or lines, add a retinoid at night. Start with twice a week, and increase slowly as your skin adjusts. Retinoids are the most effective ingredient for lines and texture, but they can irritate if you use them too often. Apply after cleansing, wait for your face to dry, then apply the retinoid, then moisturizer.",
+          "If you have no specific concern and your skin is healthy, you do not need a fourth step. A minimalist routine is not about adding more products. It is about using the fewest products that keep your skin healthy. If three steps work, stay at three steps.",
+        ],
+      },
+      {
+        heading: "Common mistakes with minimalist routines",
+        paragraphs: [
+          "Skipping sunscreen because you are indoors is a mistake. UV rays come through windows, and they cause cumulative damage even when you are not outside. Apply sunscreen every morning, even if you are working from home. If you are indoors all day, one application is enough. If you are outside, reapply every two hours.",
+          "Adding too many products too fast is another mistake. If you start with a minimalist routine and then add a serum, an exfoliant, and a treatment all in the same week, you are no longer minimalist. Add one product at a time, give it a month to show you how your skin responds, then decide if you need to add something else.",
+          "Using harsh products because you think simple means weak is a third error. A minimalist routine is not about using the strongest products you can find. It is about using gentle, effective products that keep your skin healthy without irritation. A gentle cleanser, a simple moisturizer, and a good sunscreen are enough for most people.",
+        ],
+      },
+      {
+        heading: "Who should use a minimalist routine",
+        paragraphs: [
+          "If you have healthy skin with no major concerns, a minimalist routine is all you need. You do not need a ten-step routine if your skin is already clear, smooth, and comfortable. Cleanser, moisturizer, sunscreen. That is enough.",
+          "If you have sensitive skin that reacts to a lot of products, a minimalist routine is safer. The fewer products you use, the less likely you are to irritate your skin. Start with the basics, and add one product at a time only if you need it.",
+          "If you are overwhelmed by skincare and do not know where to start, a minimalist routine is the right place to start. Get the three basics down first. Once your skin feels normal, you can add one treatment if you have a specific concern. But start simple.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Do I need a toner? No. Toners were originally used to restore pH after harsh cleansers, but modern cleansers are already pH-balanced. If you like the feeling of a toner, use a hydrating one. But it is optional.",
+          "Can I use the same moisturizer morning and night? Yes. If your moisturizer works for you, use it twice a day. You do not need a separate day cream and night cream unless your skin is very dry at night or very oily in the morning.",
+          "What if my skin is oily? Use a lightweight, oil-free moisturizer and a gel or foaming cleanser. Do not skip moisturizer. Oily skin needs hydration too. Skipping it just makes your skin produce more oil.",
+          "What if I want anti-aging benefits? Add a retinoid at night. That is the only ingredient with strong evidence for reducing lines and improving texture. Use it after cleansing, before moisturizer, a few nights a week to start.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A four-step routine with cleanser, niacinamide, moisturizer, and SPF. Drop the niacinamide for a true minimalist three-step.",
+      },
+      {
+        id: "normal-maintenance-any",
+        title: "The Everyday Glow",
+        blurb: "A simple, hydrating routine for skin that is mostly balanced.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-use-hyaluronic-acid-on-dry-skin",
+    title: "How to use hyaluronic acid on dry skin",
+    description:
+      "The right way to apply hyaluronic acid so it hydrates instead of dries: damp skin, the right climate, and what to layer it with.",
+    eyebrow: "Hyaluronic acid",
+    intro:
+      "Hyaluronic acid is a humectant that pulls water into your skin. It can hold up to 1,000 times its weight in water, which makes it one of the most effective hydrating ingredients. But if you use it wrong, it can make dry skin worse. This guide covers how to use hyaluronic acid on dry skin so it actually hydrates. If you are building a full routine, our quiz can match the rest of your steps.",
+    sections: [
+      {
+        heading: "What hyaluronic acid does",
+        paragraphs: [
+          "Hyaluronic acid is a molecule that binds to water. It sits on top of your skin and in the upper layers of your skin, holding water molecules and plumping your skin. That plumping effect is why it is used in moisturizers, serums, and even injectable fillers. The topical version does not penetrate as deep as an injectable, but it still hydrates the surface layers.",
+          "There are different sizes of hyaluronic acid molecules. High-molecular-weight hyaluronic acid sits on top of your skin and forms a moisture barrier. Low-molecular-weight hyaluronic acid penetrates deeper and hydrates from within. The best serums have both sizes, so you get surface hydration and deeper hydration.",
+          "Hyaluronic acid does not add water to your skin. It pulls water from the environment and from the deeper layers of your skin. That is why it works best when applied to damp skin in a humid environment. If you apply it to dry skin in a dry room, it can pull water out of your skin instead of into it. That is why some people say hyaluronic acid makes their skin drier. They are using it wrong.",
+        ],
+      },
+      {
+        heading: "How to use hyaluronic acid on dry skin",
+        paragraphs: [
+          "Apply it to damp skin. After you cleanse, pat your face with a towel until it is about 70% dry. Your skin should still feel slightly damp. Then apply the hyaluronic acid serum. The water on your skin gives the hyaluronic acid something to bind to. If you apply it to completely dry skin, it will pull water from deeper layers of your skin, which can make your skin feel tight.",
+          "Use a few drops, not a lot. Hyaluronic acid is very concentrated, so you only need a small amount. Three to five drops is enough for your whole face. Apply it gently, and do not rub too hard. Let it absorb for a minute, then move on to the next step.",
+          "Follow it with a moisturizer. Hyaluronic acid hydrates, but it does not seal in the hydration. You need a moisturizer on top to lock in the water and prevent it from evaporating. If you skip the moisturizer, the hyaluronic acid will dry out and pull water out of your skin. The moisturizer is what keeps the hyaluronic acid working.",
+          "If you live in a very dry climate or you are using it in the winter when the air is dry, consider using a humidifier in your bedroom. Hyaluronic acid works better in humid environments because it has more water in the air to pull onto your skin. If the air is very dry, it will pull water from your skin instead.",
+        ],
+      },
+      {
+        heading: "Best hyaluronic acid serums for dry skin",
+        paragraphs: [
+          "The Ordinary Hyaluronic Acid 2% + B5 is a budget pick with multiple molecular weights of hyaluronic acid plus vitamin B5, which helps with hydration and healing. It is fragrance-free, oil-free, and absorbs quickly. It works for all skin types, but it is especially good for dry skin because it layers well under richer moisturizers. Available on Amazon.",
+          "Neutrogena Hydro Boost Hyaluronic Acid Serum is a drugstore option with hyaluronic acid and glycerin. It is fragrance-free, dye-free, and non-comedogenic. The texture is lightweight and absorbs within seconds. It works well for dry skin that also gets oily, because it hydrates without adding oil. Available at drugstores and on Amazon.",
+          "CeraVe Hydrating Hyaluronic Acid Serum has hyaluronic acid, ceramides, and vitamin B5. It is fragrance-free, non-comedogenic, and formulated for dry, sensitive skin. The ceramides help rebuild your barrier while the hyaluronic acid hydrates. It is slightly thicker than The Ordinary, so it works well for very dry skin. Available on Amazon.",
+          "La Roche-Posay Hyalu B5 Pure Hyaluronic Acid Serum has two molecular weights of hyaluronic acid plus vitamin B5 and madecassoside, which calms inflammation. It is fragrance-free, paraben-free, and formulated for sensitive skin. The price is higher, but the formula is gentler if your skin is very reactive. Available at drugstores and on Amazon.",
+        ],
+      },
+      {
+        heading: "Common mistakes with hyaluronic acid",
+        paragraphs: [
+          "Applying it to dry skin is the most common mistake. If your skin is completely dry, the hyaluronic acid will pull water out of your skin instead of into it. Apply it to damp skin, right after cleansing. If you forgot and your skin is already dry, mist your face with water or a hydrating toner, then apply the hyaluronic acid.",
+          "Skipping moisturizer after hyaluronic acid is another mistake. Hyaluronic acid hydrates, but it does not seal in the hydration. If you skip the moisturizer, the water evaporates and your skin feels tight. Apply a moisturizer within a minute of the hyaluronic acid.",
+          "Using too much is a third error. Hyaluronic acid is very concentrated, and more is not better. Three to five drops is enough. If you use a lot, it will sit on your skin and feel sticky without adding more hydration. Use a small amount, and layer it with your moisturizer.",
+          "Using it in a very dry climate without a humidifier is a fourth mistake. If the air is very dry, hyaluronic acid can pull water out of your skin because there is not enough moisture in the environment. Use a humidifier in your bedroom, or apply the hyaluronic acid in the bathroom right after a shower when the air is humid.",
+        ],
+      },
+      {
+        heading: "What to layer with hyaluronic acid",
+        paragraphs: [
+          "Layer it with a ceramide moisturizer if your skin is very dry or your barrier is damaged. The hyaluronic acid hydrates, and the ceramides rebuild your barrier. CeraVe Moisturizing Cream or CeraVe PM Facial Moisturizing Lotion are both good options. Apply the hyaluronic acid first, then the moisturizer.",
+          "Layer it with an occlusive at night if your skin is extremely dry. After you apply the hyaluronic acid and moisturizer, add a thin layer of Vaseline, Aquaphor, or squalane oil on the driest areas. That seals in everything and prevents water loss overnight. This is called slugging, and it works well for very dry skin.",
+          "Layer it with niacinamide if your skin is dry and also uneven or dull. Niacinamide helps with oil control, redness, and dark spots, and it pairs well with hyaluronic acid. The Ordinary Niacinamide 10% + Zinc 1% is a budget pick. Apply the hyaluronic acid first, wait for it to absorb, then apply the niacinamide, then moisturizer.",
+          "Do not layer it with strong actives like retinoids or acids on the same step if you are new to those products. Hyaluronic acid is gentle and can be used with any active, but start the active alone first. Once your skin tolerates the active, you can add the hyaluronic acid for extra hydration.",
+        ],
+      },
+      {
+        heading: "Who should use hyaluronic acid",
+        paragraphs: [
+          "If you have dry, tight skin, hyaluronic acid can help hydrate without adding oil. It is a lightweight, water-based ingredient that works for all skin types, including oily skin that is dehydrated. Apply it to damp skin and follow with a moisturizer.",
+          "If you have aging skin with fine lines, hyaluronic acid can plump your skin and make lines look less visible. It does not prevent lines the way retinoids do, but it temporarily fills them in by pulling water into your skin. That makes your skin look smoother and more hydrated.",
+          "If you are using strong actives like retinoids, acids, or prescription treatments, hyaluronic acid can help buffer the irritation and keep your skin hydrated. Apply the hyaluronic acid first, then the active, then moisturizer. That keeps your barrier intact so you can use the active consistently without damaging your skin.",
+          "If you have oily skin, you can still use hyaluronic acid. It hydrates without adding oil, which makes it a good option for oily skin that is also dehydrated. Oily and dehydrated is not a contradiction. It means your skin is producing oil on the surface but losing water underneath. Hyaluronic acid fixes the water loss without adding more oil.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use hyaluronic acid every day? Yes. It is gentle and can be used morning and night. Apply it after cleansing, before moisturizer, every day.",
+          "Can I use it with vitamin C? Yes. Apply the vitamin C first, wait for it to absorb, then apply the hyaluronic acid, then moisturizer. They work well together and do not interact negatively.",
+          "Can I use it with a retinoid? Yes. Apply the hyaluronic acid first to damp skin, wait for it to dry, then apply the retinoid, then moisturizer. That buffers the retinoid and reduces irritation.",
+          "What if my hyaluronic acid pills? That usually means your skin is too dry or your moisturizer is not compatible. Apply the hyaluronic acid to damp skin, not dry skin. Wait a full minute for it to absorb before you apply moisturizer. If it still pills, try a different moisturizer.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A hydrating routine with ceramides for dry skin that needs moisture and barrier support.",
+      },
+      {
+        id: "dry-aging-clinical-premium",
+        title: "The Age-Defying Ritual",
+        blurb: "Hyaluronic acid, vitamin C, retinol, and a heavier cream for dry, mature skin.",
+      },
+    ],
+  },
+  {
+    slug: "skincare-routine-in-your-20s-drugstore",
+    title: "Skincare routine in your 20s drugstore",
+    description:
+      "A simple, affordable skincare routine for your 20s: cleanser, sunscreen, and one optional treatment. What to start, what to skip, and when to add more.",
+    eyebrow: "In your 20s",
+    intro:
+      "A skincare routine in your 20s does not need to be complicated or expensive. The basics are enough: cleanser, moisturizer, sunscreen, and one optional treatment if you have a specific concern. Most drugstore products work as well as luxury products if you pick the right ones. This guide covers what to use, what to skip, and how to build a routine that fits your budget. If you want product matches, our quiz can help.",
+    sections: [
+      {
+        heading: "What your skin needs in your 20s",
+        paragraphs: [
+          "Your 20s are when you build good habits that protect your skin for the next few decades. The most important habit is daily sunscreen. UV damage is cumulative, and most of the sun damage that shows up as dark spots and lines in your 40s and 50s happened in your 20s and 30s. Sunscreen prevents that damage before it happens.",
+          "The second most important habit is a consistent routine. It does not have to be ten steps, but it has to be something you do every day. Cleanser at night. Moisturizer morning and night. Sunscreen every morning. That is the foundation. Everything else is optional.",
+          "If you have acne, add a leave-on treatment with salicylic acid or benzoyl peroxide. If you have dark spots, add a vitamin C serum or niacinamide. If you want to prevent aging, add a retinoid a few nights a week. But those are extras. The basics are cleanser, moisturizer, sunscreen.",
+        ],
+      },
+      {
+        heading: "Drugstore routine for your 20s",
+        paragraphs: [
+          "Cleanser: CeraVe Foaming Facial Cleanser or CeraVe Hydrating Facial Cleanser. The foaming version is for oily or combination skin. The hydrating version is for dry or normal skin. Both are fragrance-free, non-comedogenic, and cost around fifteen dollars. Use it at night to remove sunscreen and the day. In the morning, rinse with water or use a gentle cleanser if your face feels oily. Available on Amazon.",
+          "Moisturizer: CeraVe PM Facial Moisturizing Lotion for oily or combination skin. CeraVe Moisturizing Cream for dry or normal skin. Both have ceramides, niacinamide, and hyaluronic acid. The lotion is lightweight and absorbs fast. The cream is thicker and works better for dry skin. Use morning and night. Both cost around fifteen to twenty dollars and are available on Amazon.",
+          "Sunscreen: Neutrogena Clear Face SPF 55 for oily, acne-prone skin. CeraVe Hydrating Mineral Sunscreen SPF 30 for dry or sensitive skin. EltaMD UV Clear SPF 46 if you can spend a bit more. All are fragrance-free, non-comedogenic, and effective. Apply every morning as the last step of your routine. Available on Amazon.",
+          "Optional treatment: The Ordinary Niacinamide 10% + Zinc 1% for oil control and pores. Paula's Choice 2% BHA Liquid Exfoliant for clogged pores and blackheads. The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% for dark spots and dullness. All cost under fifteen dollars and are available on Amazon. Use one, not all three. Add it after cleansing and before moisturizer.",
+        ],
+      },
+      {
+        heading: "What to skip in your 20s",
+        paragraphs: [
+          "Skip anti-aging products that promise to reverse lines. You probably do not have lines yet, and if you do, they are expression lines, not aging. Sunscreen and a retinoid are the only products with strong evidence for preventing aging. Everything else is marketing.",
+          "Skip expensive serums and luxury creams. Most of the active ingredients in luxury products are the same as the actives in drugstore products. You are paying for packaging and branding, not better results. Spend your money on sunscreen and a good cleanser. Save the luxury products for later.",
+          "Skip eye creams unless you have dark circles or puffiness. Most moisturizers are gentle enough to use around your eyes. If you want an eye cream, use one. But it is not required in your 20s.",
+          "Skip toners, essences, and ten-step routines. Those are nice to have, but they are not necessary. A minimalist routine with the basics is enough. If you want to add more later, you can. But start simple.",
+        ],
+      },
+      {
+        heading: "Common mistakes in your 20s",
+        paragraphs: [
+          "Skipping sunscreen is the biggest mistake. Most people start wearing sunscreen consistently in their 30s or 40s, after they already have sun damage. By then, the damage is done. Start now, and wear it every day, even when it is cloudy or you are indoors. UV rays come through windows.",
+          "Using too many actives at once is another mistake. If you are using a salicylic acid cleanser, a retinoid, a vitamin C serum, and an AHA toner all in the same week, you are over-exfoliating your skin. Use one active at a time, and give your skin a few weeks to adjust before you add another.",
+          "Not moisturizing because your skin is oily is a third mistake. Oily skin needs hydration too. Skipping moisturizer just makes your skin produce more oil to compensate. Use a lightweight, oil-free moisturizer, and do not skip it.",
+          "Buying products because they are trending on social media is a fourth mistake. TikTok and Instagram are full of product recommendations, and most of them are paid partnerships. Buy products based on your skin type and concerns, not because an influencer said they work. The basics are boring, but they work.",
+        ],
+      },
+      {
+        heading: "When to add a retinoid",
+        paragraphs: [
+          "Retinoids are the most effective ingredient for preventing aging and improving texture. If you want to add one in your 20s, that is fine. But it is not required. Most people do not need a retinoid until their late 20s or early 30s, and some people never need one.",
+          "If you do add a retinoid, start with a low-strength retinol like The Ordinary Retinol 0.2% in Squalane or CeraVe Resurfacing Retinol Serum. Use it twice a week at night, after cleansing and before moisturizer. Give your skin a month to adjust, then increase to every other night if you tolerate it. Do not start with a prescription retinoid like tretinoin unless you have severe acne or a dermatologist prescribes it.",
+          "If you are pregnant, nursing, or planning to become pregnant, do not use a retinoid. Retinoids are not safe during pregnancy. Use a vitamin C serum or niacinamide instead. Those are safe and effective for brightening and preventing damage.",
+        ],
+      },
+      {
+        heading: "How much to spend",
+        paragraphs: [
+          "A basic drugstore routine in your 20s should cost around fifty to seventy dollars for three months of product. That is cleanser, moisturizer, and sunscreen. If you add one treatment, add another ten to twenty dollars. That is affordable for most people, and it is enough to keep your skin healthy.",
+          "If you cannot afford that, prioritize sunscreen. Use water or a very gentle cleanser at night, and use a simple moisturizer like Vaseline or Aquaphor on dry areas. But do not skip the sunscreen. That is the step that prevents damage you will pay to fix later.",
+          "If you can afford more, spend it on a good sunscreen and a prescription retinoid from a dermatologist. Those two products will do more for your skin in the long term than any serum or luxury cream. The rest is nice to have, but not necessary.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Do I need an anti-aging routine in my 20s? No. Prevention is not the same as anti-aging. Use sunscreen every day and add a retinoid in your late 20s if you want to. That is prevention. Anti-aging products are for reversing existing damage, and you probably do not have that yet.",
+          "Can I use the same products as my mom? Maybe. If your mom has oily skin and you have oily skin, her products might work for you. If she has dry skin and you have oily skin, her products are probably too heavy. Buy products for your skin type, not based on what your mom uses.",
+          "What if I have acne? Add a leave-on treatment with salicylic acid or benzoyl peroxide. Use it after cleansing and before moisturizer, a few nights a week to start. If your acne does not improve after three months, see a dermatologist. Over-the-counter products work for mild acne, but they are not strong enough for severe acne.",
+          "What if I have dark spots? Add a vitamin C serum or niacinamide in the morning. Apply it after cleansing and before moisturizer. Use sunscreen every morning to keep new spots from forming. Dark spots fade slowly, so give it two to three months before you decide if it is working.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A budget-friendly four-step routine with cleanser, niacinamide, moisturizer, and SPF.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A drugstore acne routine with salicylic acid, niacinamide, oil-free moisturizer, and SPF.",
       },
     ],
   },
