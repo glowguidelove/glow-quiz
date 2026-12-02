@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import LeadMagnetCta from "@/components/LeadMagnetCta";
 import { getGuide, guides } from "@/data/guides";
 import { siteOrigin } from "@/lib/site";
 
@@ -165,6 +166,8 @@ export default async function GuidePage({ params }: GuidePageProps) {
             Take the quiz
           </Link>
         </section>
+
+        <LeadMagnetCta href="/quiz" compact />
 
         <p className="mt-8 text-xs text-muted">
           General information, not a diagnosis or a personal treatment plan.
