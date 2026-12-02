@@ -222,7 +222,7 @@ export const guides: Guide[] = [
       "How to cut midday shine without stripping your face, using a cleanser, niacinamide, a light moisturizer, and sunscreen.",
     eyebrow: "Oily skin",
     intro:
-      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream.",
+      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. For moisturizer shopping alone, see best lightweight moisturizer for oily skin. For zone habits, see how to control an oily T-zone. For serum focus, see niacinamide for oily skin and pores.",
     sections: [
       {
         heading: "Morning and night",
@@ -310,7 +310,7 @@ export const guides: Guide[] = [
       "Where niacinamide fits for pores, oil, and uneven tone, and the rest of the routine around it.",
     eyebrow: "Niacinamide",
     intro:
-      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both.",
+      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both. For oily pore goals specifically, see niacinamide for oily skin and pores. For dullness forks, see vitamin C vs niacinamide for dull skin.",
     sections: [
       {
         heading: "How to use it",
@@ -6545,6 +6545,995 @@ export const guides: Guide[] = [
         id: "dry-aging-clean-mid",
         title: "The Nourishing Glow",
         blurb: "When dry sensitive skin needs a richer clean mid-range path.",
+      },
+    ],
+  },
+  {
+    slug: "best-lightweight-moisturizer-for-oily-skin",
+    title: "Best lightweight moisturizer for oily skin",
+    description:
+      "How to pick a gel or oil-free moisturizer when oily or combination skin is the concern: textures, what to avoid, and shoppable options.",
+    eyebrow: "Oily skin",
+    intro:
+      "The best lightweight moisturizer for oily skin is a gel or oil-free cream you will actually use — skipping moisturizer often backfires into more afternoon shine. This guide covers what to look for, Paula's Choice CLEAR Oil-Free Moisturizer via CJ, Glow Recipe Watermelon Glow Pink Juice Moisturizer via Awin, and drugstore gel options on Amazon (tag glowguidelove-20). It complements the oily skin routine and dehydrated oily skin routine. It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Why oily skin still needs moisturizer",
+        paragraphs: [
+          "Oil and water are different. Stripping oil with harsh cleansers and skipping cream can leave the barrier stressed while the T-zone still looks shiny.",
+          "A lightweight moisturizer supports the feel of comfort under sunscreen and makeup without a heavy cast.",
+          "If your face feels tight after cleansing but your nose is oily by noon, you may be dehydrated-oily — see the dehydrated oily skin routine.",
+          "Affiliate disclosure: we may earn commissions on qualifying purchases. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "What to look for",
+        paragraphs: [
+          "Oil-free or non-comedogenic labeling is a useful filter, not a guarantee your pores will never clog.",
+          "Gel, gel-cream, or fluid lotions usually wear better than rich tubs on oily cheeks.",
+          "Fragrance-free is easier to troubleshoot if you also get irritation. Some popular gels are scented — read labels.",
+          "Niacinamide in a moisturizer can support the look of oil control for some people without needing a separate serum on day one.",
+        ],
+      },
+      {
+        heading: "Product directions you can shop",
+        paragraphs: [
+          "Paula's Choice CLEAR Oil-Free Moisturizer via cjPaulasChoiceUrl to /clear-oil-free-moisturizer/380.html is a gel-cream with niacinamide and ceramides aimed at oily and combination skin. Dermstore search is a retailer backup via Rakuten.",
+          "Glow Recipe Watermelon Glow Pink Juice Moisturizer via awinGlowRecipeUrl is a lighter prestige gel-cream option if you like that finish.",
+          "Keep the rest of the morning short: cleanse, optional niacinamide, moisturizer, then a clear SPF such as Supergoop Unseen via Rakuten if chemical filters agree with you.",
+          "Compare richer drugstore creams in CeraVe vs La Roche-Posay moisturizer only if your cheeks are dry — those are often too heavy for a fully oily face.",
+        ],
+      },
+      {
+        heading: "How it fits a short oily routine",
+        paragraphs: [
+          "Morning: gentle cleanse or rinse, moisturizer if needed, sunscreen last.",
+          "Night: cleanse, optional BHA or niacinamide on schedule, moisturizer.",
+          "Do not stack a rich night cream and a heavy SPF on the same oily week while testing.",
+          "See best cleanser for oily acne-prone skin if your wash is leaving a squeaky film.",
+        ],
+      },
+      {
+        heading: "Mistakes that keep the T-zone greasy",
+        paragraphs: [
+          "Using a foaming acne wash five times a day.",
+          "Skipping moisturizer then blotting powder every hour without fixing the base.",
+          "Layering three silicone primers under SPF.",
+          "Switching moisturizers every two days so you never learn what works.",
+        ],
+      },
+      {
+        heading: "Sample week to test one gel",
+        paragraphs: [
+          "Days 1 to 3: cleanser, one moisturizer, SPF only.",
+          "Days 4 to 7: keep the same trio. Note shine at noon and comfort at night.",
+          "Photograph in the same light if dullness also bothers you — oil and dullness often travel together.",
+          "Email quiz results for the free printable 7-Day Glow Reset if you want a structured quiet week.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "No moisturizer permanently turns off oil glands.",
+          "Hormonal oiliness and medical conditions need clinician input.",
+          "We are not ranking gels with a private lab score — wearability wins.",
+        ],
+      },
+      {
+        heading: "Texture coaching under makeup",
+        paragraphs: [
+          "Apply a thin layer and wait a minute before SPF so silicone-heavy sunscreens pill less.",
+          "If the T-zone still looks wet, use less product on the nose and a normal amount on drier cheeks.",
+          "Powder can go on after SPF has set — do not mix loose powder into wet gel.",
+        ],
+      },
+      {
+        heading: "Humidity and season switches",
+        paragraphs: [
+          "Summer may need a lighter gel; air-conditioned offices can still dehydrate oily skin.",
+          "Travel days: pack the same moisturizer rather than hotel lotion that feels rich.",
+          "After a flight, reassess shine before adding more product.",
+        ],
+      },
+      {
+        heading: "Shopping authenticity",
+        paragraphs: [
+          "Paula's Choice should resolve to paulaschoice.com through our CJ helper.",
+          "Glow Recipe should resolve to glowrecipe.com through awinGlowRecipeUrl.",
+          "Dermstore search via Rakuten helps when you want a beauty retailer cart for CLEAR moisturizer.",
+        ],
+      },
+      {
+        heading: "Budget notes",
+        paragraphs: [
+          "You do not need a prestige gel to hydrate oily skin.",
+          "Finish one bottle before buying a second texture twin.",
+          "Sales are not a reason to own four oil-free moisturizers at once.",
+        ],
+      },
+      {
+        heading: "Gel versus lotion labels",
+        paragraphs: [
+          "Oil-free on a label does not automatically mean non-comedogenic for your face — patch new textures on the jawline first.",
+          "Gel-cream hybrids often feel richer than pure gels; if your T-zone shiny but cheeks tight, a hybrid can be the middle path.",
+          "Avoid heavy night creams marketed for dry skin even if they are on sale.",
+        ],
+      },
+      {
+        heading: "Pairing with BHA nights",
+        paragraphs: [
+          "On nights you use a salicylic acid leave-on, keep moisturizer simple and fragrance-light.",
+          "If BHA stings, moisturize first as a buffer or skip BHA until the barrier calms.",
+          "Do not sandwich three serums under a gel just because the moisturizer is light.",
+        ],
+      },
+      {
+        heading: "What success looks like in two weeks",
+        paragraphs: [
+          "Success is less midday tightness and less panic blotting — not a permanently matte face in every climate.",
+          "If your cheeks feel comfortable and your nose is only mildly shiny by late afternoon, the gel is doing its job.",
+          "If breakouts increase along the jaw after a new moisturizer, stop and reassess fragrance or occlusives.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Oily skin routine for the full shelf map.",
+          "How to control an oily T-zone for zone-specific habits.",
+          "Niacinamide for oily skin and pores if serum is next.",
+          "Best moisturizer for combination skin if cheeks are dry and the T-zone is oily.",
+          "Supergoop Unseen sunscreen for oily skin for SPF finish.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use only sunscreen as moisturizer? Only if the SPF truly hydrates enough for you — many oily faces still do better with a thin gel underneath.",
+          "Is gel always non-comedogenic? No. Patch test and watch your jawline.",
+          "Should I moisturize only on dry patches? You can spot-moisturize, but a thin all-over layer is simpler for most people.",
+          "Quiz? Yes — match cleanser and treatments around the moisturizer you tolerate.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Includes Paula's Choice CLEAR Oil-Free Moisturizer in an oily, congestion-leaning set.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A cleaner mid-budget oily path with a lightweight Glow Recipe moisturizer option.",
+      },
+    ],
+  },
+  {
+    slug: "niacinamide-for-oily-skin-and-pores",
+    title: "Niacinamide for oily skin and pores",
+    description:
+      "How to use niacinamide when oil and the look of pores are the goals: strength, schedule, product options, and honest expectations.",
+    eyebrow: "Oily skin",
+    intro:
+      "Niacinamide for oily skin and pores is one of the most searched budget serum moves. Niacinamide may support the look of oil control, texture, and pore appearance for some people with consistent use — it is not a pore eraser or a medical treatment. This guide covers The Ordinary Niacinamide 10% + Zinc 1% on Amazon (ASIN B01MDTVZTZ, tag glowguidelove-20) and Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin, plus how to schedule them. It complements the niacinamide routine and Dew Drops vs Ordinary comparison. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "What niacinamide is doing in plain language",
+        paragraphs: [
+          "Niacinamide is vitamin B3 used in many leave-on serums aimed at the look of oil, uneven tone, and barrier comfort.",
+          "10% formulas are common drugstore strengths. Lower percentages in dew serums feel different and are not a like-for-like swap.",
+          "Visible pore size is influenced by oil, texture, and genetics. A serum can help the look; it cannot redesign your anatomy.",
+          "Affiliate disclosure: Amazon and Glow Recipe Awin links may earn commissions.",
+        ],
+      },
+      {
+        heading: "Who this guide is for",
+        paragraphs: [
+          "Quiz answers that named oily skin, pores, or dullness with shine.",
+          "People who already tolerate cleanser, lightweight moisturizer, and SPF.",
+          "Not for broken, stinging, or freshly peeled skin.",
+          "Not a substitute for acne prescriptions when cysts dominate.",
+        ],
+      },
+      {
+        heading: "Product options",
+        paragraphs: [
+          "The Ordinary Niacinamide 10% + Zinc 1% on Amazon (ASIN B01MDTVZTZ) is the budget workhorse. Use a few drops — more product often pills and does not mean better results.",
+          "Glow Recipe Watermelon Glow Niacinamide Dew Drops via awinGlowRecipeUrl suit people who want a dewy finish and a lower niacinamide percentage. See Glow Recipe Dew Drops vs Ordinary niacinamide.",
+          "Paula's Choice CLEAR Oil-Free Moisturizer already includes niacinamide if you want the ingredient in your cream instead of a separate serum at first.",
+          "Do not debut 10% niacinamide and a strong BHA on the same night while learning.",
+        ],
+      },
+      {
+        heading: "A slow schedule that respects oily but reactive faces",
+        paragraphs: [
+          "Week one: every other night or morning only after cleansing, before moisturizer.",
+          "Week two: daily if there is no ongoing sting.",
+          "Morning sunscreen still matters — oil control without SPF is an incomplete plan.",
+          "If you purge language online, check for simple irritation first and scale back.",
+        ],
+      },
+      {
+        heading: "Pairing with BHA and vitamin C",
+        paragraphs: [
+          "BHA at night and niacinamide in the morning is a common split once each is tolerated. See how to use Paula's Choice 2% BHA.",
+          "Vitamin C and niacinamide can coexist for many people; layering order fights are less important than irritation. See how to layer niacinamide and vitamin C and vitamin C vs niacinamide for dull skin.",
+          "Keep the shelf short: cleanser, one serum, moisturizer, SPF.",
+        ],
+      },
+      {
+        heading: "Mistakes",
+        paragraphs: [
+          "Using half the dropper and wondering why makeup pills.",
+          "Expecting pores to vanish in three days.",
+          "Mixing Dew Drops and Ordinary 10% as if they were the same strength.",
+          "Skipping moisturizer because the serum feels wet enough.",
+        ],
+      },
+      {
+        heading: "Sample two-week plan",
+        paragraphs: [
+          "Days 1 to 3: base routine only if you just simplified.",
+          "Days 4 to 14: niacinamide on schedule; photograph T-zone shine at noon weekly.",
+          "Decide based on comfort and blotting frequency, not a filter selfie.",
+          "Free printable 7-Day Glow Reset helps keep week one boring.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Niacinamide will not permanently shrink pore openings.",
+          "Zinc in The Ordinary formula targets oilier, congestion-prone routines — sensitive users should patch test.",
+          "Persistent painful acne needs a clinician.",
+        ],
+      },
+      {
+        heading: "Application map",
+        paragraphs: [
+          "Keep niacinamide off the eyelid margins.",
+          "On very oily days, a thin layer under gel moisturizer is enough.",
+          "If you use Dew Drops as a glow step, treat them as your niacinamide — do not stack Ordinary 10% on top the same morning.",
+        ],
+      },
+      {
+        heading: "Makeup and pilling",
+        paragraphs: [
+          "Too much serum under silicone primers pills. Use fewer drops.",
+          "Wait before foundation. Pat, do not rub aggressively.",
+          "If pilling continues, simplify to cleanser, moisturizer, SPF for a week.",
+        ],
+      },
+      {
+        heading: "Expectations over six weeks",
+        paragraphs: [
+          "Week two comfort matters more than week two pore selfies.",
+          "Track blotting frequency instead of millimetre pore charts.",
+          "If nothing changes by six weeks and congestion dominates, look at BHA or a clinician — not a third niacinamide bottle.",
+        ],
+      },
+      {
+        heading: "Myths",
+        paragraphs: [
+          "Myth: niacinamide permanently shrinks pores. It may help the look of oil and texture.",
+          "Myth: more drops equal faster results.",
+          "Myth: oily skin should never moisturize while using niacinamide.",
+        ],
+      },
+      {
+        heading: "Pairing with sunscreen for oily faces",
+        paragraphs: [
+          "Matte or fluid SPF over a thin niacinamide layer usually feels better than cream SPF over thick serum.",
+          "If Unseen Sunscreen pills, use fewer niacinamide drops and wait longer.",
+          "Reapply SPF with a powder or spray when blotting midday — do not wipe sunscreen off completely.",
+        ],
+      },
+      {
+        heading: "Zinc in The Ordinary formula",
+        paragraphs: [
+          "The zinc PCA in The Ordinary Niacinamide 10% + Zinc 1% is there for oil-related goals, not as a medical zinc treatment.",
+          "Some people prefer Dew Drops without that zinc feel — that is a texture choice.",
+          "If you dislike the finish, lower frequency before abandoning niacinamide entirely.",
+        ],
+      },
+      {
+        heading: "When to pause niacinamide",
+        paragraphs: [
+          "Pause if you get persistent burning, hive-like bumps, or a sudden rash after starting the serum.",
+          "Pause while recovering from a sunburn or a strong peel.",
+          "Resume only when your barrier feels boring again — boring is good.",
+        ],
+      },
+      {
+        heading: "Simple morning and night templates",
+        paragraphs: [
+          "Morning: cleanse or rinse, niacinamide, lightweight moisturizer, SPF.",
+          "Night: cleanse, niacinamide, moisturizer. Add BHA on alternate nights only after week two if pores still look congested.",
+          "Keep vitamin C off the same morning until each product is boring alone.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Niacinamide routine for a broader plan.",
+          "How to control an oily T-zone for blotting and SPF habits.",
+          "Best lightweight moisturizer for oily skin for the cream layer.",
+          "How to fix dull skin if tone and radiance are the bigger complaint.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use niacinamide every day immediately? Better earn daily use.",
+          "Does it replace BHA? No. Different jobs.",
+          "Can oily skin use Dew Drops? Yes if you like the finish and fragrance profile after patch testing.",
+          "Quiz? Yes.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Centers Ordinary niacinamide with BHA for oily, congested skin.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "When dullness and oil show up together.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-fix-dull-skin",
+    title: "How to fix dull skin",
+    description:
+      "A practical, non-medical plan for the look of dull skin: SPF, gentle exfoliation, vitamin C or niacinamide, and habits that matter more than a 10-step shelf.",
+    eyebrow: "Dullness",
+    intro:
+      "How to fix dull skin usually means improving the look of radiance with sunscreen, one smart active, and less barrier damage — not bleaching your face overnight. This guide covers daily SPF, optional vitamin C or niacinamide, and careful AHA or BHA use with products from Amazon, Paula's Choice CJ, and Glow Recipe Awin. It complements vitamin C vs niacinamide for dull skin and AHA vs BHA for dull skin. It is not medical advice. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "What dullness often is",
+        paragraphs: [
+          "Surface buildup, dehydration, uneven tone, and skipped sunscreen all make skin look flatter.",
+          "True medical pallor, anemia concerns, or sudden color changes belong with a clinician — not a serum haul.",
+          "Oily dullness is real: shine plus a gray cast from congestion. Dry dullness looks tight and ashy.",
+          "Affiliate disclosure: linked products may earn us a commission.",
+        ],
+      },
+      {
+        heading: "The non-negotiable: daily sunscreen",
+        paragraphs: [
+          "UV keeps writing new uneven tone. A wearable SPF matters more than a twelfth essence.",
+          "Oily faces often like clear finishes such as Supergoop Unseen via Rakuten — see Supergoop Unseen for oily skin.",
+          "Reapply outdoors. One thin swipe at 7 a.m. does not cover a noon walk.",
+          "Best sunscreen for dark spots covers tone-focused SPF habits if marks are part of the dull look.",
+        ],
+      },
+      {
+        heading: "Pick one brightening lane",
+        paragraphs: [
+          "Vitamin C in the morning under SPF is a common radiance lane once tolerated — see best vitamin C serum for beginners.",
+          "Niacinamide helps some people with the look of tone and oil — see niacinamide for oily skin and pores.",
+          "Do not start vitamin C, niacinamide 10%, and a strong acid in the same week.",
+          "Vitamin C vs niacinamide for dull skin helps you choose one.",
+        ],
+      },
+      {
+        heading: "Exfoliation without shredding your barrier",
+        paragraphs: [
+          "AHA (glycolic) aims at surface dullness; BHA (salicylic) aims at oily congestion. See AHA vs BHA for dull skin.",
+          "Two to three nights a week is enough for most beginners.",
+          "If skin stings all day, stop acids and repair — see how to calm irritated red skin and skin barrier repair routine.",
+          "Paula's Choice 2% BHA via CJ or The Ordinary Glycolic Acid 7% Exfoliating Toner on Amazon (ASIN B071LTBT9V) are shoppable directions after patch testing.",
+        ],
+      },
+      {
+        heading: "Lifestyle supports that are not miracle claims",
+        paragraphs: [
+          "Sleep and not smoking support how skin looks over time.",
+          "Gentle cleansing beats scrubbing dullness away.",
+          "Blotting paper manages oil; it does not brighten tone by itself.",
+          "Makeup removal must be complete — leftover base looks dull by afternoon.",
+        ],
+      },
+      {
+        heading: "Sample four-week plan",
+        paragraphs: [
+          "Week 1: cleanser, moisturizer, SPF only.",
+          "Week 2: add vitamin C or niacinamide mornings.",
+          "Week 3: add AHA or BHA two nights if calm.",
+          "Week 4: hold steady. Photograph in the same light. Free printable 7-Day Glow Reset fits week 1.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "No OTC routine guarantees a filter-level glow.",
+          "Melasma and medical pigment need clinician care — see how to get rid of melasma at home for careful limits.",
+          "We are not diagnosing the cause of your dullness from a blog.",
+        ],
+      },
+      {
+        heading: "Water, sleep, and screens without overclaiming",
+        paragraphs: [
+          "Dehydration makes dullness look worse; sip water as a general habit, not a serum replacement.",
+          "Late nights show on the face. Skincare cannot fully cancel sleep debt.",
+          "Blue-light marketing serums are optional; daily SPF still earns the top spot for tone habits.",
+        ],
+      },
+      {
+        heading: "Makeup habits that fake or fight dullness",
+        paragraphs: [
+          "Leftover foundation in pores looks gray by afternoon — cleanse well at night.",
+          "Tinted SPF can add sheer life for some oily faces without heavy base.",
+          "Avoid constant powder stacking that turns the face ashy.",
+        ],
+      },
+      {
+        heading: "When to see a clinician",
+        paragraphs: [
+          "Sudden extreme pallor, unexplained fatigue with pale skin, or rapidly changing patches deserve medical evaluation.",
+          "Stubborn pigment that looks like melasma needs professional guidance.",
+          "Painful rashes under the dull look are not a vitamin C problem alone.",
+        ],
+      },
+      {
+        heading: "Exfoliant pacing for beginners",
+        paragraphs: [
+          "Start with one AHA or BHA night per week, not both on day one.",
+          "If skin flakes or stings into the next morning, pause acids and moisturize.",
+          "After two calm weeks, add a second night only if needed.",
+        ],
+      },
+      {
+        heading: "Product pile-up that looks dull",
+        paragraphs: [
+          "Too many silicone primers and powders can create a gray cast by afternoon.",
+          "Strip back to cleanser, one treatment, moisturizer, SPF for two weeks and reassess glow.",
+          "Old oxidised makeup on the skin is not a vitamin C deficiency.",
+        ],
+      },
+      {
+        heading: "A quiet two-week reset",
+        paragraphs: [
+          "Week one: cleanser, moisturizer, SPF only. Photograph once in the same window light.",
+          "Week two: add either niacinamide or a mild vitamin C — not both — if the barrier feels calm.",
+          "Week three: consider one AHA or BHA night if texture still looks flat.",
+          "Skip ten-step glass-skin hauls until this short path is boring and consistent.",
+        ],
+      },
+      {
+        heading: "Internal links worth reading next",
+        paragraphs: [
+          "Vitamin C vs niacinamide for dull skin if you are stuck choosing a serum.",
+          "AHA vs BHA for dull skin if exfoliation is the missing piece.",
+          "Best drugstore vitamin C serum if ascorbic acid shopping is next.",
+          "How to layer niacinamide and vitamin C only after each is tolerated alone.",
+        ],
+      },
+      {
+        heading: "Makeup-free check-ins",
+        paragraphs: [
+          "Judge dullness on clean skin in daylight once a week, not under bathroom LEDs after foundation.",
+          "If the skin looks brighter clean but dull under makeup, simplify base products before buying another serum.",
+          "Flash photography exaggerates texture — use it as a curiosity, not a diagnosis.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Best vitamin C serum for beginners.",
+          "Niacinamide for oily skin and pores.",
+          "AHA vs BHA for dull skin.",
+          "How to fade acne dark spots if marks drive the flat look.",
+          "Korean skincare routine for beginners if you want a glow-leaning water-layer approach.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I fix dullness with only exfoliation? Usually no — SPF and moisture still matter.",
+          "Is sheet-masking every night required? No.",
+          "Should oily skin avoid oils marketed as glow? Often yes while learning.",
+          "Quiz? Yes — especially if oily and dull answers both apply.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "Built for combination skin when dullness is a main concern.",
+      },
+      {
+        id: "any-darkspots-clinical",
+        title: "The Spot Eraser",
+        blurb: "When uneven tone is a big part of looking dull.",
+      },
+    ],
+  },
+  {
+    slug: "vitamin-c-vs-niacinamide-for-dull-skin",
+    title: "Vitamin C vs niacinamide for dull skin",
+    description:
+      "Vitamin C vs niacinamide for the look of dull skin: quick verdict, textures, who should pick which, and honest FAQ.",
+    eyebrow: "Comparison",
+    intro:
+      "Vitamin C vs niacinamide for dull skin is a morning antioxidant versus multi-task serum decision. This page compares beginner vitamin C habits with The Ordinary Niacinamide 10% + Zinc 1% on Amazon (ASIN B01MDTVZTZ, tag glowguidelove-20) and Glow Recipe Dew Drops via Awin. It links to best vitamin C serum for beginners and how to layer niacinamide and vitamin C. It is shopping guidance for the look of radiance — not a medical brightening protocol. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick vitamin C if your main goal is the look of radiance and tone support under daily SPF, and you will store and use a stable formula.",
+          "Pick niacinamide if oil, the look of pores, and barrier comfort share the stage with dullness — especially on oily skin.",
+          "Many calm skins eventually use both (often vitamin C AM and niacinamide AM/PM), but beginners should start with one for two weeks.",
+          "Affiliate disclosure: Amazon and Glow Recipe Awin links may earn commissions.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: The Ordinary niacinamide is budget Amazon. Drugstore and mid-range vitamin C options vary; see the beginners vitamin C guide for picks.",
+          "Key jobs: Vitamin C (ascorbic or derivatives) is used for antioxidant and radiance-oriented routines. Niacinamide is used for the look of oil, texture, and tone support.",
+          "Skin types: Niacinamide 10% often suits oily and combination users. Vitamin C formulas vary — some sting on sensitive or compromised barriers.",
+          "Finish: Niacinamide serums are usually watery. Dew Drops are emollient and dewy. Vitamin C textures range from watery to sticky depending on the formula.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Oily dull T-zone: niacinamide first is often the simpler trial — see niacinamide for oily skin and pores.",
+          "Dullness with sun spots on the radar: vitamin C under SPF is a common path after patch testing.",
+          "Sensitive or freshly irritated: pause both and repair first.",
+          "If redness is the main story, see azelaic acid vs niacinamide for redness instead of forcing a glow serum.",
+        ],
+      },
+      {
+        heading: "How to trial either",
+        paragraphs: [
+          "Patch test on the jaw.",
+          "Vitamin C: mornings, then moisturizer if needed, then SPF.",
+          "Niacinamide: morning or night after cleansing, before moisturizer. Few drops only for The Ordinary 10%.",
+          "Shop Ordinary through amazonUrl. Shop Dew Drops through awinGlowRecipeUrl.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Neither serum guarantees a glass-skin filter.",
+          "Oxidized, brown vitamin C should be replaced — it will not help radiance.",
+          "We have not run a private head-to-head crowning one ingredient for every dull face.",
+        ],
+      },
+      {
+        heading: "Routine placement",
+        paragraphs: [
+          "Both sit after cleansing and before heavier creams for many routines.",
+          "SPF is mandatory the same day you chase radiance.",
+          "Exfoliating acids should wait until the serum lane is quiet — see AHA vs BHA for dull skin.",
+        ],
+      },
+      {
+        heading: "Sample two-week decision plan",
+        paragraphs: [
+          "Week one: vitamin C or niacinamide only, three to five mornings, plus SPF.",
+          "Week two: continue if comfortable; do not add the other serum yet.",
+          "Judge comfort and whether makeup sits better — not overnight miracles.",
+          "Free printable 7-Day Glow Reset pairs with a quiet decision week.",
+        ],
+      },
+      {
+        heading: "Storage and stability notes for vitamin C",
+        paragraphs: [
+          "Keep ascorbic formulas away from heat and light when the packaging requires it.",
+          "Discard vitamin C that turns dark brown and smells off.",
+          "Derivatives feel different from pure ascorbic acid — compare using the beginners guide rather than forcing one bottle.",
+        ],
+      },
+      {
+        heading: "Oily versus dry dullness shopping",
+        paragraphs: [
+          "Oily dull: niacinamide often pairs better with gel moisturizers and matte SPF.",
+          "Dry dull: vitamin C under richer cream may feel more comfortable after tolerance builds.",
+          "Combination: you can spot niacinamide on the T-zone later — not required in week one.",
+        ],
+      },
+      {
+        heading: "Irritation triage",
+        paragraphs: [
+          "Stinging that fades can happen. Ongoing burn means stop.",
+          "Do not add an AHA the same week a new vitamin C stings.",
+          "Barrier first if you overdid acids last month.",
+        ],
+      },
+      {
+        heading: "AM versus PM placement",
+        paragraphs: [
+          "Vitamin C is commonly morning with SPF; niacinamide can sit AM or PM.",
+          "If mornings feel crowded, niacinamide at night and vitamin C in the morning is a clean split.",
+          "Do not force both in the same routine week one if your barrier is recovering.",
+        ],
+      },
+      {
+        heading: "Fragrance and essential oils",
+        paragraphs: [
+          "Dew Drops bring fragrance some people love and some people dislike for dullness routines.",
+          "Fragrance-free niacinamide options help if scent triggers sensitivity.",
+          "A scent-free vitamin C derivative can be gentler for reactive dull skin than a strong ascorbic serum.",
+        ],
+      },
+      {
+        heading: "Budget paths that stay honest",
+        paragraphs: [
+          "Drugstore vitamin C plus a plain moisturizer and SPF can be enough before prestige glow serums.",
+          "The Ordinary niacinamide remains a low-cost pore-and-oil support option when dullness comes with shine.",
+          "Glow Recipe Dew Drops are a finish choice more than a high-percentage niacinamide treatment.",
+        ],
+      },
+      {
+        heading: "Decision cheat sheet",
+        paragraphs: [
+          "Choose vitamin C first when uneven tone and outdoor days dominate and your barrier is calm.",
+          "Choose niacinamide first when oil, pores, and barrier comfort dominate.",
+          "Choose neither new active first when your skin is peeling or stinging — moisturizer and SPF only.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "How to fix dull skin for the wider plan.",
+          "How to layer niacinamide and vitamin C when you are ready to combine.",
+          "Best drugstore vitamin C serum and best vitamin C serum for beginners.",
+          "Glow Recipe Dew Drops vs Ordinary niacinamide for finish tradeoffs.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I mix them in the same palm? Better layer separately once each is fine alone.",
+          "Does niacinamide cancel vitamin C? Modern routine advice is more flexible than old forum myths — irritation is the real limiter.",
+          "Is Dew Drops enough niacinamide for oily pores? Maybe for glow; The Ordinary 10% is the stronger oil-control style option.",
+          "Quiz? Yes.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "Combination-friendly picks when dullness is primary.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When oil and congestion travel with a flat, dull look.",
+      },
+    ],
+  },
+  {
+    slug: "aha-vs-bha-for-dull-skin",
+    title: "AHA vs BHA for dull skin",
+    description:
+      "AHA vs BHA for the look of dull skin: glycolic-style surface exfoliation versus salicylic oil-friendly exfoliation, who should pick which, and safe schedules.",
+    eyebrow: "Comparison",
+    intro:
+      "AHA vs BHA for dull skin is the classic surface-radiance versus pore-congestion exfoliant decision. This page compares AHA directions such as The Ordinary Glycolic Acid 7% Exfoliating Toner on Amazon (ASIN B071LTBT9V, tag glowguidelove-20) with BHA directions such as Paula's Choice 2% BHA Liquid via CJ and The Ordinary Salicylic Acid 2% Anhydrous on Amazon (ASIN B09NGJ1PRP). It complements Paula's Choice BHA vs Ordinary salicylic acid. It is not medical advice. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick an AHA (glycolic or similar) if dullness feels like a rough, flat surface and your skin is not highly oily or congested.",
+          "Pick a BHA (salicylic) if dullness comes with blackheads, oily clogging, or makeup that pills on a congested T-zone.",
+          "Start with one acid family two to three nights a week. Do not alternate AHA and BHA every night in week one.",
+          "Affiliate disclosure: Amazon and Paula's Choice CJ links may earn commissions.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "AHA: water-soluble acids that mainly exfoliate the surface — often used for the look of radiance and texture.",
+          "BHA: oil-soluble salicylic acid that can work inside oilier pores — often used for congestion and blackheads.",
+          "Texture: Glycolic toners are watery. Paula's Choice 2% BHA is a thin liquid. Ordinary anhydrous salicylic is more oil-like.",
+          "Sun care: Both increase the need for diligent SPF the next day.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Oily, congested dullness: BHA first — see how to use Paula's Choice 2% BHA and how to control an oily T-zone.",
+          "Normal-to-dry surface dullness: AHA toner may feel more direct for glow goals after patch testing.",
+          "Sensitive or redness-prone: consider waiting, or ask a clinician; acids can worsen flares. See fragrance-free and calming guides if needed.",
+          "Active broken skin: neither leave-on acid until calm.",
+        ],
+      },
+      {
+        heading: "How to trial without wrecking your barrier",
+        paragraphs: [
+          "Cleanse, apply a thin layer on dry skin, wait, moisturize.",
+          "Week one: two nights only. Week two: add a third if comfortable.",
+          "Keep retinoids off the same nights at the beginning.",
+          "Shop Ordinary glycolic and salicylic through verified Amazon ASINs. Shop Paula's Choice BHA through cjPaulasChoiceUrl.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Exfoliation cannot replace sunscreen for lasting radiance.",
+          "Paula's Choice 25% AHA + 2% BHA peel is an advanced step — not a beginner dullness fix. Earn it later if at all.",
+          "We are not prescribing acids for medical hyperkeratosis.",
+        ],
+      },
+      {
+        heading: "Irritation versus progress",
+        paragraphs: [
+          "Flaking at the nose often means too frequent use.",
+          "Persistent burning means stop and moisturize — see how to calm irritated red skin.",
+          "Purging talk online is often irritation; raw skin is not a badge of honor.",
+        ],
+      },
+      {
+        heading: "Sample two-week decision plan",
+        paragraphs: [
+          "Week one: BHA or AHA twice only, plus moisturizer and SPF.",
+          "Week two: continue if calm; judge makeup smoothness and midday dullness.",
+          "Do not add vitamin C, retinol, and the other acid in the same window.",
+          "Free printable 7-Day Glow Reset helps structure a quiet start.",
+        ],
+      },
+      {
+        heading: "Cotton pad versus hands",
+        paragraphs: [
+          "Toner-style AHAs are often swept with a pad; do not scrub.",
+          "BHA liquids can be patted with clean hands to reduce waste.",
+          "Avoid the eye contour with both.",
+        ],
+      },
+      {
+        heading: "Neck and chest",
+        paragraphs: [
+          "If you extend AHA to the neck, be extra conservative and diligent with SPF.",
+          "BHA on the chest for congestion is optional and should stay infrequent at first.",
+          "Do not use body peels on the face.",
+        ],
+      },
+      {
+        heading: "Advanced peels are not beginners",
+        paragraphs: [
+          "Paula's Choice 25% AHA + 2% BHA peel via CJ is for experienced users with healthy barriers — not a first dullness purchase.",
+          "Earn strong peels after months of mild leave-ons, if ever.",
+          "Clinic peels belong with professionals.",
+        ],
+      },
+      {
+        heading: "Photo habits after AHA",
+        paragraphs: [
+          "SPF is non-negotiable the morning after glycolic use.",
+          "Skip intentional tanning plans during AHA weeks.",
+          "If you spend a beach day outdoors, pause strong AHA the night before.",
+        ],
+      },
+      {
+        heading: "Congestion that looks like dullness",
+        paragraphs: [
+          "Blackheads and closed comedones can mute light reflection — BHA may help more than vitamin C alone.",
+          "Do not pick at congestion while waiting for acids to work.",
+          "If cysts are painful, see a clinician rather than increasing acid strength.",
+        ],
+      },
+      {
+        heading: "Paula's Choice path note",
+        paragraphs: [
+          "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant is the usual CJ path to /skin-perfecting-2pct-bha-liquid-exfoliant/201.html.",
+          "Dermstore search via Rakuten is a backup if you prefer that cart.",
+          "How to use Paula's Choice 2% BHA is the deeper usage guide once you own the bottle.",
+        ],
+      },
+      {
+        heading: "Sample four-week schedule",
+        paragraphs: [
+          "Week 1: one AHA or one BHA night, moisturizer after, SPF daily.",
+          "Week 2: same acid twice weekly if skin stayed calm.",
+          "Week 3 to 4: hold the schedule. Do not add a second acid type yet.",
+          "If irritation appears, stop acids for a week and restart slower.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "How to fix dull skin for the non-exfoliation basics.",
+          "Paula's Choice BHA vs Ordinary salicylic acid for BHA bottle choice.",
+          "Salicylic acid vs benzoyl peroxide if acne inflammation is the real issue.",
+          "How to use Paula's Choice 2% BHA for application detail.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use AHA and BHA on alternate nights forever? Some advanced users do after months of tolerance — not a week-one plan.",
+          "Is glycolic 7% strong? It is a real leave-on AHA — patch test and do not use on compromised skin.",
+          "Can oily skin use AHA? Yes if congestion is not the main issue; many oily users still prefer BHA first.",
+          "Quiz? Yes.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "Includes stronger exfoliation options when dullness is the quiz concern.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "BHA-forward when oil and congestion drive a dull look.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-control-an-oily-t-zone",
+    title: "How to control an oily T-zone",
+    description:
+      "Practical habits for an oily T-zone: cleansing, lightweight moisture, niacinamide, BHA, matte SPF, and blotting — without wrecking your barrier.",
+    eyebrow: "Oily skin",
+    intro:
+      "How to control an oily T-zone is less about stripping your forehead and more about a light routine you can repeat. This guide covers gentle cleansing, oil-free moisture, niacinamide, optional BHA, and clear SPF options such as Supergoop Unseen via Rakuten, with Amazon and Paula's Choice CJ links where they fit. It complements the oily skin routine and best lightweight moisturizer for oily skin. It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Map the T-zone without punishing the cheeks",
+        paragraphs: [
+          "The T-zone is forehead, nose, and chin. Cheeks can be normal or dry while the center shines — that is combination skin.",
+          "Treat the oily zones with lighter textures; do not sandpaper the whole face because the nose is shiny.",
+          "Best moisturizer for combination skin helps if cheeks flake while the T-zone glistens.",
+          "Affiliate disclosure: we may earn commissions on qualifying purchases.",
+        ],
+      },
+      {
+        heading: "Cleanse once or twice — not five times",
+        paragraphs: [
+          "Morning: rinse or a gentle cleanse. Night: cleanse to remove SPF and oil.",
+          "Squeaky-clean foaming marathons often rebound into more oil.",
+          "See best cleanser for oily acne-prone skin and CeraVe vs Cetaphil cleanser for bottle choices.",
+          "Double cleanse only if you wear heavy makeup or water-resistant SPF — second step still gentle.",
+        ],
+      },
+      {
+        heading: "Light moisture and SPF on the center of the face",
+        paragraphs: [
+          "Use a gel or oil-free moisturizer — Paula's Choice CLEAR via CJ is a frequent fit.",
+          "Supergoop Unseen SPF 50 via Rakuten is a clear finish many oily T-zones prefer; Dermstore search can locate it too.",
+          "Powder SPF or blotting papers are helpers, not replacements for a base sunscreen layer.",
+          "See Supergoop Unseen vs La Roche-Posay Anthelios if you are choosing lotion versus clear primer-like SPF.",
+        ],
+      },
+      {
+        heading: "Actives that target the look of oil",
+        paragraphs: [
+          "Niacinamide serum mornings — see niacinamide for oily skin and pores.",
+          "BHA a few nights a week on the T-zone or full face if tolerated — see how to use Paula's Choice 2% BHA.",
+          "Do not add benzoyl peroxide, BHA, and retinol on the same night while learning.",
+          "Spot treatments belong on spots, not as all-over T-zone paint every morning.",
+        ],
+      },
+      {
+        heading: "Daytime blotting habits",
+        paragraphs: [
+          "Blotting papers beat constant washing at your desk.",
+          "Press, do not rub, so you do not disturb SPF completely — reapply SPF when outdoors for long stretches.",
+          "Mattifying primers are optional; test for pilling over Unseen-style SPF.",
+          "Hair products dripping onto the forehead can mimic a skincare oil problem.",
+        ],
+      },
+      {
+        heading: "Sample beginner week for T-zone control",
+        paragraphs: [
+          "Days 1 to 3: cleanser, lightweight moisturizer, SPF only.",
+          "Days 4 to 7: add niacinamide mornings if calm.",
+          "Week two: add BHA twice at night if still comfortable.",
+          "Free printable 7-Day Glow Reset after the quiz keeps week one short.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "You cannot permanently switch off sebum with OTC skincare.",
+          "Hormonal shifts, heat, and some medications increase oil — discuss patterns with a clinician if sudden or severe.",
+          "Painful cystic breakouts along the T-zone need medical care, not only blotting papers.",
+        ],
+      },
+      {
+        heading: "Workout and heat days",
+        paragraphs: [
+          "Cleanse after sweaty workouts with a gentle wash, then moisturize lightly.",
+          "Do not stack a BHA night immediately after a hot yoga class if your face is flushed and stingy.",
+          "Hats help on sunny walks so you are not tempted to skip SPF for shine reasons.",
+        ],
+      },
+      {
+        heading: "Diet and hormones without fake cures",
+        paragraphs: [
+          "Some people notice dairy or high-glycemic patterns relate to breakouts — that is personal, not a universal rule from this guide.",
+          "Hormonal T-zone oil around cycles is common; track patterns for a clinician if severe.",
+          "Detox teas are not an oily-skin routine.",
+        ],
+      },
+      {
+        heading: "Phone and pillowcase hygiene",
+        paragraphs: [
+          "Wipe your phone screen; it sits on your oily cheek.",
+          "Change pillowcases regularly so oil and product residue do not sit on the T-zone overnight.",
+          "Hair bangs soaked in product can transfer grease to the forehead.",
+        ],
+      },
+      {
+        heading: "Blotting without wrecking SPF",
+        paragraphs: [
+          "Press blotting paper; do not drag it across sunscreen.",
+          "After blotting, a light powder SPF can refresh coverage on the nose.",
+          "Carrying a mini gel moisturizer helps if cheeks feel tight after multiple blots.",
+        ],
+      },
+      {
+        heading: "Beginner oily week plan",
+        paragraphs: [
+          "Days 1–7: cleanser, moisturizer, SPF only — learn your baseline shine.",
+          "Days 8–14: add niacinamide once daily if skin feels calm.",
+          "Days 15+: consider one BHA night weekly if pores look congested, not if the barrier is angry.",
+        ],
+      },
+      {
+        heading: "What not to buy first",
+        paragraphs: [
+          "Skip pore vacuums and harsh scrubs as your first oily T-zone fix.",
+          "Skip five oil-control primers before you own a gel moisturizer and a daily SPF.",
+          "Skip stacking retinol, BHA, and a strong AHA in the same week as a beginner.",
+        ],
+      },
+      {
+        heading: "Zone moisturizing without drama",
+        paragraphs: [
+          "Use a gel on the full face, then a pea-size richer cream only on dry cheek edges if needed.",
+          "Do not leave the T-zone bare while over-creaming the cheeks — that mismatch often increases shine by noon.",
+          "If bangs touch the forehead, keep them clean so product and oil do not recirculate.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Oily skin routine for the full map.",
+          "Best lightweight moisturizer for oily skin.",
+          "Niacinamide for oily skin and pores.",
+          "Dehydrated oily skin routine if you are tight and shiny.",
+          "How to get rid of closed comedones if bumps drive T-zone texture.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Should I moisturize the T-zone? Usually yes — use a thinner layer than on dry cheeks if needed.",
+          "Can I skip SPF to look less shiny? No. Pick a lighter finish instead.",
+          "Is ice rolling required? Optional at best; temperature tricks are not a routine.",
+          "Quiz? Yes — especially for combination answers.",
+          "Solvi? iPhone users may see an optional AI skin-analysis CTA; it is a shopping aid, not a diagnosis.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Oily, congestion-leaning products that still include moisturizer and SPF.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "When the T-zone is oily and the rest of the face looks dull.",
       },
     ],
   }

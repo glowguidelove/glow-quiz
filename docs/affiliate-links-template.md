@@ -161,3 +161,16 @@ paulas-choice-clinical-1-retinol: "https://www.anrdoezrs.net/click-101724771-152
 | `ordinary-niacinamide` | The Ordinary | Niacinamide 10% + Zinc 1% | `https://www.amazon.com/dp/B01MDTVZTZ` | Amazon (existing) |
 | `skin1004-centella-ampoule` | SKIN1004 | Madagascar Centella Ampoule | `https://www.amazon.com/dp/B07ZKHPV9Y` | Amazon |
 | `cetaphil-gentle-cleanser` | Cetaphil | Gentle Skin Cleanser | `https://www.amazon.com/dp/B0014CQ90I` | Amazon |
+
+
+## Batch 9 — oily skin & dullness (guides only)
+
+| Key | Brand | Product | Canonical URL | Notes |
+|---|---|---|---|---|
+| `paulas-choice-clear-moisturizer` | Paula's Choice | CLEAR Oil-Free Moisturizer | `https://www.paulaschoice.com/clear-oil-free-moisturizer/380.html` | CJ (existing) |
+| `glow-recipe-pink-juice` | Glow Recipe | Pink Juice Moisturizer | `https://www.glowrecipe.com/products/watermelon-glow-pink-juice-oil-free-refillable-moisturizer` | Awin (existing) |
+| `ordinary-niacinamide` | The Ordinary | Niacinamide 10% + Zinc 1% | `https://www.amazon.com/dp/B01MDTVZTZ` | Amazon (existing) |
+| `glow-recipe-dew-drops` | Glow Recipe | Niacinamide Dew Drops | Glow Recipe official Dew Drops PDP | Awin |
+| `ordinary-glycolic-7` | The Ordinary | Glycolic Acid 7% Exfoliating Toner | `https://www.amazon.com/dp/B071LTBT9V` | Amazon |
+| `ordinary-salicylic-2` | The Ordinary | Salicylic Acid 2% Anhydrous | `https://www.amazon.com/dp/B09NGJ1PRP` | Amazon (existing) |
+| `paulas-choice-bha` | Paula's Choice | 2% BHA Liquid | `https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201.html` | CJ (existing) |
