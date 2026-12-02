@@ -120,3 +120,30 @@ Send this block back (filled) in chat or commit the file—either way is easy to
 - **Non-Amazon programs**: If you only have Sephora/Rakuten/etc. for some brands, paste that URL under the same key—the merge step does not require Amazon.
 - **`ordinary-salicylic-2`**: Replaces the old **`tula-clear-it-up`** slot in the Gentle Clarifier routine; add image asset `public/products/ordinary-salicylic.jpg` if you use local images.
 - **`ordinary-mineral-uv-spf15`**: Now **Neutrogena** Ultra Gentle SPF 30 (`B0GHD8QSJM`). Add `public/products/neutrogena-ultra-gentle-spf.jpg` if you use local images.
+
+
+## Guide batch 7 additions (dark spots / aging / comparisons)
+
+| Product key | Brand | Product | Canonical PDP / merchant | Network |
+|-------------|-------|---------|--------------------------|---------|
+| `supergoop-unseen-spf40` | Supergoop! | Unseen Sunscreen SPF 50 | `https://supergoop.com/products/unseen-sunscreen-spf-50` | Rakuten (existing) |
+| `missha-glow-weightless-spf50` | MISSHA | Glow Weightless Priming Sunscreen SPF50+ | `https://www.misshaus.com/products/missha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin` | Awin (existing in products.ts) |
+| `anthelios-uv-hydra-spf50` | La Roche-Posay | Anthelios UV Hydra Sunscreen SPF 50 | `https://www.amazon.com/dp/B0CM4JVK6H` | Amazon |
+| `good-molecules-discoloration` | Good Molecules | Discoloration Correcting Serum | `https://www.amazon.com/dp/B08RJ4ZHXJ` | Amazon |
+| `ordinary-alpha-arbutin` | The Ordinary | Alpha Arbutin 2% + HA | `https://www.amazon.com/dp/B06XCZFCFZ` | Amazon (existing) |
+| `glow-recipe-guava-txa` | Glow Recipe | Guava Vitamin C Dark Spot Serum | `https://www.glowrecipe.com/products/guava-vitamin-c-dark-spot-serum` | Awin |
+| `ordinary-azelaic-10` | The Ordinary | Azelaic Acid Suspension 10% | `https://www.amazon.com/dp/B06WD5J8KY` | Amazon (existing) |
+| `paulas-choice-azelaic-10` | Paula's Choice | 10% Azelaic Acid Booster | `https://www.paulaschoice.com/10pct-azelaic-acid-booster/775.html` | CJ |
+| `cerave-resurfacing-retinol` | CeraVe | Resurfacing Retinol Serum | `https://www.amazon.com/dp/B07VWSN95S` | Amazon |
+| `ordinary-retinol-02` | The Ordinary | Retinol 0.2% in Squalane | `https://www.amazon.com/dp/B077DWJ4H5` | Amazon |
+| `paulas-choice-clinical-1-retinol` | Paula's Choice | CLINICAL 1% Retinol Treatment | `https://www.paulaschoice.com/clinical-1pct-retinol-treatment/801.html` | CJ |
+
+```text
+anthelios-uv-hydra-spf50: "https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20"
+good-molecules-discoloration: "https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20"
+glow-recipe-guava-txa: "https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum"
+paulas-choice-azelaic-10: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html"
+cerave-resurfacing-retinol: "https://www.amazon.com/dp/B07VWSN95S?tag=glowguidelove-20"
+ordinary-retinol-02: "https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20"
+paulas-choice-clinical-1-retinol: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1pct-retinol-treatment%2F801.html"
+```

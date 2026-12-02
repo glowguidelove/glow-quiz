@@ -177,7 +177,7 @@ export const guides: Guide[] = [
         heading: "What actually moves the needle",
         paragraphs: [
           "Wear a broad-spectrum SPF 30 or higher on the face every day you go outside, including cloudy days and errands. Reapply if you are outside for hours. This is the step that keeps new spots from forming while older ones fade. For marks left after pimples, a focused plan for acne dark spots adds patience and one brightening step on top of SPF.",
-          "Ingredients with a track record for uneven tone include vitamin C, azelaic acid, and alpha arbutin. Use one, not all three at full strength on night one. If you are adding vitamin C, drugstore options can work if they use a stable form in protective packaging.",
+          "Ingredients with a track record for uneven tone include vitamin C, azelaic acid, and alpha arbutin. Use one, not all three at full strength on night one. If you are adding vitamin C, drugstore options can work if they use a stable form in protective packaging. For the arbutin versus tranexamic fork, see tranexamic acid vs alpha arbutin. Daily SPF habits are covered in best sunscreen for dark spots.",
           "Spots that are new, irregular, or changing shape should be looked at by a dermatologist before you try to bleach them at home.",
         ],
       },
@@ -279,7 +279,7 @@ export const guides: Guide[] = [
       "When to use a retinol, how often to start, and which step it replaces. Not a medical prescription.",
     eyebrow: "Retinol",
     intro:
-      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both.",
+      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both. Beginners over 40 can start with the best retinol for beginners over 40 guide, and compare CeraVe Resurfacing retinol vs Paula's Choice 1% retinol before jumping to a strong CLINICAL formula.",
     sections: [
       {
         heading: "The order",
@@ -4604,6 +4604,1007 @@ export const guides: Guide[] = [
         id: "oily-acne-clinical-budget",
         title: "The Breakout Fighter",
         blurb: "When oily, breakout-prone skin still needs a cleanser that does not strip.",
+      },
+    ],
+  },
+  {
+    slug: "best-sunscreen-for-dark-spots",
+    title: "Best sunscreen for dark spots",
+    description:
+      "How to pick a daily sunscreen when dark spots and uneven tone are the goal: finish, filters, reapplication, and shoppable options.",
+    eyebrow: "Dark spots",
+    intro:
+      "The best sunscreen for dark spots is the broad-spectrum SPF you will wear every morning — not a specialty jar that sits unopened. UV is the trigger that keeps pigment looking darker. This guide covers finishes that work under makeup, options from Supergoop, MISSHA, and drugstore Anthelios on Amazon, and how SPF fits with brightening serums. It complements the dark spots routine guide and how to fade acne dark spots guides. It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Why SPF outranks every brightening serum",
+        paragraphs: [
+          "Dark spots from sun, acne marks, and uneven tone all look worse when UV keeps signaling pigment. A serum without daily sunscreen is an incomplete plan.",
+          "Broad-spectrum SPF 30 or higher is the baseline. SPF 50 is a practical daily target for face products many people already like.",
+          "Reapplication outdoors still matters. One thin swipe at 7 a.m. does not cover a noon walk.",
+          "This is habit advice, not a cure for melasma or medical pigment disorders. Stubborn patches deserve a dermatologist visit.",
+        ],
+      },
+      {
+        heading: "What to look for when tone is the concern",
+        paragraphs: [
+          "Finish you will repeat: invisible or sheer beats chalky if chalky makes you skip.",
+          "Non-comedogenic labeling helps if pores clog easily, but your face is the real test.",
+          "Fragrance-free is safer next to brightening actives that already sting some people.",
+          "Pair SPF with one brightening step at most while you learn — vitamin C, azelaic, arbutin, or tranexamic — not five.",
+        ],
+      },
+      {
+        heading: "Product options you can shop",
+        paragraphs: [
+          "Supergoop Unseen Sunscreen SPF 50 is a clear, primer-like chemical SPF popular for oily and combination skin. Shop via our Rakuten Supergoop helper and Dermstore search for retailer backups.",
+          "MISSHA Glow Weightless Priming Sunscreen SPF50+ is a verified misshaus.com daily SPF through our misshaLink Awin helper — useful if you like a soft-blur K-beauty finish.",
+          "La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 is a lightweight drugstore face lotion on Amazon (ASIN B0CM4JVK6H, tag glowguidelove-20) when you want lotion slip without prestige pricing.",
+          "Mineral path: if chemical filters sting, use a zinc-forward face SPF you tolerate. See best mineral sunscreen for sensitive skin rather than forcing Unseen.",
+          "Pick one SPF bottle and finish it. Switching weekly hides what actually gets worn.",
+        ],
+      },
+      {
+        heading: "Morning routine built around SPF",
+        paragraphs: [
+          "Cleanse or rinse. Optional antioxidant or brightening serum. Moisturizer if you need it. Sunscreen last.",
+          "Makeup goes after SPF has settled. If pilling happens, use less serum or wait longer.",
+          "For dark-spot serums, see tranexamic acid vs alpha arbutin and the vitamin C for beginners guides after SPF is consistent.",
+          "Night is when many people use azelaic or retinoids. SPF still earns the morning slot.",
+        ],
+      },
+      {
+        heading: "Mistakes that keep spots looking darker",
+        paragraphs: [
+          "Skipping cloudy-day SPF.",
+          "Using body sunscreen sticks as a full-face dose without enough product.",
+          "Layering three acids under SPF on week one and blaming the sunscreen for redness.",
+          "Buying tinted SPF for a friend and never opening your own bottle.",
+        ],
+      },
+      {
+        heading: "Who this guide is for",
+        paragraphs: [
+          "Quiz answers that named dark spots or dullness as the main concern.",
+          "People fading post-acne marks who already read how to fade acne dark spots.",
+          "People comparing Unseen vs Anthelios who still need the why-SPF-matters framing for pigment.",
+        ],
+      },
+      {
+        heading: "Sample week to lock the habit",
+        paragraphs: [
+          "Days 1 to 3: wear only cleanser, moisturizer, SPF. No new actives.",
+          "Days 4 to 7: keep SPF daily; add one brightening serum if skin is calm.",
+          "Photograph cheeks in the same light on day 1 and day 7 — you are measuring habit, not miracles.",
+          "Email your quiz results to get the 7-Day Glow Reset printable if you want a structured calm week.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Sunscreen reduces UV-driven darkening; it does not erase deep pigment overnight.",
+          "We are not ranking filters with a private lab score. Wearability wins.",
+          "Melasma-like patches that worsen in heat need clinician guidance beyond OTC SPF tips.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "A skincare routine for dark spots for the wider shelf.",
+          "How to get rid of melasma at home for careful at-home limits and when to see a dermatologist.",
+          "Best Korean sunscreen for daily wear if you want more K-beauty SPF texture notes.",
+          "Supergoop Unseen for oily skin if finish is your only question.",
+        ],
+      },
+      {
+        heading: "Finish notes for makeup wearers",
+        paragraphs: [
+          "Unseen can replace a silicone primer for some oily faces. Apply enough product — elegance does not mean a rice-grain amount.",
+          "MISSHA priming SPF suits people who want a soft-focus look before tinted moisturizer.",
+          "Anthelios UV Hydra needs a minute to settle under foundation for many users.",
+          "If every chemical SPF stings, stop the experiment and move to mineral formulas rather than rotating three chemical bottles.",
+        ],
+      },
+      {
+        heading: "Brightening serums under SPF",
+        paragraphs: [
+          "Vitamin C in the morning under SPF is a common pair once each is tolerated.",
+          "Alpha arbutin or tranexamic serums can sit under moisturizer and SPF — see that comparison.",
+          "Azelaic is often easier at night so mornings stay SPF-focused.",
+          "Never skip moisturizer on dry days just because SPF feels hydrating enough.",
+        ],
+      },
+      {
+        heading: "Travel and heat",
+        paragraphs: [
+          "Hot cars degrade sunscreen. Do not store bottles on a dashboard.",
+          "Travel sizes help you keep the same SPF formula on trips instead of relying on unknown hotel lotion.",
+          "Beach days need water-resistant products and real reapplication — daily face SPF alone is not a swim plan.",
+        ],
+      },
+      {
+        heading: "Neck, ears, and hands",
+        paragraphs: [
+          "Face SPF alone does not protect the neck and hands that show sun spots first for many adults.",
+          "Ears and the part line matter outdoors. Hats help but do not replace product.",
+          "If you dislike face SPF on the neck, keep a second bottle you will actually use there.",
+        ],
+      },
+      {
+        heading: "Cloud cover myths",
+        paragraphs: [
+          "Clouds still pass UV. Pigment does not take a day off for gray weather.",
+          "Car windows block some UVB and less UVA depending on glass. Daily face SPF remains useful for drivers.",
+          "Phone reminders beat memory for reapplication on park days.",
+        ],
+      },
+      {
+        heading: "Free printable and quiz",
+        paragraphs: [
+          "Take the quiz so moisturizer and treatment steps match your dark-spot concern.",
+          "Email capture after the quiz unlocks the free printable 7-Day Glow Reset.",
+          "Affiliate disclosure: Supergoop (Rakuten), MISSHA (Awin), Amazon, and Dermstore links may earn commissions.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is SPF 100 necessary? Not for most daily indoor-outdoor routines. Consistent SPF 30 to 50 used well beats unused SPF 100.",
+          "Can I use Unseen with vitamin C? Often yes after each is tolerated alone. Wait between layers if you pill.",
+          "Does mineral SPF work for dark spots too? Yes if you apply enough. Cast preference is personal.",
+          "What about Korean SPF? MISSHA and the Korean sunscreen guide cover that lane.",
+          "Quiz? Yes — match moisturizer and treatments around the SPF you will wear.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-darkspots-clinical",
+        title: "The Spot Eraser",
+        blurb: "A brightening-leaning routine when uneven tone is the main goal.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "Combination-friendly picks when dullness and tone travel together.",
+      },
+    ],
+  },
+  {
+    slug: "tranexamic-acid-vs-alpha-arbutin",
+    title: "Tranexamic acid vs alpha arbutin",
+    description:
+      "Tranexamic acid vs alpha arbutin for the look of dark spots: quick verdict, comparison table, who should pick which, and honest FAQ.",
+    eyebrow: "Comparison",
+    intro:
+      "Tranexamic acid vs alpha arbutin is a common dark-spot serum fork. This page compares Good Molecules Discoloration Correcting Serum (tranexamic acid derivative plus niacinamide) on Amazon (ASIN B08RJ4ZHXJ, tag glowguidelove-20) with The Ordinary Alpha Arbutin 2% + HA on Amazon (ASIN B06XCZFCFZ). Glow Recipe Guava Vitamin C Dark Spot Serum via Awin is noted as another tranexamic-containing option. This is shopping guidance for the look of uneven tone, not a melasma cure. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick a tranexamic-forward serum like Good Molecules Discoloration Correcting Serum if you want tone-evening support with niacinamide in one bottle and a budget Amazon path.",
+          "Pick The Ordinary Alpha Arbutin 2% + HA if you want a simple, fragrance-free watery serum centered on alpha arbutin with hyaluronic acid.",
+          "Pick Glow Recipe Guava Vitamin C Dark Spot Serum via our Awin helper if you want vitamin C forms plus tranexamic acid in a prestige texture — after a patch test.",
+          "Do not debut both new bottles on night one. Sunscreen stays non-negotiable either way.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: Good Molecules and The Ordinary sit in budget-to-mid drugstore Amazon pricing. Glow Recipe sits higher on the brand site via Awin.",
+          "Key ingredients: Good Molecules uses a tranexamic acid derivative with niacinamide. The Ordinary uses 2% alpha arbutin plus hyaluronic acid. Guava serum combines multiple vitamin C forms with tranexamic acid and other brightening supports.",
+          "Skin types: all three can suit many skin types when well tolerated. Reactive skin should patch test and keep the base routine short.",
+          "Texture: Ordinary arbutin is thin and watery. Good Molecules is a lightweight serum. Guava is a silky gel-serum with a distinctive finish.",
+          "Pros for tranexamic lane: popular for the look of discoloration and post-acne marks; pairs with the dark spots routine guide mindset. Cons: derivative percentages vary by brand; results are slow and SPF-dependent.",
+          "Pros for alpha arbutin: focused ingredient story, easy Amazon access, hydrating HA support. Cons: alone it will not outrun daily sun; some people want a multi-ingredient serum instead.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Choose Good Molecules TXA serum if you also like niacinamide and want one brightening bottle.",
+          "Choose Ordinary alpha arbutin if you prefer minimal formulas and already use a separate moisturizer.",
+          "Choose Guava Vitamin C if vitamin C plus tranexamic is the story you want and you accept the price and texture.",
+          "If marks are only from old pimples, also read how to fade acne dark spots so you do not skip SPF and patience.",
+        ],
+      },
+      {
+        heading: "How to trial either ingredient family",
+        paragraphs: [
+          "Patch test on the jaw for two nights.",
+          "Use once daily at first, then twice if comfortable.",
+          "Morning: serum, moisturizer, sunscreen. Night: serum, moisturizer.",
+          "Hold new retinoids and strong acids for two weeks while you learn the brightener.",
+        ],
+      },
+      {
+        heading: "Routine partners that matter more than the debate",
+        paragraphs: [
+          "Best sunscreen for dark spots habits beat serum brand loyalty.",
+          "Azelaic acid can be a separate lane — see Paula's Choice vs Ordinary azelaic if that is your next comparison.",
+          "Vitamin C beginners should stabilize SPF before stacking Guava and arbutin together.",
+          "Barrier repair first if your face is currently stinging from everything.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Neither ingredient is a prescription melasma protocol. See the melasma at-home guide for careful limits and dermatologist cues.",
+          "We do not claim a private head-to-head clinical winner.",
+          "Stop for rash, swelling, or worsening pigment and seek care if needed.",
+        ],
+      },
+      {
+        heading: "Sample two-week decision plan",
+        paragraphs: [
+          "Week 1: patch test and four to five applications of one serum only.",
+          "Week 2: daily use if calm, with ruthless SPF.",
+          "End of week 2: keep, switch, or simplify — do not stack both new serums yet.",
+          "Photograph in the same light; tone changes are subtle.",
+        ],
+      },
+      {
+        heading: "Shopping and authenticity",
+        paragraphs: [
+          "Good Molecules and The Ordinary: verify Amazon packaging and seller clarity; use tag glowguidelove-20.",
+          "Glow Recipe: resolve to glowrecipe.com through awinGlowRecipeUrl.",
+          "Avoid unlabeled brightening ampules with impossible claims.",
+          "Check period-after-opening guidance and discard odd-smelling product.",
+        ],
+      },
+      {
+        heading: "Ingredient roles in plain language",
+        paragraphs: [
+          "Tranexamic acid topicals are popular in discoloration serums aimed at the look of uneven tone and marks.",
+          "Alpha arbutin is used to support a brighter, more even-looking complexion over time.",
+          "Neither replaces sunscreen. UV keeps writing new pigment stories.",
+          "Niacinamide in Good Molecules may help oil and barrier comfort for some users while the tranexamic derivative works on tone appearance.",
+        ],
+      },
+      {
+        heading: "Layering map",
+        paragraphs: [
+          "Watery arbutin first, richer cream second.",
+          "If using Guava Vitamin C, keep the first week free of new acids.",
+          "Retinol nights should wait until the brightener is quiet for two weeks.",
+          "MISSHA First Essence can hydrate in the morning if you like K-beauty water layers.",
+        ],
+      },
+      {
+        heading: "Myths",
+        paragraphs: [
+          "Myth: more bottles fade faster. Irritation often slows progress.",
+          "Myth: arbutin works overnight. Expect weeks with photos.",
+          "Myth: tranexamic serums are the same as oral medication. They are not.",
+        ],
+      },
+      {
+        heading: "Pairing with vitamin C carefully",
+        paragraphs: [
+          "Glow Recipe Guava Vitamin C Dark Spot Serum via Awin combines vitamin C with tranexamic messaging — treat it as one active step, not a free pass to add three more brighteners.",
+          "The Ordinary Alpha Arbutin can sit under a separate vitamin C for some calm skins, but beginners should pick one new bottle per fortnight.",
+          "If stinging starts, drop to moisturizer and SPF for a week before retrying.",
+        ],
+      },
+      {
+        heading: "Photo tracking without obsession",
+        paragraphs: [
+          "Same bathroom light, same angle, weekly photos beat mirror anxiety.",
+          "Expect subtle evening of tone over weeks, not a filter effect overnight.",
+          "If melasma-like patches deepen, pause DIY stacking and book a dermatologist.",
+        ],
+      },
+      {
+        heading: "Free printable and quiz",
+        paragraphs: [
+          "Match the rest of the shelf with the quiz after you pick one brightener.",
+          "The free printable 7-Day Glow Reset is useful when you want a quiet week before adding a serum.",
+          "Affiliate disclosure: Amazon and Glow Recipe Awin links may earn commissions.",
+        ],
+      },
+      {
+        heading: "What we are not claiming",
+        paragraphs: [
+          "Neither serum is a melasma cure or a substitute for clinician care.",
+          "Good Molecules uses a tranexamic acid derivative — read the label rather than assuming it matches every other tranexamic product.",
+          "Glow Recipe Guava via Awin is a prestige multi-ingredient option, not a requirement.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use tranexamic acid and arbutin together later? Sometimes, on a staggered schedule after each is fine alone.",
+          "Is Good Molecules the same as prescription tranexamic? No. Strengths and forms differ; prescriptions belong with clinicians.",
+          "Does arbutin bleach skin? It is used cosmetically for the look of dark spots; follow label use and SPF.",
+          "What if I am pregnant? Ask a clinician which topicals are appropriate for you.",
+          "Quiz? Yes, after you know which brightener you tolerate.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-darkspots-clinical",
+        title: "The Spot Eraser",
+        blurb: "Brightening-leaning products when uneven tone is the priority.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "When dullness and discoloration show up together.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-rid-of-melasma-at-home",
+    title: "How to get rid of melasma at home",
+    description:
+      "Careful at-home habits for the look of melasma: daily SPF, gentle brighteners, what not to do, and when to see a dermatologist.",
+    eyebrow: "Dark spots",
+    intro:
+      "How to get rid of melasma at home is a search full of overpromises. Melasma is a pigment pattern that often needs professional care, and over-the-counter products alone may only support the look of tone while sun protection does the real prevention work. This guide covers conservative habits, gentle shoppable brighteners, and clear cues to see a dermatologist. It is not a diagnosis, prescription plan, or guarantee of clearance. Take the quiz for general routine matching after you understand the limits.",
+    sections: [
+      {
+        heading: "Start with honesty, not a miracle serum",
+        paragraphs: [
+          "Melasma often appears as symmetrical patches on cheeks, forehead, or upper lip and can worsen with sun and heat.",
+          "At-home care can support comfort and the look of uneven tone. It does not replace evaluation when pigment is deep, spreading, or unclear.",
+          "See a dermatologist if patches are new, changing, painful, or not improving with careful SPF — especially before trying strong bleaching products.",
+          "Pregnancy-related pigment questions belong with your clinician, not an affiliate article.",
+        ],
+      },
+      {
+        heading: "The non-negotiable: daily sun behavior",
+        paragraphs: [
+          "Broad-spectrum sunscreen every morning is the foundation. See best sunscreen for dark spots for finish options from Supergoop, MISSHA, and Anthelios on Amazon.",
+          "Hats and shade help when heat itself seems to darken patches for you.",
+          "Reapply when outdoors. Skipping SPF undoes brightening serums quickly.",
+          "Visible light and heat management matter for some people; ask a dermatologist how that applies to you.",
+        ],
+      },
+      {
+        heading: "Gentle OTC supports people try",
+        paragraphs: [
+          "Alpha arbutin: The Ordinary Alpha Arbutin 2% + HA on Amazon (ASIN B06XCZFCFZ, tag glowguidelove-20) is a simple watery option for the look of dark spots.",
+          "Tranexamic-forward serum: Good Molecules Discoloration Correcting Serum on Amazon (ASIN B08RJ4ZHXJ) pairs a tranexamic derivative with niacinamide.",
+          "Azelaic acid: The Ordinary Azelaic Acid Suspension 10% (ASIN B06WD5J8KY) or Paula's Choice 10% Azelaic Acid Booster via CJ can support the look of uneven tone for some users after patch testing.",
+          "Vitamin C: a stable beginner serum in the morning under SPF — see best vitamin C serum for beginners.",
+          "Introduce one active at a time. Aggressive stacking is a common way people irritate pigment-prone skin.",
+        ],
+      },
+      {
+        heading: "What not to do at home",
+        paragraphs: [
+          "Do not scrape, ice-burn, or use unknown internet peels on the face.",
+          "Do not use high-strength acids daily because a forum promised fast fading.",
+          "Do not skip moisturizer while chasing brightness; barrier damage can worsen the look of tone.",
+          "Do not treat every brown mark as melasma. Post-acne marks and sun freckles are different patterns — see how to fade acne dark spots when breakouts left the color.",
+        ],
+      },
+      {
+        heading: "A conservative four-week home plan",
+        paragraphs: [
+          "Week 1: cleanser, moisturizer, SPF only. Photograph patches in the same light.",
+          "Week 2: add one brightener three to five days if calm.",
+          "Weeks 3 to 4: continue SPF without fail; keep the single brightener; book a derm visit if patches deepen or spread.",
+          "Use the 7-Day Glow Reset printable after quiz email signup if you need a structured calm week before actives.",
+        ],
+      },
+      {
+        heading: "When home care is not enough",
+        paragraphs: [
+          "Dermatologists can discuss prescription topicals, procedures, and whether your pattern is melasma versus something else.",
+          "Bring a list of products you already tried and photos in consistent lighting.",
+          "Stopping sun protection after a clinic visit is a common setback.",
+          "Online shopping cannot replace that visit when pigment is complex.",
+        ],
+      },
+      {
+        heading: "Related GlowGuide pages",
+        paragraphs: [
+          "Dark spots routine for general uneven tone shopping.",
+          "Tranexamic acid vs alpha arbutin for the serum fork.",
+          "Best sunscreen for dark spots for SPF wearability.",
+          "Azelaic acid routine for beginners if that is your chosen active.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "We do not claim OTC products erase melasma.",
+          "Language here stays about the look of pigment and supportive habits.",
+          "If anything hurts, oozes, or changes oddly, seek care promptly.",
+        ],
+      },
+      {
+        heading: "Heat, hormones, and triggers to discuss with a clinician",
+        paragraphs: [
+          "Some people notice darkening after heat exposure even with sunscreen. That pattern is worth mentioning to a dermatologist.",
+          "Hormonal shifts can influence pigment; do not self-adjust hormones based on a skincare blog.",
+          "Fragranced essential-oil brightening oils are a common irritation source — prefer simple formulas while learning.",
+        ],
+      },
+      {
+        heading: "Makeup and camouflage notes",
+        paragraphs: [
+          "Color-correcting makeup can help confidence while you work with a clinician. Removal must stay gentle.",
+          "Do not scrub to force pigment off. Friction can worsen the look of marks for some people.",
+          "Tinted SPF can combine coverage and sun habits if you like the finish.",
+        ],
+      },
+      {
+        heading: "Building a short shelf",
+        paragraphs: [
+          "Cleanser, moisturizer, SPF, one brightener. That is enough for a home trial month.",
+          "Paula's Choice azelaic via CJ or Ordinary azelaic via Amazon are optional — not mandatory.",
+          "Glow Recipe Guava via Awin is optional if you want vitamin C plus tranexamic in one prestige step.",
+          "Supergoop Unseen via Rakuten remains a finish option for oily skin that skips chalky SPF.",
+        ],
+      },
+      {
+        heading: "Language to avoid when shopping",
+        paragraphs: [
+          "Ignore cure, erase, and bleach promises on social ads.",
+          "Supportive OTC products may help the look of uneven tone for some people; they are not a substitute for diagnosis.",
+          "If a kit ships unlabeled whitening cream from an unknown seller, do not use it.",
+        ],
+      },
+      {
+        heading: "Barrier first when skin stings",
+        paragraphs: [
+          "Stinging after every brightener is a stop signal. Repair with gentle cleanser, moisturizer, and SPF.",
+          "See Skin barrier repair routine if tightness and flaking dominate.",
+          "Restart one product only after calm days return.",
+        ],
+      },
+      {
+        heading: "Free printable and quiz",
+        paragraphs: [
+          "The quiz helps match moisturizer and SPF when dark spots were your concern answer.",
+          "Request the free printable 7-Day Glow Reset after the quiz if you want a calm week of SPF and barrier care.",
+          "Affiliate disclosure: product links may earn us a commission at no extra cost to you.",
+        ],
+      },
+      {
+        heading: "What we are not claiming",
+        paragraphs: [
+          "This page does not diagnose melasma.",
+          "Home SPF and gentle brighteners may support the look of tone for some people; stubborn or spreading pigment needs a dermatologist.",
+          "We do not recommend oral tranexamic acid, hydroquinone stacking, or unlabelled bleaching creams from random marketplaces.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I cure melasma with The Ordinary? No article should promise a cure. Serums may support appearance for some people alongside SPF.",
+          "Is hydroquinone safe to buy online forever? Strength, duration, and rebound risk are clinician topics — do not self-prescribe long courses from forums.",
+          "Does makeup make melasma worse? Usually not if removal is gentle; sun through the day still matters.",
+          "Can I use retinol? Some adults do under guidance; irritation can backfire. Ask a dermatologist for your case.",
+          "Quiz? Helpful for general routines after you accept SPF-first limits.",
+          "Medical advice? No — see a dermatologist for melasma care decisions.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-darkspots-clinical",
+        title: "The Spot Eraser",
+        blurb: "A brightening-leaning set when uneven tone is the main quiz concern.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A shorter base if your skin is reactive while you sort pigment carefully.",
+      },
+    ],
+  },
+  {
+    slug: "best-retinol-for-beginners-over-40",
+    title: "Best retinol for beginners over 40",
+    description:
+      "How to start retinol after 40: slower schedules, gentler drugstore options, moisturizer and SPF, and when 1% is too strong.",
+    eyebrow: "Anti-aging",
+    intro:
+      "The best retinol for beginners over 40 is usually a gentle, encapsulated or low-strength formula you can schedule two to three nights a week — not the strongest bottle on day one. This guide leads with CeraVe Resurfacing Retinol Serum on Amazon (ASIN B07VWSN95S, tag glowguidelove-20). The Ordinary Retinol 0.2% in Squalane (ASIN B077DWJ4H5) is a backup beginner option when that listing is in stock. Paula's Choice CLINICAL 1% Retinol Treatment via CJ is a later step. Moisturizer and sunscreen keep the plan wearable. It builds on the retinol beginners guide with an over-40 focus. It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "What changes after 40 for beginners",
+        paragraphs: [
+          "Skin may run drier, so buffering with moisturizer matters more than bravado.",
+          "Recovery from irritation can feel slower. That is a signal to go slow, not to quit forever.",
+          "Sunscreen every morning remains the partner that makes night retinoids worth the effort.",
+          "If you have been on prescription retinoids before, ask a clinician how OTC fits — do not stack blindly.",
+        ],
+      },
+      {
+        heading: "Product directions that fit a true beginner",
+        paragraphs: [
+          "CeraVe Resurfacing Retinol Serum is a fragrance-free encapsulated retinol with niacinamide and ceramides aimed at the look of texture and post-blemish marks. Shop verified Amazon listings (ASIN B07VWSN95S, tag glowguidelove-20).",
+          "The Ordinary Retinol 0.2% in Squalane is an entry strength in a nourishing base on Amazon (ASIN B077DWJ4H5, tag glowguidelove-20) when that listing is in stock — Amazon stock for this SKU can be intermittent. Refrigerate after opening per brand guidance and use within the advised window. If it is unavailable, stay on CeraVe Resurfacing rather than jumping to 1%.",
+          "Paula's Choice CLINICAL 1% Retinol Treatment via our CJ helper is potent. Most true beginners over 40 should graduate to it later — see CeraVe Resurfacing retinol vs Paula's Choice 1% retinol.",
+          "Bakuchiol remains an alternative lane if retinol repeatedly fails; see retinol vs bakuchiol.",
+        ],
+      },
+      {
+        heading: "A slow starter schedule",
+        paragraphs: [
+          "Nights 1 to 2 each week for two weeks: cleanse, dry face, thin retinol layer, moisturizer.",
+          "Add a third night only if there is no lasting sting or peel.",
+          "Morning: moisturizer and sunscreen. Supergoop Unseen via Rakuten or a lotion SPF you will wear.",
+          "Do not add BHA, strong vitamin C, and retinol in the same week.",
+        ],
+      },
+      {
+        heading: "Moisturizer and cleanser pairing",
+        paragraphs: [
+          "Use a ceramide cream you like. CeraVe Moisturizing Cream or Toleriane Double Repair on Amazon are common supports — see that moisturizer comparison if stuck.",
+          "Gentle cleanser only. Foam that leaves you tight will make retinol feel worse.",
+          "MISSHA First Essence via Awin can be a morning hydrating step once nights are calm.",
+          "Eye area: keep retinol away from the lash line unless a product is labeled for it.",
+        ],
+      },
+      {
+        heading: "Mistakes over-40 beginners make",
+        paragraphs: [
+          "Starting at 1% because age feels like permission.",
+          "Using retinol every night for a wedding in ten days.",
+          "Skipping cream to look more serious.",
+          "Judging wrinkles in bathroom lighting after two applications.",
+        ],
+      },
+      {
+        heading: "How this ties to aging quiz answers",
+        paragraphs: [
+          "If your quiz concern was aging, this schedule is the night lever; SPF is the day lever.",
+          "Read how to build an anti-aging routine in your 30s for habit framing that still applies in the next decade.",
+          "Anti-aging skincare routine remains the wider overview.",
+          "Email quiz results for the 7-Day Glow Reset if you want a calm printable week before night actives.",
+        ],
+      },
+      {
+        heading: "Sample four-week plan",
+        paragraphs: [
+          "Week 1: moisturizer and SPF only if your barrier feels stressed; otherwise begin two retinol nights.",
+          "Week 2: hold two nights; photograph in same light.",
+          "Week 3: optional third night.",
+          "Week 4: decide keep, buffer more, or switch formulas — not jump to 1% yet unless a clinician directed it.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Retinol supports the look of texture and fine lines over time for many people. It is not a facelift.",
+          "Pregnancy and breastfeeding need clinician guidance on retinoids.",
+          "We do not invent clinical trial percentages for these bottles.",
+        ],
+      },
+      {
+        heading: "Dryness playbook",
+        paragraphs: [
+          "If cheeks peel, buffer: moisturizer, then retinol, then moisturizer again on those nights.",
+          "Skip exfoliating toners while you onboard.",
+          "A richer cream at night is not a failure. It is how many adults stay consistent.",
+          "Hyaluronic acid on damp skin can help before cream if you like that texture — see the hyaluronic guide.",
+        ],
+      },
+      {
+        heading: "Strength ladder",
+        paragraphs: [
+          "Start: CeraVe Resurfacing Retinol Serum. Ordinary 0.2% is a backup beginner pick when available.",
+          "Middle: other mid strengths only after comfort.",
+          "Later: Paula's Choice CLINICAL 1% if you still want more and your barrier is quiet.",
+          "Never climb the ladder during a flare, vacation sun binge, or procedure week without guidance.",
+        ],
+      },
+      {
+        heading: "Lifestyle supports that are not medical claims",
+        paragraphs: [
+          "Sleep and not smoking support how skin looks over time.",
+          "Sunscreen on the hands and neck matches face efforts.",
+          "Collagen drinks are optional marketing — this guide stays on topical habits you control.",
+        ],
+      },
+      {
+        heading: "Eyes, lips, and application map",
+        paragraphs: [
+          "Keep retinol off eyelids and lips. A thin ring of plain moisturizer as a buffer helps.",
+          "Pea size for the whole face is enough for CeraVe Resurfacing or Ordinary 0.2%.",
+          "Neck can wait until the face is comfortable for two weeks.",
+        ],
+      },
+      {
+        heading: "When to consider Paula's Choice CLINICAL 1%",
+        paragraphs: [
+          "Only after months of comfort on a beginner retinol, or with clinician guidance.",
+          "See CeraVe Resurfacing retinol vs Paula's Choice 1% retinol before you upgrade on impulse.",
+          "If you are still flaking on 0.2%, you are not ready for 1%.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Retinol routine for beginners covers the shared slow-start rules.",
+          "Retinol vs bakuchiol helps if you want a plant alternative night.",
+          "CeraVe Resurfacing retinol vs Paula's Choice 1% retinol is the upgrade comparison.",
+          "How to build an anti-aging routine in your 30s still applies to foundation habits in your 40s.",
+        ],
+      },
+      {
+        heading: "Free printable prompt",
+        paragraphs: [
+          "After the quiz, leave your email for the free printable 7-Day Glow Reset if you want a structured calm week while you onboard retinol.",
+          "Affiliate disclosure: we earn commissions on qualifying purchases through Amazon, Paula's Choice via CJ, and other linked programs. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is CeraVe strong enough after 40? For beginners, yes as a start. Strength is earned, not declared.",
+          "Can I use Ordinary 0.2% on my neck? Thinly, if tolerated, and always with SPF on the neck.",
+          "When do I move to Paula's Choice 1%? After months of comfortable lower-strength use, or with clinician input.",
+          "What about prescription tretinoin? That is a dermatologist conversation.",
+          "Quiz? Yes for matching the rest of the shelf.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clinical-premium",
+        title: "The Age-Defying Ritual",
+        blurb: "A richer aging-focused routine when dryness is part of the picture.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A clean mid-range path with daily SPF for daytime wear.",
+      },
+    ],
+  },
+  {
+    slug: "paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid",
+    title: "Paula's Choice azelaic acid vs The Ordinary azelaic acid",
+    description:
+      "Paula's Choice 10% Azelaic Acid Booster vs The Ordinary Azelaic Acid Suspension 10%: verdict, table, textures, who should pick which, FAQ.",
+    eyebrow: "Comparison",
+    intro:
+      "Paula's Choice azelaic acid vs The Ordinary azelaic acid is a mid-range versus budget 10% decision for people targeting the look of uneven tone, bumps, or redness. This page compares Paula's Choice 10% Azelaic Acid Booster via our CJ helper (path /10pct-azelaic-acid-booster/775.html) with The Ordinary Azelaic Acid Suspension 10% on Amazon (ASIN B06WD5J8KY, tag glowguidelove-20). Dermstore search can help locate Paula's Choice when you want a retailer cart. It is not medical advice. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick Paula's Choice 10% Azelaic Acid Booster if you want a smoother gel-cream booster you can use alone or mixed into moisturizer, with 0.5% salicylic acid also in the formula.",
+          "Pick The Ordinary Azelaic Acid Suspension 10% if you want a lower sticker price and a thick suspension texture you are willing to work in carefully.",
+          "If redness is your only concern and texture feels secondary, also read azelaic acid vs niacinamide for redness before you buy both families.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: The Ordinary is budget Amazon. Paula's Choice sits mid-range on paulaschoice.com via CJ.",
+          "Key ingredients: both center on about 10% azelaic acid. Paula's Choice also includes 0.5% salicylic acid plus soothing botanicals. The Ordinary is a focused 10% suspension.",
+          "Skin types: both interest combination, acne-prone, and uneven-tone shoppers. Sensitive users should patch test either.",
+          "Texture: Paula's Choice is a lightweight cream-gel. The Ordinary is a dense, opaque suspension that can feel chalky until blended.",
+          "Pros for Paula's Choice: elegant spread, booster flexibility, Dermstore search backup via Rakuten. Cons: higher price; salicylate allergy is a stop for that formula.",
+          "Pros for The Ordinary: value, widely stocked on Amazon, simple ingredient story. Cons: texture learning curve; packaging is less luxurious.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Choose Paula's Choice if you already shop that brand, want a mixable booster, and tolerate low-level BHA.",
+          "Choose The Ordinary if budget is the blocker and you will still moisturize and wear SPF.",
+          "Salicylate allergy: skip the Paula's Choice booster and discuss options with a clinician; Ordinary azelaic alone may still need a patch test.",
+          "Rosacea-prone readers should keep expectations modest and prefer short routines — see the rosacea-prone guide.",
+        ],
+      },
+      {
+        heading: "How to use either",
+        paragraphs: [
+          "After cleansing on dry skin, apply a thin layer, then moisturizer.",
+          "Start once daily or every other night. Morning SPF is required.",
+          "Do not stack with strong retinoids on night one. See azelaic beginners for schedule detail.",
+          "Shop Paula's Choice through cjPaulasChoiceUrl to the verified 775.html product page. Shop Ordinary through amazonUrl with ASIN B06WD5J8KY.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Neither OTC 10% product is the same as prescription 15% or 20% azelaic.",
+          "We are not claiming one brand clinically outperformed the other in our lab.",
+          "Painful cystic acne or medical rosacea still deserve clinician care.",
+        ],
+      },
+      {
+        heading: "Sample two-week trial",
+        paragraphs: [
+          "Days 1 to 2: patch test.",
+          "Days 3 to 10: three to five face applications with moisturizer and SPF.",
+          "Days 11 to 14: decide keep or switch based on comfort and texture — not Instagram.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Azelaic acid routine for beginners.",
+          "Azelaic acid vs niacinamide for redness.",
+          "How to fade acne dark spots if marks are post-breakout.",
+          "Dark spots routine for wider tone shopping.",
+        ],
+      },
+      {
+        heading: "Texture coaching for The Ordinary suspension",
+        paragraphs: [
+          "Use a small amount. More chalk does not mean more benefit.",
+          "Warm between fingers and press in rather than rubbing harshly.",
+          "Wait before sunscreen or makeup so white cast settles.",
+          "If you hate the texture after a fair trial, switching to Paula's Choice booster is reasonable.",
+        ],
+      },
+      {
+        heading: "Booster mixing tips for Paula's Choice",
+        paragraphs: [
+          "You can use it alone as a thin layer.",
+          "Mixing a pea of booster into moisturizer can feel gentler for some beginners.",
+          "Remember the formula includes 0.5% BHA — that counts as an exfoliating signal when planning the rest of the night.",
+          "Dermstore search helps if you prefer that checkout over the brand site.",
+        ],
+      },
+      {
+        heading: "Redness and dark-spot dual goals",
+        paragraphs: [
+          "Azelaic is popular when redness and tone overlap, with variable comfort.",
+          "Keep expectations honest: weeks, not weekend transformations.",
+          "Pair with best sunscreen for dark spots habits.",
+          "If azelaic stings every time, stop and use the barrier repair path.",
+        ],
+      },
+      {
+        heading: "Routine placement",
+        paragraphs: [
+          "Both belong after cleansing and before moisturizer on treatment nights for many routines.",
+          "Morning sunscreen is required the next day.",
+          "If you also use niacinamide, keep the first week simple — see azelaic acid vs niacinamide for redness if redness is the main goal.",
+        ],
+      },
+      {
+        heading: "Shopping and authenticity",
+        paragraphs: [
+          "Paula's Choice should resolve to paulaschoice.com through our CJ helper, with Dermstore search as a retailer backup via Rakuten.",
+          "The Ordinary should resolve to a clear DECIEM-branded Amazon listing under ASIN B06WD5J8KY.",
+          "Price alone does not prove authenticity on marketplaces.",
+        ],
+      },
+      {
+        heading: "Irritation versus progress",
+        paragraphs: [
+          "Persistent burning is irritation, not proof the product is working.",
+          "Flaking at the nose often means too much product or too many nights.",
+          "Stop on broken skin and after waxing until the surface is calm.",
+        ],
+      },
+      {
+        heading: "Free printable and quiz",
+        paragraphs: [
+          "Take the quiz if you still need cleanser and moisturizer matched to oily or dry answers.",
+          "The free printable 7-Day Glow Reset pairs well with a quiet azelaic trial week.",
+          "Affiliate disclosure: Paula's Choice links use our CJ helper; The Ordinary uses Amazon tag glowguidelove-20. We may earn a commission.",
+        ],
+      },
+      {
+        heading: "Honest decision checklist",
+        paragraphs: [
+          "If you dislike chalky textures, Paula's Choice booster is usually the better first buy.",
+          "If budget is the blocker and you will moisturize and wear SPF, The Ordinary suspension is a fair trial.",
+          "If redness is the main story, read azelaic acid vs niacinamide for redness before stacking both.",
+          "If melasma-like patches are deepening, see how to get rid of melasma at home limits and book a dermatologist rather than buying a third OTC brightener.",
+        ],
+      },
+      {
+        heading: "What we are not claiming",
+        paragraphs: [
+          "We are not saying either 10% OTC azelaic matches prescription strengths.",
+          "We have not run a head-to-head lab study. Texture preference and irritation response decide the winner for your face.",
+          "Affiliate links do not change patch-test rules.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I mix Ordinary azelaic into moisturizer? Some people do to buffer texture; still patch test.",
+          "Can I use Paula's Choice booster with BHA liquid? That may be too much exfoliation early — alternate or ask a pro.",
+          "Which is better under makeup? Paula's Choice usually settles with less chalk for many users.",
+          "Dermstore? Use dermstoreSearchLink for Paula's Choice azelaic when you want that retailer.",
+          "Quiz? Yes after you pick a texture you will use.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When congestion and tone concerns overlap.",
+      },
+      {
+        id: "any-darkspots-clinical",
+        title: "The Spot Eraser",
+        blurb: "When uneven tone is the primary quiz concern.",
+      },
+    ],
+  },
+  {
+    slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol",
+    title: "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol",
+    description:
+      "CeraVe Resurfacing Retinol Serum vs Paula's Choice CLINICAL 1% Retinol Treatment: verdict, strength, texture, who should pick which, FAQ.",
+    eyebrow: "Comparison",
+    intro:
+      "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol is a gentle drugstore encapsulated retinol versus a high-strength CLINICAL treatment decision. This page compares CeraVe Resurfacing Retinol Serum on Amazon (ASIN B07VWSN95S, tag glowguidelove-20) with Paula's Choice CLINICAL 1% Retinol Treatment via CJ (path /clinical-1pct-retinol-treatment/801.html). It pairs with best retinol for beginners over 40 and the retinol beginners guide. It is not medical advice. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick CeraVe Resurfacing Retinol if you are new to retinoids, want ceramides and niacinamide in the same serum, and prefer a budget Amazon path for the look of texture and post-blemish marks.",
+          "Pick Paula's Choice CLINICAL 1% Retinol if you already tolerate lower-strength retinol and want a potent 1% lotion with peptides and vitamin C support — started only a few nights weekly.",
+          "If you have never used retinol, start with CeraVe or another low-strength option before 1%.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: CeraVe is drugstore Amazon. Paula's Choice CLINICAL sits mid-to-prestige on the brand site via CJ.",
+          "Key ingredients: CeraVe uses encapsulated retinol with niacinamide, licorice root, and ceramides. Paula's Choice CLINICAL uses 1% retinol with peptides and a vitamin C derivative in a controlled-release lotion.",
+          "Skin types: CeraVe suits many beginners, including oily and combination users watching marks and pores. Paula's Choice 1% suits experienced users with normal-to-dry preferences for lotion texture.",
+          "Texture: CeraVe is a lightweight serum. Paula's Choice is a sheer lotion.",
+          "Pros for CeraVe: approachable strength story, barrier-minded supporting ingredients, easy to find. Cons: may feel mild if you already use strong retinoids comfortably.",
+          "Pros for Paula's Choice: high retinol percentage with soothing companions, clear CLINICAL positioning. Cons: easier to overdo; higher cost; not ideal as night-one for true beginners.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Beginners over 40: lean CeraVe first — see best retinol for beginners over 40.",
+          "Experienced users with a quiet barrier: Paula's Choice 1% can be the upgrade after months of lower strength.",
+          "Acne-mark focus: CeraVe's resurfacing positioning often matches that shopping intent; still use SPF.",
+          "Sensitive or reactive: patch test either; consider bakuchiol if both sting — see retinol vs bakuchiol.",
+        ],
+      },
+      {
+        heading: "How to trial without wrecking your barrier",
+        paragraphs: [
+          "Two nights weekly for two weeks, moisturizer after, SPF every morning.",
+          "Do not combine with strong AHA peels on the same night.",
+          "If moving from CeraVe to 1%, take several blank nights and restart slowly.",
+          "Shop CeraVe through amazonUrl ASIN B07VWSN95S. Shop Paula's Choice through cjPaulasChoiceUrl to the 801.html CLINICAL page. Dermstore search can locate Paula's Choice retinol when you want retailer options.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Percentage is not a personality. Comfort and consistency beat label bragging.",
+          "We do not publish a private clinical winner between these bottles.",
+          "Prescription retinoids are a separate clinician path.",
+        ],
+      },
+      {
+        heading: "Sample decision month",
+        paragraphs: [
+          "Weeks 1 to 2: CeraVe lane or confirm you truly tolerate retinol already.",
+          "Weeks 3 to 4: either stay, or only then consider stepping toward 1% with a cautious schedule.",
+          "Photograph monthly in the same light.",
+          "Keep the 7-Day Glow Reset option via quiz email if you need a pause week.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Retinol routine for beginners.",
+          "Best retinol for beginners over 40.",
+          "How to build an anti-aging routine in your 30s.",
+          "Benzoyl peroxide and retinol if acne treatments overlap.",
+        ],
+      },
+      {
+        heading: "Irritation triage",
+        paragraphs: [
+          "Flaking at the nose corners: less product, more cream, fewer nights.",
+          "Burning that lasts: wash off, pause, moisturize.",
+          "Purging language online often hides simple irritation — if skin is raw, stop.",
+          "Eye stinging: you applied too close; rinse and pull back the application zone.",
+        ],
+      },
+      {
+        heading: "Acne marks versus wrinkles shopping intent",
+        paragraphs: [
+          "CeraVe Resurfacing marketing often speaks to post-blemish texture and pores.",
+          "Paula's Choice CLINICAL 1% leans into wrinkles, firmness appearance, and advanced retinol users.",
+          "You can care about both, but pick the bottle that matches your experience level first.",
+          "SPF remains the daytime half of either story.",
+        ],
+      },
+      {
+        heading: "Budget and repurchase",
+        paragraphs: [
+          "CeraVe is easier to repurchase without thinking.",
+          "Paula's Choice 1% is a deliberate upgrade purchase — finish a beginner bottle first when possible.",
+          "Sales happen; do not buy two strong retinoids because of a coupon.",
+          "Affiliate links do not change the need to patch test.",
+        ],
+      },
+      {
+        heading: "Routine placement",
+        paragraphs: [
+          "Retinol at night after cleansing, before moisturizer, on dry skin unless you are buffering.",
+          "Morning sunscreen is mandatory.",
+          "Do not debut a new BHA and a new retinol in the same week.",
+        ],
+      },
+      {
+        heading: "Shopping and authenticity",
+        paragraphs: [
+          "CeraVe Resurfacing Retinol Serum should match Amazon ASIN B07VWSN95S with clear CeraVe branding.",
+          "Paula's Choice CLINICAL 1% Retinol Treatment should resolve to the 801.html page through our CJ helper.",
+          "Dermstore search can help locate Paula's Choice retinol when you prefer that retailer cart.",
+        ],
+      },
+      {
+        heading: "Sample two-week decision plan",
+        paragraphs: [
+          "Week one: CeraVe or Ordinary 0.2% twice if you are a beginner — not Paula's Choice 1%.",
+          "Week two: add a third night only if calm.",
+          "If you already tolerate mid-strength retinol and want a stronger leave-on, then consider Paula's Choice 1% as a separate purchase decision.",
+          "Email your quiz results for the free printable 7-Day Glow Reset if you want a calm structure week.",
+        ],
+      },
+      {
+        heading: "Free printable and quiz",
+        paragraphs: [
+          "Quiz answers that named aging or texture can still land you on a gentle starter before CLINICAL 1%.",
+          "Use the free printable 7-Day Glow Reset during week one if you want a short checklist.",
+          "Affiliate disclosure: CeraVe links use Amazon Associates; Paula's Choice uses CJ. We may earn commissions on qualifying buys.",
+        ],
+      },
+      {
+        heading: "Honest decision checklist",
+        paragraphs: [
+          "True beginner over 40: CeraVe Resurfacing first.",
+          "Already comfortable on mid-strength retinol with a quiet barrier: Paula's Choice CLINICAL 1% can be considered.",
+          "Still peeling on gentle retinol: do not upgrade — repair and see the skin barrier repair routine.",
+          "Want a plant alternative instead: retinol vs bakuchiol.",
+        ],
+      },
+      {
+        heading: "What we are not claiming",
+        paragraphs: [
+          "Neither bottle is prescription tretinoin.",
+          "Encapsulated drugstore retinol is not automatically weaker for every face, but 1% CLINICAL is still a big jump for most beginners.",
+          "Results photos on social media are not a dosing schedule.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is 1% always better after 40? No. Better means tolerated and used.",
+          "Can I use CeraVe Resurfacing every night immediately? Better earn that schedule.",
+          "Does Paula's Choice 1% replace moisturizer? No. Moisturizer still helps.",
+          "Can I use vitamin C with either? Morning vitamin C with night retinol is a common split once each is fine alone.",
+          "Quiz? Yes for matching cleanser and SPF.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clinical-premium",
+        title: "The Age-Defying Ritual",
+        blurb: "When dryness and aging concerns show up together.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When texture and breakout-prone skin overlap with retinol interest.",
       },
     ],
   }
