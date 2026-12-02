@@ -49,6 +49,7 @@ export default function ProductCard({
     Cleanser: "bg-sage-light text-sage",
     Treatment: "bg-primary-light text-primary-dark",
     Serum: "bg-accent-light text-accent",
+    Essence: "bg-accent-light text-accent",
     Exfoliant: "bg-primary-light text-primary-dark",
     Moisturizer: "bg-sage-light text-sage",
     SPF: "bg-accent-light text-accent",

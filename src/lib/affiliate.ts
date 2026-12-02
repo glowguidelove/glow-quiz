@@ -35,6 +35,17 @@ export function awinGlowRecipeUrl(productPath: string): string {
 }
 
 /**
+ * Formats an Awin affiliate URL for MISSHA US
+ * @param url - Full misshaus.com URL (product, collection, or homepage)
+ * @returns Full Awin affiliate deep link
+ */
+export function misshaLink(url: string): string {
+  const merchantId = "94039"; // MISSHA US on Awin
+  const encodedUrl = encodeURIComponent(url);
+  return `https://www.awin1.com/cread.php?awinmid=${merchantId}&awinaffid=${AWIN_PUBLISHER_ID}&ued=${encodedUrl}`;
+}
+
+/**
  * Formats a CJ affiliate URL for Paula's Choice
  * @param productPath - The path to the product on paulaschoice.com
  * @returns Full CJ affiliate deep link
