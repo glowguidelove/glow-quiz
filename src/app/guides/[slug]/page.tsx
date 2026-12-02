@@ -2,10 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
+import SolviCta from "@/components/SolviCta";
 import { getGuide, guides } from "@/data/guides";
 import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
+
+/** Guides where a Solvi second-opinion CTA is relevant — keep this short. */
+const SOLVI_GUIDE_SLUGS = new Set([
+  "combination-skin-routine",
+  "acne-skincare-routine",
+  "dark-spots-routine",
+  "anti-aging-skincare-routine",
+]);
 
 interface GuidePageProps {
   params: Promise<{ slug: string }>;
@@ -168,6 +177,10 @@ export default async function GuidePage({ params }: GuidePageProps) {
         </section>
 
         <LeadMagnetCta href="/quiz" compact />
+
+        {SOLVI_GUIDE_SLUGS.has(guide.slug) && (
+          <SolviCta page={`/guides/${guide.slug}`} compact />
+        )}
 
         <p className="mt-8 text-xs text-muted">
           General information, not a diagnosis or a personal treatment plan.

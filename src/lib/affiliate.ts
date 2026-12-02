@@ -46,6 +46,20 @@ export function misshaLink(url: string): string {
 }
 
 /**
+ * Formats an Awin affiliate URL for Solvi (AI skin-analysis iOS app).
+ * Commission is US iOS–oriented — gate the CTA to iPhone clients in the UI.
+ * @param destinationUrl - Full solvi.club URL (defaults to the start page)
+ * @returns Full Awin affiliate deep link
+ */
+export function awinSolviUrl(
+  destinationUrl: string = "https://solvi.club/start",
+): string {
+  const merchantId = "128849"; // Solvi on Awin
+  const encodedUrl = encodeURIComponent(destinationUrl);
+  return `https://www.awin1.com/cread.php?awinmid=${merchantId}&awinaffid=${AWIN_PUBLISHER_ID}&ued=${encodedUrl}`;
+}
+
+/**
  * Formats a CJ affiliate URL for Paula's Choice
  * @param productPath - The path to the product on paulaschoice.com
  * @returns Full CJ affiliate deep link
