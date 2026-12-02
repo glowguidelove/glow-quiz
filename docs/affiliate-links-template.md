@@ -147,3 +147,17 @@ cerave-resurfacing-retinol: "https://www.amazon.com/dp/B07VWSN95S?tag=glowguidel
 ordinary-retinol-02: "https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20"
 paulas-choice-clinical-1-retinol: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1pct-retinol-treatment%2F801.html"
 ```
+
+
+## Guide batch 8 additions (redness / sensitive)
+
+| Product key | Brand | Product | Canonical PDP | Network |
+|-------------|-------|---------|---------------|---------|
+| `cerave-moisturizing-cream` | CeraVe | Moisturizing Cream | `https://www.amazon.com/dp/B00TTD9BRC` | Amazon |
+| `lrp-toleriane-double-repair` | La Roche-Posay | Toleriane Double Repair | `https://www.amazon.com/dp/B01N9SPQHQ` | Amazon |
+| `eltamd-uv-physical-41` | EltaMD | UV Physical SPF 41 | `https://www.amazon.com/dp/B00C8FVZZY` | Amazon (existing) |
+| `ordinary-azelaic-10` | The Ordinary | Azelaic 10% | `https://www.amazon.com/dp/B06WD5J8KY` | Amazon (existing) |
+| `paulas-choice-azelaic-10` | Paula's Choice | 10% Azelaic Booster | `775.html` | CJ (existing) |
+| `ordinary-niacinamide` | The Ordinary | Niacinamide 10% + Zinc 1% | `https://www.amazon.com/dp/B01MDTVZTZ` | Amazon (existing) |
+| `skin1004-centella-ampoule` | SKIN1004 | Madagascar Centella Ampoule | `https://www.amazon.com/dp/B07ZKHPV9Y` | Amazon |
+| `cetaphil-gentle-cleanser` | Cetaphil | Gentle Skin Cleanser | `https://www.amazon.com/dp/B0014CQ90I` | Amazon |

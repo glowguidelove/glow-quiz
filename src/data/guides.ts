@@ -457,7 +457,7 @@ export const guides: Guide[] = [
         heading: "Who should not use this product",
         paragraphs: [
           "If you are pregnant or nursing, check with your doctor before you start any salicylic acid product. Most dermatologists say that topical BHA at 2% is considered safe, but guidelines vary, and your doctor knows your situation better than a skincare guide does.",
-          "If you have rosacea or very reactive skin, salicylic acid might be too irritating. Some people with rosacea can tolerate it, but many cannot. If redness and flushing are your main concerns, azelaic acid or a low-strength niacinamide is usually a safer first active. Paula's Choice also makes a 1% BHA that is gentler, though it is less widely available than the 2% version.",
+          "If you have rosacea or very reactive skin, salicylic acid might be too irritating. Some people with rosacea can tolerate it, but many cannot. If redness and flushing are your main concerns, azelaic acid or a low-strength niacinamide is usually a safer first active. See how to use azelaic acid for redness and centella vs niacinamide for redness before you stack actives. Best moisturizer for rosacea-prone skin covers the cream layer. Paula's Choice also makes a 1% BHA that is gentler, though it is less widely available than the 2% version.",
           "If you have an active skin infection, open wounds, or a severe acne breakout with painful cysts, see a dermatologist before you start a new over-the-counter treatment. BHA can help with surface congestion and mild acne, but it is not strong enough for severe cystic acne that requires prescription treatment.",
         ],
       },
@@ -2130,7 +2130,7 @@ export const guides: Guide[] = [
       "A gentle, short routine for redness-prone skin: what to use, what to avoid, and how to add products without guessing.",
     eyebrow: "Redness-prone",
     intro:
-      "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. If you are choosing between azelaic acid and niacinamide as a first active, read azelaic acid vs niacinamide for redness. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
+      "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. For moisturizer shopping alone, see best moisturizer for rosacea-prone skin. For flare days, see how to calm irritated red skin. For a fragrance-free rebuild, see fragrance-free skincare routine for sensitive skin. If you are choosing between azelaic acid and niacinamide as a first active, read azelaic acid vs niacinamide for redness. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
     sections: [
       {
         heading: "Start with fewer steps",
@@ -5607,8 +5607,947 @@ export const guides: Guide[] = [
         blurb: "When texture and breakout-prone skin overlap with retinol interest.",
       },
     ],
+  },
+  {
+    slug: "best-moisturizer-for-rosacea-prone-skin",
+    title: "Best moisturizer for rosacea-prone skin",
+    description:
+      "How to pick a fragrance-free moisturizer when redness-prone or rosacea-prone skin is the concern: textures, ceramides, what to avoid, and shoppable options.",
+    eyebrow: "Redness-prone",
+    intro:
+      "The best moisturizer for rosacea-prone skin is usually a fragrance-free cream or lotion you will actually finish — not a cooling gel packed with menthol or essential oils. This guide covers what to look for, drugstore picks such as CeraVe Moisturizing Cream and La Roche-Posay Toleriane Double Repair on Amazon (tag glowguidelove-20), and how moisturizer fits a short routine. It complements the rosacea-prone skincare routine and is not a diagnosis or treatment plan. Persistent flushing, eye symptoms, or painful flares deserve a dermatologist. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Start with honesty about rosacea language",
+        paragraphs: [
+          "Rosacea is a medical condition. Over-the-counter moisturizers may support comfort and the look of dryness for some people, but they do not cure rosacea.",
+          "If you have not been evaluated and your redness is new, worsening, or includes bumps, burning eyes, or skin thickening, see a clinician before you build a long product shelf.",
+          "This page is shopping and habit guidance for redness-prone faces that want a gentle moisturizer.",
+          "Affiliate links may earn us a commission. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "What to look for in a moisturizer",
+        paragraphs: [
+          "Fragrance-free labeling matters. Added perfume and many essential oils are common triggers for reactive faces.",
+          "Ceramides, glycerin, and hyaluronic acid are frequent helpers for the feel of dryness without sounding like a miracle claim.",
+          "Avoid menthol, strong alcohol, scrub particles, and icy marketing gels that feel dramatic for five minutes and sting for an hour.",
+          "Texture is personal: rich cream for tight cheeks, lighter lotion if cream pills under SPF.",
+        ],
+      },
+      {
+        heading: "Product directions that fit many sensitive shelves",
+        paragraphs: [
+          "CeraVe Moisturizing Cream on Amazon (ASIN B00TTD9BRC, tag glowguidelove-20) is a fragrance-free ceramide cream many dry, reactive faces use on face and body. Confirm the tub or pump matches CeraVe branding.",
+          "La Roche-Posay Toleriane Double Repair Face Moisturizer on Amazon (ASIN B01N9SPQHQ) is a lighter face lotion with ceramides and niacinamide for people who dislike heavy cream under makeup.",
+          "Paula's Choice CLEAR Oil-Free Moisturizer via our CJ helper suits oilier redness-prone skin that still wants ceramides without a thick tub — Dermstore search is a retailer backup via Rakuten.",
+          "Compare textures in more depth in CeraVe vs La Roche-Posay moisturizer if you are stuck between those two bottles.",
+        ],
+      },
+      {
+        heading: "How moisturizer fits a short rosacea-leaning routine",
+        paragraphs: [
+          "Keep the shelf short while skin is reactive: gentle cleanser, moisturizer, mineral or well-tolerated SPF.",
+          "Add one treatment such as azelaic acid only after the base is quiet for two weeks. See how to use azelaic acid for redness.",
+          "Morning: cleanse or rinse, moisturizer if needed, sunscreen last.",
+          "Night: cleanse, moisturizer. Skip acids, retinoids, and scrubs during a flare week.",
+        ],
+      },
+      {
+        heading: "Mistakes that keep faces looking redder",
+        paragraphs: [
+          "Using a foaming acne wash that leaves skin tight, then blaming the moisturizer.",
+          "Layering three serums under cream on day one of a flare.",
+          "Skipping SPF because you are mostly indoors — heat and light still matter for many redness-prone people.",
+          "Switching moisturizers every three days so you never learn what actually helps.",
+        ],
+      },
+      {
+        heading: "Triggers to discuss with a clinician",
+        paragraphs: [
+          "Heat, spicy food, alcohol, and hard workouts can flush some rosacea-prone faces. That pattern belongs in a dermatology conversation.",
+          "Do not self-adjust prescriptions or oral medicines based on a skincare article.",
+          "Eye irritation with redness is not a moisturizer problem — seek care.",
+        ],
+      },
+      {
+        heading: "Sample week to test one cream",
+        paragraphs: [
+          "Days 1 to 3: cleanser, one moisturizer, SPF only.",
+          "Days 4 to 7: keep the same trio. Photograph cheeks in the same light.",
+          "If stinging persists with one cream, stop it and try the other texture after a calm day — not both at once.",
+          "Email your quiz results for the free printable 7-Day Glow Reset if you want a structured quiet week.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "We are not ranking moisturizers with a private clinical trial for diagnosed rosacea.",
+          "Some faces need prescription topicals, laser plans, or ocular care that no drugstore cream replaces.",
+          "If a moisturizer burns every time, that is a stop signal, not proof you need a stronger active.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Skincare routine for rosacea-prone skin for the full short-shelf plan.",
+          "Best ceramide moisturizer for sensitive skin when ceramides are the shopping filter.",
+          "Fragrance-free skincare routine for sensitive skin when scent is the main trigger.",
+          "How to calm irritated red skin for flare days.",
+          "Azelaic acid vs niacinamide for redness if you are ready for one treatment.",
+        ],
+      },
+      {
+        heading: "Texture coaching under makeup and SPF",
+        paragraphs: [
+          "If cream pills under sunscreen, use less cream or switch to Toleriane Double Repair for daytime and keep CeraVe cream at night.",
+          "Wait a minute between moisturizer and SPF so layers settle.",
+          "Tinted mineral SPF can sit over a light lotion without looking heavy for some fair-to-medium tones.",
+          "If makeup grips dry patches, moisturize those zones first rather than adding a fragrant primer.",
+        ],
+      },
+      {
+        heading: "Oilier redness-prone faces",
+        paragraphs: [
+          "Thick tubs can feel greasy on a flush-prone T-zone. Paula's Choice CLEAR Oil-Free Moisturizer via CJ is a gel-cream direction.",
+          "You still need enough moisture — shiny is not the same as hydrated.",
+          "Foaming cleansers that strip oil often rebound into more irritation for reactive oily skin.",
+        ],
+      },
+      {
+        heading: "Building patience into shopping",
+        paragraphs: [
+          "Finish most of a moisturizer bottle before declaring it useless unless it stings.",
+          "Sales are not a reason to own four ceramide creams at once.",
+          "Keep receipts and note batch dates if you react — helpful for clinician visits.",
+        ],
+      },
+      {
+        heading: "Seasonal switches",
+        paragraphs: [
+          "Winter may need the richer CeraVe cream; summer may prefer Toleriane lotion — that is a texture choice, not a failure.",
+          "Air travel dries faces; pack the moisturizer you know.",
+          "After procedures, follow clinician ointment rules before returning to your usual cream.",
+        ],
+      },
+      {
+        heading: "Prescription layering reminder",
+        paragraphs: [
+          "If you use metronidazole, ivermectin, or other prescribed topicals, ask your clinician where moisturizer sits in the order.",
+          "Do not stop prescriptions because a cream felt nice for two days.",
+          "Store moisturizers cleanly so pump or jar contamination does not add new irritation.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is CeraVe safe for rosacea? Many people tolerate it; some do not. Patch test and stop if it burns.",
+          "Can I use a niacinamide moisturizer during a flush? If the formula is gentle and already tolerated, yes. Do not debut a strong niacinamide serum on a bad flush day.",
+          "Do I need a special rosacea brand? Not necessarily. Fragrance-free basics often matter more than the word rosacea on the label.",
+          "Should I moisturize over prescription cream? Ask the prescribing clinician for layering order.",
+          "Quiz? Yes — match cleanser and SPF around the moisturizer you tolerate.",
+          "Medical advice? No. See a dermatologist for persistent rosacea symptoms.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short routine aimed at reactive, redness-prone skin.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A richer clean path when dryness travels with sensitivity.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-use-azelaic-acid-for-redness",
+    title: "How to use azelaic acid for redness",
+    description:
+      "A careful plan for trying 10% azelaic acid when redness is the goal: schedule, buffering, product options, and when to see a dermatologist.",
+    eyebrow: "Redness-prone",
+    intro:
+      "How to use azelaic acid for redness is a search full of before-and-after promises. Over-the-counter 10% azelaic acid may support the look of redness and uneven tone for some people, but it is not a cure for rosacea and it is not the same as prescription strengths. This guide covers a slow start with The Ordinary Azelaic Acid Suspension 10% on Amazon (ASIN B06WD5J8KY, tag glowguidelove-20) and Paula's Choice 10% Azelaic Acid Booster via CJ, plus sunscreen habits. It complements azelaic acid vs niacinamide for redness and the azelaic beginners routine. It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "What azelaic acid is doing in plain language",
+        paragraphs: [
+          "Azelaic acid is a leave-on active used in many over-the-counter and prescription products aimed at the look of bumps, uneven tone, and redness.",
+          "OTC shelves usually top out around 10%. Prescription 15% or 20% formulas belong with a clinician.",
+          "Results, if any, are gradual. Weeks of consistent, non-irritating use beat aggressive stacking.",
+          "If redness is painful, spreading, or eye-related, pause DIY experiments and see a dermatologist.",
+        ],
+      },
+      {
+        heading: "Who this guide is for",
+        paragraphs: [
+          "People whose quiz answers named redness or sensitivity and who already tolerate cleanser, moisturizer, and SPF.",
+          "People comparing The Ordinary suspension texture with Paula's Choice booster feel.",
+          "Not for broken, weeping, or freshly waxed skin.",
+          "Not a substitute for prescribed rosacea care.",
+        ],
+      },
+      {
+        heading: "Product options you can shop",
+        paragraphs: [
+          "The Ordinary Azelaic Acid Suspension 10% on Amazon (ASIN B06WD5J8KY) is a budget chalky cream-gel. Use a thin layer; more product is not more benefit.",
+          "Paula's Choice 10% Azelaic Acid Booster via cjPaulasChoiceUrl to /10pct-azelaic-acid-booster/775.html is a smoother booster that also includes a low level of BHA — remember that when planning the rest of the night. Dermstore search helps if you want that retailer.",
+          "See Paula's Choice azelaic acid vs The Ordinary azelaic acid for a full comparison page.",
+          "Do not start both bottles in the same week.",
+        ],
+      },
+      {
+        heading: "A slow starter schedule for redness goals",
+        paragraphs: [
+          "Week one: two nights only after cleansing on dry skin, then moisturizer. Morning SPF is required.",
+          "Week two: add a third night if there is no ongoing sting or peel.",
+          "Buffer with moisturizer first if you are very reactive: cream, thin azelaic, cream again.",
+          "Keep vitamin C, retinoids, and strong AHAs off the calendar until azelaic is quiet for two weeks.",
+        ],
+      },
+      {
+        heading: "Morning partners that matter more than the serum debate",
+        paragraphs: [
+          "Sunscreen protects the look of tone while you work on redness habits. Mineral options are covered in best mineral sunscreen for sensitive skin and mineral vs chemical sunscreen for sensitive skin.",
+          "A boring moisturizer such as Toleriane Double Repair or CeraVe cream keeps the barrier from feeling stripped.",
+          "Skip fragrance mists and essential-oil toners that undo the calm plan.",
+        ],
+      },
+      {
+        heading: "Irritation versus progress",
+        paragraphs: [
+          "Mild warmth that fades can happen. Persistent burning, swelling, or oozing means stop and repair.",
+          "White cast from The Ordinary suspension is texture, not proof it failed — wait before makeup.",
+          "Flaking at the nose often means too many nights or too much product, not a need for a stronger acid.",
+        ],
+      },
+      {
+        heading: "Sample two-week plan",
+        paragraphs: [
+          "Days 1 to 3: cleanser, moisturizer, SPF only — no azelaic yet if you just simplified.",
+          "Days 4, 6, and optionally 8: thin azelaic at night, then moisturizer.",
+          "Photograph in the same light weekly. Look for comfort first, then any evening of tone.",
+          "Free printable: after the quiz, grab the 7-Day Glow Reset if you want a checklist week.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Azelaic acid is not guaranteed to calm every red face.",
+          "We do not claim OTC 10% equals prescription therapy.",
+          "Affiliate disclosure: Amazon and Paula's Choice CJ links may earn commissions.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Azelaic acid routine for beginners for general how-to.",
+          "Azelaic acid vs niacinamide for redness for the fork between those two actives.",
+          "How to calm irritated red skin if you are mid-flare and need to pause actives.",
+          "Skincare routine for rosacea-prone skin for the short shelf.",
+        ],
+      },
+      {
+        heading: "Buffering and application map",
+        paragraphs: [
+          "Keep azelaic off eyelids and lips. A ring of plain moisturizer as a bumper helps.",
+          "Pea size for the whole face is plenty for either The Ordinary suspension or Paula's Choice booster.",
+          "If using the Ordinary suspension, warm it between fingers and press rather than scrubbing chalk into cheeks.",
+          "Neck can wait until the face is comfortable.",
+        ],
+      },
+      {
+        heading: "Pairing with niacinamide carefully",
+        paragraphs: [
+          "Many people eventually use azelaic at night and niacinamide in the morning — only after each is fine alone.",
+          "See azelaic acid vs niacinamide for redness before stacking.",
+          "During a flush week, neither active is mandatory. Moisturizer and SPF win.",
+        ],
+      },
+      {
+        heading: "Expectations over eight weeks",
+        paragraphs: [
+          "Week two comfort matters more than week two selfies.",
+          "If nothing changes by eight weeks and redness is still your main issue, book a dermatologist rather than buying a third OTC azelaic.",
+          "Prescription plans can include different strengths and vehicles — that is outside this guide.",
+        ],
+      },
+      {
+        heading: "Shopping and authenticity",
+        paragraphs: [
+          "The Ordinary should resolve to a clear DECIEM-branded Amazon listing under ASIN B06WD5J8KY.",
+          "Paula's Choice should resolve to paulaschoice.com through our CJ helper at the 775.html azelaic booster page.",
+          "Price alone does not prove authenticity on marketplaces.",
+        ],
+      },
+      {
+        heading: "Weekend and travel notes",
+        paragraphs: [
+          "Do not start azelaic the night before a big outdoor wedding or beach day.",
+          "Pack the same moisturizer and SPF you use at home.",
+          "If you forget azelaic for a week while traveling, restart slowly rather than doubling up.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use azelaic every night immediately? Better earn that schedule.",
+          "Can I mix Paula's Choice booster into moisturizer? Some beginners do for a gentler feel.",
+          "Is azelaic safe in pregnancy? Ask your clinician — do not decide from a blog.",
+          "Can I use it with niacinamide? Often yes once each is tolerated, but not as a first-week double debut. See the comparison guide.",
+          "Quiz? Yes for matching the rest of the routine.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "Includes The Ordinary azelaic in a short redness-leaning set.",
+      },
+      {
+        id: "any-darkspots-clinical",
+        title: "The Spot Eraser",
+        blurb: "When uneven tone overlaps with redness shopping intent.",
+      },
+    ],
+  },
+  {
+    slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin",
+    title: "Mineral vs chemical sunscreen for sensitive skin",
+    description:
+      "Mineral vs chemical sunscreen for reactive faces: filters, finish, sting risk, and shoppable options including EltaMD mineral and lighter chemical finishes.",
+    eyebrow: "Sensitive skin",
+    intro:
+      "Mineral vs chemical sunscreen for sensitive skin is less about which filter is morally better and more about which formula your face will wear every morning without burning. This page compares 100% mineral options such as EltaMD UV Physical SPF 41 on Amazon (ASIN B00C8FVZZY, tag glowguidelove-20) with chemical-filter finishes such as Supergoop Unseen SPF 50 via Rakuten and La Roche-Posay Anthelios UV Hydra SPF 50 on Amazon (ASIN B0CM4JVK6H). It complements best mineral sunscreen for sensitive skin. It is not medical advice. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick a mineral (zinc and/or titanium) sunscreen if chemical filters historically sting, if you prefer a physical-filter label, or if your clinician suggested mineral for reactive skin.",
+          "Pick a well-tolerated chemical-filter sunscreen if mineral cast or texture makes you skip SPF — consistency beats purity debates.",
+          "If every SPF burns, stop rotating bottles and use the barrier-repair path with a clinician, not a third filter experiment in one week.",
+          "Affiliate disclosure: Amazon, Supergoop Rakuten, and Dermstore search links may earn commissions.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Filters: Mineral formulas rely on zinc oxide and/or titanium dioxide. Chemical-filter formulas use organic UV filters that absorb UV; many modern face lotions feel lighter.",
+          "Sting risk: Sensitive faces often report less sting with mineral, but fragrance, alcohols, and preservatives in either category can still irritate.",
+          "Finish: Mineral can leave cast or a soft tint. Chemical options like Unseen can feel primer-clear on oily skin. Anthelios UV Hydra feels like a lotion.",
+          "Reapplication: Outdoor days still need reapplication regardless of filter family.",
+        ],
+      },
+      {
+        heading: "Product directions",
+        paragraphs: [
+          "EltaMD UV Physical tinted SPF 41 on Amazon (ASIN B00C8FVZZY) is a 100% mineral option with a light tint that can reduce white cast for some fair-to-medium tones. Dermstore search can locate EltaMD when you want that retailer.",
+          "Supergoop Unseen Sunscreen SPF 50 via rakutenSupergoopUrl is a clear chemical-filter finish popular for oily skin — only if chemical filters already agree with you.",
+          "La Roche-Posay Anthelios UV Hydra SPF 50 (ASIN B0CM4JVK6H) is a lightweight drugstore chemical-filter lotion when you want slip without prestige pricing.",
+          "MISSHA Glow Weightless Priming SPF50+ via misshaLink is another daily chemical-filter path for makeup days if K-beauty finishes appeal.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "History of stinging chemical SPF: start mineral and see best mineral sunscreen for sensitive skin for more texture notes.",
+          "Oily skin that hates cast and already tolerates chemical filters: Unseen-style finishes can win on wearability.",
+          "Redness-prone or rosacea-leaning: many people default mineral first; your face is the test.",
+          "Kids, pregnancy, or medical photosensitivity questions belong with a clinician.",
+        ],
+      },
+      {
+        heading: "How to trial without wrecking a calm week",
+        paragraphs: [
+          "Patch test along the jaw for a few days before full-face use.",
+          "Do not debut a new SPF and a new acid the same morning.",
+          "If eyes water, you applied too close — rinse and pull the application zone back.",
+          "Photograph wear at noon: cast, shine, and sting matter more than forum rankings.",
+        ],
+      },
+      {
+        heading: "Makeup and cast notes",
+        paragraphs: [
+          "Tinted mineral can double as a sheer base for some people.",
+          "Clear chemical SPF can replace a silicone primer for oily faces when tolerated.",
+          "Pilling usually means too much serum underneath or not enough wait time — not always the wrong filter family.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Neither filter family cures rosacea or allergy.",
+          "White cast preference is personal and skin-tone dependent.",
+          "We are not declaring one FDA category universally safer for every sensitive face.",
+        ],
+      },
+      {
+        heading: "Sample decision week",
+        paragraphs: [
+          "Days 1 to 3: mineral only if you are reactive.",
+          "Days 4 to 7: if mineral is fine but you hate the finish, trial one chemical formula alone — not three.",
+          "Keep cleanser and moisturizer identical so SPF is the only variable.",
+          "Free printable 7-Day Glow Reset pairs well with a quiet SPF trial week after the quiz.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Best mineral sunscreen for sensitive skin for mineral-only shopping.",
+          "Supergoop Unseen for oily skin and Supergoop Unseen vs La Roche-Posay Anthelios for finish debates.",
+          "Best Korean sunscreen for daily wear for MISSHA texture notes.",
+          "Fragrance-free skincare routine for sensitive skin for the rest of the shelf.",
+        ],
+      },
+      {
+        heading: "Travel and heat notes",
+        paragraphs: [
+          "Hot cars degrade sunscreen. Do not bake bottles on a dashboard.",
+          "Travel sizes help you keep the same tolerated SPF instead of gambling on hotel lotion.",
+          "Beach days need water-resistant products and real reapplication — daily face SPF alone is not a swim plan.",
+        ],
+      },
+      {
+        heading: "Eyes, ears, and neck",
+        paragraphs: [
+          "Sensitive eyelids often dislike any SPF — keep product off the lid margin and use sunglasses.",
+          "Ears and neck show sun damage early. Match the face filter family when possible.",
+          "If scalp parts burn, a mineral stick or hat helps more than arguing about face filters.",
+        ],
+      },
+      {
+        heading: "When cast is a dealbreaker",
+        paragraphs: [
+          "Tinted mineral reduces cast for some skin tones but is not universal.",
+          "If cast makes you skip SPF, a tolerated chemical lotion is the more protective choice for you.",
+          "Mixing foundation into mineral SPF can mess with labeled SPF — better to find a wearable sunscreen.",
+        ],
+      },
+      {
+        heading: "Kids and shared bottles",
+        paragraphs: [
+          "Adult face SPF is not automatically right for young children — follow age guidance on labels and pediatric advice.",
+          "Do not share half-used chemical SPF that stung you with a partner who has different tolerances without telling them.",
+          "Write the open date on the tube.",
+        ],
+      },
+      {
+        heading: "Clinic and procedure timing",
+        paragraphs: [
+          "After peels or lasers, follow the clinician sunscreen instructions exactly.",
+          "Do not invent a new filter experiment the morning of a procedure.",
+          "Bring your bottle to appointments if you need product-specific advice.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is mineral always better for sensitive skin? Often gentler for sting-prone faces, not always.",
+          "Can I mix mineral and chemical by using two products? Unnecessary for most people and complicates troubleshooting.",
+          "Does Unseen work for redness-prone skin? Only if chemical filters already agree with you.",
+          "Quiz? Yes — match moisturizer around the SPF you will wear.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "Ends with a mineral SPF option for reactive skin.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When oil control and daily SPF still have to coexist.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-calm-irritated-red-skin",
+    title: "How to calm irritated red skin",
+    description:
+      "A short, non-medical plan for calming the look of irritated, stinging, red skin: strip the routine, soothe, SPF, and when to see a dermatologist.",
+    eyebrow: "Sensitive skin",
+    intro:
+      "How to calm irritated red skin starts with subtraction, not a new ten-step calm serum stack. When your face stings, burns, or looks abruptly red after products, the job is to stop aggressors, moisturize simply, and protect with SPF you tolerate. This guide covers a flare-week plan with fragrance-free cleansers and creams on Amazon, plus links to longer barrier repair. It is not a diagnosis. Painful, spreading, blistering, or eye-involved rashes need a clinician. Take the quiz once skin is calm enough to answer honestly.",
+    sections: [
+      {
+        heading: "First 24 hours: stop digging",
+        paragraphs: [
+          "Pause acids, retinoids, benzoyl peroxide, scrubs, peels, and fragrance mists.",
+          "Wash with lukewarm water or a gentle cleanser only. Cetaphil Gentle Skin Cleanser on Amazon (ASIN B0014CQ90I) or CeraVe Hydrating Facial Cleanser are common fragrance-free options — see CeraVe vs Cetaphil cleanser.",
+          "Pat dry. Do not rub with a rough towel.",
+          "If skin is cracked and weeping, skip experiments and seek care.",
+        ],
+      },
+      {
+        heading: "Moisturizer and occlusive instincts",
+        paragraphs: [
+          "Apply a plain fragrance-free moisturizer while skin is slightly damp.",
+          "CeraVe Moisturizing Cream (ASIN B00TTD9BRC) or Toleriane Double Repair (ASIN B01N9SPQHQ) are frequent calm-shelf picks on Amazon with tag glowguidelove-20.",
+          "A thin layer is enough. Smothering inflamed skin with five oils can trap heat for some people.",
+          "If everything stings, stop and call a clinician rather than cycling ten moisturizers.",
+        ],
+      },
+      {
+        heading: "Sunscreen during a flare",
+        paragraphs: [
+          "UV still matters. Use a mineral SPF you already know if possible — EltaMD UV Physical (ASIN B00C8FVZZY) or another tolerated mineral.",
+          "Do not debut Unseen or a new chemical SPF on the worst sting day.",
+          "Hats and shade help while skin settles.",
+          "See mineral vs chemical sunscreen for sensitive skin once you are choosing a long-term bottle again.",
+        ],
+      },
+      {
+        heading: "What not to do",
+        paragraphs: [
+          "Do not ice burn your face with frozen tools that leave marks.",
+          "Do not use toothpaste, lemon, or undiluted essential oils.",
+          "Do not exfoliate to smooth flakes while the barrier is angry.",
+          "Do not start azelaic, niacinamide 10%, and retinol the moment redness fades 20%.",
+        ],
+      },
+      {
+        heading: "A three-to-seven-day calm plan",
+        paragraphs: [
+          "Days 1 to 3: cleanser, moisturizer, SPF only.",
+          "Days 4 to 7: keep the trio. Add nothing else.",
+          "Photograph on day 1 and day 7 in the same light.",
+          "When calm returns, rebuild with skin barrier repair routine habits, then one active at a time.",
+        ],
+      },
+      {
+        heading: "When home calming is not enough",
+        paragraphs: [
+          "Fever, rapidly spreading redness, pus, severe pain, or eye involvement needs prompt care.",
+          "Suspected allergic contact dermatitis may need patch testing with a dermatologist.",
+          "Rosacea flares that keep returning deserve a medical plan, not endless serum swaps.",
+          "Affiliate products cannot replace that visit.",
+        ],
+      },
+      {
+        heading: "Reintroducing actives later",
+        paragraphs: [
+          "Wait until sting-free days stack up.",
+          "First return: moisturizer and SPF consistency.",
+          "Second return: one treatment such as azelaic for redness or a low-strength niacinamide — not both week one.",
+          "Centella vs niacinamide for redness can help you choose a gentle serum lane after the flare.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Calming routines support comfort; they do not diagnose infection or autoimmune disease.",
+          "We are not promising a one-night reset.",
+          "Affiliate disclosure: we may earn commissions on qualifying purchases.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Skin barrier repair routine for the longer rebuild.",
+          "Fragrance-free skincare routine for sensitive skin to prevent the next pile-on.",
+          "How to patch test skincare before the next new bottle.",
+          "Best moisturizer for rosacea-prone skin if flushing is the ongoing pattern.",
+        ],
+      },
+      {
+        heading: "Water, cloths, and environment",
+        paragraphs: [
+          "Lukewarm water only. Hot showers on the face prolong redness for many people.",
+          "Soft clean cloths beat reused rough towels.",
+          "Cool rooms help more than blasting AC wind directly at irritated cheeks.",
+          "Humidifiers can help dry winter air but keep them clean.",
+        ],
+      },
+      {
+        heading: "Makeup during a flare",
+        paragraphs: [
+          "Skip heavy foundation if skin stings. Tinted mineral SPF may be enough coverage.",
+          "Remove makeup with the same gentle cleanser — no fragrance makeup wipes if they burn.",
+          "If you must wear makeup for work, keep tools clean and stop at the first sting.",
+        ],
+      },
+      {
+        heading: "Mental checklist before buying a calm serum",
+        paragraphs: [
+          "Ask: did I already pause acids? If not, do that before shopping.",
+          "Ask: is this fragrance-free and short-ingredient? If not, walk away.",
+          "Ask: am I mid-infection or fever? If yes, seek care, do not cart a serum.",
+        ],
+      },
+      {
+        heading: "Barrier rebuild after the sting fades",
+        paragraphs: [
+          "Follow the skin barrier repair routine once you can tolerate moisturizer without burning.",
+          "Reintroduce one product every one to two weeks.",
+          "Keep a written list of what you paused so you do not accidentally restart three acids together.",
+          "If flakes return with every active, stay on fragrance-free basics longer.",
+        ],
+      },
+      {
+        heading: "Heat and exercise flushes",
+        paragraphs: [
+          "Hard workouts can flush redness-prone faces. Cool down gently and moisturize after cleansing sweat with a mild wash.",
+          "Do not stack a peel night on the same evening as a hot class.",
+          "Talk with a clinician if exercise flushes come with other rosacea signs.",
+        ],
+      },
+      {
+        heading: "Sleep and stress without magic claims",
+        paragraphs: [
+          "Poor sleep can make any face look more reactive the next morning.",
+          "Stress reduction helps some people subjectively; it is not a substitute for medical care.",
+          "Keep nighttime products boring so sleep is the variable, not a new peel.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use hyaluronic acid on irritated skin? Only if it does not sting; some prefer cream alone.",
+          "Should I moisturize more than twice a day? If skin feels tight, yes — keep the formula boring.",
+          "Is redness after a new serum always allergy? Not always — irritation is common. Persistent or worsening reactions still deserve care.",
+          "Quiz? Take it after the flare so answers reflect your real baseline.",
+          "Free printable? The 7-Day Glow Reset fits a calm week.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short base when reactivity is the main story.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "When dryness and sensitivity show up together after a flare.",
+      },
+    ],
+  },
+  {
+    slug: "centella-vs-niacinamide-for-redness",
+    title: "Centella vs niacinamide for redness",
+    description:
+      "Centella vs niacinamide for the look of redness: quick verdict, textures, who should pick which, and honest FAQ with shoppable options.",
+    eyebrow: "Comparison",
+    intro:
+      "Centella vs niacinamide for redness is a soothing-serum versus multi-task serum decision. This page compares a centella-forward ampoule such as SKIN1004 Madagascar Centella Ampoule on Amazon (ASIN B07ZKHPV9Y, tag glowguidelove-20) with The Ordinary Niacinamide 10% + Zinc 1% on Amazon (ASIN B01MDTVZTZ). Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin are noted as a lower-strength, dewy niacinamide option. This is shopping guidance for the look of redness and comfort — not a rosacea cure. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick centella if you want a watery, minimal soothing ampoule with fewer multitasking claims and you prefer a hydration-first feel.",
+          "Pick niacinamide if you also care about the look of pores, oil, or uneven tone and your skin already tolerates niacinamide.",
+          "Start with one. Do not debut 10% niacinamide and a new centella ampoule on the same night as an acid.",
+          "If redness is diagnosed rosacea or keeps escalating, see a dermatologist rather than collecting serums.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: Both Amazon options sit in an accessible budget-to-low-mid range. Dew Drops sit higher via Glow Recipe Awin.",
+          "Key ingredients: Centella asiatica extract is used in many K-beauty soothing formulas. Niacinamide (vitamin B3) is used for the look of barrier support, tone, and oil.",
+          "Skin types: Centella ampoules often suit dry and sensitive testers who want water-light layers. Niacinamide 10% + zinc suits oily and combination users more often — sensitive users should patch test because 10% can tingle.",
+          "Texture: SKIN1004 Centella Ampoule is thin and watery. The Ordinary niacinamide is a lightweight serum that can pill under some moisturizers if you use too much. Dew Drops feel more emollient and dewy.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Choose centella if your main goal is a simple calming water layer after over-exfoliation, once stinging has stopped.",
+          "Choose The Ordinary niacinamide if oil and pores share the stage with mild redness and you are not mid-flare.",
+          "Choose Dew Drops if you want a glow finish and a lower niacinamide percentage with fragrance considerations — read the Glow Recipe Dew Drops vs Ordinary niacinamide comparison.",
+          "Very reactive flare days: moisturizer and SPF first. See how to calm irritated red skin.",
+        ],
+      },
+      {
+        heading: "How to trial either",
+        paragraphs: [
+          "Patch test on the jaw for a few nights.",
+          "Apply after cleansing, before moisturizer. Use a few drops, not half the bottle.",
+          "Morning sunscreen still matters.",
+          "Shop SKIN1004 and The Ordinary through verified Amazon listings via amazonUrl. Shop Dew Drops through awinGlowRecipeUrl.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Neither ingredient is guaranteed to erase facial redness.",
+          "Centella products vary widely in concentration and formula quality — buy clear brand packaging.",
+          "Niacinamide is not azelaic acid. For an azelaic fork, see azelaic acid vs niacinamide for redness.",
+        ],
+      },
+      {
+        heading: "Routine placement",
+        paragraphs: [
+          "Both belong in the serum slot on calm skin.",
+          "Do not sandwich them with a strong AHA the same night while learning.",
+          "MISSHA First Essence can hydrate as a water step for K-beauty fans via misshaLink if you like that texture — introduce separately.",
+        ],
+      },
+      {
+        heading: "Irritation versus progress",
+        paragraphs: [
+          "Tingling that fades can happen with 10% niacinamide. Ongoing burn means stop.",
+          "Pilling is usually amount and layering, not proof the wrong plant was chosen.",
+          "New hives or swelling: discontinue and seek care if needed.",
+        ],
+      },
+      {
+        heading: "Sample two-week decision plan",
+        paragraphs: [
+          "Week one: centella or niacinamide three nights only, plus moisturizer and SPF.",
+          "Week two: continue if comfortable; do not add the other serum yet.",
+          "Decide based on comfort and wearability, not a single selfie filter.",
+          "Free printable 7-Day Glow Reset helps keep the week boring on purpose.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Azelaic acid vs niacinamide for redness if azelaic is also on your shortlist.",
+          "Niacinamide routine for a fuller niacinamide plan.",
+          "How to use Missha First Essence for a hydrating K-beauty water layer.",
+          "Fragrance-free skincare routine for sensitive skin for the base shelf.",
+        ],
+      },
+      {
+        heading: "Label reading tips for centella products",
+        paragraphs: [
+          "Look for centella asiatica extract near the top of the INCI list if soothing is the pitch.",
+          "Avoid mystery multipacks with unclear branding even if the word cica appears.",
+          "Fragrance-free centella formulas are easier to troubleshoot on sensitive skin.",
+          "Amazon ASIN B07ZKHPV9Y should resolve to SKIN1004 Madagascar Centella Ampoule with clear packaging.",
+        ],
+      },
+      {
+        heading: "Niacinamide strength notes",
+        paragraphs: [
+          "10% is common and useful for many oily faces, but sensitive beginners can start every other night.",
+          "Dew Drops use a lower niacinamide percentage with a different finish — not a like-for-like swap with The Ordinary 10%.",
+          "Zinc in The Ordinary formula is aimed at oilier, congestion-prone skin; it is not required for every redness user.",
+        ],
+      },
+      {
+        heading: "Myths",
+        paragraphs: [
+          "Myth: centella heals rosacea. It may comfort some skin; it is not a cure.",
+          "Myth: more niacinamide always means less redness. Irritation can look like more redness.",
+          "Myth: you need both bottles to see progress. One well-chosen serum is enough to evaluate.",
+        ],
+      },
+      {
+        heading: "When to bring azelaic into the conversation",
+        paragraphs: [
+          "If neither centella nor niacinamide moves the needle on the look of redness after a fair trial, azelaic is a common next OTC discussion — see how to use azelaic acid for redness.",
+          "Do not start azelaic the same week you are still deciding between centella and niacinamide.",
+          "Clinician-directed care remains appropriate for stubborn medical redness.",
+        ],
+      },
+      {
+        heading: "Makeup wear tests",
+        paragraphs: [
+          "Watery centella usually sits fine under light moisturizer and SPF.",
+          "Niacinamide can pill if you use too much under silicone primers — use fewer drops.",
+          "If foundation clings, simplify to cleanser, cream, SPF for a week.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use centella and niacinamide together? Many calm skins can eventually, but not as a first-week double debut.",
+          "Is SKIN1004 medical-grade? No — it is a cosmetic ampoule. Patch test.",
+          "Does niacinamide worsen redness for some people? Yes, especially at high strength on impaired barriers. Lower frequency or stop.",
+          "Quiz? Yes for matching cleanser and moisturizer.",
+          "Affiliate disclosure: Amazon and Glow Recipe Awin links may earn commissions.",
+          "Medical advice? No.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short redness-leaning set when reactivity is primary.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Includes Ordinary niacinamide when oil and congestion overlap.",
+      },
+    ],
+  },
+  {
+    slug: "fragrance-free-skincare-routine-for-sensitive-skin",
+    title: "Fragrance-free skincare routine for sensitive skin",
+    description:
+      "Build a short fragrance-free routine for sensitive skin: cleanser, moisturizer, SPF, optional one active, and what to avoid.",
+    eyebrow: "Sensitive skin",
+    intro:
+      "A fragrance-free skincare routine for sensitive skin is mostly about what you leave out. Perfume, masking fragrance, and many essential oils are common irritants even when a bottle says natural. This guide builds a short shelf with Cetaphil or CeraVe cleansers, ceramide moisturizers, and mineral SPF options on Amazon, with Paula's Choice and Dermstore paths where they fit. It complements the sensitive skin routine and skin barrier repair routine. It is not medical advice. Take the quiz for a personalized product list.",
+    sections: [
+      {
+        heading: "Why fragrance-free is the first filter",
+        paragraphs: [
+          "Fragrance is a leading contact allergen group in leave-on skincare for many reactive users.",
+          "Unscented is not always fragrance-free — some unscented products still use masking scent. Read labels.",
+          "Essential oils such as lavender and citrus can bother sensitive faces even in clean beauty marketing.",
+          "Affiliate disclosure: we may earn commissions on qualifying purchases linked below.",
+        ],
+      },
+      {
+        heading: "The three-step core",
+        paragraphs: [
+          "Cleanser: Cetaphil Gentle Skin Cleanser (ASIN B0014CQ90I) or CeraVe Hydrating Facial Cleanser on Amazon — both are widely used fragrance-free starting points. See CeraVe vs Cetaphil cleanser.",
+          "Moisturizer: CeraVe Moisturizing Cream (ASIN B00TTD9BRC) or La Roche-Posay Toleriane Double Repair (ASIN B01N9SPQHQ). Oily sensitive skin may prefer Paula's Choice CLEAR Oil-Free Moisturizer via CJ.",
+          "SPF: EltaMD UV Physical (ASIN B00C8FVZZY) for a mineral tinted option, or another fragrance-free SPF you tolerate. Compare filters in mineral vs chemical sunscreen for sensitive skin.",
+          "That trio is enough for weeks while skin settles.",
+        ],
+      },
+      {
+        heading: "Optional fourth step later",
+        paragraphs: [
+          "When calm, add one treatment: azelaic for redness, a gentle niacinamide, or a centella ampoule — not all three.",
+          "How to use azelaic acid for redness and centella vs niacinamide for redness cover those forks.",
+          "Retinol waits until the fragrance-free base is boring and comfortable.",
+          "MISSHA First Essence via Awin can hydrate if you want a K-beauty water layer and the formula agrees with you — introduce alone.",
+        ],
+      },
+      {
+        heading: "Morning and night maps",
+        paragraphs: [
+          "Morning: rinse or gentle cleanse, moisturizer if needed, sunscreen last.",
+          "Night: cleanse, moisturizer. Optional treatment only on scheduled nights.",
+          "Keep pillowcases clean and water lukewarm.",
+          "Skip hot yoga steam on the face if heat triggers flushing.",
+        ],
+      },
+      {
+        heading: "Shopping habits that protect sensitive skin",
+        paragraphs: [
+          "Buy from verified brand listings rather than mystery multipacks.",
+          "Patch test every new bottle — see how to patch test skincare.",
+          "One new product per two weeks beats a haul.",
+          "Dermstore search via Rakuten helps for Paula's Choice and EltaMD when you want a beauty retailer cart.",
+        ],
+      },
+      {
+        heading: "Common fragrance traps",
+        paragraphs: [
+          "Floral toner mists marketed as hydrating.",
+          "Body lotions used on the face with perfume.",
+          "Handmade scrub gifts with fragrance oils.",
+          "Hair products that drip fragrance onto the forehead.",
+        ],
+      },
+      {
+        heading: "Sample seven-day fragrance-free reset",
+        paragraphs: [
+          "Days 1 to 7: only cleanser, moisturizer, SPF from the core list.",
+          "Write down any sting with time of day and product.",
+          "Do not add actives this week.",
+          "Free printable 7-Day Glow Reset after the quiz matches this mindset.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Fragrance-free routines reduce one common irritant class; they do not fix every sensitivity.",
+          "Preservatives and other ingredients can still irritate — patch testing remains required.",
+          "Chronic hives, swelling, or respiratory symptoms need medical care.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "Sensitive skin routine for the broader sensitive overview.",
+          "How to calm irritated red skin for flare triage.",
+          "Best moisturizer for rosacea-prone skin if flushing is specific.",
+          "Skin barrier repair routine for longer rebuilds after over-exfoliation.",
+        ],
+      },
+      {
+        heading: "Household products that count as fragrance exposure",
+        paragraphs: [
+          "Laundry detergent and dryer sheets on pillowcases can bother facial skin.",
+          "Scented candles in a small bathroom add airborne fragrance during skincare time.",
+          "Partner's cologne on shared towels is a hidden variable.",
+          "Swap one household fragrance source at a time if facial care is already clean.",
+        ],
+      },
+      {
+        heading: "Kids, partners, and shared bathrooms",
+        paragraphs: [
+          "Keep your fragrance-free bottles visually distinct so nobody tops them up with a scented twin.",
+          "Travel toiletries in hotels are often fragranced — pack your own mini cleanser and cream.",
+          "Gym facial mists from shared baskets are usually a no.",
+        ],
+      },
+      {
+        heading: "How this ties to quiz answers",
+        paragraphs: [
+          "If you marked sensitive or redness, fragrance-free should be the default shopping rule.",
+          "Solvi on iPhone can offer a second look at photos as a shopping aid — not a medical read.",
+          "After the quiz, the free printable 7-Day Glow Reset keeps the week short on purpose.",
+        ],
+      },
+      {
+        heading: "Office and mask habits",
+        paragraphs: [
+          "If you wear a mask for work, choose a fragrance-free cream that does not pill and cleanse gently after long wear.",
+          "Do not add minty lip products that migrate onto irritated perioral skin.",
+          "Desk snacks with spicy sauces can flush some faces — note patterns without self-diagnosing.",
+        ],
+      },
+      {
+        heading: "Budget notes",
+        paragraphs: [
+          "Fragrance-free drugstore cleanser, cream, and SPF can stay under a modest budget on Amazon.",
+          "Prestige is optional. Consistency is not.",
+          "Paula's Choice via CJ is a mid-range add-on after the core works.",
+        ],
+      },
+      {
+        heading: "Label phrases that deserve a second look",
+        paragraphs: [
+          "Parfum, fragrance, aroma, and many essential oil names on INCI lists are clues.",
+          "Natural fragrance is still fragrance for many sensitive users.",
+          "If the aisle smells like the product through the bottle, be skeptical for face use.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is fragrance-free the same as hypoallergenic? No. Hypoallergenic is a marketing term without a single legal formula.",
+          "Can I use Supergoop Unseen? Only if you tolerate its formula and filters — it is not primarily a sensitive-skin mineral pitch.",
+          "Do I need a toner? No. Most sensitive routines skip it.",
+          "Quiz? Yes — especially if you also have dryness or oil to match.",
+          "Solvi? iPhone users may see an optional AI skin-analysis CTA on this page; it is a shopping aid, not a diagnosis.",
+          "Medical advice? No. See a dermatologist for persistent symptoms.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short reactive-skin set that stays close to fragrance-free basics.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "When dry sensitive skin needs a richer clean mid-range path.",
+      },
+    ],
   }
-
 ];
 
 export function getGuide(slug: string): Guide | undefined {

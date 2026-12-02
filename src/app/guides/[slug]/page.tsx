@@ -14,6 +14,9 @@ const SOLVI_GUIDE_SLUGS = new Set([
   "acne-skincare-routine",
   "dark-spots-routine",
   "anti-aging-skincare-routine",
+  "fragrance-free-skincare-routine-for-sensitive-skin",
+  "how-to-calm-irritated-red-skin",
+  "best-moisturizer-for-rosacea-prone-skin",
 ]);
 
 interface GuidePageProps {
