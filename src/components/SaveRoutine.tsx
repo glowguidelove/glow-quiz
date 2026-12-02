@@ -8,11 +8,16 @@ import { generateEventId, trackEvent } from "@/lib/pixel";
 import { buildFbc, getFbp, getUtmParams } from "@/lib/utm";
 import { trackEmailSignup } from "@/lib/gtag";
 
+const PRIVACY_NOTE =
+  "We'll email your routine and occasional tips. Unsubscribe anytime.";
+
 export default function SaveRoutine({ routineId }: { routineId: string }) {
   const [email, setEmail] = useState("");
   const [firstName, setFirstName] = useState("");
   const [error, setError] = useState("");
-  const [status, setStatus] = useState<"idle" | "loading" | "done">("idle");
+  const [status, setStatus] = useState<"idle" | "loading" | "done" | "skipped">(
+    "idle",
+  );
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -30,8 +35,12 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
 
     const answers = loadQuizAnswers() ?? answersFromRoutine(routine);
     const eventId = generateEventId();
-    trackEvent("Lead", { content_name: "results_email_capture" }, { eventID: eventId });
-    trackEmailSignup("results_page"); // GA4 event
+    trackEvent(
+      "Lead",
+      { content_name: "results_email_capture" },
+      { eventID: eventId },
+    );
+    trackEmailSignup("results_page");
 
     try {
       await fetch("/api/quiz/submit", {
@@ -54,6 +63,10 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
 
     setStatus("done");
   };
+
+  if (status === "skipped") {
+    return null;
+  }
 
   if (status === "done") {
     return (
@@ -80,12 +93,12 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
   return (
     <div className="mt-8 p-6 bg-card rounded-2xl border border-border">
       <h2 className="text-lg font-bold text-foreground text-center">
-        Email this routine to yourself
+        Email me my routine
       </h2>
       <p className="mt-2 text-sm text-muted text-center">
-        Optional. Get your product list plus the free{" "}
-        <span className="text-foreground/80">7-Day Glow Reset</span> printable.
-        Your routine stays on this page either way.{" "}
+        Optional — your product list stays on this page either way. We&apos;ll
+        also send the free{" "}
+        <span className="text-foreground/80">7-Day Glow Reset</span> printable.{" "}
         <Link href="/privacy" className="text-primary hover:underline">
           Privacy Policy
         </Link>
@@ -119,9 +132,20 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
           disabled={status === "loading"}
           className="w-full px-6 py-3 rounded-xl bg-foreground text-white font-semibold hover:opacity-90 transition-opacity disabled:opacity-60"
         >
-          {status === "loading" ? "Saving..." : "Send me this routine"}
+          {status === "loading" ? "Sending..." : "Email me my routine"}
+        </button>
+        <button
+          type="button"
+          onClick={() => setStatus("skipped")}
+          disabled={status === "loading"}
+          className="w-full text-sm text-muted hover:text-primary transition-colors disabled:opacity-40"
+        >
+          Skip — keep browsing
         </button>
       </form>
+      <p className="mt-4 text-xs text-muted text-center max-w-sm mx-auto">
+        {PRIVACY_NOTE}
+      </p>
     </div>
   );
 }

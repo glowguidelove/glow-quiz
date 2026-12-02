@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import GuideEmailSignup from "@/components/GuideEmailSignup";
 import GuideRichText from "@/components/GuideRichText";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
 import SolviCta from "@/components/SolviCta";
@@ -207,6 +208,11 @@ export default async function GuidePage({ params }: GuidePageProps) {
         </section>
 
         <LeadMagnetCta href="/quiz" compact />
+
+        <GuideEmailSignup
+          guideSlug={guide.slug}
+          fallbackRoutineId={guide.routines[0]?.id ?? "any-any-budget"}
+        />
 
         {SOLVI_GUIDE_SLUGS.has(guide.slug) && (
           <SolviCta page={`/guides/${guide.slug}`} compact />
