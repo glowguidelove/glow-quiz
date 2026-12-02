@@ -1,11 +1,13 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { trackCustomEvent } from "@/lib/pixel";
 import type { RoutineProfile } from "@/types";
 import ProductCard from "./ProductCard";
 import SaveRoutine from "./SaveRoutine";
 import ShareButtons from "./ShareButtons";
+import SolviCta from "./SolviCta";
 
 interface ResultsDisplayProps {
   routine: RoutineProfile;
@@ -19,6 +21,8 @@ const trustBadges = [
 ];
 
 export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
+  const pathname = usePathname();
+
   useEffect(() => {
     trackCustomEvent("ViewResults", {
       routine_id: routine.id,
@@ -75,6 +79,11 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
             </div>
           ))}
         </div>
+
+        <SolviCta
+          page={pathname || `/routines/${routine.id}`}
+          routineId={routine.id}
+        />
 
         {/* Cost summary */}
         <div className="mt-8 p-5 bg-card rounded-2xl border border-border text-center">
