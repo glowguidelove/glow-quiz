@@ -1,0 +1,57 @@
+name: IndexNow ping
+
+# After main deploys to production, notify IndexNow engines about sitemap URLs.
+# No secrets required — the IndexNow key is public by design.
+# This must NOT run inside the Vercel build (pages are not live yet).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: indexnow-main
+  cancel-in-progress: true
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Wait for production key file
+        id: wait_key
+        continue-on-error: true
+        env:
+          KEY_URL: https://www.glowguide.love/36aa92fd35a411f411964d581507db86.txt
+        run: |
+          set +e
+          for i in $(seq 1 30); do
+            code=$(curl -sS -o /tmp/indexnow-key-body.txt -w "%{http_code}" "$KEY_URL" || echo "000")
+            body=$(tr -d '\n\r' </tmp/indexnow-key-body.txt 2>/dev/null || true)
+            echo "Attempt $i: HTTP $code"
+            if [ "$code" = "200" ] && [ "$body" = "36aa92fd35a411f411964d581507db86" ]; then
+              echo "Production key file is live."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Timed out waiting for production key file (deploy may still be rolling out)."
+          exit 1
+
+      - name: Extra settle delay
+        if: steps.wait_key.outcome == 'success'
+        run: sleep 60
+
+      - name: Ping IndexNow
+        if: steps.wait_key.outcome == 'success'
+        run: npm run indexnow
+        continue-on-error: true
+
