@@ -1,5 +1,6 @@
 import { RoutineProfile } from "@/types";
 import {
+  amazonUrl,
   cjPaulasChoiceUrl,
   dermstoreSearchLink,
   misshaLink,
@@ -33,6 +34,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$37",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html",
+        amazonUrl: amazonUrl("B00949CTQQ"),
         dermstoreUrl: dermstoreSearchLink("Paula's Choice BHA Liquid Exfoliant"),
         imageUrl: "/products/paulas-choice-bha.jpg",
         whyThisProduct:
@@ -55,6 +57,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$42",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html",
+        amazonUrl: amazonUrl("B07HZWXGJ7"),
         dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Oil-Free Moisturizer"),
         imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
@@ -108,6 +111,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$59",
         affiliateUrl:
           "https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-pink-juice-oil-free-refillable-moisturizer",
+        amazonUrl: amazonUrl("B079KXNSSL"),
         imageUrl: "/products/glow-recipe-moisturizer.jpg",
         whyThisProduct:
           "Oil-free gel moisturizer with watermelon and hyaluronic acid — lightweight hydration without extra shine for breakout-prone skin.",
@@ -236,6 +240,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$38",
         affiliateUrl:
           "https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426",
+        amazonUrl: amazonUrl("B0DPNL864S"),
         dermstoreUrl: dermstoreSearchLink("Supergoop Unseen Sunscreen SPF 50"),
         imageUrl: "/products/supergoop-unseen.jpg",
         whyThisProduct:
@@ -260,6 +265,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$28",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-pore-normalizing-cleanser%2F600.html",
+        amazonUrl: amazonUrl("B06ZYNQZKF"),
         dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Pore Normalizing Cleanser"),
         imageUrl: "/products/paulas-choice-cleanser.jpg",
         whyThisProduct:
@@ -272,6 +278,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$49",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-25pct-aha-and-2pct-bha-exfoliant-peel%2F9560.html",
+        amazonUrl: amazonUrl("B089973QWM"),
         dermstoreUrl: dermstoreSearchLink("Paula's Choice 25% AHA 2% BHA Exfoliant Peel"),
         imageUrl: "/products/paulas-choice-aha-peel.jpg",
         whyThisProduct:
@@ -284,6 +291,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$59",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fc15-brightening-super-booster%2F808.html",
+        amazonUrl: amazonUrl("B00EYVSOKY"),
         dermstoreUrl: dermstoreSearchLink("Paula's Choice C15 Super Booster"),
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
@@ -349,6 +357,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$42",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html",
+        amazonUrl: amazonUrl("B07HZWXGJ7"),
         dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Oil-Free Moisturizer"),
         imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
@@ -385,6 +394,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: misshaLink(
           "https://www.misshaus.com/products/super-aqua-ultra-hyalron-cleansing-foam",
         ),
+        amazonUrl: amazonUrl("B081NMZNDB"),
         imageUrl: "/products/missha-super-aqua-cleanser.jpg",
         whyThisProduct:
           "A gentle foaming cleanser with multiple hyaluronic acid compounds. Cleans without leaving skin tight — a solid K-beauty starter cleanser.",
@@ -397,6 +407,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: misshaLink(
           "https://www.misshaus.com/products/time-revolution-the-first-essence-5x",
         ),
+        amazonUrl: amazonUrl("B09646RFWJ"),
         imageUrl: "/products/missha-first-essence.jpg",
         whyThisProduct:
           "The classic K-beauty first treatment essence: fermented yeast filtrate, niacinamide, and ceramides for hydration and tone. Apply on damp skin after cleansing.",
@@ -409,6 +420,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: misshaLink(
           "https://www.misshaus.com/products/super-aqua-ultra-hyalron-cream-1",
         ),
+        amazonUrl: amazonUrl("B07W5NBTF9"),
         imageUrl: "/products/missha-super-aqua-cream.jpg",
         whyThisProduct:
           "Hyaluronic acid cream that seals in the essence without feeling heavy. Works for normal and combination skin that wants simple hydration.",
@@ -421,6 +433,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: misshaLink(
           "https://www.misshaus.com/products/missha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin",
         ),
+        amazonUrl: amazonUrl("B0GZSP8VR3"),
         imageUrl: "/products/missha-glow-weightless-spf.jpg",
         whyThisProduct:
           "Lightweight Korean daily SPF 50+ that doubles as a blurring primer. No white cast; easy under makeup for everyday wear.",
@@ -444,6 +457,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$28",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-pore-normalizing-cleanser%2F600.html",
+        amazonUrl: amazonUrl("B06ZYNQZKF"),
         dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Pore Normalizing Cleanser"),
         imageUrl: "/products/paulas-choice-cleanser.jpg",
         whyThisProduct:
@@ -466,6 +480,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$59",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fc15-brightening-super-booster%2F808.html",
+        amazonUrl: amazonUrl("B00EYVSOKY"),
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
           "15% L-ascorbic acid brightens dark spots and adds antioxidant protection against UV-triggered pigmentation.",
@@ -476,6 +491,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Paula's Choice",
         price: "$42",
         affiliateUrl: cjPaulasChoiceUrl("/clear-oil-free-moisturizer/380.html"),
+        amazonUrl: amazonUrl("B07HZWXGJ7"),
         dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Oil-Free Moisturizer"),
         imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
@@ -488,6 +504,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$38",
         affiliateUrl:
           "https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426",
+        amazonUrl: amazonUrl("B0DPNL864S"),
         dermstoreUrl: dermstoreSearchLink("Supergoop Unseen Sunscreen SPF 50"),
         imageUrl: "/products/supergoop-unseen.jpg",
         whyThisProduct:

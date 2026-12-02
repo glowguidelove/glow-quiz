@@ -1,11 +1,14 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { AFFILIATE_REL } from "@/lib/affiliate";
 
-const LINK_RE = /\[([^\]]+)\]\((\/[a-z0-9\-\/]*)\)/gi;
+/** Internal paths or absolute http(s) affiliate/PDP links. */
+const LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[a-z0-9\-\/]*)\)/gi;
 
 /**
- * Renders guide prose with optional markdown-style internal links:
- * `[anchor text](/guides/some-slug)`
+ * Renders guide prose with markdown-style links:
+ * - Internal: `[anchor](/guides/slug)`
+ * - External affiliate: `[shop on Amazon](https://www.amazon.com/dp/...)`
  */
 export default function GuideRichText({
   text,
@@ -26,15 +29,30 @@ export default function GuideRichText({
     }
     const label = match[1];
     const href = match[2];
-    nodes.push(
-      <Link
-        key={`l-${key++}`}
-        href={href}
-        className="font-semibold text-primary hover:underline"
-      >
-        {label}
-      </Link>,
-    );
+    const external = href.startsWith("http");
+    if (external) {
+      nodes.push(
+        <a
+          key={`l-${key++}`}
+          href={href}
+          target="_blank"
+          rel={AFFILIATE_REL}
+          className="font-semibold text-primary hover:underline"
+        >
+          {label}
+        </a>,
+      );
+    } else {
+      nodes.push(
+        <Link
+          key={`l-${key++}`}
+          href={href}
+          className="font-semibold text-primary hover:underline"
+        >
+          {label}
+        </Link>,
+      );
+    }
     lastIndex = match.index + match[0].length;
   }
 
