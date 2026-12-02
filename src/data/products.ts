@@ -1,9 +1,11 @@
 import { RoutineProfile } from "@/types";
+import { dermstoreSearchLink } from "@/lib/affiliate";
 
 // Affiliate URLs. Synced with docs/affiliate-links-template.md.
 // Paula's Choice: CJ, 7% (Beauty on Amazon is 3%).
 // Glow Recipe: Awin, 7%.
 // Supergoop: Rakuten, 10%.
+// Dermstore: Rakuten, 2% (US only) for brands carried there.
 // Everything else still uses Amazon Associates store ID glowguidelove-20.
 
 export const routineProfiles: RoutineProfile[] = [
@@ -23,6 +25,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$37",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html",
+        dermstoreUrl: dermstoreSearchLink("Paula's Choice BHA Liquid Exfoliant"),
         imageUrl: "/products/paulas-choice-bha.jpg",
         whyThisProduct:
           "The gold standard for unclogging pores. 2% salicylic acid dissolves oil and dead skin inside your pores without harsh scrubbing.",
@@ -33,6 +36,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$6",
         affiliateUrl: "https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("The Ordinary Niacinamide 10% Zinc 1%"),
         imageUrl: "/products/ordinary-niacinamide.jpg",
         whyThisProduct:
           "Controls oil production and visibly minimizes pores. At this price, it's the best value active serum on the market.",
@@ -44,6 +48,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$42",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html",
+        dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Oil-Free Moisturizer"),
         imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
           "Oil-free gel-cream with niacinamide and ceramides — hydrates acne-prone skin without clogging pores. Pairs with your BHA and niacinamide steps.",
@@ -54,6 +59,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "EltaMD",
         price: "$41",
         affiliateUrl: "https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("EltaMD UV Clear SPF 46"),
         imageUrl: "/products/eltamd-spf.jpg",
         whyThisProduct:
           "Dermatologist #1 pick for acne-prone skin. Oil-free, won't clog pores, and contains niacinamide to calm breakouts.",
@@ -84,6 +90,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$8",
         affiliateUrl: "https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("The Ordinary Salicylic Acid 2%"),
         imageUrl: "/products/ordinary-salicylic.jpg",
         whyThisProduct:
           "2% salicylic acid in a gentle anhydrous base to exfoliate inside pores and calm blemish-prone skin — widely stocked on Amazon and pairs cleanly with the rest of this routine.",
@@ -127,6 +134,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$55",
         affiliateUrl: "https://www.amazon.com/dp/B00F6XZNLM?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Gentle Cleanser"),
         imageUrl: "/products/obagi-cleanser.jpg",
         whyThisProduct:
           "Professional-strength cleanser that removes impurities without stripping moisture. Formulated for dry, aging skin.",
@@ -137,6 +145,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$130",
         affiliateUrl: "https://www.amazon.com/dp/B00F6XZVHS?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Professional-C Serum 15%"),
         imageUrl: "/products/obagi-vitamin-c.jpg",
         whyThisProduct:
           "Clinical-strength vitamin C that brightens and firms. Apply it in the morning, then moisturizer and sunscreen.",
@@ -147,6 +156,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$90",
         affiliateUrl: "https://www.amazon.com/dp/B00IBDCYWK?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Retinol 1.0"),
         imageUrl: "/products/obagi-retinol.jpg",
         whyThisProduct:
           "Prescription-level retinol that accelerates cell turnover to smooth fine lines and even skin tone. Use at night only.",
@@ -157,6 +167,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$85",
         affiliateUrl: "https://www.amazon.com/dp/B00GR835AG?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Hydrate Luxe Moisture-Rich Cream"),
         imageUrl: "/products/obagi-hydrate.jpg",
         whyThisProduct:
           "Ultra-rich cream with shea butter and mango that locks in moisture for 8+ hours. Designed for dry, mature skin.",
@@ -167,6 +178,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$60",
         affiliateUrl: "https://www.amazon.com/dp/B017T7B08M?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Sun Shield Mineral SPF 50"),
         imageUrl: "/products/obagi-spf.jpg",
         whyThisProduct:
           "All-mineral zinc + titanium SPF 50 that Obagi keeps stocked more reliably than the Matte formula. Sheer finish; essential when using retinol.",
@@ -218,6 +230,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$38",
         affiliateUrl:
           "https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426",
+        dermstoreUrl: dermstoreSearchLink("Supergoop Unseen Sunscreen SPF 50"),
         imageUrl: "/products/supergoop-unseen.jpg",
         whyThisProduct:
           "Invisible, weightless SPF that works perfectly under makeup. Clean formula with no white cast.",
@@ -241,6 +254,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$28",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-pore-normalizing-cleanser%2F600.html",
+        dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Pore Normalizing Cleanser"),
         imageUrl: "/products/paulas-choice-cleanser.jpg",
         whyThisProduct:
           "Gently balances combination skin by removing excess oil in the T-zone without over-drying cheeks.",
@@ -252,6 +266,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$49",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-25pct-aha-and-2pct-bha-exfoliant-peel%2F9560.html",
+        dermstoreUrl: dermstoreSearchLink("Paula's Choice 25% AHA 2% BHA Exfoliant Peel"),
         imageUrl: "/products/paulas-choice-aha-peel.jpg",
         whyThisProduct:
           "Rinse-off weekly peel with a high-strength AHA blend plus salicylic acid. Use 1x per week to start; don’t layer with retinol the same night.",
@@ -263,6 +278,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$59",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fc15-brightening-super-booster%2F808.html",
+        dermstoreUrl: dermstoreSearchLink("Paula's Choice C15 Super Booster"),
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
           "15% vitamin C + vitamin E brightens dark spots and protects against environmental damage. Lightweight for combo skin.",
@@ -273,6 +289,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Peter Thomas Roth",
         price: "$54",
         affiliateUrl: "https://www.amazon.com/dp/B00YP4XGOO?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Peter Thomas Roth Water Drench Cloud Cream"),
         imageUrl: "/products/ptr-water-drench.jpg",
         whyThisProduct:
           "Hyaluronic acid-infused gel-cream that hydrates without heaviness. Balances combo skin perfectly.",
@@ -315,6 +332,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$8",
         affiliateUrl: "https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("The Ordinary Azelaic Acid Suspension 10%"),
         imageUrl: "/products/ordinary-azelaic.jpg",
         whyThisProduct:
           "Calms redness and rosacea while gently evening skin tone. One of the few actives safe for very sensitive skin.",
@@ -326,6 +344,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$42",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html",
+        dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Oil-Free Moisturizer"),
         imageUrl: "/products/paulas-choice-calm.jpg",
         whyThisProduct:
           "Lightweight gel-cream with niacinamide and ceramides that hydrates reactive skin without clogging pores — easier to find in stock than older CALM SKUs.",
@@ -336,6 +355,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "EltaMD",
         price: "$48",
         affiliateUrl: "https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("EltaMD UV Physical SPF 41"),
         imageUrl: "/products/eltamd-physical.jpg",
         whyThisProduct:
           "100% mineral sunscreen (zinc oxide + titanium dioxide). No chemical filters that could trigger sensitivity.",
@@ -368,6 +388,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$10",
         affiliateUrl: "https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("The Ordinary Hyaluronic Acid 2% B5 Ceramides"),
         imageUrl: "/products/ordinary-ha.jpg",
         whyThisProduct:
           "Multi-depth hyaluronic acid plus barrier-supporting ceramides — same hydration role as the classic HA serum, often better stocked on Amazon US.",
@@ -412,6 +433,7 @@ export const routineProfiles: RoutineProfile[] = [
         price: "$28",
         affiliateUrl:
           "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-pore-normalizing-cleanser%2F600.html",
+        dermstoreUrl: dermstoreSearchLink("Paula's Choice CLEAR Pore Normalizing Cleanser"),
         imageUrl: "/products/paulas-choice-cleanser.jpg",
         whyThisProduct:
           "Clean canvas for your actives. Gentle enough for daily use without interfering with your treatment products.",
@@ -422,6 +444,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$11",
         affiliateUrl: "https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("The Ordinary Alpha Arbutin 2% HA"),
         imageUrl: "/products/ordinary-arbutin.jpg",
         whyThisProduct:
           "Targets melanin production at the source. Fades existing dark spots and prevents new ones from forming.",
@@ -475,6 +498,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$10",
         affiliateUrl: "https://www.amazon.com/dp/B07PSKR85S?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("The Ordinary Squalane Cleanser"),
         imageUrl: "/products/ordinary-squalane-cleanser.jpg",
         whyThisProduct:
           "Gentle, non-stripping cleanser that dissolves makeup and impurities. Works for every skin type.",
@@ -495,6 +519,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$10",
         affiliateUrl: "https://www.amazon.com/dp/B07N74F8NP?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("The Ordinary Natural Moisturizing Factors HA"),
         imageUrl: "/products/ordinary-nmf.jpg",
         whyThisProduct:
           "Mimics your skin's natural moisture system. No frills, just effective hydration at an unbeatable price.",
@@ -527,6 +552,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$55",
         affiliateUrl: "https://www.amazon.com/dp/B00F6XZNLM?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Gentle Cleanser"),
         imageUrl: "/products/obagi-cleanser.jpg",
         whyThisProduct:
           "Professional-strength cleansing that prepares your skin to absorb high-performance actives without irritation.",
@@ -537,6 +563,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$155",
         affiliateUrl: "https://www.amazon.com/dp/B00F6XZZMY?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Professional-C Serum 20%"),
         imageUrl: "/products/obagi-vitamin-c-20.jpg",
         whyThisProduct:
           "Maximum-strength vitamin C serum that helps brighten and even skin tone over time.",
@@ -547,6 +574,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$90",
         affiliateUrl: "https://www.amazon.com/dp/B00IBDCYWK?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Retinol 1.0"),
         imageUrl: "/products/obagi-retinol.jpg",
         whyThisProduct:
           "The most effective over-the-counter retinol available. Reduces wrinkle depth by up to 34% in clinical trials.",
@@ -557,6 +585,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$130",
         affiliateUrl: "https://www.amazon.com/dp/B00303GLXY?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Elastiderm Eye Cream"),
         imageUrl: "/products/obagi-eye.jpg",
         whyThisProduct:
           "Targets crow's feet and under-eye crepiness with a patented bi-mineral complex. Visible results in 2 weeks.",
@@ -567,6 +596,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$85",
         affiliateUrl: "https://www.amazon.com/dp/B00GR835AG?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Hydrate Luxe Moisture-Rich Cream"),
         imageUrl: "/products/obagi-hydrate.jpg",
         whyThisProduct:
           "Ultra-luxe cream that locks in all your treatment products and provides 8-hour moisture.",
@@ -577,6 +607,7 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "Obagi",
         price: "$60",
         affiliateUrl: "https://www.amazon.com/dp/B017T7B08M?tag=glowguidelove-20",
+        dermstoreUrl: dermstoreSearchLink("Obagi Sun Shield Mineral SPF 50"),
         imageUrl: "/products/obagi-spf.jpg",
         whyThisProduct:
           "Critical protection when using retinol and vitamin C. Mineral formula is easier to source than Matte SPF 50 when listings go dark.",

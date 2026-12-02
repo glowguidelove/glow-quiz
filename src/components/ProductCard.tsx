@@ -86,28 +86,54 @@ export default function ProductCard({
           {product.whyThisProduct}
         </p>
 
-        <a
-          href={product.affiliateUrl}
-          target="_blank"
-          rel="sponsored nofollow noopener"
-          onClick={handleClick}
-          className="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white text-sm font-semibold hover:bg-primary-dark transition-colors shadow-sm hover:shadow-md"
-        >
-          Shop Now
-          <svg
-            className="w-4 h-4 transition-transform group-hover:translate-x-0.5"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            strokeWidth={2}
+        <div className="mt-5 flex flex-wrap gap-3">
+          <a
+            href={product.affiliateUrl}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+            onClick={handleClick}
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white text-sm font-semibold hover:bg-primary-dark transition-colors shadow-sm hover:shadow-md"
           >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
-            />
-          </svg>
-        </a>
+            Shop Now
+            <svg
+              className="w-4 h-4 transition-transform group-hover:translate-x-0.5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth={2}
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+              />
+            </svg>
+          </a>
+          {product.dermstoreUrl && (
+            <a
+              href={product.dermstoreUrl}
+              target="_blank"
+              rel="sponsored nofollow noopener"
+              onClick={handleClick}
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-primary border-2 border-primary text-sm font-semibold hover:bg-primary/5 transition-colors"
+            >
+              Shop at Dermstore
+              <svg
+                className="w-4 h-4 transition-transform group-hover:translate-x-0.5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                />
+              </svg>
+            </a>
+          )}
+        </div>
       </div>
     </div>
   );

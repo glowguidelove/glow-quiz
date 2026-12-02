@@ -56,6 +56,27 @@ export function rakutenSupergoopUrl(productPath: string): string {
 }
 
 /**
+ * Formats a Rakuten affiliate URL for Dermstore
+ * @param url - Full dermstore.com product or brand page URL
+ * @returns Full Rakuten affiliate deep link
+ */
+export function dermstoreLink(url: string): string {
+  const merchantId = "53945";
+  const encodedUrl = encodeURIComponent(url);
+  return `https://click.linksynergy.com/deeplink?id=${RAKUTEN_PUBLISHER_ID}&mid=${merchantId}&murl=${encodedUrl}`;
+}
+
+/**
+ * Formats a Rakuten affiliate URL for Dermstore search
+ * @param query - Search query
+ * @returns Full Rakuten affiliate deep link to Dermstore search results
+ */
+export function dermstoreSearchLink(query: string): string {
+  const searchUrl = `https://www.dermstore.com/search?q=${encodeURIComponent(query)}`;
+  return dermstoreLink(searchUrl);
+}
+
+/**
  * Returns the proper rel attribute for affiliate links
  * Per FTC and Amazon Associates requirements
  */
