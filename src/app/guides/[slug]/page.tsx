@@ -17,6 +17,9 @@ const SOLVI_GUIDE_SLUGS = new Set([
   "fragrance-free-skincare-routine-for-sensitive-skin",
   "how-to-calm-irritated-red-skin",
   "best-moisturizer-for-rosacea-prone-skin",
+  "how-to-fix-dull-skin",
+  "how-to-control-an-oily-t-zone",
+  "niacinamide-for-oily-skin-and-pores",
 ]);
 
 interface GuidePageProps {
