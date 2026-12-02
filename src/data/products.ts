@@ -1,9 +1,10 @@
 import { RoutineProfile } from "@/types";
-import { dermstoreSearchLink } from "@/lib/affiliate";
+import { dermstoreSearchLink, misshaLink } from "@/lib/affiliate";
 
 // Affiliate URLs. Synced with docs/affiliate-links-template.md.
 // Paula's Choice: CJ, 7% (Beauty on Amazon is 3%).
 // Glow Recipe: Awin, 7%.
+// MISSHA US: Awin, advertiser 94039.
 // Supergoop: Rakuten, 10%.
 // Dermstore: Rakuten, 2% (US only) for brands carried there.
 // Everything else still uses Amazon Associates store ID glowguidelove-20.
@@ -366,49 +367,56 @@ export const routineProfiles: RoutineProfile[] = [
     title: "The Everyday Glow",
     subtitle: "A balanced routine to keep great skin great",
     description:
-      "Your skin is in good shape — you just need a solid routine to maintain it and prevent future concerns. This routine balances hydration, protection, and gentle anti-aging.",
+      "Your skin is in good shape — you just need a solid routine to maintain it and prevent future concerns. This simplified K-beauty-leaning set covers cleanse, essence, moisture, and daily SPF.",
     tags: ["normal", "dullness", "no-preference", "clean", "clinical", "30-75"],
     products: [
       {
         step: "Cleanser",
-        name: "Soy Makeup Removing Face Wash",
-        brand: "Fresh",
-        price: "$42",
-        affiliateUrl: "https://www.amazon.com/dp/B00AU9EBTC?tag=glowguidelove-20",
-        imageUrl: "/products/fresh-soy-cleanser.jpg",
+        name: "Super Aqua Ultra Hyalron Cleansing Foam",
+        brand: "MISSHA",
+        price: "$12",
+        affiliateUrl: misshaLink(
+          "https://www.misshaus.com/products/super-aqua-ultra-hyalron-cleansing-foam",
+        ),
+        imageUrl: "/products/missha-super-aqua-cleanser.jpg",
         whyThisProduct:
-          "Gentle amino acid cleanser that maintains your skin's natural balance while thoroughly cleansing.",
+          "A gentle foaming cleanser with multiple hyaluronic acid compounds. Cleans without leaving skin tight — a solid K-beauty starter cleanser.",
       },
       {
-        step: "Serum",
-        name: "Hyaluronic Acid 2% + B5 (with Ceramides)",
-        brand: "The Ordinary",
-        price: "$10",
-        affiliateUrl: "https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20",
-        imageUrl: "/products/ordinary-ha.jpg",
+        step: "Essence",
+        name: "Time Revolution The First Essence 5X",
+        brand: "MISSHA",
+        price: "$39",
+        affiliateUrl: misshaLink(
+          "https://www.misshaus.com/products/time-revolution-the-first-essence-5x",
+        ),
+        imageUrl: "/products/missha-first-essence.jpg",
         whyThisProduct:
-          "Multi-depth hyaluronic acid plus barrier-supporting ceramides — same hydration role as the classic HA serum, often better stocked on Amazon US.",
+          "The classic K-beauty first treatment essence: fermented yeast filtrate, niacinamide, and ceramides for hydration and tone. Apply on damp skin after cleansing.",
       },
       {
         step: "Moisturizer",
-        name: "24-7 Moisture Hydrating Day & Night Cream",
-        brand: "TULA",
-        price: "$58",
-        affiliateUrl: "https://www.amazon.com/dp/B07XCYBCCN?tag=glowguidelove-20",
-        imageUrl: "/products/tula-moisturizer.jpg",
+        name: "Super Aqua Ultra Hyalron Cream",
+        brand: "MISSHA",
+        price: "$29",
+        affiliateUrl: misshaLink(
+          "https://www.misshaus.com/products/super-aqua-ultra-hyalron-cream-1",
+        ),
+        imageUrl: "/products/missha-super-aqua-cream.jpg",
         whyThisProduct:
-          "Balanced hydration with prebiotics and hyaluronic acid to keep your skin microbiome healthy and your complexion clear.",
+          "Hyaluronic acid cream that seals in the essence without feeling heavy. Works for normal and combination skin that wants simple hydration.",
       },
       {
         step: "SPF",
-        name: "Unseen Sunscreen SPF 50",
-        brand: "Supergoop!",
-        price: "$38",
-        affiliateUrl:
-          "https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426",
-        imageUrl: "/products/supergoop-unseen.jpg",
+        name: "Glow Weightless Priming Sunscreen SPF50+",
+        brand: "MISSHA",
+        price: "$30",
+        affiliateUrl: misshaLink(
+          "https://www.misshaus.com/products/missha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin",
+        ),
+        imageUrl: "/products/missha-glow-weightless-spf.jpg",
         whyThisProduct:
-          "Invisible protection that layers perfectly under makeup or on bare skin. The best daily SPF.",
+          "Lightweight Korean daily SPF 50+ that doubles as a blurring primer. No white cast; easy under makeup for everyday wear.",
       },
     ],
   },

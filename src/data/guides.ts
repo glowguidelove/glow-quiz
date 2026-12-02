@@ -33,9 +33,9 @@ export const guides: Guide[] = [
         heading: "Morning order",
         paragraphs: [
           "Cleanser first, or just a water rinse if your skin is dry and you cleansed well the night before. Pat dry. Do not rub until the face feels squeaky.",
-          "A treatment serum goes on next, if you use one. Vitamin C or niacinamide belongs here. If you are new, pick one. You do not need both on day one.",
+          "A treatment serum goes on next, if you use one. Vitamin C or niacinamide belongs here. If you are new, pick one. You do not need both on day one. If you are building a simplified Korean routine, a first treatment essence can sit here before a serum.",
           "Moisturizer third. Skipping it does not make oily skin less oily. It makes the sunscreen pill or sting.",
-          "Sunscreen last, on the whole face, including the nose and hairline. Makeup goes over it. Do not put moisturizer on top of sunscreen.",
+          "Sunscreen last, on the whole face, including the nose and hairline. Makeup goes over it. Do not put moisturizer on top of sunscreen. For lightweight daily Korean SPF options, see which formulas wear well under makeup.",
         ],
       },
       {
@@ -1473,7 +1473,7 @@ export const guides: Guide[] = [
       {
         heading: "How to pick products",
         paragraphs: [
-          "For cleanser, look for fragrance-free, gentle formulas that rinse off without leaving your face tight. CeraVe Hydrating Facial Cleanser is a good budget pick for dry or normal skin. CeraVe Foaming Facial Cleanser is a good pick for oily or combination skin. Both are fragrance-free, non-comedogenic, and widely available on Amazon.",
+          "For cleanser, look for fragrance-free, gentle formulas that rinse off without leaving your face tight. CeraVe Hydrating Facial Cleanser is a good budget pick for dry or normal skin. CeraVe Foaming Facial Cleanser is a good pick for oily or combination skin. Both are fragrance-free, non-comedogenic, and widely available on Amazon. If you want a simplified Korean starter set instead, a five-step K-beauty routine covers the same basics with an essence step.",
           "For moisturizer, look for fragrance-free, oil-free formulas if your skin is oily, or richer creams if your skin is dry. CeraVe PM Facial Moisturizing Lotion is a good budget pick for oily or combination skin. CeraVe Moisturizing Cream is a good pick for dry or normal skin. Both have ceramides and hyaluronic acid, and they are widely available.",
           "For sunscreen, look for at least SPF 30, broad-spectrum protection, and a finish that works for your skin type. EltaMD UV Clear SPF 46 is a top pick for oily, acne-prone skin. CeraVe Hydrating Mineral Sunscreen SPF 30 is a good pick for dry or sensitive skin. EltaMD is available on Amazon and Dermstore. CeraVe is at drugstores and on Amazon. If those are out of your budget, Neutrogena and La Roche-Posay have good drugstore options.",
         ],
@@ -1691,6 +1691,208 @@ export const guides: Guide[] = [
         id: "oily-acne-clinical-budget",
         title: "The Breakout Fighter",
         blurb: "A drugstore acne routine with salicylic acid, niacinamide, oil-free moisturizer, and SPF.",
+      },
+    ],
+  },
+  {
+    slug: "korean-skincare-routine-for-beginners",
+    title: "Korean skincare routine for beginners",
+    description:
+      "A simplified 5-step K-beauty routine: cleanse, essence, treat, moisturize, sunscreen. What to start with, what to skip, and honest product picks.",
+    eyebrow: "K-beauty basics",
+    intro:
+      "A Korean skincare routine for beginners does not need ten steps. Five is enough: cleanser, essence, one optional treatment, moisturizer, and sunscreen. This guide walks through that simplified order, explains what each step does, and recommends products that fit beginners without inventing results. If you want a personal match instead of a generic list, take the quiz.",
+    sections: [
+      {
+        heading: "What a beginner K-beauty routine actually is",
+        paragraphs: [
+          "Full Korean routines can stretch past ten steps, but that is optional culture around skincare, not a rule. Beginners do better with a short list they will repeat every day. The useful core is still the same as a Western routine: cleanse, hydrate, protect. The K-beauty twist is usually a watery essence after cleansing and lighter textures that layer well.",
+          "The five steps that matter for most beginners are: a gentle cleanser, a first treatment essence, one optional serum or ampoule for a single concern, a moisturizer, and a daily sunscreen. Toner pads, sheet masks, eye creams, sleeping packs, and oils can wait until the basics feel boringly consistent.",
+          "Order still matters. Thin, watery products go first. Creams go later. Sunscreen is last in the morning. If you are unsure about sequence, the guide on what order to apply skincare covers the same logic without the K-beauty branding.",
+        ],
+      },
+      {
+        heading: "The 5 steps, morning and night",
+        paragraphs: [
+          "Morning: rinse or cleanse, apply essence on slightly damp skin, add a serum only if you already tolerate one, moisturize, then sunscreen. Night: cleanse thoroughly, essence, optional treatment, moisturizer. Skip sunscreen at night.",
+          "Double cleansing is popular in K-beauty. Use an oil cleanser or balm first only if you wore water-resistant sunscreen or long-wear makeup. Otherwise one gentle foam or cream cleanser is enough. Over-washing strips the barrier and makes beginners quit.",
+          "Essence is the step that confuses people. It is a watery hydrating treatment, not a toner with alcohol and not a heavy serum. Pat it on after cleansing while skin is still a little damp, then seal it with moisturizer. If your face feels sticky after essence alone, you used too much or skipped the cream on top.",
+        ],
+      },
+      {
+        heading: "Beginner product picks that fit",
+        paragraphs: [
+          "Cleanser: MISSHA Super Aqua Ultra Hyalron Cleansing Foam is a gentle foaming cleanser with several hyaluronic acid compounds. It is a reasonable starter if you want a K-beauty foam that does not leave skin squeaky. If your skin is very dry or reactive, a cream cleanser may feel better. Available from MISSHA US.",
+          "Essence: MISSHA Time Revolution The First Essence 5X is the brand's flagship first treatment essence. It uses a high percentage of fermented yeast filtrate plus niacinamide and ceramides. It suits normal, dry, dull, or aging-leaning skin that wants hydration and a more even look over time. It is not an acne treatment and it will not replace a retinoid. Listed at $39 on MISSHA US.",
+          "Moisturizer: MISSHA Super Aqua Ultra Hyalron Cream is a hyaluronic acid cream that pairs with the essence without feeling heavy for normal or combination skin. If your skin is very dry, you may still want a richer cream on top at night. Available from MISSHA US.",
+          "Sunscreen: For daily wear under makeup, MISSHA Glow Weightless Priming Sunscreen SPF50+ is a lightweight Korean SPF that also softens the look of pores. For drier skin, MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is the more moisturizing option. Both are sold on MISSHA US. If you prefer a mineral filter for sensitive or reactive skin, EltaMD UV Clear SPF 46 remains a solid non-K-beauty alternative on Amazon and Dermstore.",
+          "Optional treatment: Keep this empty for the first two weeks. After that, add one product for one concern. Niacinamide for oil and pores, a gentle vitamin C for dullness, or a low-strength retinoid at night if aging is the goal. Do not stack acids, retinoids, and brightening ampoules in week one.",
+        ],
+      },
+      {
+        heading: "What to skip as a beginner",
+        paragraphs: [
+          "Skip the ten-step checklist. Sheet masks are fine once or twice a week after the basics are stable. They are not a substitute for moisturizer and sunscreen.",
+          "Skip harsh peeling gels every night. A peeling gel can be useful once a week for rough texture, but daily physical or aggressive chemical peeling is how beginners end up with a damaged barrier.",
+          "Skip buying an entire brand line on day one. Start with cleanser, essence, moisturizer, and sunscreen. Add one bottle only after you know those four do not sting.",
+          "Skip actives marketed for every concern at once. A product that claims to clear acne, fade spots, lift wrinkles, and repair your barrier in one week is marketing, not a beginner plan.",
+        ],
+      },
+      {
+        heading: "Common beginner mistakes",
+        paragraphs: [
+          "Using essence on bone-dry skin in a dry room can leave you feeling tighter, not plumper. Apply to damp skin and follow with cream. If the air is very dry, a humidifier helps more than a fifth serum.",
+          "Expecting overnight glass skin is another trap. Hydration and tone changes are gradual. Give a simple routine four to six weeks before you judge it.",
+          "Mixing a new essence, a new acid, and a new SPF in the same weekend makes troubleshooting impossible. Add one new product at a time.",
+          "Dropping sunscreen because a Korean SPF feels nicer than your old one, then forgetting to reapply outdoors, still leaves you unprotected. Texture upgrades only help if you wear the product.",
+        ],
+      },
+      {
+        heading: "Who this routine suits",
+        paragraphs: [
+          "This five-step plan suits normal, dry, combination, or mildly dull skin that wants a K-beauty-inspired routine without a vanity full of bottles. It also suits people coming from a three-step Western routine who want to try an essence without jumping to ten steps.",
+          "It is not enough on its own for painful cystic acne, severe rosacea, or rapidly changing spots. Those need a dermatologist, not a longer shelf. If breakouts are your main issue, start with a simple acne routine and add K-beauty textures later.",
+          "If your skin is extremely reactive, introduce the essence last, after cleanser, moisturizer, and sunscreen already feel fine. Fragrance-free mineral SPF may still be the better daytime finish for you.",
+        ],
+      },
+      {
+        heading: "A sample week for absolute beginners",
+        paragraphs: [
+          "Days 1 to 3: cleanser, moisturizer, sunscreen only. Confirm nothing stings and your face does not feel tight after washing. If the cleanser leaves you squeaky, switch to a milder foam or cream before you add anything else.",
+          "Days 4 to 10: add the essence after cleansing, morning and night. Keep the amount modest. A few pumps or a damp cotton pad pass is enough. Follow with moisturizer every time so the water-based layer does not evaporate on you.",
+          "Days 11 to 21: keep the four basics stable. Only then consider one treatment for one concern. If oil and pores bother you, a niacinamide serum is a calmer first active than a strong acid. If dullness is the issue, a gentle vitamin C in the morning is enough to test.",
+          "After day 21: decide whether the routine feels sustainable. If you dread any step, simplify. A shorter routine you repeat beats a photogenic shelf you ignore on busy mornings.",
+        ],
+      },
+      {
+        heading: "Budget and shopping notes",
+        paragraphs: [
+          "A MISSHA-centered beginner set of cleanser, First Essence, cream, and daily SPF often lands around one hundred dollars before tax and shipping, depending on sales. That is more than a pure drugstore three-step, and less than many prestige Western sets with similar textures.",
+          "If budget is tight, keep sunscreen and cleanser non-negotiable. Add the essence next. Moisturizer can be a simple cream you already own while you test the essence, as long as it does not pill under SPF.",
+          "Buy from the official MISSHA US site for the products named in this guide. Stock, shade-adjacent SPF finishes, and prices change. Do not rely on screenshots or old blog links.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Do I need a toner and an essence? Not at the beginning. Many modern essences replace the old toner role. If you like a hydrating toner, use it or the essence, not both, until you know your skin.",
+          "Can I use First Essence with retinol? Usually yes, but not on night one of both. Get used to the essence first, then add a low-strength retinoid a few nights a week after essence and before moisturizer.",
+          "Is a 5-step routine still \"real\" K-beauty? Yes. Korean skincare is a set of textures and habits, not a mandatory step count. Consistency beats a long routine you abandon.",
+          "Where should I shop MISSHA in the US? Use the official MISSHA US site for the products named here. Prices and stock change, so check the product page before you buy.",
+          "Can I skip moisturizer if my essence feels hydrating? Only if your skin stays comfortable all day and your sunscreen applies evenly. Most people still need a cream, especially in dry weather.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "normal-maintenance-any",
+        title: "The Everyday Glow",
+        blurb: "A simplified MISSHA-led set: hydrating cleanser, First Essence, cream, and daily SPF50+.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A drugstore four-step alternative if you want to keep spend lower before adding an essence.",
+      },
+    ],
+  },
+  {
+    slug: "best-korean-sunscreen-for-daily-wear",
+    title: "Best Korean sunscreen for daily wear",
+    description:
+      "How to pick a lightweight Korean SPF for everyday use under makeup, which MISSHA formulas fit which skin types, and when to choose mineral instead.",
+    eyebrow: "Korean sunscreen",
+    intro:
+      "The best Korean sunscreen for daily wear is the one you will put on every morning without dreading the texture. Korean SPFs are popular because many feel lighter and leave less white cast than older mineral formulas, but finish and skin type still matter. This guide compares verified MISSHA daily options and notes when a non-Korean mineral sunscreen is the smarter pick. If you need a full routine around your SPF, take the quiz.",
+    sections: [
+      {
+        heading: "What \"daily wear\" sunscreen needs to do",
+        paragraphs: [
+          "Daily wear means every morning, including work-from-home days and cloudy weather. Broad-spectrum protection of at least SPF 30 is the baseline. Higher SPF helps if you apply less than the ideal amount, which most people do.",
+          "Texture matters more than marketing. If a sunscreen pills under makeup, stings your eyes, or leaves a chalky cast you hate, you will skip it. Korean formulas often aim for serum-like or primer-like finishes, which is why they show up in \"no makeup makeup\" routines.",
+          "No sunscreen replaces shade, hats, or reapplication outdoors. A pretty finish is useful only if the product stays on your face. Reapply every two hours in direct sun, after swimming, or after heavy sweating.",
+        ],
+      },
+      {
+        heading: "MISSHA daily SPF options that are actually in stock",
+        paragraphs: [
+          "MISSHA Glow Weightless Priming Sunscreen SPF50+ is the everyday pick for normal, combination, or oily-leaning skin that wants a soft-focus finish under makeup. It is sold as an OTC sunscreen on MISSHA US and is positioned as lightweight and pore-blurring. It is a better match if your current SPF feels greasy or if you want one product that acts a little like primer.",
+          "MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is the better daily option if your skin is dry or makeup clings to dry patches. The finish is more moisturizing and dewy than the weightless formula. Choose this when matte SPFs make you look flaky by midday.",
+          "MISSHA Essence Sunscreen SPF43+ is a lotion-type daily SPF aimed at lightweight family use. It is a practical backup if you want something simple without a priming claim. Check the MISSHA US product page for current pricing and OTC labeling.",
+          "MISSHA All Around Vita C Sunscreen SPF 50 adds a vitamin C angle for people who like antioxidant marketing in their SPF. Vitamin C in sunscreen is not a substitute for a dedicated vitamin C serum if brightening is your main goal, and citrus-adjacent formulas can bother very sensitive skin. Patch test if you react easily.",
+        ],
+      },
+      {
+        heading: "How to choose between them",
+        paragraphs: [
+          "Oily or makeup-focused: start with Glow Weightless Priming SPF50+. Dry or tight: start with Glow Dewy Hydrating SPF40+. Sensitive and stinging: consider skipping chemical-filter K-beauty SPFs and using a fragrance-free mineral option instead.",
+          "If you have medium or deep skin tones, patch a small amount on the jaw first. Many Korean SPFs are designed to minimize white cast, but individual formulas still differ. Do not buy a full-size bottle until you know the finish on your skin.",
+          "If you wear heavy foundation, let the sunscreen set for a minute before priming or base. Layering too fast is a common reason Korean SPFs pill even when the formula itself is fine.",
+        ],
+      },
+      {
+        heading: "When a non-Korean sunscreen is the better pick",
+        paragraphs: [
+          "If chemical filters sting, choose a mineral sunscreen with zinc oxide. EltaMD UV Clear SPF 46 is a frequent fit for acne-prone or redness-prone skin and is available on Amazon and Dermstore. It is not a Korean formula, and that does not matter if it is the one you will wear.",
+          "If you need high water resistance for beach days or outdoor sports, check the label. Daily face SPFs are not automatically the same as sport SPFs. Use a water-resistant product for long outdoor exposure and keep your lighter Korean SPF for commute and office days.",
+          "If your skin is very acne-prone, look for oil-free language and watch how your skin responds over two weeks. \"Lightweight\" does not always mean non-comedogenic for every person.",
+        ],
+      },
+      {
+        heading: "How to wear Korean SPF in a real routine",
+        paragraphs: [
+          "Apply sunscreen as the last skincare step in the morning. Use about a quarter teaspoon for face and neck. That looks like more than a \"pea size.\"",
+          "If you use an essence or serum, let those absorb first. MISSHA Time Revolution The First Essence 5X can sit earlier in the routine for hydration, then moisturizer, then SPF. Do not mix essence and sunscreen in the same palm.",
+          "Under makeup, the weightless priming SPF is usually easier than a dewy SPF if your foundation already looks shiny. If you go barefaced, either finish can work. Pick based on how your skin feels at hour six, not minute one.",
+        ],
+      },
+      {
+        heading: "Common mistakes with Korean daily SPF",
+        paragraphs: [
+          "Using too little because the texture feels expensive or elegant. Protection scales with amount. A sheer layer is mostly moisturizer with a hint of SPF.",
+          "Assuming \"no white cast\" means \"no need to blend.\" You still need even coverage on ears, hairline, and around the nose.",
+          "Switching SPFs every week because of social media rankings. Find one verified formula that feels good, then stop shopping for a month.",
+          "Skipping reapplication on outdoor days because the morning layer felt nice. Nice texture does not create all-day outdoor protection by itself.",
+        ],
+      },
+      {
+        heading: "Makeup, office days, and travel",
+        paragraphs: [
+          "For office days with makeup, Glow Weightless Priming SPF50+ is usually the easier base. Let it settle, then apply foundation or BB cream. If your base pills, you likely layered too soon or used a silicone-heavy primer on top of a still-wet SPF.",
+          "For barefaced days or dry winter offices, Glow Dewy Hydrating SPF40+ can replace a light moisturizer for some people. If your cheeks still feel tight by afternoon, keep a separate moisturizer underneath.",
+          "For travel, pack the SPF you already tolerate. Airport shopping is a bad time to test a new filter blend. Keep First Essence in a leak-proof bottle if you bring it, and remember liquids limits.",
+          "If you are outside for a long hike or beach day, pair your morning face SPF with a hat and a water-resistant formula for reapplication. Daily Korean face SPF is for daily life, not always for all-day sport.",
+        ],
+      },
+      {
+        heading: "Who should choose which formula",
+        paragraphs: [
+          "Choose Glow Weightless if your T-zone gets shiny, you wear makeup most days, or your current SPF feels thick. Choose Glow Dewy if foundation clings to dry patches or your face feels tight after washing.",
+          "Choose Essence Sunscreen SPF43+ if you want a simple lotion without priming claims. Choose All Around Vita C SPF 50 only if your skin already tolerates vitamin C products and you want that extra antioxidant step in the SPF itself.",
+          "Choose a mineral sunscreen such as EltaMD UV Clear if Korean chemical-filter formulas sting, if you are managing redness, or if you simply prefer zinc oxide. Daily wear is about adherence, not nationality of the brand.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is Korean sunscreen better than American sunscreen? Not automatically. Many Korean SPFs feel nicer for daily face use. Protection still depends on correct SPF, broad-spectrum coverage, amount applied, and reapplication.",
+          "Can I use MISSHA SPF with First Essence? Yes. Essence first on damp skin, then moisturizer if you use one, then sunscreen last.",
+          "What if Korean SPF stings my eyes? Keep it off the lids, or switch to a mineral formula marketed as gentle around the eye area. Stinging that persists means stop that product.",
+          "Do I still need moisturizer under a dewy SPF? Often yes if your skin is dry. If the dewy SPF alone feels moisturizing enough and your skin is comfortable, you can simplify. Comfort is the test, not a fixed rule.",
+          "Are these formulas waterproof? Check the current MISSHA US label for water resistance claims before beach or workout use. Do not assume a lightweight daily SPF is sport-ready.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "normal-maintenance-any",
+        title: "The Everyday Glow",
+        blurb: "A daily set that ends with MISSHA Glow Weightless Priming Sunscreen SPF50+.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A mineral-sunscreen path if chemical-filter Korean SPFs are too reactive for you.",
       },
     ],
   },
