@@ -279,7 +279,7 @@ export const guides: Guide[] = [
       "When to use a retinol, how often to start, and which step it replaces. Not a medical prescription.",
     eyebrow: "Retinol",
     intro:
-      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring.",
+      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both.",
     sections: [
       {
         heading: "The order",
@@ -310,7 +310,7 @@ export const guides: Guide[] = [
       "Where niacinamide fits for pores, oil, and uneven tone, and the rest of the routine around it.",
     eyebrow: "Niacinamide",
     intro:
-      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs.",
+      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both.",
     sections: [
       {
         heading: "How to use it",
@@ -372,7 +372,7 @@ export const guides: Guide[] = [
       "The morning and night order for fine lines: vitamin C or a retinoid, a cream, and sunscreen. Not a ten-step shelf.",
     eyebrow: "Anti-aging",
     intro:
-      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Vitamin C in the morning is a reasonable third if your skin tolerates it.",
+      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic.",
     sections: [
       {
         heading: "Morning and night",
@@ -665,7 +665,7 @@ export const guides: Guide[] = [
       "How to start using azelaic acid for acne, redness, or uneven tone: the right strength, how often, and where it fits in your routine.",
     eyebrow: "Azelaic acid",
     intro:
-      "Azelaic acid is a multi-tasking active that helps with acne, redness, and dark spots without the irritation of stronger acids or retinoids. It is gentler than salicylic acid and less drying than benzoyl peroxide, which makes it a good first treatment if your skin is reactive. This guide covers how to use it, what to expect, and what to pair it with. If you are building a full routine, our quiz can match the rest of your steps.",
+      "Azelaic acid is a multi-tasking active that helps with acne, redness, and dark spots without the irritation of stronger acids or retinoids. It is gentler than salicylic acid and less drying than benzoyl peroxide, which makes it a good first treatment if your skin is reactive. This guide covers how to use it, what to expect, and what to pair it with. If you are building a full routine, our quiz can match the rest of your steps. If redness is your main goal and you are choosing between actives, see azelaic acid vs niacinamide for redness.",
     sections: [
       {
         heading: "What it does",
@@ -853,7 +853,7 @@ export const guides: Guide[] = [
       "How to pick an affordable vitamin C serum that works: the right form of vitamin C, packaging that protects it, and what to pair it with.",
     eyebrow: "Vitamin C",
     intro:
-      "Vitamin C serums brighten dull skin, fade dark spots, and protect against environmental damage. The best drugstore options use stable forms of vitamin C in packaging that keeps the product from oxidizing. This guide covers what to look for, which products work, and how to use them without irritation. If you are building a full routine around vitamin C, our quiz can match the rest of your steps.",
+      "Vitamin C serums brighten dull skin, fade dark spots, and protect against environmental damage. The best drugstore options use stable forms of vitamin C in packaging that keeps the product from oxidizing. This guide covers what to look for, which products work, and how to use them without irritation. If you are brand-new to the ingredient, start with the best vitamin C serum for beginners guide before you chase higher percentages. If you are building a full routine around vitamin C, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What makes a good vitamin C serum",
@@ -1366,7 +1366,7 @@ export const guides: Guide[] = [
       "How to pick a face cleanser that removes oil without stripping your skin, and which drugstore options actually work for acne.",
     eyebrow: "Cleanser",
     intro:
-      "The right cleanser for oily, acne-prone skin removes excess oil, sunscreen, and the day without stripping your barrier or leaving your face tight. Harsh cleansers make acne worse by weakening your skin and triggering more oil production. The best options are gentle, effective, and do not cost a fortune. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps.",
+      "The right cleanser for oily, acne-prone skin removes excess oil, sunscreen, and the day without stripping your barrier or leaving your face tight. Harsh cleansers make acne worse by weakening your skin and triggering more oil production. The best options are gentle, effective, and do not cost a fortune. This guide covers what to look for and which products work. If you are stuck between two drugstore classics, see CeraVe vs Cetaphil cleanser. If you are building a full routine, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What makes a good cleanser for acne-prone skin",
@@ -2130,7 +2130,7 @@ export const guides: Guide[] = [
       "A gentle, short routine for redness-prone skin: what to use, what to avoid, and how to add products without guessing.",
     eyebrow: "Redness-prone",
     intro:
-      "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
+      "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. If you are choosing between azelaic acid and niacinamide as a first active, read azelaic acid vs niacinamide for redness. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
     sections: [
       {
         heading: "Start with fewer steps",
@@ -3624,8 +3624,989 @@ export const guides: Guide[] = [
         blurb: "A combination-friendly routine when dullness and uneven tone are also in play.",
       },
     ],
+  },
+  {
+    slug: "best-vitamin-c-serum-for-beginners",
+    title: "Best vitamin C serum for beginners",
+    description:
+      "How to choose a first vitamin C serum: gentler strengths, stable packaging, morning use with SPF, and honest beginner product directions.",
+    eyebrow: "Vitamin C",
+    intro:
+      "The best vitamin C serum for beginners is usually a stable, moderate-strength formula you will actually finish — not the highest percentage on the shelf. This guide covers who should start, what to look for, and how to place vitamin C in a short morning routine with moisturizer and sunscreen. It complements the drugstore vitamin C guide with a beginner-first angle. It is not medical advice. For a full routine match, take the quiz.",
+    sections: [
+      {
+        heading: "Who this guide is for",
+        paragraphs: [
+          "You want brighter-looking skin or help with the look of dullness and uneven tone, and you have never used vitamin C consistently.",
+          "Your barrier is mostly calm. If you are mid barrier repair, wait until sting and flaking settle. See the skin barrier repair routine guide first.",
+          "You can commit to morning sunscreen. Vitamin C without SPF is a weak plan for tone goals.",
+        ],
+      },
+      {
+        heading: "What beginners should look for",
+        paragraphs: [
+          "Strength: start around a moderate percentage or a stabilized derivative rather than jumping straight to an unstable high-percentage formula if your skin is reactive.",
+          "Packaging: opaque or air-limiting bottles beat clear jars. Oxidized, brown serum is a sign to replace it.",
+          "Texture: watery or light serums layer under moisturizer. Thick, sticky formulas discourage daily use.",
+          "Fragrance: fragrance-free is the safer beginner default. Patch test scented options.",
+        ],
+      },
+      {
+        heading: "Product directions you can shop",
+        paragraphs: [
+          "Budget stable option: The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% is a common Amazon starter when you want a lower L-ascorbic percentage with brightening support. Use our Amazon helper (tag glowguidelove-20).",
+          "Drugstore cushioned option: CeraVe Skin Renewing Vitamin C Serum pairs vitamin C with ceramides for people who want hydration in the same step. Shop verified Amazon listings.",
+          "Mid-range booster once you tolerate vitamin C: Paula's Choice C15 Super Booster via our Paula's Choice CJ helper is a stronger direction, not night-one for most beginners.",
+          "Glow-forward path: Glow Recipe Guava Vitamin C Dark Spot Serum on glowrecipe.com via our Awin helper suits people who want a modern multi-form vitamin C serum for dullness and the look of dark spots, after a patch test.",
+          "Pick one bottle. Do not debut vitamin C, a new acid, and a new retinoid in the same week.",
+        ],
+      },
+      {
+        heading: "A simple beginner morning routine",
+        paragraphs: [
+          "Cleanse or rinse. Apply a thin layer of vitamin C on dry skin. Wait until it feels settled.",
+          "Moisturizer next. Then sunscreen as the last skincare step. Supergoop Unseen via Rakuten or Dermstore search is one elegant option for oily skin; any SPF you will wear beats a prestige bottle you skip.",
+          "Night: keep it boring while you learn vitamin C — cleanser, moisturizer, optional gentle treatment on alternate nights only after mornings are calm.",
+          "For layering with niacinamide later, use the how to layer niacinamide and vitamin C guide after two quiet weeks.",
+        ],
+      },
+      {
+        heading: "Mistakes that make beginners quit",
+        paragraphs: [
+          "Using too much product. A few drops usually cover the face.",
+          "Skipping SPF and blaming the serum when tone looks worse outdoors.",
+          "Stacking BHA or retinol the same week you start vitamin C.",
+          "Keeping oxidized serum because you do not want to waste money. Oxidized product is already wasted.",
+        ],
+      },
+      {
+        heading: "What to expect in the first month",
+        paragraphs: [
+          "Week one is mostly about tolerance: no sting that lingers, no rash.",
+          "Weeks three to four may bring a brighter look for some people. Darker marks fade slowly; see how to fade acne dark spots if post-breakout color is the main issue.",
+          "If you itch or peel, stop, repair with moisturizer, and restart less often or with a gentler formula.",
+        ],
+      },
+      {
+        heading: "Sample two-week starter plan",
+        paragraphs: [
+          "Days 1 to 2: patch test on the jaw.",
+          "Days 3 to 7: vitamin C mornings only, three to four days total, with moisturizer and SPF.",
+          "Days 8 to 14: daily mornings if comfortable. Keep nights free of new acids.",
+          "Photograph your cheek in the same light on day 1 and day 14 so small changes are visible.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Vitamin C serums support the look of brightness and tone for many people. They are not prescription pigment treatments.",
+          "We are not claiming one serum outperformed another in a private lab test. Choose by tolerance, packaging, and whether you will use sunscreen.",
+          "Melasma, changing moles, or sudden pigment changes need clinical evaluation.",
+        ],
+      },
+      {
+        heading: "Barrier and sensitivity checks",
+        paragraphs: [
+          "If your cheeks sting from water alone, vitamin C can wait. Spend a week on cleanser, moisturizer, and SPF only.",
+          "Very sensitive users should prefer stabilized derivatives or lower strengths and shorter contact schedules rather than forcing a strong L-ascorbic serum.",
+          "Patch testing on the jaw for two nights prevents full-face regrets. See the how to patch test skincare guide for a simple method.",
+          "Redness-prone readers should keep the rest of the routine boring while learning vitamin C. The rosacea-prone routine guide is a better base if flushing is the main story.",
+        ],
+      },
+      {
+        heading: "Storage, color, and when to replace",
+        paragraphs: [
+          "Store vitamin C away from bright windows and hot bathrooms. Heat and light speed oxidation.",
+          "A shift toward deep orange or brown usually means the serum is past its useful life. Replace it.",
+          "Pump bottles waste less product to air than wide-mouth jars. Droppers are fine if you wipe the tip and close promptly.",
+          "Travel: decant a few days into a clean dark vial only if you must; otherwise pack the original opaque bottle.",
+        ],
+      },
+      {
+        heading: "Dullness versus dark spots expectations",
+        paragraphs: [
+          "Dullness often responds with a brighter look sooner than deep post-inflammatory marks.",
+          "For marks left after acne, pair any vitamin C plan with daily SPF and patience. The how to fade acne dark spots guide stays relevant.",
+          "If pigment is patchy on the upper lip or forehead in a melasma pattern, see a clinician rather than self-treating with stronger acids.",
+          "Makeup can sit over vitamin C once it dries. Pilling usually means too much serum or rushing SPF.",
+        ],
+      },
+      {
+        heading: "Budget planning for beginners",
+        paragraphs: [
+          "A fifteen-dollar serum you finish beats a sixty-dollar serum you fear.",
+          "Factor sunscreen cost into the plan. The antioxidant step does not replace SPF spend.",
+          "If you love Glow Recipe textures, you can graduate to Guava Vitamin C after a calmer beginner bottle — or start there if fragrance-free multi-form formulas appeal and you patch test.",
+          "Paula's Choice C15 is a later upgrade for people who already tolerate vitamin C and want a booster via CJ.",
+        ],
+      },
+      {
+        heading: "Pairing with the free Glow Reset",
+        paragraphs: [
+          "If your skin feels chaotic, take the quiz, email your results, and use the 7-Day Glow Reset printable to calm the week before adding vitamin C.",
+          "The reset PDF is education, not a cure. Keep expectations honest.",
+          "After the reset week, introduce vitamin C with the two-week starter plan above.",
+          "Internal links to drugstore vitamin C and niacinamide layering help once you graduate past beginner nerves.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is higher percent always better? No. Consistency and sunscreen matter more for beginners.",
+          "Can I use it with retinol? Yes on a split schedule once each is tolerated — vitamin C morning, retinol night.",
+          "Does tingling mean it works? Brief tingle can happen; ongoing burn means stop.",
+          "Drugstore or prestige first? Either. Beginners often do well with a stable drugstore or moderate-strength option.",
+          "Where does the quiz fit? Use it if you need cleanser and moisturizer matched around the serum.",
+          "Is this medical advice? No. It is product education for shoppers.",
+          "Can I use vitamin C only three days a week forever? Yes if that is what your skin allows. Frequency should follow comfort.",
+          "What if my serum pills under Unseen? Use less vitamin C, wait longer, or switch SPF textures.",
+          "Can teenagers use vitamin C? Many do, but irritation or severe acne still deserves professional input.",
+          "Should I refrigerate vitamin C? Cool storage can help some formulas; follow the brand label.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "A brightening-leaning routine when dullness and uneven tone are the main goals.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A simple base routine if you want fewer steps while you learn vitamin C.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-build-anti-aging-routine-in-your-30s",
+    title: "How to build an anti-aging routine in your 30s",
+    description:
+      "A realistic anti-aging routine for your 30s: sunscreen daily, slow retinoid nights, optional vitamin C, and moisturizer — without ten-step overload.",
+    eyebrow: "Anti-aging",
+    intro:
+      "How to build an anti-aging routine in your 30s is less about luxury jars and more about habits you can keep: daily sunscreen, a slow retinoid schedule, moisturizer that your barrier likes, and optional morning antioxidants. This guide is for people who want prevention and early texture support without copying a 10-step influencer shelf. It sits beside the general anti-aging guide and the drugstore routine for your 20s with a thirties focus. It is not medical advice. Take the quiz for product matching.",
+    sections: [
+      {
+        heading: "What actually earns a spot in your 30s",
+        paragraphs: [
+          "Sunscreen every morning is the non-negotiable. UV is the quiet aging accelerator you can influence daily.",
+          "A retinoid at night, introduced slowly, is the usual next lever for the look of texture and fine lines over time.",
+          "Moisturizer keeps the plan wearable. Skipping cream to look more serious is backwards.",
+          "Vitamin C in the morning is optional once SPF and moisturizer are consistent. See the best vitamin C serum for beginners guide if you are new.",
+        ],
+      },
+      {
+        heading: "A core 30s routine template",
+        paragraphs: [
+          "Morning: gentle cleanse or water rinse, optional vitamin C, moisturizer, sunscreen. Supergoop Unseen via Rakuten or Dermstore search works for many oily and combination faces; dry skin may prefer a lotion SPF.",
+          "Night: cleanse, retinoid on scheduled nights, moisturizer. On off nights, moisturizer only or a simple hydrating serum.",
+          "Weekly: at most one leave-on exfoliant night if your skin is oily or congested, never stacked with retinoid night at the beginning.",
+          "Keep fragrance-heavy masks and multi-acid peels out of month one.",
+        ],
+      },
+      {
+        heading: "Retinoid timing without the crash",
+        paragraphs: [
+          "Start twice a week for two weeks, then three nights if calm. Buffer with moisturizer if you are sensitive.",
+          "The retinol routine for beginners guide still applies in your 30s — age does not unlock every-night use overnight.",
+          "If you prefer a gentler plant alternative while pregnant or while your barrier is reactive, read retinol vs bakuchiol and the bakuchiol beginner routine. Confirm personal medical questions with a clinician.",
+          "Peeling that hurts is a stop signal, not a badge.",
+        ],
+      },
+      {
+        heading: "Product directions that fit this decade",
+        paragraphs: [
+          "Moisturizer: CeraVe Moisturizing Cream or La Roche-Posay Toleriane Double Repair on Amazon for barrier support; see the CeraVe vs La Roche-Posay moisturizer comparison if you are stuck.",
+          "Retinoid: a low-strength retinol you can schedule beats an unused strong bottle. Shop clear Amazon listings for The Ordinary or similar beginner strengths you already tolerate.",
+          "Bakuchiol option: Herbivore Bakuchiol Retinol Alternative Serum via Amazon (ASIN B07YZNT3RV, tag glowguidelove-20) for people who want a non-retinol night serum after patch testing.",
+          "Antioxidant: Paula's Choice C15 via CJ once vitamin C is familiar, or a gentler beginner vitamin C first.",
+          "MISSHA First Essence via Awin can sit as a hydrating step if you like K-beauty layering without adding actives.",
+        ],
+      },
+      {
+        heading: "Lifestyle notes that are not medical claims",
+        paragraphs: [
+          "Sleep, smoking status, and sun behavior influence how skin looks over time. A serum cannot outrun daily UV on a balcony lunch.",
+          "Eye cream is optional if your face moisturizer is gentle enough around the orbital bone. Avoid getting product in the eyes.",
+          "Budget: spend first on sunscreen you finish, then retinoid, then extras.",
+        ],
+      },
+      {
+        heading: "30s mistakes that waste money",
+        paragraphs: [
+          "Buying five anti-aging serums before you wear SPF on cloudy days.",
+          "Copying a 20s drugstore routine that skips retinoid entirely when you specifically want night support — or doing the opposite and starting prescription strength without guidance.",
+          "Exfoliating every night because pores look larger in bathroom lighting.",
+          "Ignoring barrier repair when sting shows up. Pause actives; see the barrier guide.",
+        ],
+      },
+      {
+        heading: "Sample four-week build",
+        paragraphs: [
+          "Week 1: lock cleanser, moisturizer, SPF. No new actives.",
+          "Week 2: add retinoid two nights, or bakuchiol if that is your fork.",
+          "Week 3: add a third retinoid night only if calm, or introduce morning vitamin C on non-irritating days.",
+          "Week 4: hold steady. Judge wearability, not Instagram filters.",
+        ],
+      },
+      {
+        heading: "Prevention versus correction language",
+        paragraphs: [
+          "In your 30s, most of the win is prevention: UV habits, sleep, and not wrecking the barrier with constant peels.",
+          "Correction language online often oversells serums. Keep claims honest: support the look of firmness and texture over months.",
+          "Photo comparisons in identical lighting beat mirror anxiety after one late night.",
+          "If you have active acne scarring concerns, treat congestion with a dedicated plan rather than only anti-aging serums.",
+        ],
+      },
+      {
+        heading: "Combination and oily 30s notes",
+        paragraphs: [
+          "Oily T-zones still need moisturizer. Use a gel-cream on the T-zone and a bit more on cheeks if needed.",
+          "Matte SPF options such as Unseen help makeup days. Reapply when outdoors for hours.",
+          "Retinoid nights can increase flaking around the mouth. Apply less in those zones or buffer more.",
+          "Niacinamide in the morning can sit with SPF if you want oil control without adding a night conflict.",
+        ],
+      },
+      {
+        heading: "Dry and sensitive 30s notes",
+        paragraphs: [
+          "Rich cream after retinoid matters more than upgrading the retinoid percentage.",
+          "Consider bakuchiol if retinol repeatedly fails. Use the bakuchiol beginner routine and retinol vs bakuchiol comparison.",
+          "Avoid fragrance-heavy overnight masks while you learn actives.",
+          "Winter may need the winter dry-skin routine habits on top of this template.",
+        ],
+      },
+      {
+        heading: "Shopping list that stays short",
+        paragraphs: [
+          "Cleanser, moisturizer, SPF, one night active. That is a complete 30s starter kit.",
+          "Optional: vitamin C mornings, hyaluronic acid on damp skin, MISSHA First Essence if you like a watery step.",
+          "Skip device gadgets until the bottle routine is boring and consistent.",
+          "Use the quiz when budget and sensitivity answers should drive the exact product list.",
+        ],
+      },
+      {
+        heading: "A note on professional treatments",
+        paragraphs: [
+          "This guide stays over-the-counter and habit-based.",
+          "Lasers, injectables, and prescriptions can be appropriate for some adults and belong with qualified clinicians.",
+          "Do not stop sunscreen after a clinic visit. Home SPF remains the daily layer.",
+          "If a provider changes your retinoid, follow their schedule over blog schedules.",
+          "Ask providers how their plan interacts with your OTC retinoid so you do not double irritate.",
+        ],
+      },
+      {
+        heading: "Weekly checklist you can print mentally",
+        paragraphs: [
+          "Sunscreen on every morning, cloudy or not.",
+          "Retinoid or bakuchiol only on planned nights.",
+          "One night with zero actives if skin feels tired.",
+          "No new viral product until the current bottle is judged fairly.",
+          "Quiz email signup if you want the 7-Day Glow Reset PDF with your routine notes.",
+          "Check that your sunscreen bottle is not expired before a beach weekend.",
+          "If you travel, pack the same moisturizer you know rather than hotel samples that sting.",
+        ],
+      },
+      {
+        heading: "Social media noise filter",
+        paragraphs: [
+          "Ignore before-and-afters without dates or identical lighting.",
+          "Ignore seven-acid routines for beginners.",
+          "Ignore anyone who says moisturizer is optional in your 30s.",
+          "Favor boring consistency content over shock transformations.",
+          "If a tip requires buying five new actives this weekend, it is entertainment, not a plan.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is 30 too late to start? No. Consistent SPF and a slow retinoid still make sense for many adults.",
+          "Do I need peptides and growth factors? Not before basics. Marketing outruns evidence language we are willing to use here.",
+          "Can I keep my acne BHA? Often on alternate nights once the barrier is stable. See salicylic acid vs benzoyl peroxide if breakouts dominate.",
+          "What about the free 7-Day Glow Reset? Take the quiz and email your results to get the printable reset PDF.",
+          "Is this a treatment for wrinkles? It is general skincare education, not a procedure plan.",
+          "Where does the quiz help? Matching budget and sensitivity to a full product list.",
+          "Do I need an eye cream in my 30s? Only if you want one. A gentle face moisturizer often covers the area.",
+          "How long before I change retinoid strength? Months, not days, and only if comfortable.",
+          "Can I keep my Glow Recipe dew drops? Yes as a niacinamide-glow step if fragrance is fine, while retinoid stays at night.",
+          "Is microneedling part of this guide? No. At-home needling is outside this routine template.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clinical-premium",
+        title: "The Age Eraser",
+        blurb: "A richer routine when dryness and early aging concerns show up together.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A clean mid-range path with Unseen SPF for daytime wear.",
+      },
+    ],
+  },
+  {
+    slug: "bakuchiol-skincare-routine-for-beginners",
+    title: "Bakuchiol skincare routine for beginners",
+    description:
+      "How to start a bakuchiol routine: where it fits at night, how often to use it, what to pair with it, and how it differs from retinol.",
+    eyebrow: "Bakuchiol",
+    intro:
+      "A bakuchiol skincare routine for beginners is a short night plan built around a plant-derived retinol alternative for people who want the look of smoother texture with a gentler reputation than classic retinol. This guide covers patch testing, schedule, and supportive moisturizer and SPF habits. Compare ingredient families in retinol vs bakuchiol if you are still choosing. It is not medical advice and not a pregnancy-care plan — ask a clinician for personal medical questions. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "What bakuchiol is doing in a routine",
+        paragraphs: [
+          "Bakuchiol is used in serums as a retinol alternative aimed at the look of fine lines and uneven texture over time.",
+          "It is not identical to retinol. Some people tolerate it better; others still get irritation from the full formula, fragrance, or oils in a given bottle.",
+          "Sunscreen remains essential. Night serums do not replace morning UV habits.",
+        ],
+      },
+      {
+        heading: "A beginner bakuchiol routine",
+        paragraphs: [
+          "Morning: cleanse or rinse, moisturizer, sunscreen. Keep vitamin C optional until nights are calm.",
+          "Night: cleanse, bakuchiol serum on scheduled nights, moisturizer. On off nights, moisturizer only.",
+          "Start two nights per week for two weeks. Increase only if skin stays comfortable.",
+          "Do not stack bakuchiol with strong leave-on acids or retinol on the same night while learning.",
+        ],
+      },
+      {
+        heading: "Product directions",
+        paragraphs: [
+          "Bakuchiol serum: Herbivore Bakuchiol Retinol Alternative Serum is available on Amazon (ASIN B07YZNT3RV) via our Amazon helper with tag glowguidelove-20. Patch test first.",
+          "Cleanser: a gentle cream or lotion cleanser. CeraVe Hydrating or Cetaphil Gentle Skin Cleanser are common Amazon options; see CeraVe vs Cetaphil cleanser if you are choosing.",
+          "Moisturizer: a fragrance-free cream you already like. Ceramide creams help many beginners stay comfortable.",
+          "SPF: daily. Supergoop Unseen via Rakuten or a drugstore face SPF you will reapply outdoors.",
+        ],
+      },
+      {
+        heading: "Who should consider bakuchiol first",
+        paragraphs: [
+          "People who tried retinol and quit from dryness may prefer a bakuchiol trial — after barrier repair.",
+          "People who want a night serum while keeping the routine short and less aggressive on paper.",
+          "People who should talk to a clinician before any retinoid-like plan during pregnancy or medical treatment — this page does not replace that conversation.",
+        ],
+      },
+      {
+        heading: "Mistakes to avoid",
+        paragraphs: [
+          "Using bakuchiol and retinol together immediately to double results.",
+          "Skipping moisturizer because the serum feels oily.",
+          "Judging results in five days. Texture changes are slow when they happen.",
+          "Ignoring fragrance or essential-oil sensitivity in plant-branded formulas.",
+        ],
+      },
+      {
+        heading: "Sample three-week schedule",
+        paragraphs: [
+          "Week 1: patch test, then two face nights.",
+          "Week 2: two to three nights if calm.",
+          "Week 3: hold or move to every other night. Add morning vitamin C only if nights are uneventful.",
+          "Keep a simple itch and flake note so you do not gaslight yourself into pushing through a rash.",
+        ],
+      },
+      {
+        heading: "How this pairs with other GlowGuide pages",
+        paragraphs: [
+          "Read retinol vs bakuchiol for the shopping fork.",
+          "Read how to build an anti-aging routine in your 30s for the wider habit stack.",
+          "Read skin barrier repair if you are coming from an over-exfoliation spiral.",
+        ],
+      },
+      {
+        heading: "How bakuchiol feels night to night",
+        paragraphs: [
+          "Some formulas feel silky; others feel oily. If shine bothers you, use a smaller amount and seal with a light gel cream.",
+          "Tingling that fades can happen. Burning that lasts means wash off and stop.",
+          "Next-day dryness around the nose means more moisturizer or fewer nights — not a stronger second active.",
+          "Keep pillowcases reasonably clean when using oil-leaning serums so you are not guessing about congestion causes.",
+        ],
+      },
+      {
+        heading: "Layering map",
+        paragraphs: [
+          "Thin watery serums first, bakuchiol next if it is the treatment, cream last.",
+          "If bakuchiol is in a rich base, it may replace a separate face oil. Do not stack three oils.",
+          "Morning vitamin C can wait until week three. SPF never waits.",
+          "BHA for clogged pores belongs on nights without bakuchiol until you know your limits. See Paula's Choice BHA how-to if that is your congestion tool.",
+        ],
+      },
+      {
+        heading: "Sensitive-skin guardrails",
+        paragraphs: [
+          "Fragrance and essential oils in some plant serums bother reactive faces. Read the INCI list.",
+          "If you have a rosacea-prone pattern, keep the base routine from the rosacea guide and add bakuchiol only when calm.",
+          "Eye area: avoid unless the label says otherwise. Orbital skin is thin.",
+          "Stop for procedures like waxing or peels until a pro clears you to resume actives.",
+        ],
+      },
+      {
+        heading: "Tracking progress without obsession",
+        paragraphs: [
+          "Take a weekly photo in the same bathroom light.",
+          "Write down nights used and any flake score from zero to three.",
+          "Give a fair three to four weeks before judging texture.",
+          "If nothing changes but skin feels fine, you can continue for maintenance or switch to retinol later using the comparison page.",
+        ],
+      },
+      {
+        heading: "When bakuchiol is the wrong next step",
+        paragraphs: [
+          "If cystic acne is painful and scarring, you need a clinician plan more than a plant serum experiment.",
+          "If your barrier is currently raw from acids, repair first with the barrier routine.",
+          "If you already love a gentle retinol schedule, you do not have to switch for trends.",
+          "If fragrance in a bakuchiol bottle bothers you, that bottle is wrong even if bakuchiol as an idea is fine.",
+          "If you want prescription-strength change, book a clinician instead of collecting OTC bottles.",
+          "If budget is tight, spend on sunscreen before a prestige bakuchiol serum.",
+        ],
+      },
+      {
+        heading: "Ingredient neighbors on the shelf",
+        paragraphs: [
+          "Hyaluronic acid can hydrate under bakuchiol if your skin likes water-binding serums.",
+          "Niacinamide mornings pair cleanly for many oily users.",
+          "Vitamin C mornings are optional after tolerance.",
+          "Avoid stacking retinol cream on top of bakuchiol serum as a homemade cocktail.",
+          "Supergoop Unseen or another wearable SPF finishes the plan.",
+          "Ceramide cream after bakuchiol is often more important than adding a second serum.",
+          "If you like MISSHA First Essence, introduce it on mornings only until nights are stable.",
+        ],
+      },
+      {
+        heading: "Three beginner personas",
+        paragraphs: [
+          "The retinol refugee: barrier repaired, wants a gentler night serum — bakuchiol fits the experiment.",
+          "The minimalist: cleanser, bakuchiol, moisturizer, SPF — enough.",
+          "The curious comparer: read retinol vs bakuchiol first, then pick one lane for a month.",
+          "The reactive flusher: maybe neither yet — use the redness and sensitive guides first.",
+          "Whatever persona you match, give the plan a quiet month before you rewrite it from a new reel.",
+          "Keep the free Glow Reset PDF in mind if you need a calm week before night serums.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is bakuchiol weaker than retinol? They are different. Many people find bakuchiol easier to wear; that is not a clinical ranking from us.",
+          "Can oily skin use it? Yes if the formula is non-greasy enough for you. Patch test and watch for congestion.",
+          "Can I use niacinamide with it? Often yes in the morning while bakuchiol is at night.",
+          "Do I still need SPF? Yes.",
+          "Where do I get the 7-Day Glow Reset PDF? Take the quiz and email your routine to receive the printable.",
+          "Is this medical advice? No.",
+          "Can I use bakuchiol every night from week one? Better not. Earn the schedule.",
+          "Does bakuchiol make you sun sensitive like retinoids are said to? Daily SPF is still required either way.",
+          "Can I mix bakuchiol into moisturizer? Yes as a buffer method if full strength feels rich.",
+          "What if I congest on Herbivore specifically? Stop and try a different bakuchiol formula or a different active lane.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A clean routine that already includes a bakuchiol night serum option.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A shorter reactive-skin path if you need to calm down before any night serum.",
+      },
+    ],
+  },
+  {
+    slug: "azelaic-acid-vs-niacinamide-for-redness",
+    title: "Azelaic acid vs niacinamide for redness",
+    description:
+      "Azelaic acid vs niacinamide for redness-prone skin: quick verdict, comparison table, who should pick which, and a calm FAQ without medical claims.",
+    eyebrow: "Comparison",
+    intro:
+      "Azelaic acid vs niacinamide for redness is a common fork for people who flush easily and want one leave-on active before they stack a shelf. This page compares The Ordinary Azelaic Acid Suspension 10% on Amazon with The Ordinary Niacinamide 10% + Zinc 1% on Amazon (tag glowguidelove-20), plus fit notes for sensitive routines. It is not a rosacea diagnosis or treatment plan. See the rosacea-prone routine guide for a conservative base. Take the quiz for matching.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick azelaic acid if uneven texture, breakouts, and the look of redness share the stage and you can tolerate a thicker suspension texture.",
+          "Pick niacinamide if you want a thinner serum aimed at the look of oil, pores, and barrier support with a usually simpler watery feel — starting slow if 10% itches.",
+          "If skin is actively burning, stop actives and repair with cleanser, moisturizer, and mineral-leaning SPF habits first.",
+          "When in doubt, choose the texture you will apply correctly rather than the ingredient with louder marketing.",
+          "Your moisturizer and SPF quality will influence comfort as much as the active bottle.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: both Ordinary options are budget Amazon picks.",
+          "Key ingredients: azelaic acid suspension at 10% versus niacinamide 10% with zinc PCA.",
+          "Skin types: azelaic often interests combination and acne-prone redness-leaning skin. Niacinamide suits oily and combination users; sensitive users should patch test either.",
+          "Texture: azelaic suspension can feel thick and chalky until worked in. Niacinamide is thin and watery.",
+          "Pros for azelaic: multi-concern reputation for breakouts and tone; fits the azelaic acid routine for beginners path. Cons: texture friction, possible tingling, slower cosmetic elegance under makeup.",
+          "Pros for niacinamide: easy layering, oil-control angle, pairs with many moisturizers. Cons: 10% can itch; zinc formula is not everyone's favorite finish.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Choose azelaic if closed comedones or uneven tone sit next to redness and you already read the azelaic beginners guide.",
+          "Choose niacinamide if shine and pore appearance bother you more than texture from breakouts.",
+          "Fragrance-reactive shoppers should stick to these minimal formulas rather than scented redness mists.",
+          "Do not start both on night one. Pick one for two weeks.",
+        ],
+      },
+      {
+        heading: "How to trial either for redness-prone skin",
+        paragraphs: [
+          "Patch test on the jaw. Use a bland moisturizer afterward.",
+          "Begin three nights a week or every other morning for niacinamide if you are cautious.",
+          "Keep sunscreen daily. Stinging chemical filters may need a mineral swap — see best mineral sunscreen for sensitive skin.",
+          "Shop both through verified Amazon ASINs via amazonUrl rather than unlabeled bottles.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "We do not claim either ingredient cures rosacea or medical facial redness.",
+          "Painful, eye-involving, or worsening redness needs a clinician.",
+          "No fake head-to-head lab ranking appears on this page.",
+        ],
+      },
+      {
+        heading: "Sample two-week decision plan",
+        paragraphs: [
+          "Days 1 to 3: patch test your chosen active.",
+          "Days 4 to 10: use it on a short schedule with moisturizer and SPF only.",
+          "Days 11 to 14: decide keep, dilute with moisturizer, or switch — not stack.",
+        ],
+      },
+      {
+        heading: "Redness triggers that neither serum fixes alone",
+        paragraphs: [
+          "Hot showers, harsh scrubs, and alcohol-heavy toners can keep flushing active regardless of serum choice.",
+          "Sunscreen sting can look like product failure. Swap SPF textures before blaming azelaic or niacinamide.",
+          "Spicy food, heat, and intense workouts may flush you temporarily. That is not always a serum side effect.",
+          "If swelling, pain, or eye symptoms appear, seek care rather than rotating drugstore actives.",
+        ],
+      },
+      {
+        heading: "Texture and makeup details",
+        paragraphs: [
+          "Azelaic suspension can leave a cast if you use too much. Work it in with clean fingers and wait before makeup.",
+          "Niacinamide usually disappears faster under tinted moisturizer.",
+          "Pilling under Unseen-style SPF often means excess serum. Use less.",
+          "Set expectations: makeup covers while ingredients work slowly underneath.",
+        ],
+      },
+      {
+        heading: "When to bring in other supports",
+        paragraphs: [
+          "Ceramide moisturizers help both lanes. See the ceramide moisturizer guide.",
+          "Mineral SPF is a frequent partner for reactive faces.",
+          "If breakouts dominate, you may need BHA or benzoyl peroxide on a separate plan — not piled on night one with azelaic.",
+          "The quiz helps when redness is only one of several answers in your profile.",
+        ],
+      },
+      {
+        heading: "Myths to ignore",
+        paragraphs: [
+          "Myth: niacinamide always calms everyone. Some people flush from it.",
+          "Myth: azelaic is only for acne. People also use it for the look of uneven tone and redness, with variable comfort.",
+          "Myth: higher frequency always means faster calm. Overuse can worsen the look of redness.",
+          "Myth: you need both bottles to be thorough. One well-tolerated active is thorough enough.",
+        ],
+      },
+      {
+        heading: "Shopping checklist before you click buy",
+        paragraphs: [
+          "Confirm the product name matches Azelaic Acid Suspension 10% or Niacinamide 10% + Zinc 1% if you want these exact textures.",
+          "Avoid multipacks from unclear sellers when you only need one bottle to test.",
+          "Budget for moisturizer and SPF in the same cart so you do not run actives alone.",
+          "Keep your receipt and note the open date on the bottle.",
+          "Compare open-bottle dates if you buy from clearance bins.",
+          "Keep the inactive moisturizer bland so you can attribute stinging correctly.",
+        ],
+      },
+      {
+        heading: "Week-by-week comfort goals",
+        paragraphs: [
+          "Week 1 goal: no lasting sting after application.",
+          "Week 2 goal: you remember sunscreen without drama.",
+          "Week 3 goal: decide if texture is livable under your normal makeup.",
+          "Week 4 goal: keep or switch — still not stack.",
+          "If goals fail, return to moisturizer-only nights and reassess triggers.",
+          "Write down other products you use so a flare can be traced to something specific.",
+          "Share that list with a clinician if home care is not enough.",
+        ],
+      },
+      {
+        heading: "Related reading map",
+        paragraphs: [
+          "Azelaic acid routine for beginners for schedule detail.",
+          "Niacinamide routine for pore and oil context.",
+          "Dew Drops vs Ordinary niacinamide if you want a glow emulsion instead of 10%.",
+          "Rosacea-prone routine for a conservative base.",
+          "Quiz for personalized product lists after you know your active lane.",
+          "Patch testing remains the cheapest insurance before either active.",
+          "If you flush from temperature more than from products, lifestyle triggers deserve as much attention as serum choice.",
+          "A bland diet experiment is optional folklore — prioritize skincare triggers you can document.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use both eventually? Sometimes, on alternate times of day, after each is fine alone.",
+          "Which is better under makeup? Niacinamide usually settles faster; azelaic needs more blending time.",
+          "What moisturizer pairs well? Fragrance-free ceramide creams. See ceramide moisturizer guidance.",
+          "Does niacinamide flush some people? Yes. Stop if it worsens redness.",
+          "Where is the quiz? Use it after you know which active you tolerate.",
+          "Medical advice? No.",
+          "Can I use azelaic in the morning? Yes if tolerated, then SPF. Some prefer night only.",
+          "Is The Ordinary the only brand? No, but these two Amazon options keep the comparison shoppable through our helper.",
+          "What about prescription azelaic? That is a clinician path with different strengths and goals.",
+          "Can MISSHA essence sit under either? Often as hydration, introduced separately.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short routine aimed at reactive, redness-prone skin.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When breakouts and congestion travel with redness concerns.",
+      },
+    ],
+  },
+  {
+    slug: "retinol-vs-bakuchiol",
+    title: "Retinol vs bakuchiol",
+    description:
+      "Retinol vs bakuchiol: quick verdict, comparison table on strength reputation, irritation risk, price tier, and who should pick which.",
+    eyebrow: "Comparison",
+    intro:
+      "Retinol vs bakuchiol is the classic retinoid-versus-plant-alternative decision for people chasing the look of smoother texture. This page compares beginner retinol habits with bakuchiol serums such as Herbivore Bakuchiol on Amazon (ASIN B07YZNT3RV, tag glowguidelove-20). It links to the retinol beginners guide and the bakuchiol beginners routine. It is not medical advice and not personalized pregnancy guidance. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick retinol if you want the most discussed night active for the look of aging and texture and you can go slow with moisturizer and SPF.",
+          "Pick bakuchiol if you want a retinol-alternative night serum with a gentler reputation and you accept that formulas vary widely by brand.",
+          "Pick neither yet if your barrier is raw — repair first.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: beginner retinol can be very budget on Amazon. Bakuchiol serums often sit mid-range depending on brand.",
+          "Key idea: retinol is a vitamin A derivative used in many anti-aging routines. Bakuchiol is a plant-derived alternative positioned for similar cosmetic goals with different chemistry.",
+          "Skin types: retinol suits many normal, combination, and oily users who moisturize well. Dry and sensitive users need slower schedules. Bakuchiol appeals to sensitive-leaning shoppers, but patch tests still matter.",
+          "Texture: retinol comes in serums, creams, and emulsions. Bakuchiol is often in oil-serum formats that can feel richer.",
+          "Pros for retinol: deep routine literature online, clear beginner pathways, easy to pair with the anti-aging in your 30s guide. Cons: irritation and purge-adjacent stories when people rush.",
+          "Pros for bakuchiol: often easier cosmetic comfort for some users; good fork when retinol failed from dryness. Cons: less standardized percentages across brands; some formulas include fragrance or oils.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Choose retinol if you already tolerate mild acids and want a standard night active path.",
+          "Choose bakuchiol if retinol made you peel off your schedule or you prefer the alternative framing after clinician conversations about your situation.",
+          "Acne-dominant skin may still need BHA or benzoyl peroxide paths — see those guides — rather than only an anti-aging serum.",
+          "Do not run both at full strength on the same nights while learning.",
+        ],
+      },
+      {
+        heading: "How to trial without wrecking your barrier",
+        paragraphs: [
+          "Two nights weekly, moisturizer after, SPF every morning.",
+          "Hold other new actives for two weeks.",
+          "If you switch from retinol to bakuchiol, take a few blank nights in between.",
+          "Shop Herbivore bakuchiol through verified Amazon packaging. Shop retinol through clear labeled listings you trust.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "We are not publishing a private clinical trial winner.",
+          "Pregnancy, breastfeeding, and prescription retinoids require clinician guidance beyond this page.",
+          "Results language stays about the look of skin over time, not disease treatment.",
+        ],
+      },
+      {
+        heading: "Sample decision week",
+        paragraphs: [
+          "Day 1: choose one lane after reading both beginner guides.",
+          "Days 2 to 7: patch test and two applications max.",
+          "End of week: keep, buffer more, or stop — do not add the other ingredient yet.",
+        ],
+      },
+      {
+        heading: "Irritation profiles in plain language",
+        paragraphs: [
+          "Retinol stories online are full of peels because people rush. Slow schedules prevent most drama.",
+          "Bakuchiol can still irritate when the base formula is rich in fragrance or essential oils.",
+          "Neither should be used on broken, sunburned, or freshly waxed skin.",
+          "Moisturizer is part of the treatment plan for both lanes.",
+        ],
+      },
+      {
+        heading: "Goal matching",
+        paragraphs: [
+          "Texture and the look of fine lines: either can be a cosmetic experiment with sunscreen required.",
+          "Acne: retinol is more commonly discussed in breakout routines; bakuchiol is less of a classic acne hero. Use acne-specific guides when breakouts dominate.",
+          "Dark spots: pair either with morning SPF and consider vitamin C separately.",
+          "Dullness: consistency and exfoliation habits matter; do not expect a night serum to replace sleep.",
+        ],
+      },
+      {
+        heading: "Routine examples",
+        paragraphs: [
+          "Retinol lane: cleanse, retinol two nights weekly, moisturizer; morning SPF; optional vitamin C after week two.",
+          "Bakuchiol lane: same skeleton with bakuchiol serum and the beginner bakuchiol guide schedule.",
+          "Shared rule: no new AHA peel on the same night.",
+          "Shared rule: photograph monthly, not daily.",
+        ],
+      },
+      {
+        heading: "Buying notes",
+        paragraphs: [
+          "Retinol: start low. Ignore strength-brag marketing.",
+          "Bakuchiol: confirm the product actually lists bakuchiol and buy from clear Amazon packaging for Herbivore when using that ASIN.",
+          "Dermstore search can help when you want retailer options for other brands, but stick to approved affiliate helpers.",
+          "Price is not purity. Read the label.",
+          "If a bakuchiol serum smells like perfume, treat that as a risk signal for reactive skin.",
+          "If a retinol cream is unlabeled on strength, choose a clearer beginner product instead.",
+        ],
+      },
+      {
+        heading: "What success looks like at week four",
+        paragraphs: [
+          "Comfortable skin most mornings.",
+          "Willingness to wear SPF without negotiation.",
+          "Maybe a slightly smoother look in photos — or simply a routine you can keep.",
+          "No badge for peeling. Peeling means you overdid it.",
+          "You can point to a schedule you followed rather than a miracle morning selfie.",
+          "Friends may not notice — that is fine. Prevention is often invisible.",
+        ],
+      },
+      {
+        heading: "Side-by-side starter schedules",
+        paragraphs: [
+          "Retinol starter: Mon/Thu nights for two weeks, then add Sat if calm.",
+          "Bakuchiol starter: same calendar with bakuchiol serum.",
+          "Shared mornings: cleanse, moisturize, SPF. Optional vitamin C after week two.",
+          "Shared emergency brake: stop actives three nights if barrier yells.",
+          "Shared upgrade rule: change only one variable per month.",
+          "Partners and roommates should know not to borrow your actives as hand cream.",
+          "Keep bottles labeled if you travel with both samples from a past experiment.",
+        ],
+      },
+      {
+        heading: "Affiliate shopping reminders",
+        paragraphs: [
+          "Use Amazon tag glowguidelove-20 for Herbivore bakuchiol and budget retinol listings you verify.",
+          "Paula's Choice products belong on CJ links when you shop that brand.",
+          "Supergoop and Dermstore use Rakuten helpers for SPF and retailer search.",
+          "MISSHA hydrating steps use Awin via misshaLink when you want essence support.",
+          "Never invent affiliate IDs or link banned brands from the do-not-link list.",
+          "Cross-check the bakuchiol beginner routine before you add supporting products.",
+          "If Amazon looks out of stock, wait rather than buying a suspicious third-party bottle.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can bakuchiol replace prescription tretinoin? That is a clinician question, not an affiliate-page answer.",
+          "Which is better under makeup the next day? Whichever left your barrier calm. Irritated skin looks worse under base.",
+          "Can I use vitamin C with either? Morning vitamin C with night retinol or bakuchiol is a common split once tolerated.",
+          "Do I need both for faster results? No. One well-scheduled active beats a crowded shelf.",
+          "Quiz? Yes, for moisturizer and SPF matching.",
+          "Medical advice? No.",
+          "Which is better for 20s prevention? SPF first. Either night active is optional once basics exist.",
+          "Can men use both options? Yes. Skin biology is not gendered by marketing labels.",
+          "Do I need a prescription to start retinol? Over-the-counter retinol is common; prescriptions are a separate clinician decision.",
+          "Can I use bakuchiol with Paula's Choice BHA? Alternate nights after each is tolerated alone.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "Includes a bakuchiol-style night serum in a clean mid-range set.",
+      },
+      {
+        id: "dry-aging-clinical-premium",
+        title: "The Age Eraser",
+        blurb: "A richer aging-focused routine when dryness is part of the picture.",
+      },
+    ],
+  },
+  {
+    slug: "cerave-vs-cetaphil-cleanser",
+    title: "CeraVe vs Cetaphil cleanser",
+    description:
+      "CeraVe vs Cetaphil cleanser: hydrating and foaming CeraVe options versus Cetaphil Gentle Skin Cleanser — verdict, table, who should pick which, FAQ.",
+    eyebrow: "Comparison",
+    intro:
+      "CeraVe vs Cetaphil cleanser is a high-intent drugstore decision for people who want a gentle face wash without a foaming strip. This page compares CeraVe Hydrating Facial Cleanser and CeraVe Foaming Facial Cleanser with Cetaphil Gentle Skin Cleanser on Amazon (tag glowguidelove-20). It complements the oily acne cleanser guide with a brand-versus-brand focus. It is not medical advice. Take the quiz for a full routine.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick CeraVe Hydrating if your skin runs dry or tight after washing and you want ceramides in a non-foaming cream cleanser.",
+          "Pick CeraVe Foaming if you are oily or combination and want a light foam that still includes ceramides and niacinamide.",
+          "Pick Cetaphil Gentle Skin Cleanser if you want a classic non-foaming, soap-free wash with a long sensitive-skin reputation and a creamy slip, including wipe-off use when sinks are inconvenient.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: all three sit in budget drugstore territory on Amazon; cost per ounce varies by bottle size on the day you buy.",
+          "Key ingredients: CeraVe formulas highlight ceramides, hyaluronic acid, and often niacinamide. Cetaphil Gentle Skin Cleanser is a mild, soap-free surfactant blend designed not to strip.",
+          "Skin types: CeraVe Hydrating suits dry and sensitive. CeraVe Foaming suits oily and combination. Cetaphil Gentle suits dry, sensitive, and many combination users who dislike foam.",
+          "Texture: CeraVe Hydrating is creamy. CeraVe Foaming is a light gel-foam. Cetaphil is lotion-like and can be used with or without water per label habits many people know.",
+          "Pros for CeraVe: ceramide story, clear dry-versus-oily SKUs, easy Amazon availability. Cons: some people dislike the feel of one CeraVe surfactant system and do better on Cetaphil.",
+          "Pros for Cetaphil: familiar gentle profile, flexible rinse or wipe method, widely recommended in basic sensitive routines. Cons: less of a ceramide marketing story; oily users may want a stronger rinse feel from a foam.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Oily, acne-prone: start with CeraVe Foaming, then read the best cleanser for oily acne-prone skin guide for routine context.",
+          "Dry or winter-tight: CeraVe Hydrating or Cetaphil Gentle.",
+          "Very reactive: patch test both brands; neither is guaranteed. See sensitive skin and rosacea-prone guides for short routines.",
+          "Makeup-heavy days: double cleanse with an oil or balm first if needed, then either gentle cleanser — do not scrub harder.",
+        ],
+      },
+      {
+        heading: "How to wash without undoing your barrier",
+        paragraphs: [
+          "Lukewarm water. Short contact time. Pat dry.",
+          "Morning cleanse is optional for dry skin; night cleanse matters more for sunscreen removal.",
+          "If your face feels tight five minutes later, the cleanser is too much or you need moisturizer sooner.",
+          "Shop CeraVe and Cetaphil through verified Amazon listings via amazonUrl. Cetaphil Gentle Skin Cleanser commonly appears under ASIN B0014CQ90I for larger bottles — confirm the label matches before buying.",
+        ],
+      },
+      {
+        heading: "Common shopping mistakes",
+        paragraphs: [
+          "Buying foaming and cream cleansers in the same week instead of finishing one bottle.",
+          "Using a body scrub on your face because the cleanser felt too mild.",
+          "Skipping moisturizer after a gentle cleanse because skin feels soft in the moment.",
+          "Assuming fragrance-free means reaction-proof. Patch tests still help.",
+        ],
+      },
+      {
+        heading: "Sample one-week trial",
+        paragraphs: [
+          "Use only your chosen cleanser night and optional morning.",
+          "Keep moisturizer and SPF the same.",
+          "Note tightness at one hour and breakouts at day seven.",
+          "Switch only if comfort fails — not because social media said the other brand is trending.",
+        ],
+      },
+      {
+        heading: "Foam versus cream decision tree",
+        paragraphs: [
+          "If your skin is shiny by noon and makeup slips, foam is usually the first try.",
+          "If your skin feels tight after any foam, cream cleansers win.",
+          "If you wear heavy sunscreen, spend more time emulsifying, not more scrubbing.",
+          "If you work out midday, a gentle cleanse and fresh SPF matter more than brand loyalty.",
+        ],
+      },
+      {
+        heading: "Acne and congestion notes",
+        paragraphs: [
+          "Cleansers support leave-on treatments. They rarely clear acne alone.",
+          "Foaming CeraVe pairs well with BHA nights for many oily users.",
+          "Cetaphil Gentle suits people who get irritated from foam but still need to remove SPF.",
+          "If closed comedones persist, fix leave-on habits with the closed comedones guide rather than buying a third cleanser.",
+        ],
+      },
+      {
+        heading: "Hard water, travel, and gym bags",
+        paragraphs: [
+          "Travel sizes help you keep the same cleanser on the road so you do not reset irritation with hotel soap.",
+          "Gym bags: rinse sweat, then gentle cleanse if you can; moisturize after.",
+          "Hard water can leave skin feeling squeaky even with mild cleansers. Moisturizer promptly.",
+          "Do not use bar soap marketed for body as your only face wash if it leaves you tight.",
+        ],
+      },
+      {
+        heading: "How this fits GlowGuide routines",
+        paragraphs: [
+          "Sensitive routines often start with Cetaphil Gentle or CeraVe Hydrating.",
+          "Oily acne routines often start with CeraVe Foaming.",
+          "After you pick a cleanser, take the quiz to match moisturizer and treatments.",
+          "The free 7-Day Glow Reset printable pairs well with a cleanser reset week after email signup on results.",
+          "After the cleanser decision, moisturizers and SPF do the daily comfort work.",
+        ],
+      },
+      {
+        heading: "Aftercare that matters more than the logo",
+        paragraphs: [
+          "Moisturize within a minute if you run dry.",
+          "Use leave-on actives on dry skin after cleansing, not on sopping wet skin if that increases sting for you.",
+          "Replace the bottle if it smells off or separates oddly.",
+          "Teach your household not to share face cleansers if someone is contagious with a cold sore — hygiene basics help.",
+        ],
+      },
+      {
+        heading: "Label literacy for cleansers",
+        paragraphs: [
+          "Fragrance-free is a starting filter, not a guarantee.",
+          "Foaming does not equal cleaner pores.",
+          "Sulfate debates online are louder than your face's feedback — judge by tightness and breakouts.",
+          "Expiration and period-after-opening symbols matter on bottles that live in steamy showers.",
+          "If the cleanser is marketed for body and face, still watch facial congestion.",
+          "Pump bottles stay cleaner than jars when multiple people share a sink.",
+          "If a foaming cleanser leaves a film you hate, rinse longer before you abandon the brand entirely.",
+        ],
+      },
+      {
+        heading: "Pairing cleansers with actives",
+        paragraphs: [
+          "After CeraVe Foaming, oily users often add BHA a few nights weekly.",
+          "After Cetaphil Gentle, sensitive users often add moisturizer and mineral SPF before any acid.",
+          "After CeraVe Hydrating, dry users should moisturize immediately and delay acids.",
+          "Retinol nights need gentle cleansing — do not scrub to make space for the serum.",
+          "Vitamin C mornings need a clean, dry face; harsh morning foam can be skipped on dry days.",
+          "Double-check that you are not using a medicated acne scrub on top of either gentle cleanser.",
+          "Children's products are a separate category; this comparison is for typical adult face washing.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is Cetaphil better for sensitive skin than CeraVe? Not universally. Both have gentle fans and rare reactors.",
+          "Can I use CeraVe foaming if I am dry? Usually hydrating is the better first try.",
+          "Does cleanser treat acne? Cleansers support the routine; leave-on treatments do more for breakouts.",
+          "Hard water tips? A gentle cream cleanser and prompt moisturizer help comfort; water chemistry still varies by city.",
+          "Quiz? Yes, to match the rest of your steps after you pick a wash.",
+          "Medical advice? No.",
+          "Can I use Cetaphil on my body too? Many people do. Confirm the bottle you buy is meant for that use.",
+          "Is CeraVe foaming too harsh for combination skin? Not for everyone. If cheeks tighten, try hydrating on dry days.",
+          "Do I need a cleansing oil first? Helpful for heavy SPF and makeup, then either gentle cleanser.",
+          "Which is better for fungal-acne-prone routines? Check full ingredient lists against your clinician or trusted fungal-acne filters; this page does not certify either.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A gentle base when cleansing comfort matters as much as actives.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When oily, breakout-prone skin still needs a cleanser that does not strip.",
+      },
+    ],
   }
-
 
 ];
 
