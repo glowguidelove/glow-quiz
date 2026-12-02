@@ -60,8 +60,18 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
       <div className="mt-8 p-6 bg-card rounded-2xl border border-border text-center">
         <p className="font-semibold text-foreground">Saved. Check your inbox.</p>
         <p className="mt-2 text-sm text-muted">
-          We&apos;ll send this routine and occasional product notes. Unsubscribe
-          any time.
+          We&apos;ll send this routine, your 7-Day Glow Reset, and occasional
+          product notes. Unsubscribe any time.
+        </p>
+        <a
+          href="/downloads/glowguide-7-day-glow-reset.pdf"
+          className="mt-5 inline-flex items-center px-6 py-3 rounded-xl bg-primary text-white font-semibold hover:bg-primary-dark transition-colors"
+          download
+        >
+          Download your 7-Day Glow Reset (PDF)
+        </a>
+        <p className="mt-3 text-xs text-muted">
+          Free printable. Also on its way by email.
         </p>
       </div>
     );
@@ -73,7 +83,9 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
         Email this routine to yourself
       </h2>
       <p className="mt-2 text-sm text-muted text-center">
-        Optional. Your product list stays on this page either way.{" "}
+        Optional. Get your product list plus the free{" "}
+        <span className="text-foreground/80">7-Day Glow Reset</span> printable.
+        Your routine stays on this page either way.{" "}
         <Link href="/privacy" className="text-primary hover:underline">
           Privacy Policy
         </Link>

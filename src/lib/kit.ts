@@ -80,8 +80,9 @@ export async function subscribeToKit(
   }
 
   const fields = sanitizeFields(params.fields);
-  const tags =
-    params.tags && params.tags.length > 0 ? params.tags : undefined;
+  // Tag IDs of 0 mean "not configured yet" — never send them to Kit.
+  const configuredTags = (params.tags ?? []).filter((id) => id > 0);
+  const tags = configuredTags.length > 0 ? configuredTags : undefined;
 
   const fullPayload: Record<string, unknown> = {
     api_key: apiKey,
@@ -150,20 +151,20 @@ export async function subscribeToKit(
 /**
  * Tag IDs from Kit: Settings → Tags → open tag → ID is in the URL or use
  * GET https://api.convertkit.com/v3/tags?api_key=YOUR_KEY
- * Replace `0` with real IDs; zeros are skipped (feature off until you configure).
+ * IDs below are live Kit tags. Any future `0` values are still skipped.
  */
 export const KIT_TAGS = {
-  quizCompleter: 0,
-  skinTypeOily: 0,
-  skinTypeDry: 0,
-  skinTypeCombination: 0,
-  skinTypeSensitive: 0,
-  skinTypeNormal: 0,
-  concernAcne: 0,
-  concernAging: 0,
-  concernDarkSpots: 0,
-  concernRedness: 0,
-  concernDullness: 0,
+  quizCompleter: 26761720,
+  skinTypeOily: 26761721,
+  skinTypeDry: 26761723,
+  skinTypeCombination: 26761724,
+  skinTypeSensitive: 26761725,
+  skinTypeNormal: 26761726,
+  concernAcne: 26761727,
+  concernAging: 26761728,
+  concernDarkSpots: 26761729,
+  concernRedness: 26761730,
+  concernDullness: 26761731,
 } as const;
 
 const SKIN_TAG_KEY: Record<SkinType, keyof typeof KIT_TAGS> = {
