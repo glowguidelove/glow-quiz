@@ -33,7 +33,7 @@ export const guides: Guide[] = [
         heading: "Morning order",
         paragraphs: [
           "Cleanser first, or just a water rinse if your skin is dry and you cleansed well the night before. Pat dry. Do not rub until the face feels squeaky.",
-          "A treatment serum goes on next, if you use one. Vitamin C or niacinamide belongs here. If you are new, pick one. You do not need both on day one. If you are building a simplified Korean routine, a first treatment essence can sit here before a serum.",
+          "A treatment serum goes on next, if you use one. Vitamin C or niacinamide belongs here. If you are new, pick one. You do not need both on day one. If you are building a simplified Korean routine, a first treatment essence can sit here before a serum. MISSHA First Essence is one verified option when you want that watery step.",
           "Moisturizer third. Skipping it does not make oily skin less oily. It makes the sunscreen pill or sting.",
           "Sunscreen last, on the whole face, including the nose and hairline. Makeup goes over it. Do not put moisturizer on top of sunscreen. For lightweight daily Korean SPF options, see which formulas wear well under makeup.",
         ],
@@ -83,7 +83,7 @@ export const guides: Guide[] = [
         heading: "What to use, in order",
         paragraphs: [
           "Morning: rinse or use a gentle cleanser, apply a niacinamide serum if oil and pores are the main issue, then an oil-free moisturizer and a sunscreen that does not clog pores. Sunscreen matters because many acne treatments make skin more sensitive to the sun. If you are building from scratch, see which cleansers work for oily acne-prone skin.",
-          "Night: cleanse, then a leave-on salicylic acid (BHA) treatment a few nights a week. Salicylic acid dissolves oil inside the pore. If your face stings or flakes, drop back to every other night and keep the moisturizer.",
+          "Night: cleanse, then a leave-on salicylic acid (BHA) treatment a few nights a week. Salicylic acid dissolves oil inside the pore. If your face stings or flakes, drop back to every other night and keep the moisturizer. If inflamed pimples dominate instead of clogs, compare salicylic acid vs benzoyl peroxide before you stack both.",
           "Skip physical scrubs and stacking several strong acids on the same night. One active, used consistently, beats a 10-step shelf.",
         ],
       },
@@ -121,7 +121,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Cleanse once at night to remove sunscreen and the day. In the morning, a water rinse is enough for many people with dry skin. Pat dry. Do not rub until the face feels squeaky.",
           "Put a hydrating serum on damp skin, then a cream. Hyaluronic acid is the usual hydrating serum, and it works best when applied to damp skin. If you use a retinoid or vitamin C, that goes before the cream, at the time of day that product is meant for. Retinoids are a night step. Start twice a week.",
-          "If cheeks flake, the first thing to change is the cleanser, not to add another acid.",
+          "If cheeks flake, the first thing to change is the cleanser, not to add another acid. In cold months, a winter-focused dry-skin routine with richer cream usually helps before any new active.",
         ],
       },
     ],
@@ -176,7 +176,7 @@ export const guides: Guide[] = [
       {
         heading: "What actually moves the needle",
         paragraphs: [
-          "Wear a broad-spectrum SPF 30 or higher on the face every day you go outside, including cloudy days and errands. Reapply if you are outside for hours. This is the step that keeps new spots from forming while older ones fade.",
+          "Wear a broad-spectrum SPF 30 or higher on the face every day you go outside, including cloudy days and errands. Reapply if you are outside for hours. This is the step that keeps new spots from forming while older ones fade. For marks left after pimples, a focused plan for acne dark spots adds patience and one brightening step on top of SPF.",
           "Ingredients with a track record for uneven tone include vitamin C, azelaic acid, and alpha arbutin. Use one, not all three at full strength on night one. If you are adding vitamin C, drugstore options can work if they use a stable form in protective packaging.",
           "Spots that are new, irregular, or changing shape should be looked at by a dermatologist before you try to bleach them at home.",
         ],
@@ -258,7 +258,7 @@ export const guides: Guide[] = [
       {
         heading: "One routine, two amounts",
         paragraphs: [
-          "Use the same gentle cleanser everywhere. Put the treatment serum everywhere too, unless a cheek stings. Then use a light moisturizer on the T-zone and a bit more of the same cream on the cheeks.",
+          "Use the same gentle cleanser everywhere. Put the treatment serum everywhere too, unless a cheek stings. Then use a light moisturizer on the T-zone and a bit more of the same cream on the cheeks. Choosing that one cream is easier when you know what to look for in a combination-skin moisturizer.",
           "If the face looks dull rather than oily, a vitamin C serum in the morning is a reasonable single active. Do not add an acid on the same morning.",
           "Sunscreen goes on the whole face. A matte sunscreen on dry cheeks looks chalky. A dewy sunscreen on an oily nose looks greasy by noon. A lightweight facial SPF is the compromise. Clear, primer-like options such as Supergoop Unseen are one finish many combination and oily faces try.",
         ],
@@ -2429,6 +2429,718 @@ export const guides: Guide[] = [
         id: "oily-acne-clinical-budget",
         title: "The Breakout Fighter",
         blurb: "An oil-conscious routine if you need breakout support around your SPF choice.",
+      },
+    ],
+  }
+
+,
+  {
+    slug: "winter-skincare-routine-for-dry-skin",
+    title: "Winter skincare routine for dry skin",
+    description:
+      "A simple cold-weather routine for dry, tight skin: richer cream, fewer foaming cleansers, and how to keep hyaluronic acid from backfiring in dry air.",
+    eyebrow: "Winter dry skin",
+    intro:
+      "A winter skincare routine for dry skin is mostly about water loss, not a new ten-step shelf. Cold air, indoor heat, and hot showers strip the barrier. This guide covers a short morning and night flow, what to thicken, what to pause, and product directions that fit dry winter skin without naming unapproved brands. It builds on the same ideas as a year-round dry-skin routine, with heavier textures and slower actives. It is general information, not a diagnosis. If you want a matched set, take the quiz.",
+    sections: [
+      {
+        heading: "Why winter makes dry skin worse",
+        paragraphs: [
+          "Cold outdoor air holds less moisture. Indoor heating lowers humidity further. Together they pull water out of the outer skin layers faster than a light gel can replace it.",
+          "Hot showers feel good and then leave cheeks tight. Lukewarm water is the boring fix that works. Pat dry. Do not rub until the face feels squeaky.",
+          "If your summer routine used a foaming cleanser and a thin lotion, winter is when those two steps usually fail first. Change texture before you add three new serums.",
+        ],
+      },
+      {
+        heading: "The winter core routine",
+        paragraphs: [
+          "Morning: rinse or use a gentle cream cleanser if you are oily overnight, apply a hydrating serum on damp skin, seal with a richer cream, then sunscreen. Night: cleanse once, hydrating serum, cream, and an optional ointment on the driest patches.",
+          "Hyaluronic acid still helps in winter if you apply it to damp skin and follow with cream. On bone-dry skin in a dry room, it can feel tighter. See the guide on how to use hyaluronic acid on dry skin for the damp-skin method.",
+          "Keep actives slower. Retinol and strong acids increase water loss while the barrier is already stressed. If you use a retinoid, buffer with moisturizer and drop frequency when flaking starts.",
+          "Sunscreen stays non-negotiable on daytime outdoor days and bright snow days. UV reflects off snow. A comfortable facial SPF you will wear beats a heavy mineral layer you skip. Supergoop Unseen Sunscreen SPF 50 is one lightweight option via Supergoop and Dermstore search if chemical filters agree with you. MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is a more moisturizing daily direction on MISSHA US if you want a dewier finish.",
+          "This winter plan sits on top of a basic dry skin routine and a skin barrier repair mindset: fewer foaming cleansers, more sealing cream, and no new acids until the sting settles. For cream shopping details, the ceramide moisturizer guide is useful when fragrance-free lipids are the priority.",
+        ],
+      },
+      {
+        heading: "Product textures that fit winter dryness",
+        paragraphs: [
+          "Cleanser: cream or milky, fragrance-light. Save strong foaming gels for summer oil. MISSHA Super Aqua Ultra Hyalron Cleansing Foam can work for people who still want foam without a stripped finish; if it feels tight, switch to a cream cleanser.",
+          "Serum: hyaluronic acid or a first treatment essence on damp skin. MISSHA Time Revolution The First Essence 5X is a fermented essence option on MISSHA US for hydration and tone support, not a cure for eczema.",
+          "Moisturizer: a ceramide cream or a richer hyaluronic cream. MISSHA Super Aqua Ultra Hyalron Cream is a mid-weight option on MISSHA US. If cheeks still crack, add a thin layer of plain ointment on top at night.",
+          "Avoid stacking fragrance-heavy glow serums just because winter skin looks dull. Dull winter skin is often dehydration. Repair moisture first, then reconsider brightening.",
+        ],
+      },
+      {
+        heading: "What to pause until spring",
+        paragraphs: [
+          "Daily physical scrubs, strong peel pads, and alcohol toners. They remove the little barrier you have left.",
+          "Multiple new actives in one week. Winter is a bad season for product tourism. Patch test anything new before full-face use.",
+          "Skipping moisturizer because sunscreen feels rich. Most people still need a cream under SPF when heaters are running.",
+        ],
+      },
+      {
+        heading: "A sample cold-week schedule",
+        paragraphs: [
+          "Days 1 to 3: cream cleanser at night, hydrating serum, richer cream, daytime SPF. No new acids.",
+          "Days 4 to 7: if skin is calmer, reintroduce one active you already tolerate, two nights only. Keep mornings boring.",
+          "Ongoing: run a bedroom humidifier if you can. It helps topical products work instead of evaporating into dry air.",
+          "If cracking, bleeding, or spreading rash appears, stop experimenting and see a clinician. Home routines are not treatment for dermatologic disease.",
+        ],
+      },
+      {
+        heading: "Common winter mistakes",
+        paragraphs: [
+          "Turning the shower hotter as the weather drops. Comfort now, tightness later.",
+          "Using summer oil-control gels on winter cheeks. Zone care: lighter on an oily T-zone, richer on cheeks.",
+          "Buying a new brightening set because skin looks dull under fluorescent office lights. Moisture and SPF usually move the needle more in January.",
+          "Layering three humectants with no occlusive. Water needs a seal in dry air.",
+        ],
+      },
+
+      {
+        heading: "Humidifiers, fabrics, and small environment fixes",
+        paragraphs: [
+          "A bedroom humidifier reduces how hard your cream has to work overnight. Clean it so you are not breathing mineral dust or mold.",
+          "Swap rough pillowcases and wool scarves that rub freshly moisturized cheeks. Friction looks like flaking even when the cream is fine.",
+          "Hands and lips often crack in the same weather. A plain ointment in your bag prevents the habit of borrowing harsh soaps all day and then wondering why your face feels worse at night.",
+          "If you work near heaters or under airplane vents, reapply a thin cream midday on cheeks only. That is maintenance, not vanity.",
+          "Layer clothing that does not drop lint onto damp sunscreen. Winter accessories can pill product just like a bad primer stack.",
+        ],
+      },
+      {
+        heading: "Actives in winter without wrecking the barrier",
+        paragraphs: [
+          "Keep retinoids at the lowest frequency that still feels useful. Twice weekly with moisturizer buffering is a reasonable winter default for many beginners.",
+          "Pause strong leave-on acids if flaking spreads beyond the usual retinol adjustment look. Congestion can wait a week; cracks cannot.",
+          "Niacinamide at a modest strength is often still wearable in winter. If it itches, stop and return to cream and SPF.",
+          "Patch test any new winter cream before full-face use. Barrier-stressed skin reacts to formulas that felt fine in August.",
+          "If you use MISSHA First Essence for hydration, seal it every time. Essence without cream in dry air is an incomplete winter step.",
+        ],
+      },
+
+      {
+        heading: "Who this winter routine suits",
+        paragraphs: [
+          "Suits dry, tight, flaky skin that feels worse from November through March, especially with indoor heat.",
+          "Suits people whose summer gel moisturizer suddenly feels like nothing. Switching texture is enough for many without a full product haul.",
+          "Less ideal if your winter problem is only an oily T-zone. Use zone care instead of a heavy cream everywhere.",
+          "Not a substitute for medical care when cracking bleeds, rash spreads, or eczema flares need prescriptions.",
+          "If you also want anti-aging actives, keep them slow and buffered. Winter is for barrier first, ambition second.",
+        ],
+      },
+
+      {
+        heading: "Travel and storm-week adjustments",
+        paragraphs: [
+          "Planes and hotels are aggressively dry. Pack cream and a small ointment even if you leave serums at home.",
+          "After outdoor cold sports, cleanse gently and moisturize sooner rather than waiting until bedtime tightness peaks.",
+          "Storm weeks with forced heat: drop optional acids first, not sunscreen.",
+          "If you move between dry cold outdoors and sweaty indoor workouts, rinse sweat and re-moisturize rather than leaving salt on a compromised barrier.",
+          "Keep First Essence sealed with cream during travel days. Unsealed humectants in cabin air often disappoint.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Do I need a separate winter moisturizer? Often yes if your summer lotion leaves you tight. One richer cream can replace the light gel until spring.",
+          "Can I keep using niacinamide? Usually, if it does not sting. Keep strength modest and moisturize after.",
+          "Is slugging required? No. A thin ointment on dry patches is enough for many people. Full-face slugging is optional.",
+          "Where does this differ from a year-round dry-skin routine? Same logic, heavier textures, slower actives, and more attention to indoor humidity.",
+          "Can I use First Essence in winter? Yes if you seal it with cream. Essence without a richer cream in dry air is an incomplete winter step.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A richer clean routine for dry skin that needs moisture and barrier support.",
+      },
+      {
+        id: "normal-maintenance-any",
+        title: "The Everyday Glow",
+        blurb: "A MISSHA-leaning hydrating set if you want essence plus cream for cold weather.",
+      },
+    ],
+  },
+  {
+    slug: "best-moisturizer-for-combination-skin",
+    title: "Best moisturizer for combination skin",
+    description:
+      "How to pick one moisturizer when your T-zone is oily and your cheeks are dry, plus gel-cream options that usually work.",
+    eyebrow: "Combination moisturizer",
+    intro:
+      "The best moisturizer for combination skin is usually one balanced gel-cream used in two amounts, not two unrelated jars. This guide covers what to look for, how to zone application, and honest product directions from brands we can link through Amazon, Glow Recipe, MISSHA, Supergoop, and Dermstore helpers. It complements the broader combination-skin routine guide with a moisturizer-first focus. It is not medical advice. For a full routine match, take the quiz.",
+    sections: [
+      {
+        heading: "What combination skin needs from a cream",
+        paragraphs: [
+          "Your T-zone wants light hydration without a greasy film. Your cheeks want enough seal to stop tightness. One formula that layers thin or thick by amount is easier than maintaining two full routines.",
+          "Look for oil-free or non-comedogenic language if pores clog easily, plus humectants like glycerin or hyaluronic acid. Skip heavy fragrance if your cheeks flush.",
+          "A moisturizer cannot replace sunscreen. Morning cream goes under SPF. At night, cream is the last step unless you add an ointment on dry patches only.",
+        ],
+      },
+      {
+        heading: "How to use one moisturizer in two zones",
+        paragraphs: [
+          "Apply a thin layer on the forehead, nose, and chin. Use a slightly thicker layer on cheeks. Same bottle, different dose. That is the practical version of a combination-skin routine.",
+          "If the T-zone still shines by noon, blot. Do not remove moisturizer from cheeks to chase matte skin on the nose.",
+          "If cheeks still flake, add a second pass of cream there at night or a plain ointment spot treatment. Do not jump to a rich face balm everywhere.",
+        ],
+      },
+      {
+        heading: "Product options that fit",
+        paragraphs: [
+          "Glow Recipe Watermelon Glow Pink Juice Oil-Free Moisturizer is an oil-free gel cream with a light finish that many combination and oily faces like under makeup. It includes fragrance, so patch test if you are sensitive. Shop the official Glow Recipe page via Awin.",
+          "MISSHA Super Aqua Ultra Hyalron Cream is a hyaluronic cream on MISSHA US that seals essence without feeling like a winter balm. It suits normal-to-combination skin that wants simple hydration.",
+          "Budget path: a fragrance-free gel-lotion from a drugstore brand you can verify on Amazon can work if you prefer no scent. Texture matters more than the marketing story.",
+          "If breakouts are active, keep the moisturizer boring and put treatment in a separate leave-on like Paula's Choice 2% BHA a few nights a week after a patch test, not inside a heavy cream.",
+        ],
+      },
+      {
+        heading: "What to avoid",
+        paragraphs: [
+          "Thick body butters on the whole face. Great for elbows. Congesting on an oily nose.",
+          "Alcohol-heavy gel moisturizers that feel fresh for ten minutes and then leave cheeks tight.",
+          "Buying a matte moisturizer and a rich cream on the same day and using both everywhere. Start with one bottle and zone the amount.",
+          "Skipping moisturizer because the T-zone is shiny. Shine is oil. Cheeks can still be dehydrated.",
+        ],
+      },
+      {
+        heading: "Pairing with the rest of the routine",
+        paragraphs: [
+          "Cleanser should be gentle enough for cheeks. If foam leaves you tight, use it only at night or switch textures.",
+          "Serum: niacinamide is a common combination-skin treatment for pores and oil look. Glow Recipe Dew Drops or a fragrance-free Amazon niacinamide can sit under your gel cream if tolerated.",
+          "SPF: clear or lightweight finishes help. Supergoop Unseen Sunscreen SPF 50 is a frequent makeup-friendly pick for oily and combination days via Supergoop and Dermstore search.",
+          "Order still follows the skincare routine order guide: thin to thick, sunscreen last in the morning.",
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [
+          "Judging a moisturizer only at minute five. Check hour six. Combination skin often looks fine after application and uneven later.",
+          "Switching creams weekly. Give one formula two weeks with consistent cleansing and SPF.",
+          "Using a pore strip and a new rich cream on the same night, then blaming the cream for redness.",
+          "Layering face oil on top of an oil-free gel for no reason. Add oil only if cheeks stay dry after cream.",
+        ],
+      },
+
+      {
+        heading: "How to test a moisturizer for two weeks",
+        paragraphs: [
+          "Week one: use the same gel-cream morning and night with your usual cleanser and SPF. Do not debut a new acid at the same time.",
+          "Track three signals: cheek tightness by afternoon, T-zone shine by dinner, and any new clogged bumps along the hairline.",
+          "If cheeks are tight but the T-zone is fine, increase amount on cheeks only. If the T-zone congests, reduce amount there and keep cheeks the same.",
+          "Week two: add makeup days. A good combination moisturizer should not force you to choose between dry patches and sliding foundation.",
+          "Write one sentence each night. Memory edits itself when you want a product to succeed.",
+        ],
+      },
+      {
+        heading: "Makeup and SPF finishes that cooperate",
+        paragraphs: [
+          "Under makeup, a light gel cream plus a clear SPF like Supergoop Unseen is a common combination-skin stack when chemical filters are tolerated.",
+          "If foundation clings only on cheeks, moisturize cheeks more rather than switching to a heavy cream on the whole face.",
+          "Powder is for midday shine control. It does not replace moisturizer on dry zones.",
+          "Remove makeup gently at night. A harsh double cleanse can recreate the oily-and-dry cycle you are trying to solve.",
+          "If Unseen pills over your cream, use less cream on the T-zone and wait longer before SPF.",
+        ],
+      },
+
+      {
+        heading: "Budget versus mid-range choices",
+        paragraphs: [
+          "Budget gel lotions on Amazon can perform the zoning job if fragrance-free and non-greasy. Price does not guarantee balance.",
+          "Mid-range options like Glow Recipe Pink Juice buy texture and a specific finish. Pay for that only if you like the sensorial profile and accept fragrance.",
+          "MISSHA Super Aqua cream sits in a simple hydrating middle for people who want an essence-plus-cream set without a prestige markup.",
+          "Spend first on sunscreen you will wear. A perfect moisturizer under skipped SPF is still an incomplete daytime routine.",
+          "If breakouts dominate, prioritize an acne routine and keep moisturizer boring rather than buying a glamorous gel you do not need.",
+        ],
+      },
+
+      {
+        heading: "Common shopping questions before you buy",
+        paragraphs: [
+          "Do you need fragrance? If your cheeks flush easily, no. Choose unscented gel creams even if the trendy bottle smells like fruit.",
+          "Do you need ceramides? Helpful when the barrier feels compromised, but not mandatory if a simple hyaluronic gel cream already keeps you comfortable.",
+          "Do you need separate eye cream? Usually not for combination skin basics. Use the face moisturizer carefully around the orbital bone if the formula is gentle.",
+          "Do you need a night cream and a day cream? Only if one texture fails at one time of day. Most people can use one gel-cream twice daily.",
+          "Do you need the largest jar? Buy a size you will finish in a few months so the formula does not sit open forever.",
+        ],
+      },
+
+      {
+        heading: "When combination skin is actually dehydrated",
+        paragraphs: [
+          "An oily T-zone with tight cheeks often means dehydration plus oil, not a need to strip the whole face.",
+          "Humectant gel creams help more than harsh foaming cleansers in that case.",
+          "If blotting five times a day still leaves cheeks uncomfortable, moisturize more on cheeks rather than cleansing more often.",
+          "Dehydrated oily patterns also show up in the dehydrated oily skin routine guide if that sounds like you year-round, not only in humid summers.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can one moisturizer really work for combination skin? Yes for most people, if you adjust the amount by zone.",
+          "Should I buy separate day and night creams? Not required. Many people use the same gel-cream twice daily.",
+          "What if my T-zone breaks out? Simplify, patch test, and keep treatments separate from the moisturizer. See an acne routine if breakouts dominate.",
+          "Is Pink Juice right if I hate fragrance? Probably not. Choose a fragrance-free gel cream instead and keep the zoning method.",
+          "Should combination skin avoid hyaluronic acid? No. Use it under cream. The cream is what keeps the hydration from disappearing on dry cheeks.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "A combination-friendly routine when dullness and uneven tone are also in play.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A lighter clean routine that already includes Glow Recipe Pink Juice moisturizer.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-fade-acne-dark-spots",
+    title: "How to fade acne dark spots",
+    description:
+      "A patient plan for post-acne marks: daily sunscreen, one brightening ingredient, and what not to scrub away.",
+    eyebrow: "Acne marks",
+    intro:
+      "How to fade acne dark spots is mostly about sunscreen plus one steady brightening step, not a week of peels. Dark marks after breakouts are common and fade slowly. This guide covers a simple routine, ingredient options we can link, and when to see a clinician. It is more specific than a general dark-spots routine because it focuses on marks left after pimples. It is not a treatment plan for melasma or changing moles. For product matching, take the quiz.",
+    sections: [
+      {
+        heading: "Know what kind of mark you have",
+        paragraphs: [
+          "Flat brown or dark marks after pimples are often post-inflammatory hyperpigmentation. They respond slowly to sunscreen and pigment-focused ingredients.",
+          "Purple or red flat marks are often leftover color from inflammation. Time and gentle care help; harsh scrubbing does not.",
+          "Raised scars are a different problem. Over-the-counter brightening serums will not flatten true textural scars. A dermatologist can discuss procedures if that is the concern.",
+          "New, irregular, or changing spots should be checked medically before you try to fade them at home.",
+        ],
+      },
+      {
+        heading: "The non-negotiable: daily sunscreen",
+        paragraphs: [
+          "UV deepens marks and creates new ones. Broad-spectrum SPF 30 or higher every morning matters more than buying a third brightening serum.",
+          "Reapply if you are outside for hours. Snow, windows, and short errands still count.",
+          "Pick a finish you will wear. Supergoop Unseen Sunscreen SPF 50 is a clear daily option via Supergoop and Dermstore search. MISSHA Glow Weightless Priming Sunscreen SPF50+ is another lightweight daily path on MISSHA US. Consistency beats brand prestige.",
+        ],
+      },
+      {
+        heading: "One brightening step at a time",
+        paragraphs: [
+          "Niacinamide can support a more even look and barrier comfort. The Ordinary Niacinamide 10% + Zinc 1% is a budget Amazon option. Glow Recipe Watermelon Glow Niacinamide Dew Drops offer a lower-strength, glowy texture via Awin if you prefer that finish and accept light fragrance.",
+          "Alpha arbutin is another tone-focused option. The Ordinary Alpha Arbutin 2% + HA is widely available on Amazon. Use it as your single brightening serum while you learn tolerance.",
+          "Azelaic acid is a frequent choice when marks and breakouts overlap. The Ordinary Azelaic Acid Suspension 10% is on Amazon; texture is thick and some faces sting. Patch test first.",
+          "Vitamin C can sit in the morning for antioxidant support. Keep the stack short. Layering niacinamide and vitamin C is optional and should follow the separate layering guide if you attempt both.",
+        ],
+      },
+      {
+        heading: "A simple fading routine",
+        paragraphs: [
+          "Morning: gentle cleanse or rinse, brightening serum, moisturizer, sunscreen.",
+          "Night: cleanse, brightening serum or a few nights of BHA if clogged pores continue, moisturizer. Paula's Choice 2% BHA can help prevent new clogged spots that become new marks; use it on non-irritating nights after a patch test.",
+          "Do not pick. New trauma creates new marks. Spot treatments belong on active pimples, not on flat color that is already healing.",
+          "Expect weeks, not days. Photograph once a month in the same light. Daily mirror checks exaggerate noise.",
+        ],
+      },
+      {
+        heading: "What not to do",
+        paragraphs: [
+          "Lemon juice, toothpaste, and undiluted acid experiments. Irritation can darken marks.",
+          "Daily scrubbing to sand the color off. You will get redness and a weaker barrier.",
+          "Five brightening bottles at once. You will not know which one helped or hurt.",
+          "Skipping moisturizer to make serums feel stronger. Dehydration makes uneven tone look worse.",
+        ],
+      },
+      {
+        heading: "When home care is not enough",
+        paragraphs: [
+          "If marks deepen despite sunscreen and a steady serum for a few months, see a dermatologist. Prescription options exist.",
+          "If breakouts are still active and severe, treat the acne pattern first. Fading marks while new pimples arrive is a treadmill.",
+          "This guide does not diagnose melasma, lichen planus, or other pigment conditions that need clinical care.",
+        ],
+      },
+
+      {
+        heading: "Skin-tone and patience notes",
+        paragraphs: [
+          "Darker skin tones can show post-inflammatory marks more stubbornly. That is common and not a failure of your routine. Stay with sunscreen and slow brightening rather than aggressive peels.",
+          "Lighter skin tones may see red marks linger even when brown pigment is mild. Time and avoiding new trauma still matter.",
+          "Do not compare your month-two photo to someone else's week-two filter. Lighting lies.",
+          "If a mark has texture, stop calling it a dark spot only. Textural change needs a different conversation with a clinician.",
+          "Family photos in mixed lighting are poor progress trackers. Use the same bathroom window each month.",
+        ],
+      },
+      {
+        heading: "Building a fading shelf without chaos",
+        paragraphs: [
+          "Pick sunscreen plus one brightening serum for a month. That is a complete fading plan for many people.",
+          "Add BHA only if new clogs keep appearing. Fading old marks while creating new ones is a loop.",
+          "Moisturizer stays in the routine even if you are oily. A light gel cream prevents the dehydrated look that makes marks more obvious.",
+          "Stop products that sting daily. Irritation can darken marks, especially after picking.",
+          "Keep the dark spots routine basics and this acne-mark plan aligned: SPF first, then one active, then patience.",
+        ],
+      },
+
+      {
+        heading: "Sample eight-week timeline",
+        paragraphs: [
+          "Weeks 1 to 2: lock daily SPF and stop picking. Choose one brightening serum after a patch test.",
+          "Weeks 3 to 4: stay consistent. Add BHA only if new clogged bumps continue. Do not add a third brightener.",
+          "Weeks 5 to 6: compare photos. Softening of edges is progress even if color remains.",
+          "Weeks 7 to 8: decide whether to continue, switch the single brightener, or see a clinician if nothing moved and breakouts remain active.",
+          "Throughout: moisturize and keep expectations measured in months for deeper marks.",
+        ],
+      },
+
+      {
+        heading: "Ingredient shortlist with honest roles",
+        paragraphs: [
+          "Niacinamide: supports barrier and the look of pores and uneven tone. Good everyday partner with sunscreen.",
+          "Alpha arbutin: tone-focused support for dark marks. Patience required.",
+          "Azelaic acid: useful when marks and breakouts overlap, if tolerated.",
+          "Salicylic acid: prevents new clogged bumps that become new marks. Not a pigment bleach.",
+          "Vitamin C: morning antioxidant support for dullness and tone. Keep packaging protective and replace oxidized product.",
+        ],
+      },
+
+      {
+        heading: "Makeup while marks fade",
+        paragraphs: [
+          "Sheer coverage is fine if removal stays gentle. Heavy layers that need aggressive scrubbing can recreate marks.",
+          "SPF under makeup still counts. Clear finishes help if white cast makeup is a struggle.",
+          "Avoid constantly color-correcting with irritating products that sting. Camouflage should not replace sunscreen.",
+          "If concealer clings to dry marks, moisturize that spot lightly before base instead of packing on more powder.",
+        ],
+      },
+      {
+        heading: "Patience beats product hopping",
+        paragraphs: [
+          "Mark fading is measured in weeks of consistent SPF and gentle actives, not overnight miracles. Photograph your cheek or temple monthly in the same light so small wins are visible.",
+          "If you stall after two months of solid sunscreen plus one well-tolerated acid or niacinamide step, refine one variable—coverage, reapplication, or irritation—before stacking more bottles.",
+          "Skipping sunscreen on cloudy days often undoes weeks of serum work. Treat SPF as non-negotiable armor while marks are still visible.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "How long until acne marks fade? Often many weeks to months, depending on depth, skin tone, and sun exposure.",
+          "Can I use BHA and niacinamide together? Often yes on different nights or with wait time if skin is calm. Patch test and go slow.",
+          "Do I need hydroquinone? Not as a first home step. Discuss prescription options with a clinician if needed.",
+          "Will Dew Drops fade spots alone? They can support a more even look, but sunscreen and patience do most of the visible work.",
+          "Can I scrub marks after steaming? No. Steam plus scrubbing is a common way to inflame marks. Keep removal gentle.",
+          "Should I exfoliate marks daily? No. A few thoughtful nights of BHA for clogs is different from daily scrubbing of flat color.",
+          "Can I use MISSHA First Essence while fading marks? Yes as a hydrating step if tolerated, but it does not replace sunscreen or a pigment-focused serum.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-darkspots-clinical",
+        title: "The Spot Eraser",
+        blurb: "A brightening-leaning routine when uneven tone is the main goal.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Keep new breakouts down while you work on leftover marks.",
+      },
+    ],
+  },
+  {
+    slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne",
+    title: "Salicylic acid vs benzoyl peroxide for acne",
+    description:
+      "Which over-the-counter acne ingredient to try first, how they differ, and how to use them without wrecking your barrier.",
+    eyebrow: "Acne actives",
+    intro:
+      "Salicylic acid vs benzoyl peroxide for acne is less about a winner and more about matching the tool to the breakout pattern. This guide compares how each is commonly used, who starts where, and how to avoid stacking them into irritation. It sits beside the acne skincare routine and the benzoyl peroxide with retinol guide rather than replacing them. It is general skincare information, not a prescription. Severe or scarring acne needs a clinician. For a routine match, take the quiz.",
+    sections: [
+      {
+        heading: "What each one is for",
+        paragraphs: [
+          "Salicylic acid (BHA) is oil-soluble and is often used for blackheads, whiteheads, and clogged pores. It helps inside the pore environment and is a leave-on favorite in many acne routines.",
+          "Benzoyl peroxide is often used for inflamed pimples. It can help reduce acne-causing bacteria on the skin surface. It can bleach fabrics and dry the barrier if overused.",
+          "Neither ingredient diagnoses the cause of acne. Hormonal patterns, picking, and occlusive products still matter. Over-the-counter actives help mild to moderate breakouts for many people and fail for others.",
+        ],
+      },
+      {
+        heading: "When to start with salicylic acid",
+        paragraphs: [
+          "Start here if your main issue is clogged pores, blackheads, and small bumps rather than deep tender cysts.",
+          "Paula's Choice 2% BHA Liquid Exfoliant is a well-known leave-on option via the Paula's Choice CJ affiliate path. Use a thin layer a few nights a week after cleansing, then moisturizer. See the dedicated how-to guide for that product if you want step details.",
+          "Expect dryness before magic. If skin stings or peels heavily, reduce frequency. Barrier damage makes acne routines harder, not better.",
+          "Pair BHA with a gentle cleanser, a light moisturizer, and daily SPF. Do not add a retinoid and a strong vitamin C on the same debut week.",
+        ],
+      },
+      {
+        heading: "When to start with benzoyl peroxide",
+        paragraphs: [
+          "Start here if inflamed, pus-filled pimples dominate and clogged pores are secondary.",
+          "Use a pea-size amount on affected areas, not a face-wide mask of high strength on night one. Moisturize after. Keep away from colored towels and pillowcases you care about.",
+          "If you already use a retinoid, read the benzoyl peroxide and retinol guide before combining them. Many people alternate nights or separate times of day to limit irritation.",
+          "Benzoyl peroxide is not a fragrance-free guarantee of comfort. Patch test and watch for persistent burn.",
+        ],
+      },
+      {
+        heading: "Can you use both?",
+        paragraphs: [
+          "Some people use BHA on most of the face for congestion and benzoyl peroxide as a short contact or spot treatment on inflamed lesions. That is different from layering full strengths of both all over every night.",
+          "If you try both, introduce one for two weeks first. Patch test. Keep moisturizer and SPF steady.",
+          "Irritation is not proof of efficacy. Cracked skin around the mouth is a stop signal.",
+        ],
+      },
+      {
+        heading: "A simple decision path",
+        paragraphs: [
+          "Mostly blackheads and closed bumps: try leave-on salicylic acid first.",
+          "Mostly red, angry pimples: try benzoyl peroxide carefully first.",
+          "Both patterns: pick one for two weeks, then decide whether a limited second tool is needed.",
+          "Painful cysts, scarring, or no improvement after a consistent couple of months: see a dermatologist. Over-the-counter actives have limits.",
+        ],
+      },
+      {
+        heading: "Support products that keep either active wearable",
+        paragraphs: [
+          "Moisturizer: oil-free gels help many acne-prone faces. Glow Recipe Pink Juice is one oil-free option via Awin if fragrance is acceptable. Otherwise choose a fragrance-free gel cream you tolerate.",
+          "SPF: acne treatments often increase sun sensitivity. Supergoop Unseen or a verified MISSHA daily SPF can work if you tolerate those formulas.",
+          "Cleanser: gentle. A harsh scrub cleanser plus BHA plus benzoyl peroxide is how barriers fail.",
+        ],
+      },
+
+      {
+        heading: "Irritation control is part of the treatment",
+        paragraphs: [
+          "Acne routines fail when the barrier fails. If your face is shiny and peeling, simplify to cleanser, moisturizer, and SPF for a week before restarting one active.",
+          "Buffering means moisturizer before or after the active. It can make benzoyl peroxide or BHA wearable when a raw layer is not.",
+          "Spot treatment is not a license for a thick paste on half the face. Smaller areas, shorter contact, then moisturize.",
+          "Fabric bleaching from benzoyl peroxide is a real household issue. White pillowcases save drama.",
+          "If you cannot tell purge from irritation, stop for several days. True irritation usually includes sting, widespread redness, or cracked skin.",
+        ],
+      },
+      {
+        heading: "How this fits with other acne guides",
+        paragraphs: [
+          "If clogged pores are the main story, lean on the acne skincare routine and Paula's Choice BHA how-to guidance.",
+          "If you are combining benzoyl peroxide with retinol, use the dedicated combination guide and go slower than social media charts.",
+          "Fungal-looking uniform itchy bumps need a different approach than standard BHA-versus-benzoyl decisions. See the fungal acne safe routine notes and a clinician if unsure.",
+          "Closed comedones that do not move after consistent BHA may need a wider plan than swapping peroxide in and out weekly.",
+          "Quiz results can suggest a short set, but they cannot diagnose cystic acne that needs prescriptions.",
+        ],
+      },
+
+      {
+        heading: "Myths that waste time and skin",
+        paragraphs: [
+          "Myth: higher strength always clears faster. Irritation often slows progress by forcing you to stop.",
+          "Myth: if it burns, it works. Sting can mean barrier damage.",
+          "Myth: you must use BHA and benzoyl peroxide together to see results. Many people improve on one well-chosen active.",
+          "Myth: moisturizer causes acne so you should skip it while treating. Dehydrated barriers usually look worse and can rebound with oil.",
+          "Myth: sunscreen is optional indoors. Daytime UV still affects marks and inflamed skin.",
+        ],
+      },
+
+      {
+        heading: "A two-week starter protocol",
+        paragraphs: [
+          "Pick one active based on your dominant breakout type. Write it down so you do not switch midweek from boredom.",
+          "Nights 1, 3, and 5: apply the active as directed, then moisturizer. Other nights: moisturizer only.",
+          "Every morning: gentle cleanse or rinse, moisturizer if needed, sunscreen.",
+          "End of week two: keep going if breakouts are easing and skin is comfortable. If raw or cracking, stop the active and repair for a week.",
+          "Only after a comfortable month should you consider a limited second tool, and only for leftover lesions the first active does not cover.",
+        ],
+      },
+
+      {
+        heading: "Body acne note",
+        paragraphs: [
+          "Chest and back breakouts can use similar logic, but leave-on contact time and clothing friction differ from facial use.",
+          "Benzoyl peroxide washes on the body can bleach towels and shirts. Plan laundry accordingly.",
+          "Face strengths and body habits should not be copied blindly onto thin facial skin in the same night.",
+          "Persistent body acne that scars still deserves clinical care rather than endless product swaps.",
+        ],
+      },
+      {
+        heading: "When to see a clinician",
+        paragraphs: [
+          "Cystic, scarring, or sudden widespread breakouts deserve professional care sooner than endless OTC trial and error. A clinician can prescribe treatments outside this guide.",
+          "Share what you already tried—BHA nights, BP spot gel, moisturizers—so they can build on what your barrier tolerated instead of restarting from zero.",
+          "If over-the-counter acids leave you raw but breakouts continue, pausing and seeking care is smarter than rotating every drugstore active.",
+          "Keep notes on which active you used and for how long so a clinician can skip duplicate advice.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Which is better overall? Neither universally. Match the ingredient to the breakout type and your tolerance.",
+          "Can I use BHA every day? Some people can. Start a few nights weekly and increase only if skin stays comfortable.",
+          "Does benzoyl peroxide bleach hair? It can bleach fabric and sometimes hair it touches. Apply carefully and wash hands.",
+          "Should teens use these? Many do for mild acne, but persistent or severe acne still deserves clinical care.",
+          "What strength of benzoyl peroxide should I buy first? Lower leave-on strengths used consistently usually beat jumping straight to the strongest bottle on day one.",
+          "Can I use either with niacinamide? Often yes once each is tolerated alone. Keep the routine short while you learn.",
+          "What if both irritate me? Stop both, repair with cleanser moisturizer SPF, then see a clinician for other options.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A salicylic-acid-forward routine for clogged, oily, breakout-prone skin.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A gentler clean acne path if stronger drugstore formulas feel too harsh.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-use-missha-first-essence",
+    title: "How to use MISSHA First Essence",
+    description:
+      "Where Time Revolution The First Essence 5X fits in a routine, how to apply it, who it suits, and what not to expect.",
+    eyebrow: "MISSHA essence",
+    intro:
+      "How to use MISSHA First Essence is straightforward: cleanse, apply on damp skin, then moisturize and protect. Time Revolution The First Essence 5X is a fermented first-treatment essence, not a ten-step requirement by itself. This guide covers order, pairing, and honest limits for beginners who liked the Korean skincare routine overview and want one verified essence to practice with. Shop only verified MISSHA US URLs through our Awin helper. For a wider routine match, take the quiz.",
+    sections: [
+      {
+        heading: "What First Essence 5X is",
+        paragraphs: [
+          "MISSHA Time Revolution The First Essence 5X is a watery essence with a high level of fermented yeast filtrate plus supporting ingredients such as niacinamide and ceramides, per the MISSHA US product page. It is positioned for hydration, tone, and texture support.",
+          "It is not a sunscreen, not a spot eraser by itself, and not a medical treatment. Think of it as a hydrating treatment step after cleansing.",
+          "Fragrance-free positioning and a pH around the mid-fives are part of why many beginners try it as their first K-beauty essence. Still patch test if your skin is reactive.",
+        ],
+      },
+      {
+        heading: "Where it goes in the order",
+        paragraphs: [
+          "Morning and night after cleansing, before thicker serums and creams. Thin to thick still applies. See the skincare routine order guide if you want the wider map.",
+          "On damp skin: cleanse, pat until slightly damp, pour into hands or a cotton pad, press or wipe gently, then continue.",
+          "Follow with moisturizer. Essence alone is not a seal. In dry weather, skip this step and you may feel tighter, not glowy.",
+          "Morning finish with sunscreen. MISSHA Glow Weightless or Glow Dewy SPF options on MISSHA US can follow if you want to keep the routine in one brand family, or use Supergoop Unseen if you already like that finish.",
+          "If you are brand-new to K-beauty layering, pair this with the Korean skincare routine for beginners guide and keep First Essence as your only new bottle in week one.",
+        ],
+      },
+      {
+        heading: "How much and how often",
+        paragraphs: [
+          "A few pumps or a thoroughly damp cotton pad pass is enough for the face. Flooding the skin until it stays wet for minutes mostly wastes product.",
+          "Daily use is fine if tolerated. If you are new to essences, start once daily for a week.",
+          "If you also use a strong active, introduce First Essence first. Add retinol or acids only after the essence week is quiet.",
+        ],
+      },
+      {
+        heading: "What to pair with it",
+        paragraphs: [
+          "Cleanser: MISSHA Super Aqua Ultra Hyalron Cleansing Foam is a matching gentle foam on MISSHA US if you want a simple set.",
+          "Cream: Super Aqua Ultra Hyalron Cream seals the essence for normal and combination skin. Dry winter cheeks may want something richer on top.",
+          "Optional serum: if you need a targeted active, add one after essence. Do not stack five ampoules because the essence made layering feel fun.",
+          "Makeup: wait until the essence and cream set. Using essence as a sticky primer usually pills under foundation.",
+        ],
+      },
+      {
+        heading: "Who it suits and who should skip",
+        paragraphs: [
+          "Suits normal, dry, dull, or aging-leaning skin that wants a hydrating K-beauty step without a complicated ritual.",
+          "Suits people moving from a three-step routine into a beginner Korean routine without jumping to ten steps.",
+          "Weaker fit if you break out from many fermented products or if your budget only allows sunscreen and moisturizer right now. Prioritize SPF and barrier cream first.",
+          "Skip full-face use during an active irritated flare. Patch test on the jaw when skin is calm.",
+        ],
+      },
+      {
+        heading: "Honest expectations",
+        paragraphs: [
+          "Hydration and a healthier-looking surface can show sooner than tone changes. Tone changes take consistent weeks plus sunscreen.",
+          "First Essence will not replace a retinoid for lines or a BHA for congested pores. It can sit beside those tools when your skin is ready.",
+          "Sales claims and bottle counts are marketing. Your face cares about comfort and consistency.",
+        ],
+      },
+
+      {
+        heading: "A seven-day introduction plan",
+        paragraphs: [
+          "Days 1 to 2: patch test on the jaw. Check for itch, bumps, or delayed redness.",
+          "Days 3 to 5: use First Essence once daily after cleansing, then your usual cream and SPF. Change nothing else.",
+          "Days 6 to 7: move to twice daily if comfortable. Only then consider adding one active you already know.",
+          "After two weeks: keep it if skin feels more comfortable and makeup sits better. Drop it if congestion or irritation shows up without another explanation.",
+          "If you are coming from the Korean beginners guide, First Essence is the watery step that sits between cleanse and cream without requiring ten bottles.",
+        ],
+      },
+      {
+        heading: "Storage, cotton pads, and waste",
+        paragraphs: [
+          "Store the bottle away from direct sun. You do not need a fridge unless you simply prefer it cool.",
+          "Reusable cotton pads reduce waste if you like the wipe method. Clean hands and pressing also work.",
+          "If product pills under SPF, you used too much or layered too fast. Use less essence and wait before cream and sunscreen.",
+          "Travel with a decant only if the bottle leaks. A soggy bag does not count as a glow ritual.",
+          "Finish the bottle you opened before collecting every limited edition essence. Consistency beats shelf clutter.",
+        ],
+      },
+
+      {
+        heading: "Pairing with quiz routines",
+        paragraphs: [
+          "If your quiz result is The Everyday Glow, First Essence is already a core step with matching MISSHA cleanser, cream, and SPF options.",
+          "If your result is a richer dry-skin routine, keep First Essence and add a heavier cream on top rather than abandoning hydration.",
+          "If your result is acne-focused, use First Essence only after congestion treatments are stable, or skip it until breakouts calm.",
+          "Affiliate links should always resolve to verified misshaus.com product pages through misshaLink. Do not trust random marketplace listings with unclear packaging.",
+          "A short essence routine still needs sunscreen every morning you are exposed to daylight.",
+        ],
+      },
+
+      {
+        heading: "Troubleshooting common essence complaints",
+        paragraphs: [
+          "Sticky finish: use less and wait before cream. Cotton-pad wipe methods sometimes leave more product than hand pressing.",
+          "Pilling under SPF: extend wait time and reduce essence volume. Avoid mixing essence with sunscreen in the palms.",
+          "Breakouts after starting: stop and reassess. Fermented textures are not automatically non-comedogenic for every face.",
+          "No visible glow: check moisturizer and SPF habits. Essence is a support step, not a filter.",
+          "Confusion with toner: if you already use a hydrating toner, choose one watery step rather than both at the beginning.",
+        ],
+      },
+
+      {
+        heading: "What First Essence will not replace",
+        paragraphs: [
+          "It will not replace sunscreen. Daylight exposure still needs SPF.",
+          "It will not replace a treatment for active cystic acne.",
+          "It will not replace sleep, gentle cleansing, or moisturizer.",
+          "It will not make a ten-step routine mandatory. One essence is optional enrichment, not a moral requirement.",
+        ],
+      },
+      {
+        heading: "Travel and seasonal tips",
+        paragraphs: [
+          "In dry winter air, First Essence under a richer cream can feel more rewarding than in humid summer. In summer, a lighter gel cream may be enough after the essence.",
+          "For travel, decant a few days worth into a clean bottle rather than packing the full glass jar if space is tight, and keep the original sealed for home use.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Do I need a toner and First Essence? Not at the beginning. Pick one watery hydrating step.",
+          "Can I use it with niacinamide serums? Often yes, because the essence already includes niacinamide support. If you add a strong 10% serum, watch for irritation.",
+          "Morning or night? Both are fine if tolerated. Many people use it twice daily.",
+          "Where to buy? Use the verified MISSHA US product page for Time Revolution The First Essence 5X through our misshaLink Awin helper.",
+          "Can I mix First Essence with a powdered vitamin C? Apply them as separate layers if you use both. Mixing in the palm makes pilling more likely.",
+          "Can I use First Essence only at night? Yes. Once daily is enough for many beginners.",
+          "Does First Essence expire quickly after opening? Follow the package period-after-opening guidance and discard if smell or color changes oddly.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "normal-maintenance-any",
+        title: "The Everyday Glow",
+        blurb: "A MISSHA-led set that already centers First Essence with hydrating cleanser, cream, and SPF.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A richer clean routine if dry skin needs more than an essence-and-gel approach.",
       },
     ],
   }
