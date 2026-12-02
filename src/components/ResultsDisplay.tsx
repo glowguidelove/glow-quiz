@@ -141,8 +141,8 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
             Your 7-Day Glow Reset
           </h2>
           <p className="mt-2 text-sm text-muted max-w-md mx-auto">
-            Email your routine above to get the PDF by inbox — then download it
-            here on the thank-you state.
+            Optional: use Email me my routine above to get the PDF by inbox —
+            then download it on the thank-you state.
           </p>
         </div>
 
