@@ -80,8 +80,9 @@ export async function subscribeToKit(
   }
 
   const fields = sanitizeFields(params.fields);
-  const tags =
-    params.tags && params.tags.length > 0 ? params.tags : undefined;
+  // Tag IDs of 0 mean "not configured yet" — never send them to Kit.
+  const configuredTags = (params.tags ?? []).filter((id) => id > 0);
+  const tags = configuredTags.length > 0 ? configuredTags : undefined;
 
   const fullPayload: Record<string, unknown> = {
     api_key: apiKey,

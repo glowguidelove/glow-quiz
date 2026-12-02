@@ -83,7 +83,7 @@ export const guides: Guide[] = [
         heading: "What to use, in order",
         paragraphs: [
           "Morning: rinse or use a gentle cleanser, apply a niacinamide serum if oil and pores are the main issue, then an oil-free moisturizer and a sunscreen that does not clog pores. Sunscreen matters because many acne treatments make skin more sensitive to the sun. If you are building from scratch, see which cleansers work for oily acne-prone skin.",
-          "Night: cleanse, then a leave-on salicylic acid (BHA) treatment a few nights a week. Salicylic acid dissolves oil inside the pore. If your face stings or flakes, drop back to every other night and keep the moisturizer. If inflamed pimples dominate instead of clogs, compare salicylic acid vs benzoyl peroxide before you stack both.",
+          "Night: cleanse, then a leave-on salicylic acid (BHA) treatment a few nights a week. Salicylic acid dissolves oil inside the pore. If your face stings or flakes, drop back to every other night and keep the moisturizer. If inflamed pimples dominate instead of clogs, compare salicylic acid vs benzoyl peroxide before you stack both. If your question is which leave-on BHA bottle to buy, see Paula's Choice BHA vs Ordinary salicylic acid.",
           "Skip physical scrubs and stacking several strong acids on the same night. One active, used consistently, beats a 10-step shelf.",
         ],
       },
@@ -114,7 +114,7 @@ export const guides: Guide[] = [
       "How to stop the tight feeling after washing, and which steps actually hold water in dry skin.",
     eyebrow: "Dry skin",
     intro:
-      "Dry skin is usually a barrier problem. Foaming cleansers and skipping moisturizer make it worse. The routine that helps is boring: a milky cleanser, a hydrating serum, a cream that seals water in, and sunscreen that is not a matte alcohol spray.",
+      "Dry skin is usually a barrier problem. Foaming cleansers and skipping moisturizer make it worse. The routine that helps is boring: a milky cleanser, a hydrating serum, a cream that seals water in, and sunscreen that is not a matte alcohol spray. If your cream shortlist is CeraVe versus La Roche-Posay, use the CeraVe vs La Roche-Posay moisturizer comparison before you buy both.",
     sections: [
       {
         heading: "Morning and night",
@@ -310,7 +310,7 @@ export const guides: Guide[] = [
       "Where niacinamide fits for pores, oil, and uneven tone, and the rest of the routine around it.",
     eyebrow: "Niacinamide",
     intro:
-      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer.",
+      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs.",
     sections: [
       {
         heading: "How to use it",
@@ -403,7 +403,7 @@ export const guides: Guide[] = [
       "The right way to apply Paula's Choice 2% BHA Liquid Exfoliant: how often, in what order, and when to expect results on clogged pores.",
     eyebrow: "Product guide",
     intro:
-      "Paula's Choice 2% BHA Liquid Exfoliant is one of the most recommended leave-on exfoliants for clogged pores and uneven texture. This guide covers how to use it in your routine, how often to start, and what to expect as your skin adjusts. If you are building a full routine around it, our quiz can match the rest of your steps.",
+      "Paula's Choice 2% BHA Liquid Exfoliant is one of the most recommended leave-on exfoliants for clogged pores and uneven texture. This guide covers how to use it in your routine, how often to start, and what to expect as your skin adjusts. If you are choosing between it and The Ordinary salicylic acid, see the Paula's Choice BHA vs Ordinary salicylic acid comparison. If you are building a full routine around it, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What it does",
@@ -1209,7 +1209,7 @@ export const guides: Guide[] = [
       {
         heading: "Best ceramide moisturizers for sensitive skin",
         paragraphs: [
-          "CeraVe Moisturizing Cream is the gold standard. It has ceramides 1, 3, and 6-II, plus cholesterol, hyaluronic acid, and niacinamide. It is fragrance-free, non-comedogenic, and comes in a tub or a pump bottle. The pump is more hygienic, but the tub gives you more product for the price. It is thick but absorbs well, and it works for both face and body. This is widely available at drugstores and on Amazon.",
+          "If you are stuck between CeraVe and La Roche-Posay specifically, read the CeraVe vs La Roche-Posay moisturizer comparison before you buy both. CeraVe Moisturizing Cream is the gold standard. It has ceramides 1, 3, and 6-II, plus cholesterol, hyaluronic acid, and niacinamide. It is fragrance-free, non-comedogenic, and comes in a tub or a pump bottle. The pump is more hygienic, but the tub gives you more product for the price. It is thick but absorbs well, and it works for both face and body. This is widely available at drugstores and on Amazon.",
           "La Roche-Posay Toleriane Double Repair Face Moisturizer is another strong option. It has ceramides, niacinamide, and glycerin in a lightweight lotion. It is fragrance-free, paraben-free, and formulated for sensitive skin. It absorbs faster than CeraVe and works well under makeup. The price is higher, but the formula is gentler if CeraVe feels too heavy.",
           "Cetaphil Redness Relieving Daily Facial Moisturizer SPF 20 has ceramides, niacinamide, and licorice root extract, which calms redness. It also has SPF 20, so it works as a daytime moisturizer and sunscreen in one. The SPF is not strong enough to be your only sun protection, but it is a good base layer. This is a good option if redness is your main concern.",
           "Aveeno Eczema Therapy Daily Moisturizing Cream has colloidal oatmeal and ceramides. It is fragrance-free, steroid-free, and formulated for very sensitive, eczema-prone skin. It is thicker than the other options and works well for nighttime or for very dry, irritated skin. If your skin is so reactive that even gentle products sting, this is the one to try.",
@@ -2231,7 +2231,7 @@ export const guides: Guide[] = [
       "How to build a short routine around Watermelon Glow Niacinamide Dew Drops and an oil-free gel moisturizer, with honest fit notes.",
     eyebrow: "Glow Recipe",
     intro:
-      "A Glow Recipe watermelon niacinamide routine is popular because Dew Drops are easy to like: light texture, glowy finish, and a modest niacinamide level. This guide shows a short morning and night flow, what to pair with Dew Drops, and who should skip the scented formulas. It is not a clinical treatment. If you want a non-brand-specific match, take the quiz.",
+      "A Glow Recipe watermelon niacinamide routine is popular because Dew Drops are easy to like: light texture, glowy finish, and a modest niacinamide level. This guide shows a short morning and night flow, what to pair with Dew Drops, and who should skip the scented formulas. For a head-to-head with a budget 10% serum, see Glow Recipe Dew Drops vs Ordinary niacinamide. It is not a clinical treatment. If you want a non-brand-specific match, take the quiz.",
     sections: [
       {
         heading: "What Dew Drops are actually for",
@@ -2326,7 +2326,7 @@ export const guides: Guide[] = [
       "How Unseen Sunscreen SPF 50 feels on oily and combination skin, who it suits, how to apply it, and solid alternatives if it is not the right finish.",
     eyebrow: "Supergoop",
     intro:
-      "Supergoop Unseen Sunscreen for oily skin is a common search because the formula is clear, primer-like, and less greasy than many cream SPFs. This guide covers how to wear it on shine-prone skin, what to expect, and when to choose a different sunscreen instead. No sunscreen replaces shade or reapplication outdoors. If you need a full routine around SPF, take the quiz.",
+      "Supergoop Unseen Sunscreen for oily skin is a common search because the formula is clear, primer-like, and less greasy than many cream SPFs. This guide covers how to wear it on shine-prone skin, what to expect, and when to choose a different sunscreen instead. If you are comparing it with a drugstore Anthelios face SPF, see the Supergoop Unseen vs La Roche-Posay Anthelios comparison. No sunscreen replaces shade or reapplication outdoors. If you need a full routine around SPF, take the quiz.",
     sections: [
       {
         heading: "What Unseen is",
@@ -3143,7 +3143,489 @@ export const guides: Guide[] = [
         blurb: "A richer clean routine if dry skin needs more than an essence-and-gel approach.",
       },
     ],
+  },
+  {
+    slug: "cerave-vs-la-roche-posay-moisturizer",
+    title: "CeraVe vs La Roche-Posay moisturizer",
+    description:
+      "CeraVe Moisturizing Cream vs La Roche-Posay Toleriane Double Repair: price tier, texture, ceramides, who should pick which, and honest tradeoffs.",
+    eyebrow: "Comparison",
+    intro:
+      "CeraVe vs La Roche-Posay moisturizer is one of the most common drugstore decisions for dry, sensitive, or barrier-stressed skin. This page compares CeraVe Moisturizing Cream with La Roche-Posay Toleriane Double Repair Face Moisturizer on price tier, key ingredients, texture, and fit. It is shopping guidance, not a medical treatment plan. Both are widely available on Amazon through our Amazon helper (tag glowguidelove-20). For a full routine match, take the quiz.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick CeraVe Moisturizing Cream if you want maximum cream for the money, a richer seal for dry cheeks or body-and-face use, and a classic ceramide-plus-hyaluronic-acid formula in a tub or pump.",
+          "Pick La Roche-Posay Toleriane Double Repair if you want a lighter face lotion that absorbs faster under makeup, still includes ceramides and niacinamide, and feels less heavy on combination or oily-leaning skin.",
+          "Neither cream replaces sunscreen, prescription care, or a clinician visit for painful rashes. Choose one moisturizer first. Buying both at once makes it harder to tell what helped.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: CeraVe Moisturizing Cream sits in the budget drugstore tub range and is often the cheaper cost-per-ounce choice on Amazon. Toleriane Double Repair sits in the mid drugstore face-moisturizer range with a smaller face-sized bottle.",
+          "Key ingredients: CeraVe Moisturizing Cream highlights ceramides 1, 3, and 6-II plus hyaluronic acid and MVE release technology. Toleriane Double Repair highlights ceramide-3, niacinamide, glycerin, and La Roche-Posay thermal water with a prebiotic-leaning story.",
+          "Skin types: CeraVe cream suits dry, very dry, and many sensitive faces that want a richer seal. Toleriane suits dry-to-normal, combination, and sensitive faces that dislike heavy cream under SPF or makeup.",
+          "Texture: CeraVe is a thick, velvety cream that can feel rich on oily T-zones. Toleriane is a lighter cream-lotion that spreads thinly and sets faster.",
+          "Pros for CeraVe: value size, strong occlusive feel for winter dryness, familiar barrier formula, easy to find. Cons: jar packaging on some sizes, can feel too heavy for oily skin, face-and-body size may feel less elegant under makeup.",
+          "Pros for La Roche-Posay: face-focused pump or tube formats, faster absorb, niacinamide already in the moisturizer, comfortable under many primers. Cons: higher price per ounce, less cushion for very dry winter cheeks unless you layer, not the cheapest first buy.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Choose CeraVe if your cheeks feel tight by afternoon, you also moisturize body skin, or you are repairing after over-exfoliation and want a simple, fragrance-free cream. Pair it with the dry skin routine and winter dry-skin guide if cold air is part of the problem.",
+          "Choose Toleriane Double Repair if combination skin is your default, you want one face cream morning and night under sunscreen, or CeraVe felt greasy on your nose. The combination moisturizer guide and ceramide moisturizer guide are useful next reads.",
+          "Sensitive-skin shoppers can start with either if fragrance-free formulas usually agree with them. Patch test on the jaw for a few nights. If one stings, switch rather than layering both.",
+          "Acne-prone users who still need moisture often prefer the lighter Toleriane feel, or CeraVe PM lotion instead of the thick cream. This comparison focuses on the cream versus Double Repair, not every CeraVe SKU.",
+          "If your quiz result already pointed to a richer clean routine, CeraVe cream is often the simpler swap into that texture family. If your result leaned combination or oily, Toleriane is usually the smoother first buy.",
+        ],
+      },
+      {
+        heading: "How to use either cream",
+        paragraphs: [
+          "Apply on slightly damp skin after cleansing. Use a pea to nickel amount for the face. Add more on dry patches at night.",
+          "Morning: moisturizer, then sunscreen. Night: moisturizer as the last step unless you use an occlusive only on the driest zones.",
+          "If you add hyaluronic acid, apply the serum first, then the cream. See the hyaluronic acid on dry skin guide for layering notes.",
+          "Shop CeraVe Moisturizing Cream and Toleriane Double Repair through Amazon listings that match the real brand packaging. Use our amazonUrl helper with verified ASINs rather than marketplace lookalikes.",
+        ],
+      },
+      {
+        heading: "Common shopping mistakes",
+        paragraphs: [
+          "Buying the thick CeraVe cream and a heavy night oil in the same week when your only complaint was mild dryness. Start with the cream alone.",
+          "Assuming the more expensive lotion is always gentler. Some people tolerate CeraVe better. Patch testing beats brand loyalty.",
+          "Skipping sunscreen because a moisturizer marketed barrier repair. Moisturizer is not SPF.",
+          "Using a body-sized tub with dirty fingers on acne-prone skin. Prefer a pump when hygiene matters.",
+        ],
+      },
+      {
+        heading: "Barrier context without medical claims",
+        paragraphs: [
+          "Both creams are popular when skin feels tight, flaky, or stressed after strong cleansers or weather changes. That comfort goal is not the same as treating a diagnosed skin disease.",
+          "If burning, oozing, or rapid spreading rash is present, moisturizers alone are not the plan. Pause new products and see a clinician.",
+          "For a structured barrier-first week, the skin barrier repair routine guide pairs well after you pick one cream.",
+        ],
+      },
+      {
+        heading: "Winter, travel, and makeup notes",
+        paragraphs: [
+          "In dry winter air, CeraVe cream often needs less layering. Toleriane may need a second thin pass on cheeks at night.",
+          "For travel, a smaller Toleriane bottle can be easier than a large CeraVe tub, though travel-size CeraVe options exist on Amazon too.",
+          "Under makeup, Toleriane usually settles faster. CeraVe cream can work if you use a smaller amount and wait before primer.",
+          "If you are building a cold-weather routine, the winter skincare routine for dry skin guide adds humidifier and cleanser context around either cream.",
+        ],
+      },
+      {
+        heading: "Budget math that stays honest",
+        paragraphs: [
+          "Cost per ounce usually favors CeraVe tubs. Cost per satisfying face application can be closer if you only need a thin Toleriane layer.",
+          "Sales rotate. Compare live Amazon prices on the day you buy rather than memorizing a single number from a blog.",
+          "A half-used jar you hate is more expensive than the mid-range lotion you finish. Texture fit beats a pure race to the bottom.",
+        ],
+      },
+      {
+        heading: "Sample two-week decision plan",
+        paragraphs: [
+          "Days 1 to 3: patch test your first cream on the jaw while using your normal cleanser and SPF.",
+          "Days 4 to 10: use that cream on the full face morning and night. Do not start a new acid in the same window.",
+          "Days 11 to 14: decide keep or switch. Only then trial the other cream if the first failed on texture or comfort.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is one clinically proven better? We do not make clinical superiority claims. Choose by texture, ingredients you already tolerate, and budget.",
+          "Can I use CeraVe on my face and Toleriane as well? You can, but most people only need one face moisturizer. Split use only if zones truly differ.",
+          "What about CeraVe PM versus Double Repair? CeraVe PM is a lighter lotion with niacinamide for oilier faces. Double Repair competes more with PM than with the thick cream for combination skin.",
+          "Are these medical treatments for eczema? No. Fragrance-free moisturizers can support comfort, but diagnosis and treatment plans belong with a clinician.",
+          "Where should I buy them? Verified Amazon product pages via our Amazon affiliate tag glowguidelove-20, or your local drugstore if you want to check texture in person.",
+          "Which pairs better with retinol? Either can work as a buffer. Many people apply moisturizer after retinol. If irritation shows, slow the retinol rather than swapping creams weekly.",
+          "Can I mix half CeraVe and half Toleriane in my palm? You can, but then you cannot tell which formula you prefer. Trial them on separate weeks instead.",
+          "Does CeraVe clog pores for everyone? No. Non-comedogenic labeling helps, but individual responses vary. If you congest easily, start with Toleriane or CeraVe PM lotion.",
+          "Is La Roche-Posay always better for sensitive skin? Not always. Both brands make fragrance-free options. Your patch test decides.",
+          "Should I stop acids while switching moisturizers? If your barrier feels raw, yes pause acids for a week while you settle on one cream.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A richer clean routine when dry skin needs cream and barrier support.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short routine aimed at reactive skin that still needs daily moisture.",
+      },
+    ],
+  },
+  {
+    slug: "paulas-choice-bha-vs-ordinary-salicylic-acid",
+    title: "Paula's Choice BHA vs Ordinary salicylic acid",
+    description:
+      "Paula's Choice 2% BHA Liquid Exfoliant vs The Ordinary Salicylic Acid 2% Anhydrous Solution: texture, price, skin fit, and who should start with which.",
+    eyebrow: "Comparison",
+    intro:
+      "Paula's Choice BHA vs Ordinary salicylic acid is the classic mid-range versus budget leave-on exfoliant decision. Both use 2% salicylic acid aimed at clogged pores, but the bases feel different and the shopping paths differ. Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant is linked through our Paula's Choice CJ helper. The Ordinary Salicylic Acid 2% Anhydrous Solution is linked through Amazon (ASIN B09NGJ1PRP, tag glowguidelove-20). This is not medical advice. For a full routine, take the quiz.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick Paula's Choice 2% BHA if you want the widely discussed leave-on liquid, a watery texture that layers under moisturizer, and a formula people already know how to schedule two to three nights a week.",
+          "Pick The Ordinary Salicylic Acid 2% Anhydrous Solution if you want a lower sticker price, an oil-like anhydrous base, and you are comfortable patch testing a different texture than a classic watery BHA toner.",
+          "Start with one bottle. Do not debut both BHAs in the same week. If inflamed cystic acne is the main issue, read salicylic acid vs benzoyl peroxide before you decide an exfoliant is enough.",
+          "If you already own a gentle cleanser and SPF you like, either BHA can slot in without rebuilding the whole shelf. The quiz still helps when the rest of the routine is unclear.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: The Ordinary is the budget Amazon pick. Paula's Choice sits mid-range on the brand site via CJ and is often more per ounce.",
+          "Key ingredients: Both center on 2% salicylic acid (BHA). Paula's Choice uses a watery liquid exfoliant base with a long track record in clogged-pore routines. The Ordinary uses an anhydrous (water-free) solution, so the feel is closer to a thin oil than a toner.",
+          "Skin types: Paula's Choice liquid suits oily, combination, and many normal skins with blackheads or closed comedones. The Ordinary anhydrous option can suit oily and combination users who like oil-serum textures, but dry or fragrance-reactive skin should patch test carefully.",
+          "Texture: Paula's Choice is thin, watery, and easy to swipe or pat. The Ordinary anhydrous solution is slicker and can feel richer until it settles.",
+          "Pros for Paula's Choice: familiar routine fit, easy to spread evenly, pairs cleanly with gel moisturizers, Dermstore search backup via Rakuten when you want retailer options. Cons: higher price, easy to overuse if you treat it like a daily toner from night one.",
+          "Pros for The Ordinary: lower cost to try 2% BHA, compact bottle for travel, Amazon convenience. Cons: texture surprise for people expecting a watery BHA, packaging and feel are less toner-like, still requires the same sun care and patience rules.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Choose Paula's Choice if you already follow the how-to-use Paula's Choice 2% BHA guide mindset, or you want the liquid that matches most online routine diagrams.",
+          "Choose The Ordinary if budget is the blocker and you will still moisturize and wear SPF. Read the closed comedones guide so you do not scrub on top of either acid.",
+          "Sensitive skin should start twice weekly at most with either product, buffer with moisturizer, and stop if stinging persists. Patch testing beats forum bravado.",
+          "If benzoyl peroxide is already in your night routine, do not add a full-face BHA on the same nights until your barrier is quiet. See benzoyl peroxide and retinol notes if you are stacking strong actives.",
+        ],
+      },
+      {
+        heading: "How to trial either BHA",
+        paragraphs: [
+          "Cleanse, apply a thin layer of the BHA on dry skin, wait, then moisturize. Morning sunscreen is required on the days after use.",
+          "Week one: two nights only. Week two: add a third night if there is no ongoing sting or peel.",
+          "Do not combine with retinoid nights at the beginning. Alternate. The retinol for beginners guide still applies if aging products are also on your shelf.",
+          "Shop Paula's Choice through the official paulaschoice.com path via our CJ helper. Shop The Ordinary through the verified Amazon ASIN rather than unlabeled bottles.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Neither product is a cure for hormonal cystic acne. They help with congestion for many people. Scarring, pain, or sudden widespread breakouts deserve clinician care.",
+          "We have not run a lab study crowning one bottle the winner. Texture preference and irritation response matter more than marketing rankings.",
+          "Purging talk online is often just irritation. If skin is raw, stop the acid and repair with cleanser, moisturizer, and SPF.",
+        ],
+      },
+      {
+        heading: "Routine placement",
+        paragraphs: [
+          "Both belong after cleansing and before moisturizer on treatment nights. Morning sunscreen is non-negotiable the next day.",
+          "If you also use a niacinamide serum, keep it on alternate mornings or after the BHA has fully settled if your skin is calm.",
+          "Closed comedones routines should stay short: cleanser, one BHA, moisturizer, SPF. See how to get rid of closed comedones for the clutter-free version.",
+        ],
+      },
+      {
+        heading: "Irritation versus progress",
+        paragraphs: [
+          "Flaking at the nose corners often means too frequent use, not proof the wrong brand was chosen. Drop to twice weekly and moisturize more.",
+          "New deep cysts after starting BHA are not an automatic sign to buy a second acid. Consider whether you need benzoyl peroxide or clinician care instead.",
+          "Stop leave-on acids on broken skin, after waxing, or during active stinging dermatitis until the surface is calm.",
+        ],
+      },
+      {
+        heading: "Shopping and authenticity",
+        paragraphs: [
+          "Paula's Choice should resolve to paulaschoice.com through our CJ helper, with Dermstore search as a retailer backup via Rakuten when you want that cart.",
+          "The Ordinary should resolve to a clear DECIEM-branded Amazon listing. Avoid no-name 2% salicylic bottles with unclear labels.",
+          "Price alone does not prove authenticity. Packaging details and seller reputation matter on marketplaces.",
+        ],
+      },
+      {
+        heading: "Sample two-week decision plan",
+        paragraphs: [
+          "Days 1 to 2: patch test your chosen BHA on a small area.",
+          "Days 3 to 7: two full-face nights with moisturizer after. Morning SPF every day.",
+          "Days 8 to 14: add a third night if calm. If raw or peeling, stop and repair before judging the other brand.",
+          "Photograph your temples and chin in the same light weekly so small texture changes are visible.",
+          "Write down other actives you use so you do not accidentally run retinoid and BHA on the same nights during the trial.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use both in one routine? Not as two leave-on BHAs on the same night. Pick one salicylic product.",
+          "Which is better for blackheads? Both can help with oil-soluble congestion. Consistency and sunscreen matter more than brand.",
+          "Does The Ordinary replace Paula's Choice exactly? Same acid percentage class, different base. Expect a different feel.",
+          "Where does this sit versus benzoyl peroxide? BHA is for clogs and texture. Benzoyl peroxide is more for inflamed spots. See salicylic acid vs benzoyl peroxide for that fork.",
+          "Can I use niacinamide with either? Often yes in the morning while BHA is at night, once each is tolerated alone.",
+          "Is this medical advice? No. It is product-comparison education for shoppers building a simple routine.",
+          "Can I use BHA on my chest and back? Some people do with leave-on products, but body skin and clothing friction differ. Start on a small area and moisturize. Body acne that is painful still deserves clinical input.",
+          "What moisturizer pairs best? Oil-free gel-creams or light lotions. Heavy balms can feel occlusive over fresh BHA for oily users.",
+          "How long before I judge results? Give a careful schedule two to four weeks for texture changes. Instant smoothness after one swipe is mostly surface slip.",
+          "Can I use it with MISSHA First Essence? Often yes if the essence is tolerated, but introduce BHA on separate nights at first.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A routine built around Paula's Choice BHA with niacinamide and oil-free moisture.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A routine that already uses The Ordinary salicylic acid in the treatment slot.",
+      },
+    ],
+  },
+  {
+    slug: "supergoop-unseen-vs-la-roche-posay-anthelios",
+    title: "Supergoop Unseen vs La Roche-Posay Anthelios",
+    description:
+      "Supergoop Unseen Sunscreen SPF 50 vs La Roche-Posay Anthelios UV Hydra SPF 50: finish, filters, price tier, oily-skin fit, and who should wear which.",
+    eyebrow: "Comparison",
+    intro:
+      "Supergoop Unseen vs La Roche-Posay Anthelios is a finish-and-feel decision between a clear primer-like SPF and a lightweight drugstore Anthelios face lotion. This page compares Supergoop Unseen Sunscreen SPF 50 (Supergoop Rakuten helper and Dermstore search) with La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 on Amazon (ASIN B0CM4JVK6H, tag glowguidelove-20). Sunscreen choice is about wearability you will repeat daily. It is not a medical ranking. For a full routine around SPF, take the quiz.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick Unseen if you want a clear, velvety, makeup-primer feel on oily or combination skin and you already tolerate chemical filter sunscreens.",
+          "Pick Anthelios UV Hydra if you want a more classic lightweight lotion SPF 50 with hyaluronic acid hydration cues, usually easier drugstore-or-Amazon pricing, and a finish that is invisible without feeling like silicone primer.",
+          "If mineral-only is your rule, neither may be your final answer. Use the mineral sunscreen for sensitive skin guide instead of forcing a chemical SPF you already know stings.",
+          "If your quiz routine already includes Unseen, stay there unless the finish bothers you. If you want a cheaper daily face SPF 50 with lotion slip, Anthelios UV Hydra is the practical fork.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: Anthelios UV Hydra is typically the more accessible Amazon face-SPF price. Unseen sits higher as a prestige specialty sunscreen.",
+          "Key ingredients and idea: Unseen is known for a clear, oil-free, primer-like chemical SPF 50 finish. Anthelios UV Hydra pairs broad-spectrum SPF 50 with a hydrating lotion texture and hyaluronic acid positioning for comfortable daily wear.",
+          "Skin types: Unseen is popular with oily and combination faces that hate white cast and greasy cream SPF. Anthelios UV Hydra suits normal, dry-leaning, and many combination users who want lotion slip without a heavy cast.",
+          "Texture: Unseen feels silky and can grip under foundation. Anthelios UV Hydra feels like a thin face lotion sunscreen that melts in rather than priming.",
+          "Pros for Unseen: elegant under makeup, no chalky cast for many users, strong oily-skin following, shop via official Supergoop links and Dermstore search. Cons: price, silicone-forward feel some people dislike, not ideal if chemical filters already irritate you.",
+          "Pros for Anthelios: easier price entry on Amazon, hydrating lotion story, familiar Anthelios branding for daily face use. Cons: less primer-like for makeup lovers who specifically want Unseen's grip, still a chemical-filter path that needs a patch test if you are reactive.",
+          "Shopping path: Unseen through Supergoop Rakuten links and Dermstore search. Anthelios UV Hydra through Amazon with tag glowguidelove-20. Keep receipts and check expiration dates on sunscreen either way.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Choose Unseen if shine and makeup pilling are your main SPF complaints and you already liked the Unseen for oily skin guide notes.",
+          "Choose Anthelios UV Hydra if you want a straightforward daily face SPF 50 without prestige pricing, or Unseen felt too silicone-heavy.",
+          "Acne-prone shoppers should still prioritize non-comedogenic wear and gentle cleansing at night. See sunscreen for acne-prone skin for routine context.",
+          "Outdoor all-day wear still needs reapplication regardless of brand. Neither bottle removes that rule.",
+          "Take the quiz if you still need cleanser and moisturizer matched around the SPF. This page only settles the sunscreen fork.",
+        ],
+      },
+      {
+        heading: "How to wear them well",
+        paragraphs: [
+          "Use enough product. A thin swipe is not a full face dose. Apply as the last morning skincare step.",
+          "Under makeup: Unseen can replace a silicone primer for some routines. Anthelios UV Hydra may need a minute to settle before foundation.",
+          "If pilling happens, use fewer serums underneath, wait longer, or switch finishes rather than stacking three SPFs.",
+          "Shop Unseen through rakutenSupergoopUrl and dermstoreSearchLink helpers. Shop Anthelios UV Hydra through amazonUrl with the verified ASIN.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "We are not claiming one SPF filters UV better based on a private lab test. Label SPF and broad-spectrum claims are the starting point; daily use is what matters.",
+          "Fragrance-free preference still requires reading the carton you buy, because Anthelios has multiple formulas. This comparison focuses on UV Hydra versus Unseen.",
+          "Kids, pregnancy, or medical photosensitivity questions belong with a clinician, not an affiliate comparison page.",
+          "Affiliate relationships do not change the need to apply enough sunscreen. A pretty finish you under-apply is worse than a plain lotion you use generously.",
+        ],
+      },
+      {
+        heading: "Oily-skin finish details",
+        paragraphs: [
+          "Unseen is the usual favorite when foundation slides off cream SPF. The clear finish helps many medium and deep skin tones avoid ashy cast.",
+          "Anthelios UV Hydra aims for invisible lotion wear with a hydrated feel. Oily users may still like it if they blot midday and avoid heavy cream underneath.",
+          "If your main complaint is white cast on mineral SPF, either chemical option here may feel better than zinc-heavy sticks, provided filters agree with you.",
+        ],
+      },
+      {
+        heading: "Reapplication and real life",
+        paragraphs: [
+          "Desk days still need a morning dose. Outdoor days need more product and reapplication on exposed skin.",
+          "Powder SPF or spray top-ups are incomplete substitutes for a proper lotion or primer SPF layer, but they can help over makeup when you cannot wash your face at lunch.",
+          "Sweat-heavy workouts favor water-resistant formulas. Check the Anthelios variant label you buy; Unseen marketing emphasizes elegant daily wear more than sport claims.",
+        ],
+      },
+      {
+        heading: "When to pick a different SPF family",
+        paragraphs: [
+          "Stinging, rash, or eye watering with chemical filters is a signal to trial mineral SPF, not to alternate Unseen and Anthelios every morning.",
+          "If you want a K-beauty finish lane, compare separately with the best Korean sunscreen for daily wear guide rather than forcing this US-drugstore-versus-prestige pair.",
+          "Kids' formulas and medical photosensitivity are outside this adult face-SPF comparison.",
+        ],
+      },
+      {
+        heading: "Sample week to judge wearability",
+        paragraphs: [
+          "Day 1: patch test behind the ear or on the jaw if you are filter-cautious.",
+          "Days 2 to 4: wear the SPF as your only new product, full face, under your usual makeup or bare.",
+          "Days 5 to 7: note shine at noon, pilling, and eye sting. Keep the bottle you forget is on your face.",
+          "If both fail, move to a mineral option rather than buying a third chemical SPF in the same week.",
+          "Store both bottles away from hot cars. Heat-aged sunscreen is a quiet way people undermine an otherwise good pick.",
+          "If you sweat through your SPF at the gym, cleanse gently afterward and reapply for the rest of an outdoor day.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is Unseen always better for oily skin? Often preferred for finish, not because Anthelios cannot work. Try based on texture tolerance.",
+          "Can I use Anthelios body lotion on my face? Face formulas are usually more elegant. Stick to a face SPF when possible.",
+          "What if both pill under makeup? Simplify the layers under SPF before blaming only the sunscreen.",
+          "Mineral alternative? See best mineral sunscreen for sensitive skin if chemical filters sting.",
+          "Korean SPF instead? The best Korean sunscreen for daily wear guide covers that lane separately.",
+          "Does this replace shade and hats? No. Sunscreen is one layer of sun behavior.",
+          "Can I wear Unseen only on my T-zone and Anthelios on cheeks? Zone mixing is fine if both agree with you, but most people should master one full-face SPF first.",
+          "Does higher prestige mean higher SPF? No. Both options discussed here are labeled SPF 50. Wear amount and reapplication dominate real-world protection habits.",
+          "Will Anthelios UV Hydra work under makeup? Often yes after a short wait. If you need primer grip specifically, Unseen is usually the closer match.",
+          "What about Anthelios mineral versions? Different formulas. This page focuses on UV Hydra versus Unseen, not every Anthelios SKU.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A clean routine that already includes Unseen Sunscreen SPF 50 for daytime wear.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "An oily-skin routine where daily SPF still has to feel wearable.",
+      },
+    ],
+  },
+  {
+    slug: "glow-recipe-dew-drops-vs-ordinary-niacinamide",
+    title: "Glow Recipe Dew Drops vs Ordinary niacinamide",
+    description:
+      "Glow Recipe Watermelon Glow Niacinamide Dew Drops vs The Ordinary Niacinamide 10% + Zinc 1%: strength, finish, fragrance, price, and who should choose which.",
+    eyebrow: "Comparison",
+    intro:
+      "Glow Recipe Dew Drops vs Ordinary niacinamide is a glow-serum versus treatment-serum choice. Watermelon Glow Niacinamide Dew Drops use a lower niacinamide percentage with a dewy emulsion finish on Glow Recipe via our Awin helper. The Ordinary Niacinamide 10% + Zinc 1% is the budget Amazon staple (ASIN B01MDTVZTZ, tag glowguidelove-20). This page compares fit, not miracle claims. It is not medical advice. For a full match, take the quiz.",
+    sections: [
+      {
+        heading: "Quick verdict",
+        paragraphs: [
+          "Pick Dew Drops if you want a glowy, makeup-friendly emulsion, a gentler-feeling niacinamide level, and you accept a lightly fragranced formula after a patch test.",
+          "Pick The Ordinary Niacinamide 10% + Zinc 1% if you want a higher-strength, fragrance-free budget serum focused on oil and the look of pores, and you are willing to start slow if 10% itches.",
+          "Do not layer both as two niacinamide steps every morning. Pick one niacinamide source so you can judge results.",
+          "Gift buyers who want a sensorial Glow Recipe experience should lean Dew Drops after a patch test. Practical oil-control shoppers should lean The Ordinary and save the difference for sunscreen you will rebuy.",
+        ],
+      },
+      {
+        heading: "Side-by-side comparison",
+        paragraphs: [
+          "Price tier: The Ordinary is budget Amazon. Dew Drops sit mid-to-prestige on Glow Recipe's site via Awin.",
+          "Key ingredients: Dew Drops feature about 2% niacinamide with hyaluronic acid and watermelon extract in a serum-emulsion. The Ordinary uses 10% niacinamide with 1% zinc PCA in a watery serum.",
+          "Skin types: Dew Drops suit normal, combination, and dry-leaning skin that wants glow and light hydration. The Ordinary suits oily and combination skin chasing oil control, with caution for sensitive barriers that dislike high percentages.",
+          "Texture: Dew Drops are dewy and slightly sticky if you over-apply. The Ordinary is thin, watery, and can pill if you use too much under silicone SPF.",
+          "Pros for Dew Drops: pleasant finish, easy primer-adjacent glow, pairs with the Glow Recipe watermelon routine guide. Cons: fragrance, higher price, lower niacinamide percentage if you specifically want a strong treatment serum.",
+          "Pros for The Ordinary: price, strength, fragrance-free simplicity, easy to find on Amazon. Cons: 10% can itch, finish is not glamorous, zinc-containing serum is not everyone's favorite under makeup.",
+          "Scent and additives: Dew Drops include fragrance and watermelon extract storytelling. The Ordinary formula stays minimal and fragrance-free, which is the safer default for reactive noses and barriers.",
+        ],
+      },
+      {
+        heading: "Who should pick which",
+        paragraphs: [
+          "Choose Dew Drops if you liked the glow-forward notes in the Glow Recipe watermelon niacinamide routine and you will patch test for fragrance.",
+          "Choose The Ordinary if the niacinamide routine guide's oil-and-pores goal matches you and budget matters.",
+          "If you also use vitamin C, read how to layer niacinamide and vitamin C before stacking mornings.",
+          "Fragrance-sensitive or reactive skin should default to The Ordinary or another fragrance-free niacinamide rather than forcing Dew Drops.",
+          "Take the quiz if niacinamide is only one step in a wider concern like acne or dullness. Serum choice works better inside a complete routine.",
+        ],
+      },
+      {
+        heading: "How to trial either serum",
+        paragraphs: [
+          "Cleanse, apply a small amount, then moisturizer and SPF in the morning. Night use is optional once tolerated.",
+          "For The Ordinary 10%, consider every other night for the first week if you are sensitive. For Dew Drops, one to two pumps is enough.",
+          "Makeup users often prefer Dew Drops in the morning and a plain moisturizer at night. Oil-control users often prefer The Ordinary morning and night only if comfortable.",
+          "Shop Dew Drops through awinGlowRecipeUrl to the official product page. Shop The Ordinary through amazonUrl with the verified ASIN.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Niacinamide serums support the look of pores, oil, and tone for many people. They are not prescription pigment treatments.",
+          "We are not claiming Dew Drops outperform 10% niacinamide in a controlled trial. They solve different texture and experience preferences.",
+          "If itching, hives, or swelling appear, stop and seek care as needed. Patch tests reduce but do not erase risk.",
+          "Brand storytelling about watermelon does not replace ingredient lists. Read the carton for fragrance and your known triggers before you commit.",
+        ],
+      },
+      {
+        heading: "Finish and makeup behavior",
+        paragraphs: [
+          "Dew Drops can replace a glowy primer step for some routines. Use less if your SPF pills.",
+          "The Ordinary niacinamide should fully dry before silicone-heavy sunscreens. A sticky conflict is often amount, not incompatibility forever.",
+          "If you want glow without fragrance, a plain hyaluronic serum plus a separate fragrance-free niacinamide can mimic the hydration side of Dew Drops without the scent profile.",
+        ],
+      },
+      {
+        heading: "Strength expectations",
+        paragraphs: [
+          "Higher percentage is not automatically better for every face. Ten percent can outperform on oil control for some people and simply itch for others.",
+          "Two percent in a pleasant emulsion can be the serum you actually finish, which matters more than an unused strong bottle.",
+          "Tone and pore appearance changes are gradual. Give a single niacinamide product several weeks with daily SPF before judging.",
+        ],
+      },
+      {
+        heading: "Pairing with the rest of GlowGuide",
+        paragraphs: [
+          "Use the Glow Recipe watermelon niacinamide routine if you commit to Dew Drops as the centerpiece.",
+          "Use the simple niacinamide routine and how to layer niacinamide and vitamin C guides if you commit to The Ordinary path.",
+          "Quiz results can still swap either serum if your skin type and budget answers point elsewhere. Treat this page as a fork, not a mandate.",
+        ],
+      },
+      {
+        heading: "Sample two-week decision plan",
+        paragraphs: [
+          "Week 1: patch test, then use your chosen niacinamide once daily after cleansing.",
+          "Week 2: move to twice daily only if comfortable. Keep cleanser, moisturizer, and SPF unchanged.",
+          "End of week 2: rate oil, glow, itch, and whether you enjoy opening the bottle. Enjoyment predicts repurchase for Dew Drops buyers; comfort and price predict it for The Ordinary buyers.",
+          "Only after that verdict should you consider vitamin C layering from the separate guide.",
+          "Keep a simple note of itch score from zero to three each night. Rising itch means pause, not add acid.",
+          "If Dew Drops pass the patch test but feel sticky under your current SPF, try a smaller amount before you abandon the bottle.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I mix Dew Drops with The Ordinary in one palm? Better not. Use one product so you know what agreed with your skin.",
+          "Which is better for dark spots? Niacinamide can support more even-looking tone over time, but sunscreen and patience matter more. See how to fade acne dark spots if marks are post-breakout.",
+          "Will 10% purge me? Niacinamide is not an exfoliating acid. Irritation is more common than true purge language online.",
+          "Can oily skin use Dew Drops? Yes if the glow finish does not bother you. Many oily users still prefer The Ordinary for less shine.",
+          "Do I need a separate moisturizer with Dew Drops? Sometimes yes, sometimes the emulsion is enough under SPF. Add cream back if you get tight.",
+          "Is this medical advice? No. It is a product comparison for quiz-audience shoppers.",
+          "Can teenagers use these? Many teens use niacinamide, but stinging, acne that scars, or uncertainty deserves a clinician or pharmacist conversation. This page is general shopping help.",
+          "Do Dew Drops replace moisturizer and SPF? No. SPF is still required in the morning. Moisturizer depends on how dry you feel after the emulsion.",
+          "Why does The Ordinary sometimes pill? Too much product, damp skin, or immediate silicone SPF. Use fewer drops and wait.",
+          "Can I use either with Paula's Choice BHA? Yes on a staggered plan: BHA nights, niacinamide mornings, once each is fine alone.",
+          "If neither serum feels right, a fragrance-free 5% niacinamide moisturizer may be enough without a separate treatment bottle instead.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A routine that already uses The Ordinary Niacinamide 10% + Zinc 1%.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "A combination-friendly routine when dullness and uneven tone are also in play.",
+      },
+    ],
   }
+
 
 ];
 
