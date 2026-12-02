@@ -150,7 +150,7 @@ export const guides: Guide[] = [
       {
         heading: "How to add anything new",
         paragraphs: [
-          "Add one new product at a time and give it a week. If you add three things on Monday, you will not know which one caused the flush on Thursday.",
+          "Add one new product at a time and give it a week. If you add three things on Monday, you will not know which one caused the flush on Thursday. When in doubt, patch test first.",
           "Niacinamide at a modest strength is a reasonable first treatment for redness. Strong retinoids, high-percentage vitamin C, and physical scrubs can wait. If your skin is very reactive, a ceramide moisturizer can help rebuild your barrier before you add any actives.",
           "Mineral sunscreens (zinc oxide, titanium dioxide) are the safer default if chemical filters sting. A white cast is annoying. A broken barrier is worse.",
         ],
@@ -260,7 +260,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Use the same gentle cleanser everywhere. Put the treatment serum everywhere too, unless a cheek stings. Then use a light moisturizer on the T-zone and a bit more of the same cream on the cheeks.",
           "If the face looks dull rather than oily, a vitamin C serum in the morning is a reasonable single active. Do not add an acid on the same morning.",
-          "Sunscreen goes on the whole face. A matte sunscreen on dry cheeks looks chalky. A dewy sunscreen on an oily nose looks greasy by noon. A lightweight facial SPF is the compromise.",
+          "Sunscreen goes on the whole face. A matte sunscreen on dry cheeks looks chalky. A dewy sunscreen on an oily nose looks greasy by noon. A lightweight facial SPF is the compromise. Clear, primer-like options such as Supergoop Unseen are one finish many combination and oily faces try.",
         ],
       },
     ],
@@ -315,7 +315,7 @@ export const guides: Guide[] = [
       {
         heading: "How to use it",
         paragraphs: [
-          "After cleansing, apply a few drops and wait until it is dry before moisturizer. Ten percent is the common strength in inexpensive serums. If it itches, use it once a day or switch to a lower strength. Itching is a reason to stop, not a sign that it is working.",
+          "After cleansing, apply a few drops and wait until it is dry before moisturizer. Ten percent is the common strength in inexpensive serums. If it itches, use it once a day or switch to a lower strength. Itching is a reason to stop, not a sign that it is working. If you also use vitamin C, learn how to layer niacinamide and vitamin C without overdoing both.",
           "It pairs with sunscreen in the morning and with a plain moisturizer at night. You do not need a second niacinamide product in the moisturizer if the serum is already there.",
           "For clogged pores, salicylic acid a few nights a week does the clearing. Niacinamide is the daily step. They can live in the same routine if they are not stacked in the same minute on a face that stings.",
         ],
@@ -348,7 +348,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Choose a facial sunscreen, not a thick body lotion. Look for broad spectrum SPF 30 or higher, and a finish that is not a heavy oil. Oil-free and non-comedogenic on the label are useful filters, not guarantees.",
           "Apply it last in the morning, after moisturizer, on the whole face including the nose and the hairline. A dab on each cheek is not a face.",
-          "If every chemical sunscreen stings, switch to a mineral sunscreen with zinc oxide. It can leave a white cast. That is still better than skipping it. If your skin is sensitive, see which mineral sunscreens work for reactive skin. Reapply if you are outside for hours.",
+          "If every chemical sunscreen stings, switch to a mineral sunscreen with zinc oxide. It can leave a white cast. That is still better than skipping it. If your skin is sensitive, see which mineral sunscreens work for reactive skin. If chemical filters feel fine and you want a clear oily-skin finish, Unseen-style SPF textures are another path. Reapply if you are outside for hours.",
         ],
       },
     ],
@@ -1872,6 +1872,34 @@ export const guides: Guide[] = [
           "Choose a mineral sunscreen such as EltaMD UV Clear if Korean chemical-filter formulas sting, if you are managing redness, or if you simply prefer zinc oxide. Daily wear is about adherence, not nationality of the brand.",
         ],
       },
+
+      {
+        heading: "A practical 48-hour checklist",
+        paragraphs: [
+          "Hour 0: wash the test area with a cleanser you already tolerate. Dry completely. Apply a pea-size amount of only the new product.",
+          "Hour 1: note any immediate burn. Immediate sharp pain is a fail even if redness is mild. Wipe off and stop.",
+          "Hour 24: look for redness, itch, swelling, or bumps. Take a quick photo in the same light you used at hour 0.",
+          "Hour 48: check again before you call it a pass. Some irritation shows on the second day. If the area is quiet, move to a small facial zone for three nights.",
+          "Day 7 of facial use: decide whether to keep the product. Delayed dryness or clusters of bumps still count as a reason to stop, even after a clean arm patch.",
+        ],
+      },
+      {
+        heading: "Patch testing on a budget",
+        paragraphs: [
+          "You do not need special patches from a clinic for basic home screening. Clean skin, a tiny amount of product, and two days of observation are enough for most leave-on experiments.",
+          "Travel-size or sample jars make this cheaper. If you only have a full-size bottle, one patch uses almost no product. The expensive part is recovering from a full-face mistake.",
+          "Keep a note in your phone: product name, date, pass or fail, and symptoms. Memory is unreliable once you have tested five sunscreens in a summer.",
+        ],
+      },
+
+      {
+        heading: "How patch testing fits a welcome-routine habit",
+        paragraphs: [
+          "If you are new to GlowGuide and opening products from a quiz result, test the newest active first. Cleanser and plain moisturizer are usually lower risk than acids, retinoids, and unfamiliar SPFs.",
+          "Do not patch test on top of a sunburn, a fresh wax, or a week of over-exfoliation. Wait until skin is ordinary again.",
+          "Share the method with anyone borrowing your products. A viral serum is still a new serum on their face.",
+        ],
+      },
       {
         heading: "Frequently asked questions",
         paragraphs: [
@@ -1895,7 +1923,516 @@ export const guides: Guide[] = [
         blurb: "A mineral-sunscreen path if chemical-filter Korean SPFs are too reactive for you.",
       },
     ],
+  }
+,
+  {
+    slug: "how-to-patch-test-skincare",
+    title: "How to patch test skincare",
+    description:
+      "A simple patch-test method before you put a new serum or cream on your whole face, plus what counts as a fail and what to do next.",
+    eyebrow: "Patch testing",
+    intro:
+      "How to patch test skincare is the habit that saves you from a full-face reaction. This guide covers where to test, how long to wait, what a fail looks like, and how to introduce products after a pass. It is general information, not a diagnosis. If you want help matching a short routine after you know what your skin tolerates, take the quiz.",
+    sections: [
+      {
+        heading: "Why patch testing matters",
+        paragraphs: [
+          "A product can look gentle on the label and still bother your skin. Fragrance, essential oils, preservatives, and strong actives are common triggers. A whole-face rollout on day one turns a small problem into a week of recovery.",
+          "Patch testing will not catch every delayed reaction, and it will not replace medical advice for rashes that spread or blister. It is still the best low-cost filter before you commit a new bottle to your cheeks and forehead.",
+          "If your skin is already inflamed, pause new products. Repair first with a short barrier-focused routine, then patch test when the skin is calm enough that you can tell a new reaction from the old one.",
+          "Welcome-email readers and quiz beginners benefit most because new routines often mean several unfamiliar bottles. Test the riskiest new leave-on first, not the cleanser you have used for years."
+        ],
+      },
+      {
+        heading: "Where and how to patch test",
+        paragraphs: [
+          "Use a clean area that is sensitive enough to matter but not as visible as your full face. The inner forearm, the side of the jaw near the ear, or behind the ear are common choices. Jawline testing is closer to facial skin than the arm, which makes it useful for leave-on face products.",
+          "Apply a small amount of the product as you would use it: a thin layer of cream, a drop of serum, or a dab of sunscreen. Do not mix it with other new products in the same spot. One product, one patch.",
+          "Leave it on for the intended wear time. For leave-on products, many people check at 24 hours and again at 48 hours. For rinse-off cleansers, apply for a minute, rinse, and still watch the area over the next day because irritation can show later.",
+          "Do not cover the patch with a bandage unless the product instructions say to. Occlusion can intensify irritation and make a normal product look worse than face use would.",
+          "If you are testing sunscreen, apply the same thickness you would use on your face. A sheer smear can pass a patch and still sting when you finally use a real amount."
+        ],
+      },
+      {
+        heading: "What counts as a pass or fail",
+        paragraphs: [
+          "A pass is quiet skin: no lasting sting, no new redness that expands, no itch that keeps returning, no bumps in the test area. Mild short-lived tingling that fades in a minute can happen with some actives, but it is not a green light if it escalates.",
+          "A fail is clear: burning, swelling, hives, weeping, a rash that spreads outside the patch, or itch that wakes you up. Stop that product. Rinse the area with cool water and use a plain moisturizer you already tolerate.",
+          "If the reaction is severe, spreading, or involves the eyes or breathing difficulty, seek urgent medical care. Patch testing is a home screen, not an allergy clinic workup.",
+          "A pass on the arm does not guarantee the face will love the product forever. Face skin can still react after several days of full use. Introduce slowly even after a clean patch test.",
+        ],
+      },
+      {
+        heading: "How to introduce a product after a pass",
+        paragraphs: [
+          "Use the product on a small facial zone for a few nights, then expand. For a serum, that might mean cheeks only before forehead and nose. For sunscreen, try a half-face morning before full-face days.",
+          "Add one new product at a time and give it about a week. If you add three bottles on Monday, Thursday's flush has no clear culprit. This is the same rule as a sensitive-skin routine: fewer variables beat a crowded shelf.",
+          "Keep the rest of the routine boring while you test. No new acid, retinoid, or fragrance-heavy cream in the same window. If you already use a retinoid, do not debut another strong active on top of it the same week.",
+          "Photograph the patch area and the first facial days if your reactions are subtle. Comparing photos is easier than relying on memory when the change is gradual.",
+          "If you are rebuilding after irritation, return to a three-step base before any active. The sensitive-skin routine logic applies: fewer products until the face is boring again."
+        ],
+      },
+      {
+        heading: "Special cases: acids, retinoids, and sunscreen",
+        paragraphs: [
+          "Acids and retinoids can cause expected dryness or light flaking as your skin adjusts. That is different from an allergic-type rash. If you cannot tell the difference, stop and simplify until the skin is calm, then restart more slowly or choose a lower strength.",
+          "Sunscreen fails are often sting or eye watering with chemical filters. Mineral options with zinc oxide are a common next try for reactive skin. EltaMD UV Clear SPF 46 is one fragrance-free facial SPF many people use for everyday wear; it is sold on Amazon and Dermstore.",
+          "Fragrance-heavy products deserve extra caution even if the patch looks fine for one day. A delayed reaction can appear after repeated exposure. If your skin history includes fragrance sensitivity, skip scented formulas when you can.",
+          "Retinoids can look like a fail when they are only adjusting. Flat redness with itch or hives is different from mild dryness. When unsure, stop and restart twice a week with moisturizer buffering."
+        ],
+      },
+      {
+        heading: "A practical 48-hour checklist",
+        paragraphs: [
+          "Hour 0: wash the test area with a cleanser you already tolerate. Dry completely. Apply a pea-size amount of only the new product.",
+          "Hour 1: note any immediate burn. Immediate sharp pain is a fail even if redness is mild. Wipe off and stop.",
+          "Hour 24: look for redness, itch, swelling, or bumps. Take a quick photo in the same light you used at hour 0.",
+          "Hour 48: check again before you call it a pass. Some irritation shows on the second day. If the area is quiet, move to a small facial zone for three nights.",
+          "Day 7 of facial use: decide whether to keep the product. Delayed dryness or clusters of bumps still count as a reason to stop, even after a clean arm patch.",
+        ],
+      },
+      {
+        heading: "Common patch-test mistakes",
+        paragraphs: [
+          "Testing on broken or freshly exfoliated skin gives false fails. Wait until the barrier is intact.",
+          "Testing five products in five adjacent arm spots on the same night is chaos. You will not know which one caused the line of itch.",
+          "Declaring a pass after twenty minutes is too fast for many leave-on reactions. Give it overnight at minimum.",
+          "Ignoring a mild fail because you already spent money is how mild becomes facial. Return policies vary; your barrier recovery time does not.",
+          "Testing on the neck under a wool scarf, then calling fragrance innocent when the scarf was the variable, wastes a week. Keep the test area free of new laundry products too."
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "How long should a patch test last? Check at 24 hours and again at 48 hours for leave-on products when you can. Some reactions show on day two.",
+          "Can I patch test at night only? Yes. Apply before bed and assess in the morning and the next evening.",
+          "Do cleansers need patch testing? Yes if your skin is reactive or the cleanser is new and foaming or fragranced. A short contact test still helps.",
+          "What if the product passes the patch but stings my whole face later? Stop it. A patch test reduces risk; it does not eliminate it. Return to a bland cleanser, moisturizer, and sunscreen until calm.",
+          "Should I patch test every sunscreen? If you have a history of SPF sting or rosacea-prone redness, yes. One quiet mineral SPF is worth more than three elegant formulas you cannot finish.",
+          "Do I need to patch test drugstore staples I have used for years? No. Patch test what is new to your face, especially actives, fragranced serums, and unfamiliar SPF filters."
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short, gentle routine to use while you introduce products one at a time.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A simple four-step set once you know which basics your skin accepts.",
+      },
+    ],
   },
+  {
+    slug: "how-to-layer-niacinamide-and-vitamin-c",
+    title: "How to layer niacinamide and vitamin C",
+    description:
+      "Whether you can use niacinamide and vitamin C together, what order to try, and when to separate them morning and night.",
+    eyebrow: "Layering",
+    intro:
+      "How to layer niacinamide and vitamin C is a common question because both show up in brightening routines. You can often use them in the same week, and many people use them in the same routine, if your skin is calm and the formulas are not both aggressively acidic. This guide covers order options, who should separate them, and product examples. For a personalized short list, take the quiz.",
+    sections: [
+      {
+        heading: "Can you use them together?",
+        paragraphs: [
+          "Yes, many people use niacinamide and vitamin C in the same routine without issues. Older advice said they cancel each other out. Modern leave-on strengths and formulas are usually fine together for tolerant skin.",
+          "Together does not mean mandatory. If your skin is reactive, using vitamin C in the morning and niacinamide at night is a cleaner start. You still get both benefits without stacking two actives at once.",
+          "If either product stings alone, do not layer them. Patch test each one first, then decide on same-routine use. A how-to-patch-test habit matters more than the perfect order chart.",
+          "Think of compatibility as skin comfort first. Forum chemistry debates matter less than whether your cheeks stay calm through a workweek of consistent use.",
+          "If your skin is combination, you can even zone the routine: vitamin C on dull cheeks in the morning, niacinamide on an oily T-zone, and a plain cream everywhere. Zoning is optional, not required."
+        ],
+      },
+      {
+        heading: "A simple order that works for most people",
+        paragraphs: [
+          "After cleansing, apply the thinner, more watery serum first. Many vitamin C serums are watery; many niacinamide serums are also light. If both feel similar, either order is fine. Wait about a minute between layers so they do not pill.",
+          "A common morning stack is: cleanse, vitamin C, niacinamide, moisturizer, sunscreen. If that feels like too much, drop niacinamide to night only.",
+          "Do not sandwich a strong acid between them on day one. Glycolic or salicylic acid on the same morning as a new vitamin C and a new niacinamide is how beginners overdo it. Keep the rest of the routine plain while you learn the pair.",
+          "Finish with moisturizer and, in the morning, sunscreen. Brightening routines without SPF undo a lot of the tone work you are trying to do.",
+          "If you already follow a skincare routine order guide, keep that skeleton and only swap which serum sits in the treatment slot. Structure reduces impulsive stacking.",
+          "Sunscreen amount still matters more than serum order. A perfect stack with a dab of SPF is still an incomplete morning."
+        ],
+      },
+      {
+        heading: "Product examples with honest notes",
+        paragraphs: [
+          "Budget niacinamide: The Ordinary Niacinamide 10% + Zinc 1% is a widely available option on Amazon. Ten percent is strong enough that some people get itch. If that happens, use it every other night or choose a lower strength.",
+          "Budget vitamin C: a drugstore L-ascorbic or derivative serum can work if packaging protects it from light and air. If your current vitamin C smells like pennies and turns dark, replace it. Oxidized vitamin C is a waste of a morning step.",
+          "Glow-forward niacinamide: Glow Recipe Watermelon Glow Niacinamide Dew Drops use 2% niacinamide with hyaluronic acid in a glowy emulsion. The percentage is lower than many treatment serums, which can feel gentler, and the finish is more makeup-friendly. Shop the official Glow Recipe product page through our Awin helper. The formula includes a small amount of fragrance, so fragrance-sensitive skin should patch test.",
+          "If you want vitamin C without stacking glow products, keep Dew Drops for night or non-makeup mornings and use a separate vitamin C only when your skin is quiet.",
+          "Paula's Choice C15 Super Booster is a stronger vitamin C direction if you already tolerate actives and want a brightening booster from a verified Paula's Choice page via CJ. It is not a beginner first bottle.",
+          "Amazon niacinamide and a drugstore vitamin C keep cost low while you learn tolerance. Move to Glow Recipe or Paula's Choice boosters only after the basic pair is comfortable."
+        ],
+      },
+      {
+        heading: "Sample morning and night schedules",
+        paragraphs: [
+          "Beginner split: morning vitamin C, moisturizer, sunscreen. Night niacinamide, moisturizer. No overlap until both weeks feel uneventful.",
+          "Same-routine version: morning cleanse, vitamin C, wait, niacinamide, moisturizer, sunscreen. Night cleanse, niacinamide or a plain cream only. Keep nights quieter if mornings already include two serums.",
+          "Makeup version: if you use Dew Drops for glow under makeup, treat that as your niacinamide step and keep vitamin C either earlier as a thinner watery serum or on nights without Dew Drops.",
+          "Retinol week version: vitamin C in the morning, retinol at night, niacinamide on non-retinol nights. That schedule prevents three strong leave-ons from landing in the same hour.",
+          "Travel days: pack only one serum. Split routines fail when you leave the buffer moisturizer at home and layer concentrates on dehydrated airplane skin."
+        ],
+      },
+      {
+        heading: "When to separate morning and night",
+        paragraphs: [
+          "Separate them if your face stings, flushes, or gets rough when they are layered. A routine you can repeat beats a theoretically optimal stack you abandon.",
+          "Separate them if one formula is a high-strength L-ascorbic acid around 15% to 20% and the other is a strong niacinamide with zinc that already itches alone. Strong plus strong is optional.",
+          "Separate them during a barrier-repair stretch. When skin is tight or flaking, pause actives and return to cleanser, moisturizer, and sunscreen. Add vitamin C back first or niacinamide first, not both in the same week.",
+          "If you are also using a BHA a few nights a week, put BHA on nights without retinol and keep vitamin C for mornings. Your calendar should look sparse, not crowded."
+        ],
+      },
+      {
+        heading: "Common layering mistakes",
+        paragraphs: [
+          "Mixing both serums in the palm before they hit your face can dilute and pill without improving results. Apply in layers instead.",
+          "Expecting overnight spot fading. Tone changes are slow. Give a consistent pair six to eight weeks before you judge it, with daily sunscreen in the mix.",
+          "Using three brightening products because each one markets glow. Niacinamide, vitamin C, and an acid toner every morning is usually too much for beginners.",
+          "Skipping moisturizer to make the serums feel stronger. Dehydrated skin looks duller, not brighter.",
+          "Reading ingredient lists as a competition to own every antioxidant. Two well-tolerated bottles beat a shelf of half-used brighteners.",
+          "Chasing every new derivative of vitamin C while your niacinamide sits half-used. Finish one pair before you collect another."
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Does niacinamide cancel vitamin C? Not in typical modern routine use. If your skin is happy, you can use both.",
+          "Which goes first? Usually the thinner serum first. If one pills on top of the other, reverse the order or use them at different times of day.",
+          "Can I use both with retinol? Not all at once if you are new. Many people use vitamin C in the morning and retinol at night, with niacinamide on the non-retinol nights or under moisturizer as a buffer.",
+          "What if my Dew Drops feel sticky under SPF? Use a smaller amount, wait longer, or keep Dew Drops for night and use a lighter niacinamide under sunscreen.",
+          "Can I mix Dew Drops with a drugstore vitamin C every morning immediately? Only after each is fine alone. Same-week debuts hide which product caused the flush.",
+          "Should I refrigerate vitamin C? Only if the brand says so. Cool storage will not fix an already oxidized, brown serum.",
+          "What if my vitamin C pills under niacinamide every time? Use them at different times of day. Perfect layering is optional; consistent use is not."
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A budget niacinamide routine you can later split with a morning vitamin C.",
+      },
+      {
+        id: "any-darkspots-clinical",
+        title: "The Spot Eraser",
+        blurb: "A brightening-leaning set when uneven tone is the main reason you are layering actives.",
+      },
+    ],
+  },
+  {
+    slug: "skincare-routine-for-rosacea-prone-skin",
+    title: "Skincare routine for rosacea-prone skin",
+    description:
+      "A gentle, short routine for redness-prone skin: what to use, what to avoid, and how to add products without guessing.",
+    eyebrow: "Redness-prone",
+    intro:
+      "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
+    sections: [
+      {
+        heading: "Start with fewer steps",
+        paragraphs: [
+          "Use a gentle cleanser, a plain moisturizer, and a mineral sunscreen as the base. That three-step core is enough while you figure out triggers. Extra serums are optional and should wait.",
+          "Wash with lukewarm water. Hot water feels satisfying and then leaves you redder. Pat dry. Do not scrub with a brush or rough cloth every morning.",
+          "If your skin is mid-flare, pause acids, retinoids, scrubs, and strong vitamin C. Barrier calm first. A skin barrier repair mindset helps more than a new brightening bottle.",
+          "A short routine is not giving up. It is how you collect clean information about triggers before you spend more money.",
+          "Tell anyone offering you a ten-step glass-skin routine that you are on a trigger diet for products. Social pressure is a real reason people over-treat redness.",
+          "If friends push actives because their skin loves them, remember that redness-prone skin has different rules. Borrow sunscreen habits, not their peel nights."
+        ],
+      },
+      {
+        heading: "What to look for in each step",
+        paragraphs: [
+          "Cleanser: non-foaming or low-foam, fragrance-free. If a cleanser leaves your face tight, it is too harsh for redness-prone skin even if it markets itself as clarifying.",
+          "Moisturizer: look for ceramides, glycerin, or plain creams without menthol, witch hazel, or essential oils. Keep the formula boring while you are learning triggers.",
+          "Treatment: azelaic acid is a frequent over-the-counter option people with redness-prone skin try after the basics are stable. The Ordinary Azelaic Acid Suspension 10% is a budget option on Amazon, but texture is thick and some faces still sting. Patch test first. Prescription options exist and belong with a clinician.",
+          "Sunscreen: mineral filters with zinc oxide are the usual safer starting point if chemical filters sting. EltaMD UV Clear SPF 46 and EltaMD UV Physical SPF 41 are fragrance-free facial options sold on Amazon and Dermstore. White cast can still happen; that tradeoff beats daily sting for many people.",
+          "Avoid mint, menthol, eucalyptus, and strong essential-oil blends in cleansers marketed as refreshing. Cooling claims are a frequent trap for redness-prone faces.",
+          "Ceramide moisturizers and mineral SPF are the usual boring heroes. Boring is the goal while flares are active.",
+          "If you need coverage, choose a gentle mineral-tinted SPF or a fragrance-free foundation over heavy contour routines that require aggressive removal."
+        ],
+      },
+      {
+        heading: "Triggers to reduce while you simplify",
+        paragraphs: [
+          "Skip fragrance, essential oils, alcohol-heavy toners, physical scrubs, and stacking multiple actives. Those are common flare partners even when a product is trending.",
+          "Be careful with high-heat workouts right before a new product trial. Heat already flushes the face. You will not know whether the serum or the spin class caused the color.",
+          "Makeup removers and SPFs are frequent hidden irritants. If your night cleanse burns, simplify the remover and cleanser before you blame your moisturizer.",
+          "Alcohol in toners and setting sprays can feel light and then leave you hotter. If your face burns after makeup setting, consider the spray before you blame moisturizer.",
+          "Hard water, hot yoga, and saunas are environmental variables. Change one lifestyle variable at a time too, or you will not know what helped.",
+          "Emotional stress and poor sleep can flush the face without a new product involved. Track those too so you do not fire a good moisturizer by mistake."
+        ],
+      },
+      {
+        heading: "How to add one treatment safely",
+        paragraphs: [
+          "Patch test on the jaw for two days. Then use the treatment on limited facial areas a few nights a week. Keep moisturizer on top or buffer by moisturizing first if you are nervous.",
+          "Do not add niacinamide, azelaic acid, and a retinoid in the same month if you are still learning your triggers. One variable at a time.",
+          "If a product passes a patch test but your cheeks flush for hours after full-face use, that product is not for you right now. Failures are information, not a personal shortcoming.",
+          "Write down the start date. People forget how new a product is when a flare shows up ten days later and then add a second new bottle instead of removing the first.",
+          "Clinic patch testing is different from home screening. If you have a history of contact allergy, ask a dermatologist about formal testing instead of endless product roulette."
+        ],
+      },
+      {
+        heading: "A calm seven-day reset",
+        paragraphs: [
+          "Days 1 to 3: cleanser, moisturizer, mineral sunscreen only. No new serums. Lukewarm water only. This baseline shows what your skin looks like without extra stimulation.",
+          "Days 4 to 7: if the baseline is stable, patch test one candidate treatment such as azelaic acid. Do not also swap sunscreen and cleanser in the same window.",
+          "After day 7: either keep the short routine, or add the one treatment a few nights a week. If redness climbs when you add it, remove it and stay on the base.",
+          "Throughout the week, note food, heat, alcohol, and hard workouts next to flare timing. Patterns help more than random product swaps.",
+          "If day 3 is worse than day 1 with no new products, look at water temperature, workouts, spicy food, and sleep before you open another serum."
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [
+          "Chasing redness with more actives. Inflammation plus exfoliation usually looks worse before it looks better, and for rosacea-prone skin it may not look better.",
+          "Switching sunscreen every week. Find one mineral SPF you can wear daily, then stop experimenting for a while.",
+          "Using menthol or minty products because they feel cooling. The cool tingle is often irritation in costume.",
+          "Ignoring eyes. If eyes burn or lids swell with facial products, stop and get medical advice rather than pushing through.",
+          "Using sheet masks packed with fragrance during a flare because they feel nurturing. Occlusion plus fragrance is a poor soothing strategy for many reactive faces.",
+          "Buying four redness serums because each one has a different soothing plant. One bland moisturizer is clearer data."
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is this a rosacea treatment? No. This is general skincare information for redness-prone skin. Diagnosis and treatment belong with a qualified clinician.",
+          "Can I use niacinamide? Sometimes, at a modest strength, after basics are stable. Patch test. If it itches or flushes you, skip it.",
+          "Can I use retinol? Only when calm, slowly, and not during a flare. Many people with rosacea-prone skin need clinician guidance before strong retinoids.",
+          "What moisturizer if everything stings? Use the blandest cream you already tolerate, or ask a pharmacist or dermatologist for a minimal formula. Stop adding new botanical mixes.",
+          "Can I wear makeup during a reset week? Yes if removal stays gentle. Skip new primers and setting sprays until the base skincare is quiet.",
+          "Is azelaic acid mandatory? No. Many people do well on cleanser, moisturizer, and mineral SPF alone while they work with a clinician on medical options.",
+          "Can I use Supergoop Unseen if I am redness-prone? Only if chemical filters already agree with you. Many redness-prone faces do better with mineral SPF even when Unseen feels nicer on oily friends.",
+          "Does a quiz replace medical care for rosacea? No. Use quizzes for product matching after you have a calm base, and see a clinician for diagnosis or prescriptions."
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short mineral-SPF routine aimed at reactive, redness-prone skin.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A minimal base routine once your skin is calm enough for simple steps.",
+      },
+    ],
+  },
+  {
+    slug: "glow-recipe-watermelon-niacinamide-routine",
+    title: "Glow Recipe watermelon niacinamide routine",
+    description:
+      "How to build a short routine around Watermelon Glow Niacinamide Dew Drops and an oil-free gel moisturizer, with honest fit notes.",
+    eyebrow: "Glow Recipe",
+    intro:
+      "A Glow Recipe watermelon niacinamide routine is popular because Dew Drops are easy to like: light texture, glowy finish, and a modest niacinamide level. This guide shows a short morning and night flow, what to pair with Dew Drops, and who should skip the scented formulas. It is not a clinical treatment. If you want a non-brand-specific match, take the quiz.",
+    sections: [
+      {
+        heading: "What Dew Drops are actually for",
+        paragraphs: [
+          "Glow Recipe Watermelon Glow Niacinamide Dew Drops are a serum-emulsion with 2% niacinamide, hyaluronic acid, and watermelon extract. The brand positions them for glow, hydration, and the look of pores and dullness over time. The niacinamide level is lower than many 10% treatment serums, which can make them feel gentler for beginners.",
+          "They can work as a serum under moisturizer, as a glowy primer step, or mixed into foundation. That versatility is useful. It is also how people over-apply. One to two pumps is enough for face use.",
+          "The formula includes a small amount of fragrance. If fragrance is a known trigger for you, patch test on the jaw and be ready to choose a fragrance-free niacinamide instead.",
+          "Dew Drops are not a sunscreen and not a spot treatment. They are a texture-forward niacinamide serum. Keep expectations honest so you do not add five more glow products when one underperforms.",
+          "If you already use a 10% niacinamide, you usually do not need Dew Drops on top of it. Pick one niacinamide source so you can judge results."
+        ],
+      },
+      {
+        heading: "A short routine built around watermelon niacinamide",
+        paragraphs: [
+          "Morning: gentle cleanse or water rinse, Dew Drops, oil-free moisturizer if you need it, sunscreen. If Dew Drops already feel moisturizing enough and your skin is comfortable, you can try SPF next and add moisturizer back if you get tight by noon.",
+          "Night: cleanse, Dew Drops, moisturizer. Add a separate treatment like a BHA only a few nights a week after Dew Drops are already tolerated, not on night one.",
+          "Order tip: apply Dew Drops on clean skin before richer creams. If you also use a watery vitamin C, see the guide on how to layer niacinamide and vitamin C and keep the first week conservative.",
+          "If your skin is oily, you may prefer Dew Drops in the morning only and a plain gel cream at night. Twice-daily glow is optional.",
+          "Keep the quiz CTA in mind if brand-specific routines feel limiting. A non-watermelon path can still include niacinamide without the scent profile."
+        ],
+      },
+      {
+        heading: "Products that fit this routine",
+        paragraphs: [
+          "Serum: Watermelon Glow Niacinamide Dew Drops on Glow Recipe's official site. Use our Glow Recipe Awin affiliate helper for that merchant URL.",
+          "Moisturizer: Watermelon Glow Pink Juice Oil-Free Refillable Moisturizer is an oil-free gel cream aimed at hydration without heaviness. It suits oily and combination skin that wants a light finish. Verified on Glow Recipe's site. If you prefer fragrance-free, choose a plain gel moisturizer instead and keep Dew Drops as the only scented step.",
+          "Cleanser: keep this boring. A gentle gel or cream cleanser is enough. You do not need a watermelon cleanser to make the serum work.",
+          "Sunscreen: pick a daily SPF you will wear. For oily skin that likes an invisible finish, Supergoop Unseen Sunscreen SPF 50 is one option via Supergoop and Dermstore search. For reactive skin, a mineral SPF such as EltaMD UV Clear may be the better finish even if it is less elegant.",
+          "If clogged pores are active, Paula's Choice 2% BHA a few nights a week can sit in the treatment slot on nights you skip Dew Drops, after a patch test and not on the same night you debut three new bottles.",
+          "Supergoop Unseen under makeup pairs well with the Dew Drops finish for oily skin that tolerates chemical filters. Mineral SPF remains the better path if Dew Drops are fine but SPF stings."
+        ],
+      },
+      {
+        heading: "A sample week with Dew Drops",
+        paragraphs: [
+          "Days 1 to 2: patch test Dew Drops on the jaw. If fragrance or stickiness bothers you, stop before you build a full routine around it.",
+          "Days 3 to 5: use Dew Drops once daily after cleansing, then moisturizer and SPF in the morning. Keep every other product unchanged.",
+          "Days 6 to 10: move to twice daily if skin is quiet. Add Pink Juice only if you want a lighter gel cream and already accept a lightly fragranced moisturizer.",
+          "After two weeks: decide whether the glow finish is worth the scent and price. If not, switch to a fragrance-free niacinamide and keep the same routine structure.",
+          "If you also want vitamin C, wait until week three and follow the niacinamide and vitamin C layering guide instead of stacking both on day one with Pink Juice and a new SPF."
+        ],
+      },
+      {
+        heading: "Who this routine suits",
+        paragraphs: [
+          "It suits normal, combination, or oily skin that wants a glowy niacinamide step and likes lightweight textures. It also suits makeup users who want a serum that can double as a primer-like finish.",
+          "It is a weaker fit for fragrance-avoidant or highly reactive skin. Dew Drops and Pink Juice both include fragrance components. Patch test and stop if you flush or itch.",
+          "It is not a standalone acne plan. If breakouts are the main issue, you may still need a leave-on BHA or a clinician-guided treatment while Dew Drops play a supporting hydration and tone role.",
+          "Teen and twenty-something oily skin that wants a makeup-friendly finish often likes this set. Very dry skin may want a richer cream than Pink Juice and should not force an oil-free gel for brand matching."
+        ],
+      },
+      {
+        heading: "Honest limitations",
+        paragraphs: [
+          "Two percent niacinamide will not behave like a ten percent treatment serum for everyone. If your goal is maximum oil control, a stronger fragrance-free niacinamide may be more direct.",
+          "Glow is partly finish. Instant sheen is not the same as long-term tone change. Keep sunscreen in the routine if uneven tone is why you started.",
+          "Refillable packaging on Pink Juice is a sustainability plus if you stick with the product. It does not make the formula right for every skin type.",
+          "Paid social clips will show glass-skin lighting. Your bathroom lighting will not. Judge the routine by comfort, makeup wear, and whether pores look calmer after a few weeks, not by a filtered selfie.",
+          "The watermelon scent is part of the brand experience. If you hate fragranced skincare, this line will fight you no matter how pretty the texture is."
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use Dew Drops every day? If your skin tolerates them, yes, morning and night. If not, drop to once daily or stop.",
+          "Can I use them with retinol? Often at different times: Dew Drops in the morning, retinol at night, once each is tolerated alone.",
+          "Do I need Pink Juice specifically? No. Any lightweight moisturizer you tolerate works. Pink Juice is a matching oil-free option if you like the line and accept fragrance.",
+          "Where should I buy Glow Recipe? Use the official Glow Recipe site product pages linked through our Awin affiliate helper so the URL is the real merchant page.",
+          "Can I use Dew Drops only as a highlighter and skip them in skincare? Yes. Spotting them on cheekbones after makeup still means patch testing if your skin is reactive.",
+          "Is Pink Juice comedogenic? The brand markets it as oil-free and non-comedogenic, but individual results vary. Stop if closed comedones increase after a clean trial.",
+          "Will Dew Drops replace my moisturizer forever? Only if your skin stays comfortable. Most people still want a cream at night, especially in dry weather."
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A clean, lightweight routine that already includes Glow Recipe Pink Juice moisturizer.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A simpler path with budget niacinamide if Dew Drops are not the right fit.",
+      },
+    ],
+  },
+  {
+    slug: "supergoop-unseen-sunscreen-for-oily-skin",
+    title: "Supergoop Unseen Sunscreen for oily skin",
+    description:
+      "How Unseen Sunscreen SPF 50 feels on oily and combination skin, who it suits, how to apply it, and solid alternatives if it is not the right finish.",
+    eyebrow: "Supergoop",
+    intro:
+      "Supergoop Unseen Sunscreen for oily skin is a common search because the formula is clear, primer-like, and less greasy than many cream SPFs. This guide covers how to wear it on shine-prone skin, what to expect, and when to choose a different sunscreen instead. No sunscreen replaces shade or reapplication outdoors. If you need a full routine around SPF, take the quiz.",
+    sections: [
+      {
+        heading: "What Unseen is",
+        paragraphs: [
+          "Supergoop Unseen Sunscreen SPF 50 is a clear, oil-free chemical sunscreen with a velvety, primer-like finish. It is designed to sit invisibly under makeup and on bare skin without a white cast. That finish is why oily and combination skin users often prefer it to thick mineral creams.",
+          "Invisible does not mean optional amount. You still need a full facial amount for labeled protection. A sheer swipe for blur alone is mostly primer behavior.",
+          "Shop it through Supergoop's product page via our Rakuten affiliate helper, or compare availability via Dermstore search if you prefer that retailer. Use verified merchant links only.",
+          "Unseen is a chemical-filter sunscreen. If you specifically want zinc oxide only, this is the wrong category no matter how good the finish looks in a review.",
+          "The primer-like slip is why makeup artists like it. Treat that as a bonus, not a reason to under-apply."
+        ],
+      },
+      {
+        heading: "How it behaves on oily skin",
+        paragraphs: [
+          "On many oily faces, Unseen feels lighter than cream SPFs and less chalky than mineral lotions. The soft-focus finish can make pores look softer before makeup.",
+          "It will not permanently stop oil production. If your T-zone gets shiny by afternoon, blotting papers or a light powder are still reasonable. Skipping moisturizer underneath can help if your skin is truly oily, but dehydrated oily skin may still want a gel moisturizer first.",
+          "If Unseen pills, the usual causes are applying over wet skincare, mixing with silicone-heavy products too quickly, or using too many layers. Let serums dry, then apply sunscreen as the last skincare step.",
+          "Humidity changes the experience. A formula that feels perfect in dry air can look shinier in summer. Blotting is still allowed. Reducing SPF amount is not the fix.",
+          "If you get white cast from mineral SPF and breakouts from heavy cream SPF, Unseen sits in the middle for many people: clear and relatively light."
+        ],
+      },
+      {
+        heading: "How to apply it in a morning routine",
+        paragraphs: [
+          "Cleanse or rinse, use any serum you already tolerate, add a lightweight moisturizer only if you need it, then Unseen last. Wait a minute before foundation.",
+          "Use about a quarter teaspoon for face and neck. Dot it on, then press and spread. Rubbing endlessly can make clear gels ball up.",
+          "For makeup days, Unseen can replace a separate silicone primer for some people. If your foundation still clings to dry patches, your cheeks may want a dab of moisturizer even when your T-zone does not.",
+          "If you use an essence or watery serum, wait until tackiness fades. Clear gels show pilling quickly when layered on wet films."
+        ],
+      },
+      {
+        heading: "A week of wear-testing Unseen",
+        paragraphs: [
+          "Day 1: apply a full amount on bare skin with no makeup. Check for sting, eye watering, or pilling by midday.",
+          "Day 2: wear it under your usual foundation. Note whether makeup lasts longer or slides.",
+          "Day 3: pair it with your niacinamide or moisturizer stack. If it balls up, reduce under-layers before blaming the SPF alone.",
+          "Days 4 to 7: wear it as your only facial SPF. If shine is still high, blot; do not keep reducing the SPF amount to chase matte skin.",
+          "End of week: keep it if comfort and makeup wear are better than your last SPF. Switch if sting, breakouts, or endless pilling show up.",
+          "Photograph midday shine on day 1 and day 7 in the same window light. Subjective memory of oily is unreliable when you are hunting for a reason to buy another SPF."
+        ],
+      },
+      {
+        heading: "Who should choose something else",
+        paragraphs: [
+          "If chemical filters sting or your skin is rosacea-prone and reactive to SPF, try a mineral option instead. EltaMD UV Clear SPF 46 is a frequent alternative for acne-prone or redness-prone skin and is available on Amazon and Dermstore.",
+          "If you want a Korean lightweight daily SPF with a different texture, see the Korean daily sunscreen guide and verify current MISSHA pages before buying.",
+          "If you need strong water resistance for a beach day, check the current Unseen label and do not assume a makeup-friendly daily SPF is your sport SPF.",
+          "Eye stinging is a common chemical-filter complaint. Keep product off lids, or switch to a mineral facial SPF if watering continues."
+        ],
+      },
+      {
+        heading: "Alternatives worth comparing",
+        paragraphs: [
+          "Mineral route: EltaMD UV Clear SPF 46 for a more calming facial SPF profile on reactive or breakout-prone skin.",
+          "Budget drugstore route: an oil-free facial SPF from a verified drugstore listing on Amazon can work if Unseen's price is the blocker. Finish varies widely, so buy a size you can return if needed.",
+          "Makeup-free oily skin route: some people prefer a matte gel SPF over a primer-like clear gel. Matte can emphasize dry patches if you are combination rather than fully oily.",
+          "MISSHA Glow Weightless Priming Sunscreen SPF50+ is another lightweight daily direction if you want a K-beauty finish and have verified the current misshaus.com product page. Different filter systems feel different; do not assume interchangeability.",
+          "EltaMD UV Clear remains the better Amazon and Dermstore mineral alternative when Unseen stings or feels too occlusive for your pores."
+        ],
+      },
+      {
+        heading: "Oily skin routine pairing ideas",
+        paragraphs: [
+          "With breakouts: use a gentle cleanse, a leave-on BHA a few nights a week, a light moisturizer, and Unseen in the morning if chemical filters are fine.",
+          "With niacinamide: apply niacinamide first, wait, then Unseen. This is a common oily-skin daytime pair.",
+          "With dry cheeks: put a thin moisturizer on cheeks only, then Unseen everywhere. Zone care beats one heavy cream on the whole face.",
+          "After a workout, cleanse sweat off and reapply if you are still outdoors. Unseen is a daily face SPF habit, not a set-and-forget outdoor armor."
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [
+          "Using a pea-size amount because the texture feels expensive. Protection scales with quantity.",
+          "Layering Unseen under a heavy cream and then wondering why everything slides. Keep the stack short.",
+          "Calling it a moisturizer replacement when your cheeks are flaking. Oily T-zone plus dry cheeks still needs zone-based moisture.",
+          "Rebuying immediately after one humid day of shine. Shine is sebum. Blotting is normal.",
+          "Judging Unseen after one under-applied day and then buying a matte powder SPF as your only protection. Powders help reapplication; they do not replace a proper morning layer.",
+          "Using Unseen as permission to skip hats on a long hike. Elegant SPF is still SPF, and outdoor days still need reapplication and shade."
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is Unseen good for oily skin? Often yes for daytime wear under makeup, if you tolerate chemical filters and apply enough.",
+          "Does it clog pores? No sunscreen is guaranteed non-comedogenic for every person. If you break out after a clean two-week trial, switch.",
+          "Can I use it with niacinamide? Yes. Apply niacinamide first, let it dry, then Unseen last in the morning.",
+          "Where can I buy it? Supergoop's official product page and Dermstore search are the verified paths we use for affiliate links.",
+          "Can I use Unseen with Glow Recipe Dew Drops? Yes if both are tolerated alone: Dew Drops first, wait, then Unseen. If the pair pills, use Dew Drops at night only.",
+          "Does Unseen replace moisturizer for everyone with oily skin? No. Try it alone for a few mornings. If cheeks feel tight by noon, add a gel moisturizer underneath."
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A clean routine that already includes Unseen Sunscreen SPF 50 for daytime wear.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "An oil-conscious routine if you need breakout support around your SPF choice.",
+      },
+    ],
+  }
+
 ];
 
 export function getGuide(slug: string): Guide | undefined {
