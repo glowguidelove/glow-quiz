@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ResultsDisplay from "@/components/ResultsDisplay";
 import { routineProfiles } from "@/data/products";
+import { routineRelatedGuides } from "@/data/routine-related-guides";
 import { getRoutineById } from "@/lib/scoring";
 import { siteOrigin } from "@/lib/site";
 
@@ -53,6 +54,8 @@ export default async function RoutinePage({ params }: RoutinePageProps) {
   const routine = getRoutineById(id);
   if (!routine) notFound();
 
+  const relatedGuides = routineRelatedGuides[routine.id] ?? [];
+
   return (
     <section className="py-12 sm:py-16">
       <div className="max-w-3xl mx-auto px-4 pb-2">
@@ -71,6 +74,26 @@ export default async function RoutinePage({ params }: RoutinePageProps) {
         />
       </div>
       <ResultsDisplay routine={routine} />
+      {relatedGuides.length > 0 && (
+        <div className="max-w-3xl mx-auto px-4 mt-10 pb-8">
+          <h2 className="text-xl font-bold text-foreground">Related guides</h2>
+          <p className="mt-2 text-sm text-muted">
+            Short reads that match this routine&apos;s skin concerns.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {relatedGuides.map((guide) => (
+              <li key={guide.slug}>
+                <Link
+                  href={`/guides/${guide.slug}`}
+                  className="font-semibold text-primary hover:underline"
+                >
+                  {guide.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </section>
   );
 }
