@@ -36,7 +36,6 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$6",
         affiliateUrl: "https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20",
-        dermstoreUrl: dermstoreSearchLink("The Ordinary Niacinamide 10% Zinc 1%"),
         imageUrl: "/products/ordinary-niacinamide.jpg",
         whyThisProduct:
           "Controls oil production and visibly minimizes pores. At this price, it's the best value active serum on the market.",
@@ -90,7 +89,6 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$8",
         affiliateUrl: "https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20",
-        dermstoreUrl: dermstoreSearchLink("The Ordinary Salicylic Acid 2%"),
         imageUrl: "/products/ordinary-salicylic.jpg",
         whyThisProduct:
           "2% salicylic acid in a gentle anhydrous base to exfoliate inside pores and calm blemish-prone skin — widely stocked on Amazon and pairs cleanly with the rest of this routine.",
@@ -332,7 +330,6 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$8",
         affiliateUrl: "https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20",
-        dermstoreUrl: dermstoreSearchLink("The Ordinary Azelaic Acid Suspension 10%"),
         imageUrl: "/products/ordinary-azelaic.jpg",
         whyThisProduct:
           "Calms redness and rosacea while gently evening skin tone. One of the few actives safe for very sensitive skin.",
@@ -388,7 +385,6 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$10",
         affiliateUrl: "https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20",
-        dermstoreUrl: dermstoreSearchLink("The Ordinary Hyaluronic Acid 2% B5 Ceramides"),
         imageUrl: "/products/ordinary-ha.jpg",
         whyThisProduct:
           "Multi-depth hyaluronic acid plus barrier-supporting ceramides — same hydration role as the classic HA serum, often better stocked on Amazon US.",
@@ -444,7 +440,6 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$11",
         affiliateUrl: "https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20",
-        dermstoreUrl: dermstoreSearchLink("The Ordinary Alpha Arbutin 2% HA"),
         imageUrl: "/products/ordinary-arbutin.jpg",
         whyThisProduct:
           "Targets melanin production at the source. Fades existing dark spots and prevents new ones from forming.",
@@ -498,7 +493,6 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$10",
         affiliateUrl: "https://www.amazon.com/dp/B07PSKR85S?tag=glowguidelove-20",
-        dermstoreUrl: dermstoreSearchLink("The Ordinary Squalane Cleanser"),
         imageUrl: "/products/ordinary-squalane-cleanser.jpg",
         whyThisProduct:
           "Gentle, non-stripping cleanser that dissolves makeup and impurities. Works for every skin type.",
@@ -519,7 +513,6 @@ export const routineProfiles: RoutineProfile[] = [
         brand: "The Ordinary",
         price: "$10",
         affiliateUrl: "https://www.amazon.com/dp/B07N74F8NP?tag=glowguidelove-20",
-        dermstoreUrl: dermstoreSearchLink("The Ordinary Natural Moisturizing Factors HA"),
         imageUrl: "/products/ordinary-nmf.jpg",
         whyThisProduct:
           "Mimics your skin's natural moisture system. No frills, just effective hydration at an unbeatable price.",

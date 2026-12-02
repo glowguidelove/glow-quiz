@@ -68,7 +68,7 @@ export function dermstoreLink(url: string): string {
 
 /**
  * Formats a Rakuten affiliate URL for Dermstore search
- * @param query - Search query
+ * @param query - Search query (apostrophes and special chars are properly encoded)
  * @returns Full Rakuten affiliate deep link to Dermstore search results
  */
 export function dermstoreSearchLink(query: string): string {
