@@ -1348,6 +1348,45 @@
       "cta": "See the gifts →"
     },
     {
+      "slug": "skincare-stocking-stuffers-under-15",
+      "image": "skincare-stocking-stuffers-under-15.png",
+      "url": "https://www.glowguide.love/guides/skincare-stocking-stuffers-under-15",
+      "source": "guide",
+      "kind": "gift",
+      "layout": "stat",
+      "theme": "sage",
+      "override": true,
+      "content_quality": "curated",
+      "title": "Skincare stocking stuffers under $15",
+      "cta": "See the gifts →"
+    },
+    {
+      "slug": "luxury-skincare-gifts",
+      "image": "luxury-skincare-gifts.png",
+      "url": "https://www.glowguide.love/guides/luxury-skincare-gifts",
+      "source": "guide",
+      "kind": "gift",
+      "layout": "timeline",
+      "theme": "gold",
+      "override": true,
+      "content_quality": "curated",
+      "title": "Luxury skincare gifts",
+      "cta": "See the gifts →"
+    },
+    {
+      "slug": "skincare-gifts-for-him",
+      "image": "skincare-gifts-for-him.png",
+      "url": "https://www.glowguide.love/guides/skincare-gifts-for-him",
+      "source": "guide",
+      "kind": "gift",
+      "layout": "soft",
+      "theme": "mist",
+      "override": true,
+      "content_quality": "curated",
+      "title": "Skincare gifts for him",
+      "cta": "See the gifts →"
+    },
+    {
       "slug": "glow-recipe-dew-drops-dupe",
       "image": "glow-recipe-dew-drops-dupe.png",
       "url": "https://www.glowguide.love/dupes/glow-recipe-dew-drops-dupe",
