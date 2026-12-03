@@ -10,6 +10,10 @@ export type RoutineRelatedGuide = {
 export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
   "oily-acne-clinical-budget": [
     {
+      slug: "best-bha-exfoliant-for-beginners",
+      label: "Best BHA exfoliant for beginners",
+    },
+    {
       slug: "best-lightweight-moisturizer-for-oily-skin",
       label: "Best lightweight moisturizer for oily skin",
     },
@@ -24,6 +28,10 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
   ],
   "oily-acne-clean-budget": [
     {
+      slug: "best-sunscreen-for-acne-prone-skin",
+      label: "Best sunscreen for acne-prone skin",
+    },
+    {
       slug: "best-lightweight-moisturizer-for-oily-skin",
       label: "Lightweight gel moisturizers for oily skin",
     },
@@ -33,6 +41,10 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
     },
   ],
   "combo-dullness-clinical": [
+    {
+      slug: "best-niacinamide-serum-for-beginners",
+      label: "Best niacinamide serum for beginners",
+    },
     {
       slug: "how-to-fix-dull-skin",
       label: "How to fix dull skin",
@@ -62,6 +74,10 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
   ],
   "dry-aging-clinical-premium": [
     {
+      slug: "best-retinol-for-beginners",
+      label: "Best retinol for beginners",
+    },
+    {
       slug: "best-retinol-for-beginners-over-40",
       label: "Best retinol for beginners over 40",
     },
@@ -71,6 +87,10 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
     },
   ],
   "sensitive-redness-clean": [
+    {
+      slug: "best-gentle-cleanser-for-sensitive-skin",
+      label: "Best gentle cleanser for sensitive skin",
+    },
     {
       slug: "how-to-calm-irritated-red-skin",
       label: "How to calm irritated red skin",
@@ -85,6 +105,10 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
     },
   ],
   "dry-aging-clean-mid": [
+    {
+      slug: "best-moisturizer-for-dry-skin",
+      label: "Best moisturizer for dry skin",
+    },
     {
       slug: "fragrance-free-skincare-routine-for-sensitive-skin",
       label: "Fragrance-free sensitive-skin routine",
