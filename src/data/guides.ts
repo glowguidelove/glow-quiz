@@ -1,3 +1,5 @@
+import { giftGuides } from "@/data/gift-guides";
+
 export interface GuideRoutineLink {
   id: string;
   title: string;
@@ -449,7 +451,7 @@ export const guides: Guide[] = [
       {
         heading: "What to look for",
         paragraphs: [
-          "Choose a facial sunscreen, not a thick body lotion. Look for broad spectrum SPF 30 or higher, and a finish that is not a heavy oil. Oil-free and non-comedogenic on the label are useful filters, not guarantees. Sensitive or flush-prone faces may prefer the [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin) breakdown.arantees.",
+          "Choose a facial sunscreen, not a thick body lotion. Look for broad spectrum SPF 30 or higher, and a finish that is not a heavy oil. Oil-free and non-comedogenic on the label are useful filters, not guarantees. Sensitive or flush-prone faces may prefer the [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin) breakdown.",
           "Apply it last in the morning, after moisturizer, on the whole face including the nose and the hairline. A dab on each cheek is not a face.",
           "If every chemical sunscreen stings, switch to a mineral sunscreen with zinc oxide. It can leave a white cast. That is still better than skipping it. If your skin is sensitive, see which mineral sunscreens work for reactive skin. If chemical filters feel fine and you want a clear oily-skin finish, Unseen-style SPF textures are another path. Reapply if you are outside for hours.",
         ],
@@ -6051,7 +6053,7 @@ export const guides: Guide[] = [
       {
         heading: "Shopping and authenticity",
         paragraphs: [
-          "CeraVe Resurfacing Retinol Serum should match Amazon Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)) with clear CeraVe branding.",
+          "CeraVe Resurfacing Retinol Serum should match Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)) with clear CeraVe branding.",
           "Paula's Choice CLINICAL 1% Retinol Treatment should resolve to the official CLINICAL product page through our CJ helper.",
           "Dermstore search can help locate Paula's Choice retinol when you prefer that retailer cart.",
         ],
@@ -11553,9 +11555,8 @@ export const guides: Guide[] = [
     ],
   },
 
+  ...giftGuides,
 ];
-
-
 
 export function getGuide(slug: string): Guide | undefined {
   return guides.find((guide) => guide.slug === slug);
