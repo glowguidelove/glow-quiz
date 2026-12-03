@@ -1,9 +1,15 @@
 "use client";
 
+import { track } from "@vercel/analytics";
 import { AFFILIATE_REL } from "@/lib/affiliate";
 import { trackCustomEvent } from "@/lib/pixel";
 import { trackAffiliateClick } from "@/lib/gtag";
 import type { Product } from "@/types";
+
+function asinFromAmazonUrl(url: string): string | null {
+  const match = url.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+  return match?.[1] ?? null;
+}
 
 interface ProductCardProps {
   product: Product;
@@ -54,6 +60,14 @@ export default function ProductCard({
       routine_id: routineId,
       price: product.price,
     });
+
+    const asin = asinFromAmazonUrl(url);
+    if (asin) {
+      track("affiliate_click", {
+        asin,
+        page: `/routines/${routineId}`,
+      });
+    }
   };
 
   const stepColors: Record<string, string> = {

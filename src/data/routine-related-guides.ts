@@ -14,12 +14,12 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
       label: "Best BHA exfoliant for beginners",
     },
     {
-      slug: "best-lightweight-moisturizer-for-oily-skin",
-      label: "Best lightweight moisturizer for oily skin",
+      slug: "best-moisturizer-for-oily-skin",
+      label: "Best moisturizer for oily skin",
     },
     {
-      slug: "how-to-control-an-oily-t-zone",
-      label: "How to control an oily T-zone",
+      slug: "best-acne-spot-treatment",
+      label: "Best acne spot treatment",
     },
     {
       slug: "niacinamide-for-oily-skin-and-pores",
@@ -32,12 +32,12 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
       label: "Best sunscreen for acne-prone skin",
     },
     {
-      slug: "best-lightweight-moisturizer-for-oily-skin",
-      label: "Lightweight gel moisturizers for oily skin",
+      slug: "best-moisturizer-for-oily-skin",
+      label: "Best moisturizer for oily skin",
     },
     {
-      slug: "aha-vs-bha-for-dull-skin",
-      label: "AHA vs BHA when dullness and congestion overlap",
+      slug: "best-acne-spot-treatment",
+      label: "Best acne spot treatment",
     },
   ],
   "combo-dullness-clinical": [
@@ -92,16 +92,16 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
       label: "Best gentle cleanser for sensitive skin",
     },
     {
-      slug: "how-to-calm-irritated-red-skin",
-      label: "How to calm irritated red skin",
+      slug: "best-azelaic-acid-for-beginners",
+      label: "Best azelaic acid for beginners",
+    },
+    {
+      slug: "best-tinted-sunscreen",
+      label: "Best tinted sunscreen",
     },
     {
       slug: "best-moisturizer-for-rosacea-prone-skin",
       label: "Best moisturizer for rosacea-prone skin",
-    },
-    {
-      slug: "fragrance-free-skincare-routine-for-sensitive-skin",
-      label: "Fragrance-free routine for sensitive skin",
     },
   ],
   "dry-aging-clean-mid": [
@@ -110,8 +110,8 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
       label: "Best moisturizer for dry skin",
     },
     {
-      slug: "fragrance-free-skincare-routine-for-sensitive-skin",
-      label: "Fragrance-free sensitive-skin routine",
+      slug: "best-hydrating-toner-for-dry-skin",
+      label: "Best hydrating toner for dry skin",
     },
     {
       slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin",
