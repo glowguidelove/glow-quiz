@@ -481,7 +481,7 @@ export const guides: Guide[] = [
       "The morning and night order for fine lines: vitamin C or a retinoid, a cream, and sunscreen. Not a ten-step shelf.",
     eyebrow: "Anti-aging",
     intro:
-      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Shoppers over 40 who want a true beginner bottle can start with the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic.",
+      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Shoppers over 40 who want a true beginner bottle can start with the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic. Prestige-to-drugstore peptide and vitamin C context: [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe) and [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
     sections: [
       {
         heading: "Morning and night",
@@ -1009,7 +1009,7 @@ export const guides: Guide[] = [
       "How to pick an affordable vitamin C serum that works: the right form of vitamin C, packaging that protects it, and what to pair it with.",
     eyebrow: "Vitamin C",
     intro:
-      "Vitamin C serums brighten dull skin, fade dark spots, and protect against environmental damage. If dullness is the whole complaint, also read [how to fix dull skin](/guides/how-to-fix-dull-skin) before stacking bottles. The best drugstore options use stable forms of vitamin C in packaging that keeps the product from oxidizing. This guide covers what to look for, which products work, and how to use them without irritation. If you are brand-new to the ingredient, start with the best vitamin C serum for beginners guide before you chase higher percentages. If you are building a full routine around vitamin C, our quiz can match the rest of your steps.",
+      "Vitamin C serums brighten dull skin, fade dark spots, and protect against environmental damage. If dullness is the whole complaint, also read [how to fix dull skin](/guides/how-to-fix-dull-skin) before stacking bottles. The best drugstore options use stable forms of vitamin C in packaging that keeps the product from oxidizing. This guide covers what to look for, which products work, and how to use them without irritation. If you are brand-new to the ingredient, start with the best vitamin C serum for beginners guide before you chase higher percentages. If you are building a full routine around vitamin C, our quiz can match the rest of your steps. How drugstore vitamin C stacks against CE Ferulic: [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
     sections: [
       {
         heading: "What makes a good vitamin C serum",
@@ -1388,7 +1388,7 @@ export const guides: Guide[] = [
       "How to pick a ceramide moisturizer for reactive skin: the right ceramide ratio, fragrance-free formulas, and what to avoid.",
     eyebrow: "Ceramides",
     intro:
-      "Ceramides are the lipids your skin barrier needs to hold itself together. If your skin is sensitive, reactive, or prone to redness, a ceramide moisturizer can help rebuild your barrier and calm your skin. Flush-prone shoppers may also want the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin). The best options for sensitive skin are fragrance-free, have the right ceramide ratio, and do not include unnecessary irritants. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps.",
+      "Ceramides are the lipids your skin barrier needs to hold itself together. If your skin is sensitive, reactive, or prone to redness, a ceramide moisturizer can help rebuild your barrier and calm your skin. Flush-prone shoppers may also want the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin). The best options for sensitive skin are fragrance-free, have the right ceramide ratio, and do not include unnecessary irritants. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps. Splurge vs drugstore cream context: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe).",
     sections: [
       {
         heading: "What ceramides do",
@@ -2647,7 +2647,7 @@ export const guides: Guide[] = [
       "How Unseen Sunscreen SPF 50 feels on oily and combination skin, who it suits, how to apply it, and solid alternatives if it is not the right finish.",
     eyebrow: "Supergoop",
     intro:
-      "Supergoop Unseen Sunscreen for oily skin is a common search because the formula is clear, primer-like, and less greasy than many cream SPFs. This guide covers how to wear it on shine-prone skin, what to expect, and when to choose a different sunscreen instead. If you are comparing it with a drugstore Anthelios face SPF, see the Supergoop Unseen vs La Roche-Posay Anthelios comparison. No sunscreen replaces shade or reapplication outdoors. If you need a full routine around SPF, take the quiz.",
+      "Supergoop Unseen Sunscreen for oily skin is a common search because the formula is clear, primer-like, and less greasy than many cream SPFs. This guide covers how to wear it on shine-prone skin, what to expect, and when to choose a different sunscreen instead. If you are comparing it with a drugstore Anthelios face SPF, see the Supergoop Unseen vs La Roche-Posay Anthelios comparison. No sunscreen replaces shade or reapplication outdoors. If you need a full routine around SPF, take the quiz. Looking for cheaper primer-SPF vibes? See [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
     sections: [
       {
         heading: "What Unseen is",
@@ -2775,7 +2775,7 @@ export const guides: Guide[] = [
       "A simple cold-weather routine for dry, tight skin: richer cream, fewer foaming cleansers, and how to keep hyaluronic acid from backfiring in dry air.",
     eyebrow: "Winter dry skin",
     intro:
-      "A winter skincare routine for dry skin is mostly about water loss, not a new ten-step shelf. Cold air, indoor heat, and hot showers strip the barrier. This guide covers a short morning and night flow, what to thicken, what to pause, and product directions that fit dry winter skin without naming unapproved brands. It builds on the same ideas as a year-round dry-skin routine, with heavier textures and slower actives. It is general information, not a diagnosis. If you want a matched set, take the quiz.",
+      "A winter skincare routine for dry skin is mostly about water loss, not a new ten-step shelf. Cold air, indoor heat, and hot showers strip the barrier. This guide covers a short morning and night flow, what to thicken, what to pause, and product directions that fit dry winter skin without naming unapproved brands. It builds on the same ideas as a year-round dry-skin routine, with heavier textures and slower actives. It is general information, not a diagnosis. If you want a matched set, take the quiz. Rich prestige cream alternatives: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe).",
     sections: [
       {
         heading: "Why winter makes dry skin worse",
@@ -2918,7 +2918,7 @@ export const guides: Guide[] = [
       "How to pick one moisturizer when your T-zone is oily and your cheeks are dry, plus gel-cream options that usually work.",
     eyebrow: "Combination moisturizer",
     intro:
-      "The best moisturizer for combination skin is usually one balanced gel-cream used in two amounts, not two unrelated jars. This guide covers what to look for, how to zone application, and honest product directions from brands we can link through Amazon, Glow Recipe, MISSHA, Supergoop, and Dermstore helpers. It complements the broader combination-skin routine guide with a moisturizer-first focus. It is not medical advice. For a full routine match, take the quiz.",
+      "The best moisturizer for combination skin is usually one balanced gel-cream used in two amounts, not two unrelated jars. This guide covers what to look for, how to zone application, and honest product directions from brands we can link through Amazon, Glow Recipe, MISSHA, Supergoop, and Dermstore helpers. It complements the broader combination-skin routine guide with a moisturizer-first focus. It is not medical advice. For a full routine match, take the quiz. Water-cream prestige comparisons: [Tatcha Water Cream dupe](/dupes/tatcha-water-cream-dupe).",
     sections: [
       {
         heading: "What combination skin needs from a cream",
@@ -3550,7 +3550,7 @@ export const guides: Guide[] = [
       "CeraVe Moisturizing Cream vs La Roche-Posay Toleriane Double Repair: price tier, texture, ceramides, who should pick which, and honest tradeoffs.",
     eyebrow: "Comparison",
     intro:
-      "CeraVe vs La Roche-Posay moisturizer is one of the most common drugstore decisions for dry, sensitive, or barrier-stressed skin. This page compares CeraVe Moisturizing Cream with La Roche-Posay Toleriane Double Repair Face Moisturizer on price tier, key ingredients, texture, and fit. It is shopping guidance, not a medical treatment plan. Both are widely available on Amazon through our Amazon helper. For a full routine match, take the quiz.",
+      "CeraVe vs La Roche-Posay moisturizer is one of the most common drugstore decisions for dry, sensitive, or barrier-stressed skin. This page compares CeraVe Moisturizing Cream with La Roche-Posay Toleriane Double Repair Face Moisturizer on price tier, key ingredients, texture, and fit. It is shopping guidance, not a medical treatment plan. Both are widely available on Amazon through our Amazon helper. For a full routine match, take the quiz. For a prestige cream vs drugstore barrier creams angle, see [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe).",
     sections: [
       {
         heading: "Quick verdict",
@@ -3926,7 +3926,7 @@ export const guides: Guide[] = [
       "Glow Recipe Watermelon Glow Niacinamide Dew Drops vs The Ordinary Niacinamide 10% + Zinc 1%: strength, finish, fragrance, price, and who should choose which.",
     eyebrow: "Comparison",
     intro:
-      "Glow Recipe Dew Drops vs Ordinary niacinamide is a glow-serum versus treatment-serum choice. Watermelon Glow Niacinamide Dew Drops use a lower niacinamide percentage with a dewy emulsion finish on Glow Recipe via our Awin helper ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)). The Ordinary Niacinamide 10% + Zinc 1% is the budget Amazon staple ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). This page compares fit, not miracle claims. It is not medical advice. For a full match, take the quiz.",
+      "Glow Recipe Dew Drops vs Ordinary niacinamide is a glow-serum versus treatment-serum choice. Watermelon Glow Niacinamide Dew Drops use a lower niacinamide percentage with a dewy emulsion finish on Glow Recipe via our Awin helper ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)). The Ordinary Niacinamide 10% + Zinc 1% is the budget Amazon staple ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). This page compares fit, not miracle claims. It is not medical advice. For a full match, take the quiz. For more budget options beyond Ordinary, see [Glow Recipe Dew Drops dupe](/dupes/glow-recipe-dew-drops-dupe).",
     sections: [
       {
         heading: "Quick verdict",
@@ -4061,7 +4061,7 @@ export const guides: Guide[] = [
       "How to choose a first vitamin C serum: gentler strengths, stable packaging, morning use with SPF, and honest beginner product directions.",
     eyebrow: "Vitamin C",
     intro:
-      "The best vitamin C serum for beginners is usually a stable, moderate-strength formula you will actually finish — not the highest percentage on the shelf. This guide covers who should start, what to look for, and how to place vitamin C in a short morning routine with moisturizer and sunscreen. It complements the drugstore vitamin C guide with a beginner-first angle. It is not medical advice. For a full routine match, take the quiz. Layering with azelaic acid is covered in [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c).",
+      "The best vitamin C serum for beginners is usually a stable, moderate-strength formula you will actually finish — not the highest percentage on the shelf. This guide covers who should start, what to look for, and how to place vitamin C in a short morning routine with moisturizer and sunscreen. It complements the drugstore vitamin C guide with a beginner-first angle. It is not medical advice. For a full routine match, take the quiz. Layering with azelaic acid is covered in [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c). Prestige CE Ferulic comparisons: [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
     sections: [
       {
         heading: "Who this guide is for",
@@ -7102,7 +7102,7 @@ export const guides: Guide[] = [
       "How to pick a gel or oil-free moisturizer when oily or combination skin is the concern: textures, what to avoid, and shoppable options.",
     eyebrow: "Oily skin",
     intro:
-      "The best lightweight moisturizer for oily skin is a gel or oil-free cream you will actually use — skipping moisturizer often backfires into more afternoon shine. This guide covers what to look for, Paula's Choice CLEAR Oil-Free Moisturizer via CJ, Glow Recipe Watermelon Glow Pink Juice Moisturizer via Awin, and drugstore gel options on Amazon. It complements the oily skin routine and dehydrated oily skin routine. It is not medical advice. Take the quiz for a full match.",
+      "The best lightweight moisturizer for oily skin is a gel or oil-free cream you will actually use — skipping moisturizer often backfires into more afternoon shine. This guide covers what to look for, Paula's Choice CLEAR Oil-Free Moisturizer via CJ, Glow Recipe Watermelon Glow Pink Juice Moisturizer via Awin, and drugstore gel options on Amazon. It complements the oily skin routine and dehydrated oily skin routine. It is not medical advice. Take the quiz for a full match. Prestige water-cream alternatives: [Tatcha Water Cream dupe](/dupes/tatcha-water-cream-dupe).",
     sections: [
       {
         heading: "Why oily skin still needs moisturizer",
@@ -7269,7 +7269,7 @@ export const guides: Guide[] = [
       "How to use niacinamide when oil and the look of pores are the goals: strength, schedule, product options, and honest expectations.",
     eyebrow: "Oily skin",
     intro:
-      "Niacinamide for oily skin and pores is one of the most searched budget serum moves. Niacinamide may support the look of oil control, texture, and pore appearance for some people with consistent use — it is not a pore eraser or a medical treatment. This guide covers The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) and Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin, plus how to schedule them. It complements the niacinamide routine and Dew Drops vs Ordinary comparison. Take the quiz for a full match.",
+      "Niacinamide for oily skin and pores is one of the most searched budget serum moves. Niacinamide may support the look of oil control, texture, and pore appearance for some people with consistent use — it is not a pore eraser or a medical treatment. This guide covers The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) and Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin, plus how to schedule them. It complements the niacinamide routine and Dew Drops vs Ordinary comparison. Take the quiz for a full match. Want Dew Drops alternatives by texture and percent? See [Glow Recipe Dew Drops dupe](/dupes/glow-recipe-dew-drops-dupe).",
     sections: [
       {
         heading: "What niacinamide is doing in plain language",
@@ -7450,7 +7450,7 @@ export const guides: Guide[] = [
       "A practical, non-medical plan for the look of dull skin: SPF, gentle exfoliation, vitamin C or niacinamide, and habits that matter more than a 10-step shelf.",
     eyebrow: "Dullness",
     intro:
-      "How to fix dull skin usually means improving the look of radiance with sunscreen, one smart active, and less barrier damage — not bleaching your face overnight. This guide covers daily SPF, optional vitamin C or niacinamide, and careful AHA or BHA use with products from Amazon, Paula's Choice CJ, and Glow Recipe Awin. It complements vitamin C vs niacinamide for dull skin and AHA vs BHA for dull skin. It is not medical advice. Take the quiz for a full routine.",
+      "How to fix dull skin usually means improving the look of radiance with sunscreen, one smart active, and less barrier damage — not bleaching your face overnight. This guide covers daily SPF, optional vitamin C or niacinamide, and careful AHA or BHA use with products from Amazon, Paula's Choice CJ, and Glow Recipe Awin. It complements vitamin C vs niacinamide for dull skin and AHA vs BHA for dull skin. It is not medical advice. Take the quiz for a full routine. Good Genes-style AHA alternatives: [Sunday Riley Good Genes dupe](/dupes/sunday-riley-good-genes-dupe).",
     sections: [
       {
         heading: "What dullness often is",
@@ -7790,7 +7790,7 @@ export const guides: Guide[] = [
       "AHA vs BHA for the look of dull skin: glycolic-style surface exfoliation versus salicylic oil-friendly exfoliation, who should pick which, and safe schedules.",
     eyebrow: "Comparison",
     intro:
-      "AHA vs BHA for dull skin is the classic surface-radiance versus pore-congestion exfoliant decision. This page compares AHA directions such as The Ordinary Glycolic Acid 7% Exfoliating Toner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)) with BHA directions such as Paula's Choice 2% BHA Liquid via CJ and The Ordinary Salicylic Acid 2% Anhydrous on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). It complements Paula's Choice BHA vs Ordinary salicylic acid. It is not medical advice. Take the quiz for a full routine.",
+      "AHA vs BHA for dull skin is the classic surface-radiance versus pore-congestion exfoliant decision. This page compares AHA directions such as The Ordinary Glycolic Acid 7% Exfoliating Toner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)) with BHA directions such as Paula's Choice 2% BHA Liquid via CJ and The Ordinary Salicylic Acid 2% Anhydrous on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). It complements Paula's Choice BHA vs Ordinary salicylic acid. It is not medical advice. Take the quiz for a full routine. Prestige lactic treatment comparisons: [Sunday Riley Good Genes dupe](/dupes/sunday-riley-good-genes-dupe).",
     sections: [
       {
         heading: "Quick verdict",
@@ -8233,7 +8233,7 @@ export const guides: Guide[] = [
       "How to choose a face SPF for breakout-prone skin: finish, filters, non-comedogenic labels, and shoppable options you will actually wear.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It builds on the shorter [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin) habit guide. It is not medical advice. Take the quiz for a full match.",
+      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It builds on the shorter [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin) habit guide. It is not medical advice. Take the quiz for a full match. For Unseen-style primer SPF comparisons, see [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
     sections: [
       {
         heading: "How to choose SPF for breakout-prone skin",
@@ -8434,7 +8434,7 @@ export const guides: Guide[] = [
       "How to choose a face cream for dry skin: ceramides, textures, what to avoid, and shoppable drugstore options.",
     eyebrow: "Dry skin",
     intro:
-      "The best moisturizer for dry skin is a cream you will use morning and night — rich enough to stop tightness without a long ingredient circus. This guide covers how to choose, five shoppable picks with verified Amazon links, who each suits, and a quick comparison. It complements the [dry skin routine](/guides/dry-skin-routine) and [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer). It is not medical advice. Take the quiz for a full match.",
+      "The best moisturizer for dry skin is a cream you will use morning and night — rich enough to stop tightness without a long ingredient circus. This guide covers how to choose, five shoppable picks with verified Amazon links, who each suits, and a quick comparison. It complements the [dry skin routine](/guides/dry-skin-routine) and [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer). It is not medical advice. Take the quiz for a full match. Prestige cream comparisons: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe) and [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe).",
     sections: [
       {
         heading: "How to choose a dry-skin moisturizer",
@@ -8537,7 +8537,7 @@ export const guides: Guide[] = [
       "How to choose a first niacinamide serum: strength, texture, fragrance, and beginner-friendly shoppable options.",
     eyebrow: "Niacinamide",
     intro:
-      "The best niacinamide serum for beginners is usually a simple formula you will use consistently — not every glow emulsion on your shelf at once. This guide covers how to choose, five directions with Amazon and approved network links, who each suits, and a quick comparison. It pairs with the [niacinamide routine](/guides/niacinamide-routine) and [Glow Recipe Dew Drops vs Ordinary niacinamide](/guides/glow-recipe-dew-drops-vs-ordinary-niacinamide). It is not medical advice. Take the quiz for a full match.",
+      "The best niacinamide serum for beginners is usually a simple formula you will use consistently — not every glow emulsion on your shelf at once. This guide covers how to choose, five directions with Amazon and approved network links, who each suits, and a quick comparison. It pairs with the [niacinamide routine](/guides/niacinamide-routine) and [Glow Recipe Dew Drops vs Ordinary niacinamide](/guides/glow-recipe-dew-drops-vs-ordinary-niacinamide). It is not medical advice. Take the quiz for a full match. Comparing Dew Drops to cheaper niacinamide picks? See [Glow Recipe Dew Drops dupe](/dupes/glow-recipe-dew-drops-dupe).",
     sections: [
       {
         heading: "How to choose a beginner niacinamide",
@@ -8858,7 +8858,7 @@ export const guides: Guide[] = [
       "How to choose a lightweight, non-greasy face moisturizer for oily and combination skin, with shoppable gel and gel-cream options.",
     eyebrow: "Moisturizers",
     intro:
-      "The best moisturizer for oily skin is usually a fragrance-free gel or gel-cream you will wear under sunscreen — not skipping moisture entirely. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It complements [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin) and [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). It is not medical advice. Take the quiz for a full match.",
+      "The best moisturizer for oily skin is usually a fragrance-free gel or gel-cream you will wear under sunscreen — not skipping moisture entirely. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It complements [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin) and [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). It is not medical advice. Take the quiz for a full match. Gel-cream prestige comparisons: [Tatcha Water Cream dupe](/dupes/tatcha-water-cream-dupe).",
     sections: [
       {
         heading: "How to choose a moisturizer when you are oily",
@@ -10762,7 +10762,7 @@ export const guides: Guide[] = [
       "How to choose a lightweight face SPF for oily and shiny skin: finish, filters, and shoppable options that do not feel greasy.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for oily skin is usually a clear gel, fluid lotion, or soft-blur priming SPF you will wear every morning — not a thick body sunscreen. This guide is about shine and wearability on oily and combination faces, not a medical acne protocol. For breakout-focused picks, see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin). For a deep dive on one clear gel, see [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin). It is not medical advice. Take the quiz for a full match.",
+      "The best sunscreen for oily skin is usually a clear gel, fluid lotion, or soft-blur priming SPF you will wear every morning — not a thick body sunscreen. This guide is about shine and wearability on oily and combination faces, not a medical acne protocol. For breakout-focused picks, see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin). For a deep dive on one clear gel, see [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin). It is not medical advice. Take the quiz for a full match. Prestige Unseen comparisons live on [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
     sections: [
       {
         heading: "How to choose SPF when your face runs oily",
@@ -11027,7 +11027,7 @@ export const guides: Guide[] = [
       "How to choose a dark-spot serum: niacinamide, alpha arbutin, vitamin C, azelaic acid, and tranexamic options with shoppable beginner picks.",
     eyebrow: "Serums",
     intro:
-      "The best serum for dark spots is usually one tone-focused bottle you will use consistently with daily sunscreen — not three brighteners on night one. This is a product roundup for the look of uneven tone and post-blemish marks. For the step-by-step fading plan, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots). For a head-to-head on two popular paths, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice or a melasma cure. Take the quiz for a full match.",
+      "The best serum for dark spots is usually one tone-focused bottle you will use consistently with daily sunscreen — not three brighteners on night one. This is a product roundup for the look of uneven tone and post-blemish marks. For the step-by-step fading plan, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots). For a head-to-head on two popular paths, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice or a melasma cure. Take the quiz for a full match. Prestige vitamin C context: [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
     sections: [
       {
         heading: "How to choose a dark-spot serum",
@@ -11426,7 +11426,7 @@ export const guides: Guide[] = [
       "How to start a beginner skin cycling routine: exfoliant night, retinoid night, recovery nights, and how to keep sunscreen every morning.",
     eyebrow: "Routine planning",
     intro:
-      "Skin cycling is a simple night schedule: one exfoliant night, one retinoid night, then recovery nights before you repeat. It is a way to use actives without stacking them every evening. This beginner guide covers a four-night cycle, product directions, and when to pause. It pairs with [best retinol for beginners](/guides/best-retinol-for-beginners) and [how to use Paula's Choice 2% BHA](/guides/how-to-use-paulas-choice-2-percent-bha). Patch test first — see [how to patch test skincare](/guides/how-to-patch-test-skincare). It is not medical advice. Take the quiz for a full match.",
+      "Skin cycling is a simple night schedule: one exfoliant night, one retinoid night, then recovery nights before you repeat. It is a way to use actives without stacking them every evening. This beginner guide covers a four-night cycle, product directions, and when to pause. It pairs with [best retinol for beginners](/guides/best-retinol-for-beginners) and [how to use Paula's Choice 2% BHA](/guides/how-to-use-paulas-choice-2-percent-bha). Patch test first — see [how to patch test skincare](/guides/how-to-patch-test-skincare). It is not medical advice. Take the quiz for a full match. On acid nights, see cheaper lactic options on [Sunday Riley Good Genes dupe](/dupes/sunday-riley-good-genes-dupe).",
     sections: [
       {
         heading: "What skin cycling means",

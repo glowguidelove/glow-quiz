@@ -33,7 +33,12 @@ export default function GuidesPage() {
         <p className="mt-4 text-lg text-muted leading-relaxed">
           Short guides for the searches people actually have. Each one ends
           with a product list you can shop, or you can take the quiz and get
-          matched. Written by Maya Hart.
+          matched. Written by Maya Hart. Looking for prestige-to-drugstore
+          comparisons? Browse{" "}
+          <Link href="/dupes" className="font-semibold text-primary hover:underline">
+            skincare dupes
+          </Link>
+          .
         </p>
 
         <div className="mt-10 flex flex-col gap-4">
