@@ -136,14 +136,14 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
 
         <div className="mt-8 p-5 rounded-2xl border border-dashed border-primary/40 bg-primary-light/20 text-center">
           <p className="text-xs font-semibold uppercase tracking-wide text-primary">
-            Free printable
+            Free printables
           </p>
           <h2 className="mt-2 text-lg font-bold text-foreground">
-            Your 7-Day Glow Reset
+            Personalized chart + 7-Day Glow Reset
           </h2>
           <p className="mt-2 text-sm text-muted max-w-md mx-auto">
-            Optional: use Email me my routine above to get the PDF by inbox —
-            then download it on the thank-you state.
+            Email me my routine above to unlock your AM/PM chart (print or save
+            as PDF) and download the generic 7-Day Glow Reset PDF.
           </p>
         </div>
 

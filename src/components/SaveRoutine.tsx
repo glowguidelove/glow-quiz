@@ -2,8 +2,10 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { chartPath, unlockRoutineChart } from "@/lib/chart-unlock";
 import { getRoutineById } from "@/lib/scoring";
 import { answersFromRoutine, loadQuizAnswers } from "@/lib/quiz-session";
+import { buildResultSlug } from "@/lib/share-result";
 import { generateEventId, trackEvent } from "@/lib/pixel";
 import { buildFbc, getFbp, getUtmParams } from "@/lib/utm";
 import { trackEmailSignup } from "@/lib/gtag";
@@ -18,6 +20,7 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
   const [status, setStatus] = useState<"idle" | "loading" | "done" | "skipped">(
     "idle",
   );
+  const [chartHref, setChartHref] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -61,6 +64,9 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
       /* Still confirm — the routine is already on screen. */
     }
 
+    const slug = buildResultSlug(answers.skinType, answers.concern);
+    unlockRoutineChart({ routineId, slug });
+    setChartHref(chartPath(slug, routineId));
     setStatus("done");
   };
 
@@ -76,15 +82,26 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
           We&apos;ll send this routine, your 7-Day Glow Reset, and occasional
           product notes. Unsubscribe any time.
         </p>
-        <a
-          href="/downloads/glowguide-7-day-glow-reset.pdf"
-          className="mt-5 inline-flex items-center px-6 py-3 rounded-xl bg-primary text-white font-semibold hover:bg-primary-dark transition-colors"
-          download
-        >
-          Download your 7-Day Glow Reset (PDF)
-        </a>
+        <div className="mt-5 flex flex-col sm:flex-row gap-3 justify-center">
+          {chartHref && (
+            <Link
+              href={chartHref}
+              className="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-primary text-white font-semibold hover:bg-primary-dark transition-colors"
+            >
+              Open personalized routine chart
+            </Link>
+          )}
+          <a
+            href="/downloads/glowguide-7-day-glow-reset.pdf"
+            className="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-border bg-card font-semibold text-foreground hover:border-primary/40 transition-colors"
+            download
+          >
+            Download 7-Day Glow Reset (PDF)
+          </a>
+        </div>
         <p className="mt-3 text-xs text-muted">
-          Free printable. Also on its way by email.
+          Printable chart + free Glow Reset PDF. Chart unlock stays on this
+          browser.
         </p>
       </div>
     );
@@ -97,8 +114,8 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
       </h2>
       <p className="mt-2 text-sm text-muted text-center">
         Optional — your product list stays on this page either way. We&apos;ll
-        also send the free{" "}
-        <span className="text-foreground/80">7-Day Glow Reset</span> printable.{" "}
+        also unlock your personalized printable routine chart and the free{" "}
+        <span className="text-foreground/80">7-Day Glow Reset</span> PDF.{" "}
         <Link href="/privacy" className="text-primary hover:underline">
           Privacy Policy
         </Link>
