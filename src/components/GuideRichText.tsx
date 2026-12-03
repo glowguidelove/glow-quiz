@@ -1,18 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { track } from "@vercel/analytics";
 import type { ReactNode } from "react";
 import { AFFILIATE_REL } from "@/lib/affiliate";
+import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import { usePathname } from "next/navigation";
 
 /** Internal paths or absolute http(s) affiliate/PDP links. */
 const LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[a-z0-9\-\/]*)\)/gi;
-
-function asinFromAmazonUrl(href: string): string | null {
-  const match = href.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
-  return match?.[1] ?? null;
-}
 
 /**
  * Renders guide prose with markdown-style links:
@@ -41,7 +36,6 @@ export default function GuideRichText({
     const href = match[2];
     const external = href.startsWith("http");
     if (external) {
-      const asin = asinFromAmazonUrl(href);
       nodes.push(
         <a
           key={`l-${key++}`}
@@ -49,11 +43,7 @@ export default function GuideRichText({
           target="_blank"
           rel={AFFILIATE_REL}
           className="font-semibold text-primary hover:underline"
-          onClick={() => {
-            if (asin) {
-              track("affiliate_click", { asin, page: pathname });
-            }
-          }}
+          onClick={() => trackAffiliateClick({ url: href, page: pathname })}
         >
           {label}
         </a>,

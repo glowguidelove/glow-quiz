@@ -1,18 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { track } from "@vercel/analytics";
 import { usePathname } from "next/navigation";
 import { AFFILIATE_REL } from "@/lib/affiliate";
+import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import type { ProductRecommendation } from "@/lib/ingredient-checker";
 
 interface IngredientPairProductsProps {
   recommendations: ProductRecommendation[];
-}
-
-function asinFromAmazonUrl(url: string): string | null {
-  const match = url.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
-  return match?.[1] ?? null;
 }
 
 export default function IngredientPairProducts({
@@ -21,13 +16,6 @@ export default function IngredientPairProducts({
   const pathname = usePathname() ?? "";
 
   if (recommendations.length === 0) return null;
-
-  const trackAmazon = (url: string) => {
-    const asin = asinFromAmazonUrl(url);
-    if (asin) {
-      track("affiliate_click", { asin, page: pathname });
-    }
-  };
 
   return (
     <section className="mt-12">
@@ -59,18 +47,29 @@ export default function IngredientPairProducts({
                 href={product.affiliateUrl}
                 target="_blank"
                 rel={AFFILIATE_REL}
-                onClick={() => trackAmazon(product.affiliateUrl)}
+                onClick={() =>
+                  trackAffiliateClick({
+                    url: product.affiliateUrl,
+                    page: pathname,
+                  })
+                }
                 className="inline-flex items-center px-5 py-2.5 rounded-xl bg-primary text-white text-sm font-semibold hover:bg-primary-dark transition-colors"
               >
                 Shop now
               </a>
               {product.amazonUrl &&
-                !product.affiliateUrl.includes("amazon.com") && (
+                !product.affiliateUrl.includes("amazon.com") &&
+                !product.affiliateUrl.includes("amazon.ca") && (
                   <a
                     href={product.amazonUrl}
                     target="_blank"
                     rel={AFFILIATE_REL}
-                    onClick={() => trackAmazon(product.amazonUrl!)}
+                    onClick={() =>
+                      trackAffiliateClick({
+                        url: product.amazonUrl!,
+                        page: pathname,
+                      })
+                    }
                     className="inline-flex items-center px-5 py-2.5 rounded-xl border border-border text-sm font-semibold text-foreground hover:border-primary/40 transition-colors"
                   >
                     Also on Amazon
