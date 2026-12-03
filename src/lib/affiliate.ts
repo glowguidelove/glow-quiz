@@ -1,10 +1,12 @@
 /**
  * Centralized affiliate link management for GlowGuide
- * Amazon Associates tag: glowguidelove-20
+ * Amazon Associates US tag: glowguidelove-20
+ * Amazon Associates CA tag: glowguidelo0a-20
  * Awin publisher ID: 2849591
  */
 
 const AMAZON_TAG = "glowguidelove-20";
+const AMAZON_CA_TAG = "glowguidelo0a-20";
 const AWIN_PUBLISHER_ID = "2849591";
 
 // CJ affiliate ID for Paula's Choice
@@ -15,12 +17,21 @@ const CJ_SUBID = "glowguide";
 const RAKUTEN_PUBLISHER_ID = "YEI5p3yFVoE";
 
 /**
- * Formats an Amazon product URL with the proper affiliate tag
+ * Formats an Amazon.com product URL with the US affiliate tag
  * @param asin - Amazon Standard Identification Number (10 characters)
  * @returns Full Amazon affiliate URL
  */
 export function amazonUrl(asin: string): string {
   return `https://www.amazon.com/dp/${asin}?tag=${AMAZON_TAG}`;
+}
+
+/**
+ * Formats an Amazon.ca product URL with the CA affiliate tag
+ * @param asin - Amazon Standard Identification Number (10 characters)
+ * @returns Full Amazon.ca affiliate URL
+ */
+export function amazonCaUrl(asin: string): string {
+  return `https://www.amazon.ca/dp/${asin}?tag=${AMAZON_CA_TAG}`;
 }
 
 /**

@@ -9560,6 +9560,418 @@ export const guides: Guide[] = [
       { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
     ],
   },
+  {
+    slug: "purging-vs-breakout",
+    title: "Purging vs breakout: how to tell the difference",
+    description:
+      "How to tell whether retinoids or acids are making you purge or breaking you out, how long purging usually lasts, and when to stop a product.",
+    eyebrow: "Actives",
+    intro:
+      "Purging vs breakout is the question people ask the week they start a retinoid or acid and new bumps show up. Purging is a short-lived traffic jam of clogged pores coming to the surface where you usually break out. A true breakout from irritation can look angrier, last longer, and show up in new places. This guide covers how to tell them apart, how long a purge often lasts, and when to stop. It pairs with [retinol routine for beginners](/guides/retinol-routine-for-beginners) and [acne skincare routine](/guides/acne-skincare-routine). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "What purging usually looks like",
+        paragraphs: [
+          "Purging tends to show up in the same zones you already get clogged pores or small whiteheads — often the T-zone or cheeks that congestion already visits.",
+          "It often starts within the first couple of weeks after you add a retinoid, AHA, or BHA that speeds cell turnover. The bumps are usually smaller and feel like a rush of old congestion, not a new cyst storm across the jaw overnight.",
+          "A short, quiet increase that calms as you keep a gentle schedule is more consistent with purging than with a product allergy.",
+          "If your skin is also peeling, burning, or turning diffusely red, you may be dealing with irritation on top of congestion — that is a signal to slow down, not to add another active.",
+        ],
+      },
+      {
+        heading: "What a breakout or bad reaction looks like",
+        paragraphs: [
+          "New spots in places you never break out, large painful cysts, or a spreading itchy rash are not classic purging stories.",
+          "Stinging that lasts after the product dries, swelling, or hives point toward irritation or allergy — stop the new product and see a clinician if it is severe.",
+          "If you stacked three new treatments in one week, you cannot blame “purge” alone. Strip back to cleanser, moisturizer, and sunscreen until the barrier feels calm.",
+          "Fungal acne–looking clusters, sudden facial infection signs, or eye involvement also belong with a clinician, not another online experiment.",
+        ],
+      },
+      {
+        heading: "How long purging lasts",
+        paragraphs: [
+          "Many people who do purge see the bump-up settle within a few weeks of a measured schedule — often discussed as roughly two to six weeks — if the product is otherwise tolerated.",
+          "If new inflammation is still climbing after about six to eight weeks of the same product at the same frequency, treat that as a stop-and-reassess signal, not a badge of honor.",
+          "“Push through for three months no matter what” is not a helpful rule when skin is painful, cracked, or infected-looking.",
+          "Photograph the same lighting once a week. Memory exaggerates both improvement and disaster.",
+        ],
+      },
+      {
+        heading: "When to stop a product",
+        paragraphs: [
+          "Stop if you get lasting burn, swelling, weeping, or a rash that spreads beyond your usual breakout map.",
+          "Pause if flaking turns into raw, shiny, stinging skin. That is barrier damage — repair first with a bland routine.",
+          "Cut frequency before quitting when the only issue is mild congestion in usual spots: every other night or two nights a week can be enough while you watch.",
+          "See a dermatologist for cystic flares, scarring acne, or anything that does not settle when you stop the new active.",
+        ],
+      },
+      {
+        heading: "A calmer starter plan",
+        paragraphs: [
+          "Introduce one turnover active at a time. Give it two quiet weeks before you add anything else strong.",
+          "Buffer with moisturizer. Use a pea-size of retinoid or a thin layer of acid — more product is not faster results.",
+          "Keep mornings boring: gentle cleanse, moisturizer, sunscreen. Night is where the new active lives until you know your skin.",
+          "CeraVe Resurfacing Retinol Serum is a common gentle retinoid starter on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). The Ordinary Glycolic Acid 7% Exfoliating Toner is a measured AHA option ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)) — not both on night one. Seal with CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "This page explains common patterns people use to tell purging from irritation. It is not a diagnosis and it cannot see your skin through a screen.",
+          "We do not invent purge timelines that guarantee clear skin by a calendar date.",
+          "Painful, scarring, or sudden widespread flares need clinical care.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [retinol routine for beginners](/guides/retinol-routine-for-beginners).",
+          "See [best retinol for beginners](/guides/best-retinol-for-beginners).",
+          "See [benzoyl peroxide and retinol](/guides/benzoyl-peroxide-and-retinol).",
+          "See [acne skincare routine](/guides/acne-skincare-routine).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Does every retinoid cause purging? No. Many people never purge and still get texture benefits slowly.",
+          "Is peeling the same as purging? No. Peeling is often dryness or overuse — moisturize and slow down.",
+          "Can BHA purge? Congestion can surface faster with leave-on salicylic acid for some people; watch duration and location the same way.",
+          "Take the quiz for a matched routine once your barrier feels calm. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "A simple acne-leaning set once you know which active you tolerate.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A quiet base while you introduce one treatment at a time.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "benzoyl-peroxide-and-retinol", label: "Benzoyl peroxide and retinol" },
+      { slug: "acne-skincare-routine", label: "Acne skincare routine" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+    ],
+  },
+  {
+    slug: "pitted-acne-scars-vs-dark-marks",
+    title: "Pitted acne scars vs dark marks",
+    description:
+      "How to tell atrophic or pitted acne scars from PIH and PIE marks, what skincare can and cannot change, and when to see a dermatologist.",
+    eyebrow: "Acne marks",
+    intro:
+      "Pitted acne scars vs dark marks are two different leftovers after breakouts. Flat brown PIH or pink/red PIE marks live in color. Atrophic or pitted scars change the surface shape of the skin. Skincare can support the look of tone and texture over time for marks. It cannot fill true pits the way people hope a serum will. This guide explains the difference, what over-the-counter habits can do, and why pitted scars need a dermatologist — without recommending specific procedures. It links [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [dark spots routine](/guides/dark-spots-routine). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Color marks: PIH and PIE",
+        paragraphs: [
+          "Post-inflammatory hyperpigmentation (PIH) looks flat and brown or darker than your usual tone. It is pigment left after inflammation.",
+          "Post-inflammatory erythema (PIE) looks flat and pink, red, or purple. It is leftover color from vessels and inflammation, not a hole in the skin.",
+          "Both sit on a surface that still feels mostly level when you run a fingertip across it in sidelight.",
+          "Daily sunscreen matters for both. UV can keep pigment looking louder while you wait for calm.",
+        ],
+      },
+      {
+        heading: "Pitted or atrophic scars",
+        paragraphs: [
+          "Atrophic scars include ice-pick, boxcar, and rolling types. They look like dents, narrow pits, or broader depressions.",
+          "Sidelight and makeup settling into the dip often make them more obvious than a phone flash selfie.",
+          "If the fingertip feels a true indentation, you are past “just a dark mark.” Color products alone will not level the surface.",
+          "We will not recommend lasers, peels, fillers, or any procedure list here. Those decisions belong with a dermatologist who can examine your skin in person.",
+        ],
+      },
+      {
+        heading: "What skincare can help",
+        paragraphs: [
+          "For the look of PIH, consistent SPF plus patience, plus optional tone-support ingredients such as azelaic acid, vitamin C, niacinamide, or alpha arbutin, can support fading for some people. See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
+          "The Ordinary Alpha Arbutin 2% + HA is a simple watery tone serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). The Ordinary Azelaic Acid Suspension 10% is a common leave-on option ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). EltaMD UV Clear Broad-Spectrum SPF 46 is a daytime finish many acne-prone faces tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
+          "For PIE, gentle barrier care and avoiding new inflammation often matter as much as chasing every brightening bottle.",
+          "Retinoids may support the look of texture over long use for some people, but they are not a pit eraser and they need a slow schedule — see [best retinol for beginners](/guides/best-retinol-for-beginners).",
+        ],
+      },
+      {
+        heading: "What skincare cannot fix",
+        paragraphs: [
+          "True pitted scars are structural. Creams do not rebuild missing collagen volume the way marketing captions imply.",
+          "We do not invent before-and-after guarantees, filler equivalents in a dropper, or “dissolve scar tissue at home” claims.",
+          "If dents bother you, book a dermatologist. Ask what is realistic for your scar type. Skip procedure shopping lists from strangers online.",
+          "Keep treating active acne so new scars do not stack while you wait for color marks to fade.",
+        ],
+      },
+      {
+        heading: "A simple mark-care frame",
+        paragraphs: [
+          "Stop picking. New trauma creates new color and new dents.",
+          "Morning: gentle cleanse if needed, optional tone serum, moisturizer, SPF.",
+          "Night: gentle cleanse, one treatment you tolerate, moisturizer. Do not stack acid, retinoid, and azelaic on week one.",
+          "Buffer with CeraVe Moisturizing Cream when dryness shows up ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "This guide helps you sort color marks from surface dents. It is not a scar diagnosis or a treatment plan.",
+          "Melasma, changing moles, or sudden pigment changes need clinical evaluation.",
+          "See a dermatologist for pitted scars, scarring acne, or anything painful or spreading.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
+          "See [dark spots routine](/guides/dark-spots-routine).",
+          "See [acne skincare routine](/guides/acne-skincare-routine).",
+          "See [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can vitamin C erase ice-pick scars? No. It may support the look of tone; pits need clinical discussion.",
+          "How long do dark marks take? Months is common — sunscreen speeds honesty more than panic shopping.",
+          "Is PIE the same as a scar? It is leftover color, not a depression, though both can coexist.",
+          "Take the quiz for a routine match around active acne and tone goals. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-darkspots-clinical",
+        title: "A tone-focused clinical path",
+        blurb: "When flat color marks are the main shopping story.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When preventing new marks starts with quieter active acne.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
+      { slug: "dark-spots-routine", label: "Dark spots routine" },
+      { slug: "acne-skincare-routine", label: "Acne skincare routine" },
+      { slug: "best-azelaic-acid-for-beginners", label: "Best azelaic acid for beginners" },
+      { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+    ],
+  },
+  {
+    slug: "makeup-over-red-dry-skin",
+    title: "Makeup over red, dry skin",
+    description:
+      "How to prep red, dry skin for makeup: barrier-first skincare, tinted SPF or tinted moisturizer versus foundation, and how to avoid clinging and flaking.",
+    eyebrow: "Makeup & skin",
+    intro:
+      "Makeup over red, dry skin fails when the base is still stinging or flaking. Prep comes first: calm cleanser, cream, and sunscreen — then a sheer tinted SPF or tinted moisturizer before you reach for full foundation. This guide covers a simple prep routine, coverage choices, and habits that reduce clinging. It links [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Calm the skin before you cover it",
+        paragraphs: [
+          "If your face burns with water, skip makeup that day. Repair first with the calm guide: [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin).",
+          "Use lukewarm water and a non-foaming cleanser. CeraVe Hydrating Facial Cleanser is a cream option on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MSSDEPK?tag=glowguidelove-20)).",
+          "Pat dry. Apply a plain moisturizer and wait a few minutes so it settles. CeraVe Moisturizing Cream is a reliable buffer ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+          "Do not debut a new acid, retinoid, or fragrance-heavy primer on a red morning. Makeup will only advertise the sting.",
+        ],
+      },
+      {
+        heading: "Tinted SPF or tinted moisturizer vs foundation",
+        paragraphs: [
+          "Tinted sunscreen softens cast and adds sheer evening — it is still sunscreen first. EltaMD UV Physical SPF 41 is a mineral-tinted option on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)). See also [best tinted sunscreen](/guides/best-tinted-sunscreen).",
+          "Tinted moisturizer or a light skin tint gives a bit more coverage than SPF alone without the weight of full foundation — useful when dryness makes thick base crack.",
+          "Foundation is optional on flare days. Full coverage on flaking cheeks often looks patchy by lunch. Spot-conceal only where you need it.",
+          "If mineral filters feel chalky, a lightweight lotion SPF under a sheer tint can work better than forcing a thick tinted mineral you will scrub off. La Roche-Posay Anthelios UV Hydra SPF 50 is a lotion option ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "How to stop clinging and flaking",
+        paragraphs: [
+          "Moisturize, wait, then apply thin layers. Rubbing wet cream into powder makeup creates pills.",
+          "Use a damp sponge or clean fingers to press product on dry patches instead of dragging a dry brush across flakes.",
+          "Skip matte primers and alcohol-heavy setting sprays while the barrier is angry.",
+          "Set only the T-zone if you need it. Powder on dry cheeks highlights texture.",
+          "Remove gently at night with a balm or cream cleanser — not a harsh scrub. Vanicream Gentle Facial Cleanser is a free-of-many-irritants wash ([shop on Amazon](https://www.amazon.com/dp/B00QY1XZ4W?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "A short red-day makeup map",
+        paragraphs: [
+          "Cleanse or rinse. Moisturizer. Wait five minutes.",
+          "Apply tinted SPF or lotion SPF plus a sheer tint. Press, do not buff aggressively.",
+          "Conceal only leftover spots. Skip contour and heavy powder.",
+          "Carry moisturizer for midday tightness — dab, then a tiny refresh of tint if needed.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Makeup can camouflage redness. It does not treat rosacea, eczema, or barrier disease.",
+          "We do not invent shade matches or “foundation that heals flares” claims.",
+          "See a clinician for painful, eye-related, or spreading facial redness.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin).",
+          "See [best tinted sunscreen](/guides/best-tinted-sunscreen).",
+          "See [best mineral sunscreen for sensitive skin](/guides/best-mineral-sunscreen-for-sensitive-skin).",
+          "See [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Should I exfoliate before makeup on dry days? Usually no — flakes need moisture, not more scrubbing.",
+          "Can I skip moisturizer under tinted SPF? Rarely a good idea when redness and dryness travel together.",
+          "Is foundation banned forever? No — reintroduce when skin is quiet, in thin layers.",
+          "Take the quiz for a calm routine match. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A quiet base when redness and dryness show up together.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "Richer cream support when dryness is the main complaint under makeup.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+      { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
+      { slug: "best-mineral-sunscreen-for-sensitive-skin", label: "Best mineral sunscreen for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free sensitive routine" },
+    ],
+  },
+  {
+    slug: "azelaic-acid-and-vitamin-c",
+    title: "Azelaic acid and vitamin C: can you use them together?",
+    description:
+      "Whether and how to layer azelaic acid and vitamin C, AM/PM split versus the same routine, and beginner product picks.",
+    eyebrow: "Actives",
+    intro:
+      "Azelaic acid and vitamin C are a common pair for the look of uneven tone and dullness. Many people can use both once each product is tolerated alone. The safest beginner default is an AM/PM split; same-routine layering is optional after a quiet week. This guide covers how to layer, who should wait, and beginner picks. It pairs with our ingredient checker page for [azelaic acid and vitamin C](/tools/ingredient-checker/azelaic-acid-and-vitamin-c) and [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Can you use them together?",
+        paragraphs: [
+          "Yes for many people with a healthy barrier. Our checker lists this pair as fine together with a careful routine tip — see [azelaic acid and vitamin C](/tools/ingredient-checker/azelaic-acid-and-vitamin-c).",
+          "“Fine together” still means introduce one first. Two new bottles on day one makes it hard to know what stung.",
+          "If your skin is mid-flare, peeling, or freshly over-exfoliated, pause both strong experiments and repair first.",
+          "Pregnancy or nursing questions about any active belong with your clinician — not a shopping guide.",
+        ],
+      },
+      {
+        heading: "AM/PM split vs same routine",
+        paragraphs: [
+          "Beginner default: vitamin C in the morning under moisturizer and SPF; azelaic acid at night after cleansing. Or swap if mornings already feel crowded.",
+          "Same-routine option once both are quiet alone: thin vitamin C first, then azelaic acid, then moisturizer. Mornings end with sunscreen.",
+          "If either product stings when stacked, go back to the split. Comfort beats a complicated layer diagram.",
+          "Do not also add a new retinoid or strong AHA in the same week you debut this pair.",
+        ],
+      },
+      {
+        heading: "Beginner picks",
+        paragraphs: [
+          "The Ordinary Azelaic Acid Suspension 10% — best budget azelaic leave-on on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). Use a thin layer.",
+          "CeraVe Skin Brightening Vitamin C Serum — best drugstore vitamin C with ceramides for cushioned mornings ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)).",
+          "The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% — best lower-percentage L-ascorbic option with tone support ([shop on Amazon](https://www.amazon.com/dp/B09SGTWSSD?tag=glowguidelove-20)). Expect a slightly oily feel for a moment; it is a water-free formula.",
+          "Paula's Choice C15 Super Booster — stronger mid-range vitamin C via our CJ helper on paulaschoice.com first, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B00EYVSOKY?tag=glowguidelove-20)) when you already tolerate a gentler C.",
+          "EltaMD UV Clear Broad-Spectrum SPF 46 — daytime finish after morning actives ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)). Seal dry nights with CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "A two-week starter plan",
+        paragraphs: [
+          "Days 1 to 3: patch-test azelaic on the jaw at night.",
+          "Days 4 to 7: azelaic a few nights; mornings stay cleanser, moisturizer, SPF only.",
+          "Days 8 to 10: add vitamin C mornings three times while azelaic continues on alternate nights.",
+          "Days 11 to 14: if calm, keep the split — or try one same-morning stack with moisturizer and SPF. Photograph in the same light.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) and Paula's Choice via CJ may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Azelaic acid and vitamin C may support the look of tone and dullness for some people. They are not prescription pigment protocols or rosacea cures.",
+          "We do not invent clearance percentages or guaranteed week-two glow.",
+          "See a clinician for melasma, painful redness, or reactions that do not settle when you stop.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See the checker: [azelaic acid and vitamin C](/tools/ingredient-checker/azelaic-acid-and-vitamin-c).",
+          "See [azelaic acid routine for beginners](/guides/azelaic-acid-routine-for-beginners).",
+          "See [best vitamin C serum for beginners](/guides/best-vitamin-c-serum-for-beginners).",
+          "See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Which goes first in the same routine? Usually vitamin C, then azelaic, then moisturizer and SPF.",
+          "Can I use both every day immediately? Better to earn daily use after a quiet introduction.",
+          "Does vitamin C cancel azelaic? Not in mainstream routine guidance — irritation from stacking too fast is the bigger risk.",
+          "Take the quiz for a full routine match. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-darkspots-clinical",
+        title: "A tone-focused clinical path",
+        blurb: "When uneven tone is the main reason you want this pair.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A quieter frame when redness sensitivity travels with tone goals.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "azelaic-acid-routine-for-beginners", label: "Azelaic acid routine for beginners" },
+      { slug: "best-azelaic-acid-for-beginners", label: "Best azelaic acid for beginners" },
+      { slug: "best-vitamin-c-serum-for-beginners", label: "Best vitamin C serum for beginners" },
+      { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
+      { slug: "how-to-layer-niacinamide-and-vitamin-c", label: "How to layer niacinamide and vitamin C" },
+    ],
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
