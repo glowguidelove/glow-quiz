@@ -1182,10 +1182,23 @@ export const seoPairPages: SeoPairPage[] = [
     a: "azelaic-acid",
     b: "vitamin-c",
     relatedGuideSlugs: [
+      "azelaic-acid-and-vitamin-c",
       "azelaic-acid-routine-for-beginners",
-      "dark-spots-routine",
-      "how-to-fade-acne-dark-spots",
+      "best-azelaic-acid-for-beginners",
       "best-vitamin-c-serum-for-beginners",
+      "how-to-fade-acne-dark-spots",
+    ],
+    faqs: [
+      {
+        question: "Should I use azelaic acid and vitamin C in the same routine?",
+        answer:
+          "Many people can once both are tolerated alone. The safer beginner default is vitamin C in the morning and azelaic acid at night, or the reverse if mornings feel crowded. Same-routine layering (vitamin C first, then azelaic, then moisturizer and SPF) is optional after a quiet week on each product.",
+      },
+      {
+        question: "Which goes on first if I layer them together?",
+        answer:
+          "Use the thinner watery vitamin C serum first, then azelaic acid, then moisturizer. Finish mornings with sunscreen. If either stings, split AM/PM instead of stacking.",
+      },
     ],
     productRecs: [
       {
