@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next";
+import { dupes } from "@/data/dupes";
 import { guides } from "@/data/guides";
 import { routineProfiles } from "@/data/products";
 import { getAllSeoPairs } from "@/lib/ingredient-checker";
@@ -34,6 +35,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/guides`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/dupes`,
       lastModified,
       changeFrequency: "weekly",
       priority: 0.8,
@@ -84,6 +91,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const dupePages: MetadataRoute.Sitemap = dupes.map((dupe) => ({
+    url: `${BASE_URL}/dupes/${dupe.slug}`,
+    lastModified,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
   const routinePages: MetadataRoute.Sitemap = [
     {
       url: `${BASE_URL}/routines`,
@@ -110,6 +124,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticPages,
     ...toolPairPages,
     ...guidePages,
+    ...dupePages,
     ...routinePages,
     ...resultPages,
   ];
