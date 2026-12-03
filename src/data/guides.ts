@@ -900,7 +900,7 @@ export const guides: Guide[] = [
         heading: "What works",
         paragraphs: [
           "Salicylic acid is the most effective treatment for closed comedones. It is oil-soluble, which means it can get inside the pore and dissolve the oil and dead skin that are clogging it. Congestion that also looks flat and dull is covered in [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin). Use a 2% salicylic acid leave-on treatment, not a cleanser. Cleansers rinse off too fast to do much.",
-          "Paula's Choice 2% BHA Liquid Exfoliant is the most recommended product for this. Apply it at night after cleansing, before moisturizer. Use a cotton pad or clean hands, and let it dry before you move to the next step. Start with twice a week for the first week, then move to every other night if your skin tolerates it.",
+          "Paula's Choice 2% BHA Liquid Exfoliant is the most recommended product for this ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html); [also on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)). Apply it at night after cleansing, before moisturizer. Use a cotton pad or clean hands, and let it dry before you move to the next step. Start with twice a week for the first week, then move to every other night if your skin tolerates it.",
           "A gentle cleanser in the morning and at night is enough. You do not need a scrub or a foaming wash that makes your face feel tight. That tightness is your barrier being stripped, and a weak barrier makes the bumps worse because your skin overproduces oil to compensate.",
         ],
       },
@@ -924,8 +924,8 @@ export const guides: Guide[] = [
         heading: "What to pair it with",
         paragraphs: [
           "Keep the routine simple while you are clearing the bumps. Use a gentle cleanser, the salicylic acid at night, a light moisturizer, and sunscreen in the morning. That is it. No extra serums, no toners, no clay masks. The more you add, the harder it is to tell what is helping.",
-          "If your skin is oily, you can add niacinamide in the morning to control sebum production. The Ordinary's Niacinamide 10% + Zinc 1% is the budget pick. Apply it after cleansing and before moisturizer. Do not use it at the same time as the salicylic acid. Morning niacinamide and night BHA is the safer split.",
-          "Sunscreen is not optional. Salicylic acid makes your skin more sensitive to the sun, and skipping SPF can lead to dark marks where the bumps were. Use a lightweight, oil-free sunscreen like EltaMD UV Clear SPF 46 or a drugstore option like Neutrogena Clear Face SPF 55.",
+          "If your skin is oily, you can add niacinamide in the morning to control sebum production. The Ordinary's Niacinamide 10% + Zinc 1% is the budget pick ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Apply it after cleansing and before moisturizer. Do not use it at the same time as the salicylic acid. Morning niacinamide and night BHA is the safer split.",
+          "Sunscreen is not optional. Salicylic acid makes your skin more sensitive to the sun, and skipping SPF can lead to dark marks where the bumps were. Use a lightweight, oil-free sunscreen like EltaMD UV Clear SPF 46 ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)) or a drugstore option like Neutrogena Clear Face SPF 55.",
         ],
       },
       {
@@ -961,6 +961,12 @@ export const guides: Guide[] = [
           "Can I use it with a retinoid? Yes, but not at first. Start the salicylic acid alone and give your skin four to six weeks to adjust. Once you are using it three or four nights a week without irritation, you can add a retinoid on alternating nights. If that works well for a few weeks, you can try using the salicylic acid in the morning and the retinoid at night. Some people can tolerate both in the same routine. Some cannot. Test slowly.",
           "What if my skin purges? A mild purge is normal. If you have clogged pores, the salicylic acid will bring that congestion to the surface faster than it would have surfaced on its own. That can look like a cluster of small whiteheads or a rough texture for a week or two. That is not a bad reaction. It is the product working. If you get large, painful cysts, a spreading rash, or severe redness, stop using it and see a dermatologist. That is not a purge. That is irritation or an allergy.",
           "Can I use a clay mask to speed up the process? Clay masks can help absorb excess oil on the surface, but they do not reach the clog inside a closed comedone. If you want to use a clay mask once a week as a maintenance step after your skin clears, that is fine. But do not use it as a treatment while you are trying to clear the bumps. The salicylic acid is the treatment. The mask is optional.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
         ],
       },
     ],
@@ -1005,7 +1011,7 @@ export const guides: Guide[] = [
         heading: "Drugstore options that work",
         paragraphs: [
           "The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% is a budget pick that uses L-ascorbic acid at a lower strength. The 8% concentration is gentler than the usual 10% to 20%, which makes it a good starting point if you have never used vitamin C before. It also includes alpha arbutin, which is a brightening ingredient that pairs well with vitamin C. The texture is slightly gritty because L-ascorbic acid does not dissolve smoothly in water-based serums, but it absorbs within a minute or two. This is widely available on Amazon.",
-          "CeraVe Skin Renewing Vitamin C Serum uses a stabilized form of vitamin C along with ceramides and hyaluronic acid. It is gentler than pure L-ascorbic acid and less likely to sting. The packaging is opaque, which protects the serum from light. It is a good option if you want a vitamin C serum that also hydrates and supports your skin barrier. The price is usually around twenty to thirty dollars at drugstores.",
+          "CeraVe Skin Renewing Vitamin C Serum uses a stabilized form of vitamin C along with ceramides and hyaluronic acid. It is gentler than pure L-ascorbic acid and less likely to sting. The packaging is opaque, which protects the serum from light. It is a good option if you want a vitamin C serum that also hydrates and supports your skin barrier ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)). The price is usually around twenty to thirty dollars at drugstores.",
           "Neutrogena Rapid Tone Repair Vitamin C Serum Capsules come in single-use capsules that keep the serum fresh until you use it. That solves the oxidation problem because you are not opening and closing the same bottle for weeks. Each capsule has enough serum for one application. The form of vitamin C is not disclosed on the label, but the capsule format keeps it stable. This is a good option if you are concerned about your serum oxidizing before you finish the bottle.",
           "The Inkey List 15% Vitamin C and EGF Serum uses a stable form of vitamin C along with epidermal growth factor. It is in a pump bottle that limits air exposure. The texture is smooth and absorbs quickly. It is priced around fifteen dollars, which makes it one of the more affordable options that still uses a reasonable concentration of vitamin C.",
         ],
@@ -1053,6 +1059,12 @@ export const guides: Guide[] = [
           "Can I use it with niacinamide? Yes. The old claim that vitamin C and niacinamide do not work together has been debunked. They can be layered in the same routine without any negative interaction. Use the vitamin C first, wait for it to absorb, then apply the niacinamide. Or use one in the morning and the other at night.",
           "Can I use it with a retinoid? Yes, but not at first. Start the vitamin C alone and give your skin four to six weeks to adjust. Once you are using it every day without irritation, you can add a retinoid at night. If that works well for a few weeks, you can try using the vitamin C in the morning and the retinoid at night. Some people can tolerate both. Some cannot. Test slowly.",
           "What if I am pregnant or nursing? Most dermatologists say that topical vitamin C is safe during pregnancy and breastfeeding, but check with your doctor first. Every pregnancy is different, and your doctor knows your situation better than a skincare guide does.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
         ],
       },
     ],
@@ -1193,10 +1205,10 @@ export const guides: Guide[] = [
       {
         heading: "Fungal acne safe product options",
         paragraphs: [
-          "Vanicream Gentle Facial Cleanser is a simple, fungal acne safe cleanser. It has no oils, no fatty acids, and no ferments. It is gentle enough for sensitive skin and rinses off without leaving a film. It is widely available at drugstores and online.",
-          "Neutrogena Hydro Boost Water Gel is a lightweight, oil-free moisturizer with hyaluronic acid. It has no oils or heavy fatty acids, and it absorbs quickly without leaving a greasy finish. It is fungal acne safe and works well for oily or combination skin.",
-          "EltaMD UV Clear SPF 46 is an oil-free sunscreen with niacinamide. It is fungal acne safe, does not clog pores, and works well under makeup. It is more expensive than drugstore sunscreens, but it is worth it if you are struggling with fungal acne and need a sunscreen that will not make it worse.",
-          "The Ordinary Niacinamide 10% + Zinc 1% is a fungal acne safe serum that helps control oil and calm inflammation. Niacinamide is good for fungal acne because it regulates sebum production, which makes your skin less hospitable to yeast. Apply it after cleansing and before moisturizer.",
+          "Vanicream Gentle Facial Cleanser is a simple, fungal acne safe cleanser. It has no oils, no fatty acids, and no ferments. It is gentle enough for sensitive skin and rinses off without leaving a film ([shop on Amazon](https://www.amazon.com/dp/B00QY1XZ4W?tag=glowguidelove-20)).",
+          "Neutrogena Hydro Boost Water Gel is a lightweight, oil-free moisturizer with hyaluronic acid. It has no oils or heavy fatty acids, and it absorbs quickly without leaving a greasy finish. It is fungal acne safe and works well for oily or combination skin ([shop on Amazon](https://www.amazon.com/dp/B00NR1YQHM?tag=glowguidelove-20)).",
+          "EltaMD UV Clear SPF 46 is an oil-free sunscreen with niacinamide. It is fungal acne safe, does not clog pores, and works well under makeup. It is more expensive than drugstore sunscreens, but it is worth it if you are struggling with fungal acne and need a sunscreen that will not make it worse ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
+          "The Ordinary Niacinamide 10% + Zinc 1% is a fungal acne safe serum that helps control oil and calm inflammation. Niacinamide is good for fungal acne because it regulates sebum production, which makes your skin less hospitable to yeast. Apply it after cleansing and before moisturizer ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)).",
         ],
       },
       {
@@ -1239,6 +1251,12 @@ export const guides: Guide[] = [
           "Can I use niacinamide? Yes. Niacinamide is fungal acne safe and helps regulate oil production. That makes your skin less hospitable to yeast. Use it in the morning after cleansing and before moisturizer.",
           "Can I use hyaluronic acid? Yes. Hyaluronic acid is fungal acne safe and hydrates without adding oil. Apply it to damp skin after cleansing, then follow with your moisturizer.",
           "What if my fungal acne does not clear after treatment? See your dermatologist. Persistent fungal acne can mean the antifungal is not strong enough, the diagnosis is wrong, or there is an underlying issue that needs medical treatment. Do not keep trying over-the-counter products for months if they are not working.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
         ],
       },
     ],
@@ -1461,9 +1479,9 @@ export const guides: Guide[] = [
       {
         heading: "Best mineral sunscreens for sensitive skin",
         paragraphs: [
-          "EltaMD UV Clear Broad-Spectrum SPF 46 is a top pick for sensitive, acne-prone skin. It has 9% zinc oxide, niacinamide, and hyaluronic acid. It is oil-free, fragrance-free, and dries down to a smooth, non-greasy finish. The niacinamide calms redness, which makes it good for rosacea-prone skin. It does leave a slight white cast on very dark skin, but it is minimal compared to most mineral sunscreens. Available on Amazon and Dermstore.",
-          "CeraVe Hydrating Mineral Sunscreen SPF 30 has zinc oxide and titanium dioxide, plus ceramides and hyaluronic acid. It is fragrance-free, paraben-free, and formulated for sensitive skin. The texture is thicker than EltaMD, so it works better for dry or normal skin than oily skin. It leaves a mild white cast that fades within a few minutes. Widely available at drugstores and on Amazon.",
-          "La Roche-Posay Anthelios Mineral Sunscreen SPF 50 is a lightweight, tinted mineral sunscreen with zinc oxide and titanium dioxide. The tint helps reduce the white cast, which makes it a good option if you have medium or dark skin. It is fragrance-free, paraben-free, and water-resistant for up to 40 minutes. The finish is slightly dewy, so it works for dry or normal skin. Available at drugstores and on Amazon.",
+          "EltaMD UV Clear Broad-Spectrum SPF 46 is a top pick for sensitive, acne-prone skin. It has 9% zinc oxide, niacinamide, and hyaluronic acid. It is oil-free, fragrance-free, and dries down to a smooth, non-greasy finish. The niacinamide calms redness, which makes it good for rosacea-prone skin. It does leave a slight white cast on very dark skin, but it is minimal compared to most mineral sunscreens ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)).",
+          "CeraVe Hydrating Mineral Sunscreen SPF 30 has zinc oxide and titanium dioxide, plus ceramides and hyaluronic acid. It is fragrance-free, paraben-free, and formulated for sensitive skin. The texture is thicker than EltaMD, so it works better for dry or normal skin than oily skin. It leaves a mild white cast that fades within a few minutes ([shop on Amazon](https://www.amazon.com/dp/B07KL5K96X?tag=glowguidelove-20)).",
+          "La Roche-Posay Anthelios Mineral Sunscreen SPF 50 is a lightweight, tinted mineral sunscreen with zinc oxide and titanium dioxide. The tint helps reduce the white cast, which makes it a good option if you have medium or dark skin. It is fragrance-free, paraben-free, and water-resistant for up to 40 minutes. The finish is slightly dewy, so it works for dry or normal skin ([shop on Amazon](https://www.amazon.com/dp/B007U54P36?tag=glowguidelove-20)).",
           "Blue Lizard Sensitive Mineral Sunscreen SPF 30+ has zinc oxide and titanium dioxide in a fragrance-free, paraben-free formula. It is formulated for sensitive skin and eczema-prone skin. The texture is thick and takes a minute to blend in, but it does not leave a heavy white cast once it absorbs. It is water-resistant for up to 80 minutes, which makes it a good option for outdoor activities. Available on Amazon.",
         ],
       },
@@ -1512,6 +1530,12 @@ export const guides: Guide[] = [
           "What is the difference between SPF 30 and SPF 50? SPF 30 blocks about 97% of UVB rays. SPF 50 blocks about 98%. That difference is small, but SPF 50 gives you a little more room for error if you apply less than the recommended amount. Use at least SPF 30, and go higher if you burn easily or spend a lot of time outside.",
         ],
       },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
     ],
     routines: [
       {
@@ -1553,10 +1577,10 @@ export const guides: Guide[] = [
       {
         heading: "Best cleansers for oily acne-prone skin",
         paragraphs: [
-          "CeraVe Foaming Facial Cleanser is a top pick for oily, acne-prone skin. It has ceramides, niacinamide, and hyaluronic acid, and it foams lightly without stripping your skin. It is fragrance-free, non-comedogenic, and rinses off cleanly. It is gentle enough to use twice a day, and it works well with leave-on acne treatments. This is widely available at drugstores and on Amazon.",
-          "La Roche-Posay Effaclar Purifying Foaming Gel is a gel cleanser formulated for oily, acne-prone skin. It has zinc pidolate, which helps control oil, and it foams lightly without drying your skin. It is fragrance-free, paraben-free, and soap-free. It is slightly more expensive than CeraVe, but the formula is gentler if your skin is very reactive. Available at drugstores and on Amazon.",
-          "Neutrogena Oil-Free Acne Wash is a budget option with 2% salicylic acid. The salicylic acid helps with breakouts, but most of it rinses off before it can do much. This is best as a second cleanser if you wore water-resistant sunscreen or heavy makeup, or as a one-minute mask that you leave on for a minute before rinsing. It is fragrance-free and widely available. On Amazon.",
-          "Vanicream Gentle Facial Cleanser is the gentlest option. It is a creamy, non-foaming cleanser with no actives, no fragrance, and no irritants. It is formulated for very sensitive skin, but it works for oily skin that has been over-stripped by harsh cleansers. If your skin is tight, red, or stinging, this is the cleanser to use while your barrier repairs. Once your skin feels normal, you can switch to a foaming cleanser if you prefer. Available on Amazon.",
+          "CeraVe Foaming Facial Cleanser is a top pick for oily, acne-prone skin. It has ceramides, niacinamide, and hyaluronic acid, and it foams lightly without stripping your skin. It is fragrance-free, non-comedogenic, and rinses off cleanly. It is gentle enough to use twice a day, and it works well with leave-on acne treatments ([shop on Amazon](https://www.amazon.com/dp/B00NQ3463K?tag=glowguidelove-20)).",
+          "La Roche-Posay Effaclar Purifying Foaming Gel is a gel cleanser formulated for oily, acne-prone skin. It has zinc pidolate, which helps control oil, and it foams lightly without drying your skin. It is fragrance-free, paraben-free, and soap-free. It is slightly more expensive than CeraVe, but the formula is gentler if your skin is very reactive ([shop on Amazon](https://www.amazon.com/dp/B002P3L99G?tag=glowguidelove-20)).",
+          "Neutrogena Oil-Free Acne Wash is a budget option with 2% salicylic acid. The salicylic acid helps with breakouts, but most of it rinses off before it can do much. This is best as a second cleanser if you wore water-resistant sunscreen or heavy makeup, or as a one-minute mask that you leave on for a minute before rinsing. It is fragrance-free and widely available ([shop on Amazon](https://www.amazon.com/dp/B00UOLH5XK?tag=glowguidelove-20)).",
+          "Vanicream Gentle Facial Cleanser is the gentlest option. It is a creamy, non-foaming cleanser with no actives, no fragrance, and no irritants. It is formulated for very sensitive skin, but it works for oily skin that has been over-stripped by harsh cleansers. If your skin is tight, red, or stinging, this is the cleanser to use while your barrier repairs. Once your skin feels normal, you can switch to a foaming cleanser if you prefer ([shop on Amazon](https://www.amazon.com/dp/B00QY1XZ4W?tag=glowguidelove-20)).",
         ],
       },
       {
@@ -1581,8 +1605,8 @@ export const guides: Guide[] = [
         heading: "What to pair with your cleanser",
         paragraphs: [
           "After cleansing, apply a leave-on treatment if you use one. For oily, acne-prone skin, that is usually a salicylic acid serum or a benzoyl peroxide treatment. Apply it to clean, dry skin, wait for it to dry, then follow with moisturizer. The treatment is what clears your acne, not the cleanser.",
-          "Use an oil-free moisturizer after your treatment. Even oily skin needs moisturizer. Skipping it does not make you less oily. It just leaves your barrier weak, and a weak barrier makes your skin produce more oil. CeraVe PM Facial Moisturizing Lotion or Neutrogena Hydro Boost Water Gel are both good options.",
-          "Use sunscreen every morning. Many acne treatments make your skin more sensitive to the sun, and skipping SPF will cause more sun damage than you would get without the treatment. Use a lightweight, oil-free sunscreen like EltaMD UV Clear SPF 46 or Neutrogena Clear Face SPF 55.",
+          "Use an oil-free moisturizer after your treatment. Even oily skin needs moisturizer. Skipping it does not make you less oily. It just leaves your barrier weak, and a weak barrier makes your skin produce more oil. CeraVe PM Facial Moisturizing Lotion ([shop on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)) or Neutrogena Hydro Boost Water Gel ([shop on Amazon](https://www.amazon.com/dp/B00NR1YQHM?tag=glowguidelove-20)) are both good options.",
+          "Use sunscreen every morning. Many acne treatments make your skin more sensitive to the sun, and skipping SPF will cause more sun damage than you would get without the treatment. Use a lightweight, oil-free sunscreen like EltaMD UV Clear SPF 46 ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)) or Neutrogena Clear Face SPF 55.",
         ],
       },
       {
@@ -1599,6 +1623,12 @@ export const guides: Guide[] = [
           "Can I use an oil cleanser if I have oily skin? Yes, but only as a first cleanse to remove sunscreen or makeup. Follow it with a foaming cleanser to remove any residue. Oil cleansers alone can leave a film that clogs pores on oily skin.",
           "What if my cleanser makes me break out? Stop using it. Some cleansers have ingredients that clog pores, especially if they are cream-based or have heavy oils. Switch to a simple, foaming cleanser like CeraVe Foaming Facial Cleanser or Vanicream Gentle Facial Cleanser.",
           "Can I use bar soap? No. Bar soaps are too harsh for facial skin, and they usually have a high pH that disrupts your skin barrier. Use a facial cleanser formulated for your face, not a bar of soap.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
         ],
       },
     ],
@@ -1652,16 +1682,16 @@ export const guides: Guide[] = [
       {
         heading: "How to pick products",
         paragraphs: [
-          "For cleanser, look for fragrance-free, gentle formulas that rinse off without leaving your face tight. CeraVe Hydrating Facial Cleanser is a good budget pick for dry or normal skin. CeraVe Foaming Facial Cleanser is a good pick for oily or combination skin. Both are fragrance-free, non-comedogenic, and widely available on Amazon. If you want a simplified Korean starter set instead, a five-step K-beauty routine covers the same basics with an essence step.",
-          "For moisturizer, look for fragrance-free, oil-free formulas if your skin is oily, or richer creams if your skin is dry. CeraVe PM Facial Moisturizing Lotion is a good budget pick for oily or combination skin. CeraVe Moisturizing Cream is a good pick for dry or normal skin. Both have ceramides and hyaluronic acid, and they are widely available.",
-          "For sunscreen, look for at least SPF 30, broad-spectrum protection, and a finish that works for your skin type. EltaMD UV Clear SPF 46 is a top pick for oily, acne-prone skin. CeraVe Hydrating Mineral Sunscreen SPF 30 is a good pick for dry or sensitive skin. EltaMD is available on Amazon and Dermstore. CeraVe is at drugstores and on Amazon. If those are out of your budget, Neutrogena and La Roche-Posay have good drugstore options.",
+          "For cleanser, look for fragrance-free, gentle formulas that rinse off without leaving your face tight. CeraVe Hydrating Facial Cleanser is a good budget pick for dry or normal skin ([shop on Amazon](https://www.amazon.com/dp/B01MSSDEPK?tag=glowguidelove-20)). CeraVe Foaming Facial Cleanser is a good pick for oily or combination skin ([shop on Amazon](https://www.amazon.com/dp/B00NQ3463K?tag=glowguidelove-20)). Both are fragrance-free, non-comedogenic, and widely available on Amazon. If you want a simplified Korean starter set instead, a five-step K-beauty routine covers the same basics with an essence step.",
+          "For moisturizer, look for fragrance-free, oil-free formulas if your skin is oily, or richer creams if your skin is dry. CeraVe PM Facial Moisturizing Lotion is a good budget pick for oily or combination skin ([shop on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)). CeraVe Moisturizing Cream is a good pick for dry or normal skin ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)). Both have ceramides and hyaluronic acid, and they are widely available.",
+          "For sunscreen, look for at least SPF 30, broad-spectrum protection, and a finish that works for your skin type. EltaMD UV Clear SPF 46 is a top pick for oily, acne-prone skin ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)). CeraVe Hydrating Mineral Sunscreen SPF 30 is a good pick for dry or sensitive skin ([shop on Amazon](https://www.amazon.com/dp/B07KL5K96X?tag=glowguidelove-20)). If those are out of your budget, Neutrogena and La Roche-Posay have good drugstore options.",
         ],
       },
       {
         heading: "When to add a fourth step",
         paragraphs: [
-          "If you have acne, add a leave-on treatment with salicylic acid or benzoyl peroxide. Apply it after cleansing and before moisturizer, a few nights a week to start. Paula's Choice 2% BHA Liquid Exfoliant is a good option for salicylic acid. It is available on Amazon and through the Paula's Choice affiliate program.",
-          "If you have dark spots or uneven tone, add a vitamin C serum in the morning or a niacinamide serum morning or night. Apply it after cleansing and before moisturizer. The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% is a budget vitamin C pick. The Ordinary Niacinamide 10% + Zinc 1% is a budget niacinamide pick. Both are on Amazon.",
+          "If you have acne, add a leave-on treatment with salicylic acid or benzoyl peroxide. Apply it after cleansing and before moisturizer, a few nights a week to start. Paula's Choice 2% BHA Liquid Exfoliant is a good option for salicylic acid ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html); [also on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)).",
+          "If you have dark spots or uneven tone, add a vitamin C serum in the morning or a niacinamide serum morning or night. Apply it after cleansing and before moisturizer. CeraVe Skin Brightening Vitamin C Serum is a verified drugstore vitamin C pick ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)). The Ordinary Niacinamide 10% + Zinc 1% is a budget niacinamide pick ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)).",
           "If you have dry, tight skin or lines, add a retinoid at night. Start with twice a week, and increase slowly as your skin adjusts. Retinoids are the most effective ingredient for lines and texture, but they can irritate if you use them too often. Apply after cleansing, wait for your face to dry, then apply the retinoid, then moisturizer.",
           "If you have no specific concern and your skin is healthy, you do not need a fourth step. A minimalist routine is not about adding more products. It is about using the fewest products that keep your skin healthy. If three steps work, stay at three steps.",
         ],
@@ -1689,6 +1719,12 @@ export const guides: Guide[] = [
           "Can I use the same moisturizer morning and night? Yes. If your moisturizer works for you, use it twice a day. You do not need a separate day cream and night cream unless your skin is very dry at night or very oily in the morning.",
           "What if my skin is oily? Use a lightweight, oil-free moisturizer and a gel or foaming cleanser. Do not skip moisturizer. Oily skin needs hydration too. Skipping it just makes your skin produce more oil.",
           "What if I want anti-aging benefits? Add a retinoid at night. That is the only ingredient with strong evidence for reducing lines and improving texture. Use it after cleansing, before moisturizer, a few nights a week to start.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
         ],
       },
     ],
@@ -1740,8 +1776,8 @@ export const guides: Guide[] = [
       {
         heading: "Best hyaluronic acid serums for dry skin",
         paragraphs: [
-          "The Ordinary Hyaluronic Acid 2% + B5 is a budget pick with multiple molecular weights of hyaluronic acid plus vitamin B5, which helps with hydration and healing. It is fragrance-free, oil-free, and absorbs quickly. It works for all skin types, but it is especially good for dry skin because it layers well under richer moisturizers. Available on Amazon.",
-          "Neutrogena Hydro Boost Hyaluronic Acid Serum is a drugstore option with hyaluronic acid and glycerin. It is fragrance-free, dye-free, and non-comedogenic. The texture is lightweight and absorbs within seconds. It works well for dry skin that also gets oily, because it hydrates without adding oil. Available at drugstores and on Amazon.",
+          "The Ordinary Hyaluronic Acid 2% + B5 is a budget pick with multiple molecular weights of hyaluronic acid plus vitamin B5, which helps with hydration and healing. It is fragrance-free, oil-free, and absorbs quickly. It works for all skin types, but it is especially good for dry skin because it layers well under richer moisturizers ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)).",
+          "Neutrogena Hydro Boost Hyaluronic Acid Serum is a drugstore option with hyaluronic acid and glycerin. It is fragrance-free, dye-free, and non-comedogenic. The texture is lightweight and absorbs within seconds. It works well for dry skin that also gets oily, because it hydrates without adding oil ([shop on Amazon](https://www.amazon.com/dp/B08937VD6Z?tag=glowguidelove-20)).",
           "CeraVe Hydrating Hyaluronic Acid Serum has hyaluronic acid, ceramides, and vitamin B5. It is fragrance-free, non-comedogenic, and formulated for dry, sensitive skin. The ceramides help rebuild your barrier while the hyaluronic acid hydrates. It is slightly thicker than The Ordinary, so it works well for very dry skin. Available on Amazon.",
           "La Roche-Posay Hyalu B5 Pure Hyaluronic Acid Serum has two molecular weights of hyaluronic acid plus vitamin B5 and madecassoside, which calms inflammation. It is fragrance-free, paraben-free, and formulated for sensitive skin. The price is higher, but the formula is gentler if your skin is very reactive. Available at drugstores and on Amazon.",
         ],
@@ -1758,9 +1794,9 @@ export const guides: Guide[] = [
       {
         heading: "What to layer with hyaluronic acid",
         paragraphs: [
-          "Layer it with a ceramide moisturizer if your skin is very dry or your barrier is damaged. The hyaluronic acid hydrates, and the ceramides rebuild your barrier. CeraVe Moisturizing Cream or CeraVe PM Facial Moisturizing Lotion are both good options. Apply the hyaluronic acid first, then the moisturizer.",
+          "Layer it with a ceramide moisturizer if your skin is very dry or your barrier is damaged. The hyaluronic acid hydrates, and the ceramides rebuild your barrier. CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)) or CeraVe PM Facial Moisturizing Lotion ([shop on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)) are both good options. Apply the hyaluronic acid first, then the moisturizer.",
           "Layer it with an occlusive at night if your skin is extremely dry. After you apply the hyaluronic acid and moisturizer, add a thin layer of Vaseline, Aquaphor, or squalane oil on the driest areas. That seals in everything and prevents water loss overnight. This is called slugging, and it works well for very dry skin.",
-          "Layer it with niacinamide if your skin is dry and also uneven or dull. Niacinamide helps with oil control, redness, and dark spots, and it pairs well with hyaluronic acid. The Ordinary Niacinamide 10% + Zinc 1% is a budget pick. Apply the hyaluronic acid first, wait for it to absorb, then apply the niacinamide, then moisturizer.",
+          "Layer it with niacinamide if your skin is dry and also uneven or dull. Niacinamide helps with oil control, redness, and dark spots, and it pairs well with hyaluronic acid. The Ordinary Niacinamide 10% + Zinc 1% is a budget pick ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Apply the hyaluronic acid first, wait for it to absorb, then apply the niacinamide, then moisturizer.",
           "Do not layer it with strong actives like retinoids or acids on the same step if you are new to those products. Hyaluronic acid is gentle and can be used with any active, but start the active alone first. Once your skin tolerates the active, you can add the hyaluronic acid for extra hydration.",
         ],
       },
@@ -1780,6 +1816,12 @@ export const guides: Guide[] = [
           "Can I use it with vitamin C? Yes. Apply the vitamin C first, wait for it to absorb, then apply the hyaluronic acid, then moisturizer. They work well together and do not interact negatively.",
           "Can I use it with a retinoid? Yes. Apply the hyaluronic acid first to damp skin, wait for it to dry, then apply the retinoid, then moisturizer. That buffers the retinoid and reduces irritation.",
           "What if my hyaluronic acid pills? That usually means your skin is too dry or your moisturizer is not compatible. Apply the hyaluronic acid to damp skin, not dry skin. Wait a full minute for it to absorb before you apply moisturizer. If it still pills, try a different moisturizer.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
         ],
       },
     ],
@@ -1823,10 +1865,10 @@ export const guides: Guide[] = [
       {
         heading: "Drugstore routine for your 20s",
         paragraphs: [
-          "Cleanser: CeraVe Foaming Facial Cleanser or CeraVe Hydrating Facial Cleanser. The foaming version is for oily or combination skin. The hydrating version is for dry or normal skin. Both are fragrance-free, non-comedogenic, and cost around fifteen dollars. Use it at night to remove sunscreen and the day. In the morning, rinse with water or use a gentle cleanser if your face feels oily. Available on Amazon.",
-          "Moisturizer: CeraVe PM Facial Moisturizing Lotion for oily or combination skin. CeraVe Moisturizing Cream for dry or normal skin. Both have ceramides, niacinamide, and hyaluronic acid. The lotion is lightweight and absorbs fast. The cream is thicker and works better for dry skin. Use morning and night. Both cost around fifteen to twenty dollars and are available on Amazon.",
-          "Sunscreen: Neutrogena Clear Face SPF 55 for oily, acne-prone skin. CeraVe Hydrating Mineral Sunscreen SPF 30 for dry or sensitive skin. EltaMD UV Clear SPF 46 if you can spend a bit more. All are fragrance-free, non-comedogenic, and effective. Apply every morning as the last step of your routine. EltaMD is available on Amazon and Dermstore. The others are at drugstores and on Amazon.",
-          "Optional treatment: The Ordinary Niacinamide 10% + Zinc 1% for oil control and pores. Paula's Choice 2% BHA Liquid Exfoliant for clogged pores and blackheads. The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% for dark spots and dullness. All cost under fifteen dollars. The Ordinary products are on Amazon. Paula's Choice is available on Amazon and Dermstore. Use one, not all three. Add it after cleansing and before moisturizer.",
+          "Cleanser: CeraVe Foaming Facial Cleanser ([shop on Amazon](https://www.amazon.com/dp/B00NQ3463K?tag=glowguidelove-20)) or CeraVe Hydrating Facial Cleanser ([shop on Amazon](https://www.amazon.com/dp/B01MSSDEPK?tag=glowguidelove-20)). The foaming version is for oily or combination skin. The hydrating version is for dry or normal skin. Both are fragrance-free, non-comedogenic, and cost around fifteen dollars. Use it at night to remove sunscreen and the day. In the morning, rinse with water or use a gentle cleanser if your face feels oily.",
+          "Moisturizer: CeraVe PM Facial Moisturizing Lotion for oily or combination skin ([shop on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)). CeraVe Moisturizing Cream for dry or normal skin ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)). Both have ceramides, niacinamide, and hyaluronic acid. The lotion is lightweight and absorbs fast. The cream is thicker and works better for dry skin. Use morning and night. Both cost around fifteen to twenty dollars.",
+          "Sunscreen: Neutrogena Clear Face SPF 55 for oily, acne-prone skin. CeraVe Hydrating Mineral Sunscreen SPF 30 for dry or sensitive skin ([shop on Amazon](https://www.amazon.com/dp/B07KL5K96X?tag=glowguidelove-20)). EltaMD UV Clear SPF 46 if you can spend a bit more ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)). All are fragrance-free, non-comedogenic, and effective. Apply every morning as the last step of your routine.",
+          "Optional treatment: The Ordinary Niacinamide 10% + Zinc 1% for oil control and pores ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Paula's Choice 2% BHA Liquid Exfoliant for clogged pores and blackheads ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html); [also on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)). CeraVe Skin Brightening Vitamin C Serum for dark spots and dullness ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)). Use one, not all three. Add it after cleansing and before moisturizer.",
         ],
       },
       {
@@ -1851,7 +1893,7 @@ export const guides: Guide[] = [
         heading: "When to add a retinoid",
         paragraphs: [
           "Retinoids are the most effective ingredient for preventing aging and improving texture. If you want to add one in your 20s, that is fine. But it is not required. Most people do not need a retinoid until their late 20s or early 30s, and some people never need one.",
-          "If you do add a retinoid, start with a low-strength retinol like The Ordinary Retinol 0.2% in Squalane or CeraVe Resurfacing Retinol Serum. Use it twice a week at night, after cleansing and before moisturizer. Give your skin a month to adjust, then increase to every other night if you tolerate it. Do not start with a prescription retinoid like tretinoin unless you have severe acne or a dermatologist prescribes it.",
+          "If you do add a retinoid, start with a low-strength retinol like CeraVe Resurfacing Retinol Serum ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). Use it twice a week at night, after cleansing and before moisturizer. Give your skin a month to adjust, then increase to every other night if you tolerate it. Do not start with a prescription retinoid like tretinoin unless you have severe acne or a dermatologist prescribes it.",
           "If you are pregnant, nursing, or planning to become pregnant, do not use a retinoid. Retinoids are not safe during pregnancy. Use a vitamin C serum or niacinamide instead. Those are safe and effective for brightening and preventing damage.",
         ],
       },
@@ -1870,6 +1912,12 @@ export const guides: Guide[] = [
           "Can I use the same products as my mom? Maybe. If your mom has oily skin and you have oily skin, her products might work for you. If she has dry skin and you have oily skin, her products are probably too heavy. Buy products for your skin type, not based on what your mom uses.",
           "What if I have acne? Add a leave-on treatment with salicylic acid or benzoyl peroxide. Use it after cleansing and before moisturizer, a few nights a week to start. If your acne does not improve after three months, see a dermatologist. Over-the-counter products work for mild acne, but they are not strong enough for severe acne.",
           "What if I have dark spots? Add a vitamin C serum or niacinamide in the morning. Apply it after cleansing and before moisturizer. Use sunscreen every morning to keep new spots from forming. Dark spots fade slowly, so give it two to three months before you decide if it is working.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
         ],
       },
     ],
@@ -2043,7 +2091,7 @@ export const guides: Guide[] = [
       {
         heading: "When a non-Korean sunscreen is the better pick",
         paragraphs: [
-          "If chemical filters sting, choose a mineral sunscreen with zinc oxide. EltaMD UV Clear SPF 46 is a frequent fit for acne-prone or redness-prone skin and is available on Amazon and Dermstore. It is not a Korean formula, and that does not matter if it is the one you will wear.",
+          "If chemical filters sting, choose a mineral sunscreen with zinc oxide. EltaMD UV Clear SPF 46 is a frequent fit for acne-prone or redness-prone skin ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)). It is not a Korean formula, and that does not matter if it is the one you will wear.",
           "If you need high water resistance for beach days or outdoor sports, check the label. Daily face SPFs are not automatically the same as sport SPFs. Use a water-resistant product for long outdoor exposure and keep your lighter Korean SPF for commute and office days.",
           "If your skin is very acne-prone, look for oil-free language and watch how your skin responds over two weeks. \"Lightweight\" does not always mean non-comedogenic for every person.",
         ],
@@ -2292,7 +2340,7 @@ export const guides: Guide[] = [
           "Budget vitamin C: a drugstore L-ascorbic or derivative serum can work if packaging protects it from light and air. If your current vitamin C smells like pennies and turns dark, replace it. Oxidized vitamin C is a waste of a morning step.",
           "Glow-forward niacinamide: Glow Recipe Watermelon Glow Niacinamide Dew Drops use 2% niacinamide with hyaluronic acid in a glowy emulsion. The percentage is lower than many treatment serums, which can feel gentler, and the finish is more makeup-friendly. Shop the official Glow Recipe product page through our Awin helper. The formula includes a small amount of fragrance, so fragrance-sensitive skin should patch test.",
           "If you want vitamin C without stacking glow products, keep Dew Drops for night or non-makeup mornings and use a separate vitamin C only when your skin is quiet.",
-          "Paula's Choice C15 Super Booster is a stronger vitamin C direction if you already tolerate actives and want a brightening booster from a verified Paula's Choice page via CJ. It is not a beginner first bottle.",
+          "Paula's Choice C15 Super Booster is a stronger vitamin C direction if you already tolerate actives and want a brightening booster from a verified Paula's Choice page via CJ ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fc15-brightening-super-booster%2F808.html)). It is not a beginner first bottle.",
           "Amazon niacinamide and a drugstore vitamin C keep cost low while you learn tolerance. Move to Glow Recipe or Paula's Choice boosters only after the basic pair is comfortable."
         ],
       },
@@ -2582,7 +2630,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Supergoop Unseen Sunscreen SPF 50 is a clear, oil-free chemical sunscreen with a velvety, primer-like finish. It is designed to sit invisibly under makeup and on bare skin without a white cast. That finish is why oily and combination skin users often prefer it to thick mineral creams.",
           "Invisible does not mean optional amount. You still need a full facial amount for labeled protection. A sheer swipe for blur alone is mostly primer behavior.",
-          "Shop it through Supergoop's product page via our Rakuten affiliate helper, or compare availability via Dermstore search if you prefer that retailer. Use verified merchant links only.",
+          "Shop it through Supergoop's product page via our Rakuten affiliate helper ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426)), or compare availability via Dermstore search if you prefer that retailer ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DSupergoop%2520Unseen%2520Sunscreen%2520SPF%252050)). Use verified merchant links only.",
           "Unseen is a chemical-filter sunscreen. If you specifically want zinc oxide only, this is the wrong category no matter how good the finish looks in a review.",
           "The primer-like slip is why makeup artists like it. Treat that as a bonus, not a reason to under-apply."
         ],
@@ -2620,7 +2668,7 @@ export const guides: Guide[] = [
       {
         heading: "Who should choose something else",
         paragraphs: [
-          "If chemical filters sting or your skin is rosacea-prone and reactive to SPF, try a mineral option instead. EltaMD UV Clear SPF 46 is a frequent alternative for acne-prone or redness-prone skin and is available on Amazon and Dermstore.",
+          "If chemical filters sting or your skin is rosacea-prone and reactive to SPF, try a mineral option instead. EltaMD UV Clear SPF 46 is a frequent alternative for acne-prone or redness-prone skin ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)).",
           "If you want a Korean lightweight daily SPF with a different texture, see the Korean daily sunscreen guide and verify current MISSHA pages before buying.",
           "If you need strong water resistance for a beach day, check the current Unseen label and do not assume a makeup-friendly daily SPF is your sport SPF.",
           "Eye stinging is a common chemical-filter complaint. Keep product off lids, or switch to a mineral facial SPF if watering continues."
@@ -2632,7 +2680,7 @@ export const guides: Guide[] = [
           "Mineral route: EltaMD UV Clear SPF 46 for a more calming facial SPF profile on reactive or breakout-prone skin.",
           "Budget drugstore route: an oil-free facial SPF from a verified drugstore listing on Amazon can work if Unseen's price is the blocker. Finish varies widely, so buy a size you can return if needed.",
           "Makeup-free oily skin route: some people prefer a matte gel SPF over a primer-like clear gel. Matte can emphasize dry patches if you are combination rather than fully oily.",
-          "MISSHA Glow Weightless Priming Sunscreen SPF50+ is another lightweight daily direction if you want a K-beauty finish and have verified the current misshaus.com product page. Different filter systems feel different; do not assume interchangeability.",
+          "MISSHA Glow Weightless Priming Sunscreen SPF50+ is another lightweight daily direction if you want a K-beauty finish and have verified the current misshaus.com product page ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)). Different filter systems feel different; do not assume interchangeability.",
           "EltaMD UV Clear remains the better Amazon and Dermstore mineral alternative when Unseen stings or feels too occlusive for your pores."
         ],
       },
@@ -2665,6 +2713,12 @@ export const guides: Guide[] = [
           "Where can I buy it? Supergoop's official product page and Dermstore search are the verified paths we use for affiliate links.",
           "Can I use Unseen with Glow Recipe Dew Drops? Yes if both are tolerated alone: Dew Drops first, wait, then Unseen. If the pair pills, use Dew Drops at night only.",
           "Does Unseen replace moisturizer for everyone with oily skin? No. Try it alone for a few mornings. If cheeks feel tight by noon, add a gel moisturizer underneath."
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
         ],
       },
     ],
@@ -2857,10 +2911,10 @@ export const guides: Guide[] = [
       {
         heading: "Product options that fit",
         paragraphs: [
-          "Glow Recipe Watermelon Glow Pink Juice Oil-Free Moisturizer is an oil-free gel cream with a light finish that many combination and oily faces like under makeup. It includes fragrance, so patch test if you are sensitive. Shop the official Glow Recipe page via Awin.",
+          "Glow Recipe Watermelon Glow Pink Juice Oil-Free Moisturizer is an oil-free gel cream with a light finish that many combination and oily faces like under makeup. It includes fragrance, so patch test if you are sensitive ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-pink-juice-oil-free-refillable-moisturizer)).",
           "MISSHA Super Aqua Ultra Hyalron Cream is a hyaluronic cream that seals essence without feeling like a winter balm ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cream-1)). It suits normal-to-combination skin that wants simple hydration.",
           "Budget path: a fragrance-free gel-lotion from a drugstore brand you can verify on Amazon can work if you prefer no scent. Texture matters more than the marketing story.",
-          "If breakouts are active, keep the moisturizer boring and put treatment in a separate leave-on like Paula's Choice 2% BHA a few nights a week after a patch test, not inside a heavy cream.",
+          "If breakouts are active, keep the moisturizer boring and put treatment in a separate leave-on like Paula's Choice 2% BHA a few nights a week after a patch test ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html)), not inside a heavy cream.",
         ],
       },
       {
@@ -2876,8 +2930,8 @@ export const guides: Guide[] = [
         heading: "Pairing with the rest of the routine",
         paragraphs: [
           "Cleanser should be gentle enough for cheeks. If foam leaves you tight, use it only at night or switch textures.",
-          "Serum: niacinamide is a common combination-skin treatment for pores and oil look. Glow Recipe Dew Drops or a fragrance-free Amazon niacinamide can sit under your gel cream if tolerated.",
-          "SPF: clear or lightweight finishes help. Supergoop Unseen Sunscreen SPF 50 is a frequent makeup-friendly pick for oily and combination days via Supergoop and Dermstore search.",
+          "Serum: niacinamide is a common combination-skin treatment for pores and oil look. Glow Recipe Dew Drops ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)) or a fragrance-free Amazon niacinamide such as The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) can sit under your gel cream if tolerated.",
+          "SPF: clear or lightweight finishes help. Supergoop Unseen Sunscreen SPF 50 is a frequent makeup-friendly pick for oily and combination days ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DSupergoop%2520Unseen%2520Sunscreen%2520SPF%252050)).",
           "Order still follows the skincare routine order guide: thin to thick, sunscreen last in the morning.",
         ],
       },
@@ -3002,15 +3056,15 @@ export const guides: Guide[] = [
         paragraphs: [
           "UV deepens marks and creates new ones. Broad-spectrum SPF 30 or higher every morning matters more than buying a third brightening serum — start with the [best sunscreen for dark spots](/guides/best-sunscreen-for-dark-spots) if finish is why you skip SPF.",
           "Reapply if you are outside for hours. Snow, windows, and short errands still count.",
-          "Pick a finish you will wear. Supergoop Unseen Sunscreen SPF 50 is a clear daily option via Supergoop and Dermstore search. MISSHA Glow Weightless Priming Sunscreen SPF50+ is another lightweight daily path on MISSHA US. Consistency beats brand prestige.",
+          "Pick a finish you will wear. Supergoop Unseen Sunscreen SPF 50 is a clear daily option ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DSupergoop%2520Unseen%2520Sunscreen%2520SPF%252050)). MISSHA Glow Weightless Priming Sunscreen SPF50+ is another lightweight daily path on MISSHA US ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)). Consistency beats brand prestige.",
         ],
       },
       {
         heading: "One brightening step at a time",
         paragraphs: [
-          "Niacinamide can support a more even look and barrier comfort. The Ordinary Niacinamide 10% + Zinc 1% is a budget Amazon option. Glow Recipe Watermelon Glow Niacinamide Dew Drops offer a lower-strength, glowy texture via Awin if you prefer that finish and accept light fragrance.",
-          "Alpha arbutin is another tone-focused option. The Ordinary Alpha Arbutin 2% + HA is widely available on Amazon. For a head-to-head with another popular pigment ingredient, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). Use it as your single brightening serum while you learn tolerance.",
-          "Azelaic acid is a frequent choice when marks and breakouts overlap. The Ordinary Azelaic Acid Suspension 10% is on Amazon; texture is thick and some faces sting. Patch test first.",
+          "Niacinamide can support a more even look and barrier comfort. The Ordinary Niacinamide 10% + Zinc 1% is a budget Amazon option ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Glow Recipe Watermelon Glow Niacinamide Dew Drops offer a lower-strength, glowy texture via Awin if you prefer that finish and accept light fragrance ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)).",
+          "Alpha arbutin is another tone-focused option. The Ordinary Alpha Arbutin 2% + HA is widely available on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). For a head-to-head with another popular pigment ingredient, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). Use it as your single brightening serum while you learn tolerance.",
+          "Azelaic acid is a frequent choice when marks and breakouts overlap. The Ordinary Azelaic Acid Suspension 10% is on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)); texture is thick and some faces sting. Patch test first.",
           "Vitamin C can sit in the morning for antioxidant support. Keep the stack short. Layering niacinamide and vitamin C is optional and should follow the separate layering guide if you attempt both.",
         ],
       },
@@ -3018,7 +3072,7 @@ export const guides: Guide[] = [
         heading: "A simple fading routine",
         paragraphs: [
           "Morning: gentle cleanse or rinse, brightening serum, moisturizer, sunscreen.",
-          "Night: cleanse, brightening serum or a few nights of BHA if clogged pores continue, moisturizer. Paula's Choice 2% BHA can help prevent new clogged spots that become new marks; use it on non-irritating nights after a patch test.",
+          "Night: cleanse, brightening serum or a few nights of BHA if clogged pores continue, moisturizer. Paula's Choice 2% BHA can help prevent new clogged spots that become new marks ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html)); use it on non-irritating nights after a patch test.",
           "Do not pick. New trauma creates new marks. Spot treatments belong on active pimples, not on flat color that is already healing.",
           "Expect weeks, not days. Photograph once a month in the same light. Daily mirror checks exaggerate noise.",
         ],
@@ -3113,6 +3167,12 @@ export const guides: Guide[] = [
           "Can I use MISSHA First Essence while fading marks? Yes as a hydrating step if tolerated, but it does not replace sunscreen or a pigment-focused serum.",
         ],
       },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
     ],
     routines: [
       {
@@ -3192,7 +3252,7 @@ export const guides: Guide[] = [
       {
         heading: "Support products that keep either active wearable",
         paragraphs: [
-          "Moisturizer: oil-free gels help many acne-prone faces. Glow Recipe Pink Juice is one oil-free option via Awin if fragrance is acceptable. Otherwise choose a fragrance-free gel cream you tolerate.",
+          "Moisturizer: oil-free gels help many acne-prone faces. Glow Recipe Pink Juice is one oil-free option via Awin if fragrance is acceptable ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-pink-juice-oil-free-refillable-moisturizer)). Otherwise choose a fragrance-free gel cream you tolerate.",
           "SPF: acne treatments often increase sun sensitivity. Supergoop Unseen or a verified MISSHA daily SPF can work if you tolerate those formulas.",
           "Cleanser: gentle. A harsh scrub cleanser plus BHA plus benzoyl peroxide is how barriers fail.",
         ],
@@ -3619,7 +3679,7 @@ export const guides: Guide[] = [
           "Cleanse, apply a thin layer of the BHA on dry skin, wait, then moisturize. Morning sunscreen is required on the days after use.",
           "Week one: two nights only. Week two: add a third night if there is no ongoing sting or peel.",
           "Do not combine with retinoid nights at the beginning. Alternate. The retinol for beginners guide still applies if aging products are also on your shelf.",
-          "Shop Paula's Choice through the official paulaschoice.com path via our CJ helper. Shop The Ordinary through the verified Amazon ASIN rather than unlabeled bottles.",
+          "Shop Paula's Choice through the official paulaschoice.com path via our CJ helper ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html)). Shop The Ordinary through the verified Amazon ASIN rather than unlabeled bottles.",
         ],
       },
       {
@@ -3649,7 +3709,7 @@ export const guides: Guide[] = [
       {
         heading: "Shopping and authenticity",
         paragraphs: [
-          "Paula's Choice should resolve to paulaschoice.com through our CJ helper, with Dermstore search as a retailer backup via Rakuten when you want that cart.",
+          "Paula's Choice should resolve to paulaschoice.com through our CJ helper ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html)), with Dermstore search as a retailer backup via Rakuten when you want that cart ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DPaula%2527s%2520Choice)).",
           "The Ordinary should resolve to a clear DECIEM-branded Amazon listing. Avoid no-name 2% salicylic bottles with unclear labels.",
           "Price alone does not prove authenticity. Packaging details and seller reputation matter on marketplaces.",
         ],
@@ -3834,7 +3894,7 @@ export const guides: Guide[] = [
       "Glow Recipe Watermelon Glow Niacinamide Dew Drops vs The Ordinary Niacinamide 10% + Zinc 1%: strength, finish, fragrance, price, and who should choose which.",
     eyebrow: "Comparison",
     intro:
-      "Glow Recipe Dew Drops vs Ordinary niacinamide is a glow-serum versus treatment-serum choice. Watermelon Glow Niacinamide Dew Drops use a lower niacinamide percentage with a dewy emulsion finish on Glow Recipe via our Awin helper. The Ordinary Niacinamide 10% + Zinc 1% is the budget Amazon staple ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). This page compares fit, not miracle claims. It is not medical advice. For a full match, take the quiz.",
+      "Glow Recipe Dew Drops vs Ordinary niacinamide is a glow-serum versus treatment-serum choice. Watermelon Glow Niacinamide Dew Drops use a lower niacinamide percentage with a dewy emulsion finish on Glow Recipe via our Awin helper ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)). The Ordinary Niacinamide 10% + Zinc 1% is the budget Amazon staple ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). This page compares fit, not miracle claims. It is not medical advice. For a full match, take the quiz.",
     sections: [
       {
         heading: "Quick verdict",
@@ -3873,7 +3933,7 @@ export const guides: Guide[] = [
           "Cleanse, apply a small amount, then moisturizer and SPF in the morning. Night use is optional once tolerated.",
           "For The Ordinary 10%, consider every other night for the first week if you are sensitive. For Dew Drops, one to two pumps is enough.",
           "Makeup users often prefer Dew Drops in the morning and a plain moisturizer at night. Oil-control users often prefer The Ordinary morning and night only if comfortable.",
-          "Shop Dew Drops on Glow Recipe via Awin. Shop The Ordinary through verified Amazon listings.",
+          "Shop Dew Drops on Glow Recipe ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)). Shop The Ordinary through verified Amazon listings ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)).",
         ],
       },
       {
@@ -3936,6 +3996,12 @@ export const guides: Guide[] = [
           "If neither serum feels right, a fragrance-free 5% niacinamide moisturizer may be enough without a separate treatment bottle instead.",
         ],
       },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
     ],
     routines: [
       {
@@ -3985,10 +4051,10 @@ export const guides: Guide[] = [
       {
         heading: "Product directions you can shop",
         paragraphs: [
-          "Budget stable option: The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% is a common Amazon starter when you want a lower L-ascorbic percentage with brightening support. Use verified Amazon listings.",
-          "Drugstore cushioned option: CeraVe Skin Renewing Vitamin C Serum pairs vitamin C with ceramides for people who want hydration in the same step. Shop verified Amazon listings.",
-          "Mid-range booster once you tolerate vitamin C: Paula's Choice C15 Super Booster via our Paula's Choice CJ helper is a stronger direction, not night-one for most beginners.",
-          "Glow-forward path: Glow Recipe Guava Vitamin C Dark Spot Serum on glowrecipe.com via our Awin helper suits people who want a modern multi-form vitamin C serum for dullness and the look of dark spots, after a patch test.",
+          "Budget stable option: CeraVe Skin Brightening Vitamin C Serum is a verified drugstore Amazon starter when you want cushioned vitamin C with ceramides ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)).",
+          "Drugstore cushioned option: CeraVe Skin Renewing Vitamin C Serum pairs vitamin C with ceramides for people who want hydration in the same step ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)).",
+          "Mid-range booster once you tolerate vitamin C: Paula's Choice C15 Super Booster via our Paula's Choice CJ helper is a stronger direction, not night-one for most beginners ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fc15-brightening-super-booster%2F808.html); [also on Amazon](https://www.amazon.com/dp/B00EYVSOKY?tag=glowguidelove-20)).",
+          "Glow-forward path: Glow Recipe Guava Vitamin C Dark Spot Serum on glowrecipe.com via our Awin helper suits people who want a modern multi-form vitamin C serum for dullness and the look of dark spots, after a patch test ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)).",
           "Pick one bottle. Do not debut vitamin C, a new acid, and a new retinoid in the same week.",
         ],
       },
@@ -3996,7 +4062,7 @@ export const guides: Guide[] = [
         heading: "A simple beginner morning routine",
         paragraphs: [
           "Cleanse or rinse. Apply a thin layer of vitamin C on dry skin. Wait until it feels settled.",
-          "Moisturizer next. Then sunscreen as the last skincare step. Supergoop Unseen via Rakuten or Dermstore search is one elegant option for oily skin; any SPF you will wear beats a prestige bottle you skip.",
+          "Moisturizer next. Then sunscreen as the last skincare step. Supergoop Unseen via Rakuten or Dermstore search is one elegant option for oily skin ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DSupergoop%2520Unseen%2520Sunscreen%2520SPF%252050)); any SPF you will wear beats a prestige bottle you skip.",
           "Night: keep it boring while you learn vitamin C — cleanser, moisturizer, optional gentle treatment on alternate nights only after mornings are calm.",
           "For layering with niacinamide later, use the how to layer niacinamide and vitamin C guide after two quiet weeks.",
         ],
@@ -4095,6 +4161,12 @@ export const guides: Guide[] = [
           "Should I refrigerate vitamin C? Cool storage can help some formulas; follow the brand label.",
         ],
       },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
     ],
     routines: [
       {
@@ -4160,7 +4232,7 @@ export const guides: Guide[] = [
           "Retinoid: a low-strength retinol you can schedule beats an unused strong bottle. Shop clear Amazon listings for The Ordinary or similar beginner strengths you already tolerate.",
           "Bakuchiol option: Herbivore Bakuchiol Retinol Alternative Serum via Amazon ([shop on Amazon](https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20)) for people who want a non-retinol night serum after patch testing.",
           "Antioxidant: Paula's Choice C15 via CJ once vitamin C is familiar, or a gentler beginner vitamin C first.",
-          "MISSHA First Essence via Awin can sit as a hydrating step if you like K-beauty layering without adding actives.",
+          "MISSHA First Essence via Awin can sit as a hydrating step if you like K-beauty layering without adding actives ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)).",
         ],
       },
       {
@@ -4321,7 +4393,7 @@ export const guides: Guide[] = [
       {
         heading: "Product directions",
         paragraphs: [
-          "Bakuchiol serum: Herbivore Bakuchiol Retinol Alternative Serum is available on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20))) via our Amazon helper. Patch test first.",
+          "Bakuchiol serum: Herbivore Bakuchiol Retinol Alternative Serum is available on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20)) via our Amazon helper. Patch test first.",
           "Cleanser: a gentle cream or lotion cleanser. CeraVe Hydrating or Cetaphil Gentle Skin Cleanser are common Amazon options; see CeraVe vs Cetaphil cleanser if you are choosing.",
           "Moisturizer: a fragrance-free cream you already like. Ceramide creams help many beginners stay comfortable.",
           "SPF: daily. Supergoop Unseen via Rakuten or a drugstore face SPF you will reapply outdoors.",
@@ -5006,7 +5078,7 @@ export const guides: Guide[] = [
       {
         heading: "Product options you can shop",
         paragraphs: [
-          "Supergoop Unseen Sunscreen SPF 50 is a clear, primer-like chemical SPF popular for oily and combination skin. Shop via our Rakuten Supergoop helper and Dermstore search for retailer backups.",
+          "Supergoop Unseen Sunscreen SPF 50 is a clear, primer-like chemical SPF popular for oily and combination skin. Shop via our Rakuten Supergoop helper ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426)) and Dermstore search for retailer backups ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DSupergoop%2520Unseen%2520Sunscreen%2520SPF%252050)).",
           "MISSHA Glow Weightless Priming Sunscreen SPF50+ is a verified misshaus.com daily SPF — useful if you like a soft-blur K-beauty finish ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)).",
           "La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 is a lightweight drugstore face lotion on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)) when you want lotion slip without prestige pricing.",
           "Mineral path: if chemical filters sting, use a zinc-forward face SPF you tolerate. See best mineral sunscreen for sensitive skin rather than forcing Unseen.",
@@ -5152,14 +5224,14 @@ export const guides: Guide[] = [
       "Tranexamic acid vs alpha arbutin for the look of dark spots: quick verdict, comparison table, who should pick which, and honest FAQ.",
     eyebrow: "Comparison",
     intro:
-      "Tranexamic acid vs alpha arbutin is a common dark-spot serum fork. This page compares Good Molecules Discoloration Correcting Serum (tranexamic acid derivative plus niacinamide) on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20)) with The Ordinary Alpha Arbutin 2% + HA on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20))). Glow Recipe Guava Vitamin C Dark Spot Serum via Awin is noted as another tranexamic-containing option. This is shopping guidance for the look of uneven tone, not a melasma cure. Take the quiz for a full routine.",
+      "Tranexamic acid vs alpha arbutin is a common dark-spot serum fork. This page compares Good Molecules Discoloration Correcting Serum (tranexamic acid derivative plus niacinamide) on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20)) with The Ordinary Alpha Arbutin 2% + HA on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). Glow Recipe Guava Vitamin C Dark Spot Serum via Awin is noted as another tranexamic-containing option ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)). This is shopping guidance for the look of uneven tone, not a melasma cure. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
         paragraphs: [
           "Pick a tranexamic-forward serum like Good Molecules Discoloration Correcting Serum if you want tone-evening support with niacinamide in one bottle and a budget Amazon path.",
           "Pick The Ordinary Alpha Arbutin 2% + HA if you want a simple, fragrance-free watery serum centered on alpha arbutin with hyaluronic acid.",
-          "Pick Glow Recipe Guava Vitamin C Dark Spot Serum via our Awin helper if you want vitamin C forms plus tranexamic acid in a prestige texture — after a patch test.",
+          "Pick Glow Recipe Guava Vitamin C Dark Spot Serum via our Awin helper if you want vitamin C forms plus tranexamic acid in a prestige texture — after a patch test ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)).",
           "Do not debut both new bottles on night one. Sunscreen stays non-negotiable either way.",
         ],
       },
@@ -5222,7 +5294,7 @@ export const guides: Guide[] = [
         heading: "Shopping and authenticity",
         paragraphs: [
           "Good Molecules and The Ordinary: verify Amazon packaging and seller clarity; use.",
-          "Glow Recipe: buy on glowrecipe.com via our Awin helper.",
+          "Glow Recipe: buy on glowrecipe.com via our Awin helper ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)).",
           "Avoid unlabeled brightening ampules with impossible claims.",
           "Check period-after-opening guidance and discard odd-smelling product.",
         ],
@@ -5346,8 +5418,8 @@ export const guides: Guide[] = [
         heading: "Gentle OTC supports people try",
         paragraphs: [
           "Alpha arbutin: The Ordinary Alpha Arbutin 2% + HA on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)) is a simple watery option for the look of dark spots.",
-          "Tranexamic-forward serum: Good Molecules Discoloration Correcting Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20))) pairs a tranexamic derivative with niacinamide.",
-          "Azelaic acid: The Ordinary Azelaic Acid Suspension 10% (Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20))) or Paula's Choice 10% Azelaic Acid Booster via CJ ([also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)) can support the look of uneven tone for some users after patch testing.",
+          "Tranexamic-forward serum: Good Molecules Discoloration Correcting Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20)) pairs a tranexamic derivative with niacinamide.",
+          "Azelaic acid: The Ordinary Azelaic Acid Suspension 10% (Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) or Paula's Choice 10% Azelaic Acid Booster via CJ ([also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)) can support the look of uneven tone for some users after patch testing.",
           "Vitamin C: a stable beginner serum in the morning under SPF — see best vitamin C serum for beginners.",
           "Introduce one active at a time. Aggressive stacking is a common way people irritate pigment-prone skin.",
         ],
@@ -5490,7 +5562,7 @@ export const guides: Guide[] = [
       "How to start retinol after 40: slower schedules, gentler drugstore options, moisturizer and SPF, and when 1% is too strong.",
     eyebrow: "Anti-aging",
     intro:
-      "The best retinol for beginners over 40 is usually a gentle, encapsulated or low-strength formula you can schedule two to three nights a week — not the strongest bottle on day one. This guide leads with CeraVe Resurfacing Retinol Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). The Ordinary Retinol 0.2% in Squalane (Amazon ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20))) is a backup beginner option when that listing is in stock. Paula's Choice CLINICAL 1% Retinol Treatment via CJ is a later step. Moisturizer and sunscreen keep the plan wearable. It builds on the retinol beginners guide with an over-40 focus. See also [best retinol for beginners](/guides/best-retinol-for-beginners) for the all-ages shortlist. It is not medical advice. Take the quiz for a full match.",
+      "The best retinol for beginners over 40 is usually a gentle, encapsulated or low-strength formula you can schedule two to three nights a week — not the strongest bottle on day one. This guide leads with CeraVe Resurfacing Retinol Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). The Ordinary Retinol 0.2% in Squalane (Amazon ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20)) is a backup beginner option when that listing is in stock. Paula's Choice CLINICAL 1% Retinol Treatment via CJ is a later step ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1-percent-retinol-treatment%2F801.html)). Moisturizer and sunscreen keep the plan wearable. It builds on the retinol beginners guide with an over-40 focus. See also [best retinol for beginners](/guides/best-retinol-for-beginners) for the all-ages shortlist. It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "What changes after 40 for beginners",
@@ -5506,7 +5578,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "CeraVe Resurfacing Retinol Serum is a fragrance-free encapsulated retinol with niacinamide and ceramides aimed at the look of texture and post-blemish marks. Shop verified Amazon listings ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)).",
           "The Ordinary Retinol 0.2% in Squalane is an entry strength in a nourishing base on Amazon ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20)) when that listing is in stock — Amazon stock for this SKU can be intermittent. Refrigerate after opening per brand guidance and use within the advised window. If it is unavailable, stay on CeraVe Resurfacing rather than jumping to 1%.",
-          "Paula's Choice CLINICAL 1% Retinol Treatment via our CJ helper is potent. Most true beginners over 40 should graduate to it later — see CeraVe Resurfacing retinol vs Paula's Choice 1% retinol.",
+          "Paula's Choice CLINICAL 1% Retinol Treatment via our CJ helper is potent ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1-percent-retinol-treatment%2F801.html)). Most true beginners over 40 should graduate to it later — see CeraVe Resurfacing retinol vs Paula's Choice 1% retinol.",
           "Bakuchiol remains an alternative lane if retinol repeatedly fails; see retinol vs bakuchiol.",
         ],
       },
@@ -5515,7 +5587,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Nights 1 to 2 each week for two weeks: cleanse, dry face, thin retinol layer, moisturizer.",
           "Add a third night only if there is no lasting sting or peel.",
-          "Morning: moisturizer and sunscreen. Supergoop Unseen via Rakuten or a lotion SPF you will wear.",
+          "Morning: moisturizer and sunscreen. Supergoop Unseen via Rakuten ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426)) or a lotion SPF you will wear.",
           "Do not add BHA, strong vitamin C, and retinol in the same week.",
         ],
       },
@@ -5524,7 +5596,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "Use a ceramide cream you like. CeraVe Moisturizing Cream or Toleriane Double Repair on Amazon are common supports — see that moisturizer comparison if stuck.",
           "Gentle cleanser only. Foam that leaves you tight will make retinol feel worse.",
-          "MISSHA First Essence via Awin can be a morning hydrating step once nights are calm.",
+          "MISSHA First Essence via Awin can be a morning hydrating step once nights are calm ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)).",
           "Eye area: keep retinol away from the lash line unless a product is labeled for it.",
         ],
       },
@@ -5659,7 +5731,7 @@ export const guides: Guide[] = [
       "Paula's Choice 10% Azelaic Acid Booster vs The Ordinary Azelaic Acid Suspension 10%: verdict, table, textures, who should pick which, FAQ.",
     eyebrow: "Comparison",
     intro:
-      "Paula's Choice azelaic acid vs The Ordinary azelaic acid is a mid-range versus budget 10% decision for people targeting the look of uneven tone, bumps, or redness. This page compares Paula's Choice 10% Azelaic Acid Booster via our CJ helper (on paulaschoice.com) with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). Dermstore search can help locate Paula's Choice when you want a retailer cart. It is not medical advice. Take the quiz for a full routine.",
+      "Paula's Choice azelaic acid vs The Ordinary azelaic acid is a mid-range versus budget 10% decision for people targeting the look of uneven tone, bumps, or redness. This page compares Paula's Choice 10% Azelaic Acid Booster via our CJ helper ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html)) with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). Dermstore search can help locate Paula's Choice when you want a retailer cart ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DPaula%2527s%2520Choice)). It is not medical advice. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -5695,7 +5767,7 @@ export const guides: Guide[] = [
           "After cleansing on dry skin, apply a thin layer, then moisturizer.",
           "Start once daily or every other night. Morning SPF is required.",
           "Do not stack with strong retinoids on night one. See azelaic beginners for schedule detail.",
-          "Shop Paula's Choice on paulaschoice.com via our CJ helper. Shop The Ordinary on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
+          "Shop Paula's Choice on paulaschoice.com via our CJ helper ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html)). Shop The Ordinary on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
         ],
       },
       {
@@ -5761,7 +5833,7 @@ export const guides: Guide[] = [
       {
         heading: "Shopping and authenticity",
         paragraphs: [
-          "Paula's Choice should resolve to paulaschoice.com through our CJ helper, with Dermstore search as a retailer backup via Rakuten.",
+          "Paula's Choice should resolve to paulaschoice.com through our CJ helper ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html)), with Dermstore search as a retailer backup via Rakuten ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DPaula%2527s%2520Choice)).",
           "The Ordinary should resolve to a clear DECIEM-branded Amazon listing under Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
           "Price alone does not prove authenticity on marketplaces.",
         ],
@@ -5836,7 +5908,7 @@ export const guides: Guide[] = [
       "CeraVe Resurfacing Retinol Serum vs Paula's Choice CLINICAL 1% Retinol Treatment: verdict, strength, texture, who should pick which, FAQ.",
     eyebrow: "Comparison",
     intro:
-      "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol is a gentle drugstore encapsulated retinol versus a high-strength CLINICAL treatment decision. This page compares CeraVe Resurfacing Retinol Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)) with Paula's Choice CLINICAL 1% Retinol Treatment via CJ (on paulaschoice.com). It pairs with best retinol for beginners over 40 and the retinol beginners guide. It is not medical advice. Take the quiz for a full routine.",
+      "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol is a gentle drugstore encapsulated retinol versus a high-strength CLINICAL treatment decision. This page compares CeraVe Resurfacing Retinol Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)) with Paula's Choice CLINICAL 1% Retinol Treatment via CJ ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1-percent-retinol-treatment%2F801.html)). It pairs with best retinol for beginners over 40 and the retinol beginners guide. It is not medical advice. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -5872,7 +5944,7 @@ export const guides: Guide[] = [
           "Two nights weekly for two weeks, moisturizer after, SPF every morning.",
           "Do not combine with strong AHA peels on the same night.",
           "If moving from CeraVe to 1%, take several blank nights and restart slowly.",
-          "Shop CeraVe on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). Shop Paula's Choice CLINICAL 1% Retinol on paulaschoice.com via our CJ helper. Dermstore search can locate Paula's Choice retinol when you want retailer options.",
+          "Shop CeraVe on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). Shop Paula's Choice CLINICAL 1% Retinol on paulaschoice.com via our CJ helper ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1-percent-retinol-treatment%2F801.html)). Dermstore search can locate Paula's Choice retinol when you want retailer options ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DPaula%2527s%2520Choice%2520CLINICAL%25201%2525%2520Retinol)).",
         ],
       },
       {
@@ -6039,8 +6111,8 @@ export const guides: Guide[] = [
         heading: "Product directions that fit many sensitive shelves",
         paragraphs: [
           "CeraVe Moisturizing Cream on Amazon ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)) is a fragrance-free ceramide cream many dry, reactive faces use on face and body. Confirm the tub or pump matches CeraVe branding.",
-          "La Roche-Posay Toleriane Double Repair Face Moisturizer on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01N9SPQHQ?tag=glowguidelove-20))) is a lighter face lotion with ceramides and niacinamide for people who dislike heavy cream under makeup.",
-          "Paula's Choice CLEAR Oil-Free Moisturizer via our CJ helper suits oilier redness-prone skin that still wants ceramides without a thick tub — Dermstore search is a retailer backup via Rakuten.",
+          "La Roche-Posay Toleriane Double Repair Face Moisturizer on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01N9SPQHQ?tag=glowguidelove-20)) is a lighter face lotion with ceramides and niacinamide for people who dislike heavy cream under makeup.",
+          "Paula's Choice CLEAR Oil-Free Moisturizer via our CJ helper suits oilier redness-prone skin that still wants ceramides without a thick tub ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html)) — Dermstore search is a retailer backup via Rakuten ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DPaula%2527s%2520Choice%2520CLEAR%2520Oil-Free%2520Moisturizer)).",
           "Compare textures in more depth in CeraVe vs La Roche-Posay moisturizer if you are stuck between those two bottles.",
         ],
       },
@@ -6175,7 +6247,7 @@ export const guides: Guide[] = [
       "A careful plan for trying 10% azelaic acid when redness is the goal: schedule, buffering, product options, and when to see a dermatologist.",
     eyebrow: "Redness-prone",
     intro:
-      "How to use azelaic acid for redness is a search full of before-and-after promises. Over-the-counter 10% azelaic acid may support the look of redness and uneven tone for some people, but it is not a cure for rosacea and it is not the same as prescription strengths. This guide covers a slow start with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) and Paula's Choice 10% Azelaic Acid Booster via CJ ([also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)), plus sunscreen habits. It complements azelaic acid vs niacinamide for redness and the azelaic beginners routine. It is not medical advice. Take the quiz for a full match.",
+      "How to use azelaic acid for redness is a search full of before-and-after promises. Over-the-counter 10% azelaic acid may support the look of redness and uneven tone for some people, but it is not a cure for rosacea and it is not the same as prescription strengths. This guide covers a slow start with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) and Paula's Choice 10% Azelaic Acid Booster via CJ ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html); [also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)), plus sunscreen habits. It complements azelaic acid vs niacinamide for redness and the azelaic beginners routine. It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "What azelaic acid is doing in plain language",
@@ -6198,8 +6270,8 @@ export const guides: Guide[] = [
       {
         heading: "Product options you can shop",
         paragraphs: [
-          "The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20))) is a budget chalky cream-gel. Use a thin layer; more product is not more benefit.",
-          "Paula's Choice 10% Azelaic Acid Booster via our CJ helper is a smoother booster that also includes a low level of BHA — remember that when planning the rest of the night. Dermstore search helps if you want that retailer.",
+          "The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) is a budget chalky cream-gel. Use a thin layer; more product is not more benefit.",
+          "Paula's Choice 10% Azelaic Acid Booster via our CJ helper is a smoother booster that also includes a low level of BHA — remember that when planning the rest of the night ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html)). Dermstore search helps if you want that retailer ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DPaula%2527s%2520Choice)).",
           "See Paula's Choice azelaic acid vs The Ordinary azelaic acid for a full comparison page.",
           "Do not start both bottles in the same week.",
         ],
@@ -6334,7 +6406,7 @@ export const guides: Guide[] = [
       "Mineral vs chemical sunscreen for reactive faces: filters, finish, sting risk, and shoppable options including EltaMD mineral and lighter chemical finishes.",
     eyebrow: "Sensitive skin",
     intro:
-      "Mineral vs chemical sunscreen for sensitive skin is less about which filter is morally better and more about which formula your face will wear every morning without burning. This page compares 100% mineral options such as EltaMD UV Physical SPF 41 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)) with chemical-filter finishes such as Supergoop Unseen SPF 50 via Rakuten and La Roche-Posay Anthelios UV Hydra SPF 50 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20))). It complements best mineral sunscreen for sensitive skin. It is not medical advice. Take the quiz for a full routine.",
+      "Mineral vs chemical sunscreen for sensitive skin is less about which filter is morally better and more about which formula your face will wear every morning without burning. This page compares 100% mineral options such as EltaMD UV Physical SPF 41 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)) with chemical-filter finishes such as Supergoop Unseen SPF 50 via Rakuten ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426)) and La Roche-Posay Anthelios UV Hydra SPF 50 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)). It complements best mineral sunscreen for sensitive skin. It is not medical advice. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -6357,10 +6429,10 @@ export const guides: Guide[] = [
       {
         heading: "Product directions",
         paragraphs: [
-          "EltaMD UV Physical tinted SPF 41 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20))) is a 100% mineral option with a light tint that can reduce white cast for some fair-to-medium tones. Dermstore search can locate EltaMD when you want that retailer.",
+          "EltaMD UV Physical tinted SPF 41 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)) is a 100% mineral option with a light tint that can reduce white cast for some fair-to-medium tones. Dermstore search can locate EltaMD when you want that retailer.",
           "Supergoop Unseen Sunscreen SPF 50 via our Supergoop Rakuten helper is a clear chemical-filter finish popular for oily skin — only if chemical filters already agree with you.",
-          "La Roche-Posay Anthelios UV Hydra SPF 50 (Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20))) is a lightweight drugstore chemical-filter lotion when you want slip without prestige pricing.",
-          "MISSHA Glow Weightless Priming SPF50+ via misshaLink is another daily chemical-filter path for makeup days if K-beauty finishes appeal.",
+          "La Roche-Posay Anthelios UV Hydra SPF 50 (Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)) is a lightweight drugstore chemical-filter lotion when you want slip without prestige pricing.",
+          "MISSHA Glow Weightless Priming SPF50+ via misshaLink is another daily chemical-filter path for makeup days if K-beauty finishes appeal ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)).",
         ],
       },
       {
@@ -6497,7 +6569,7 @@ export const guides: Guide[] = [
         heading: "First 24 hours: stop digging",
         paragraphs: [
           "Pause acids, retinoids, benzoyl peroxide, scrubs, peels, and fragrance mists.",
-          "Wash with lukewarm water or a gentle cleanser only. Cetaphil Gentle Skin Cleanser on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0014CQ90I?tag=glowguidelove-20))) or CeraVe Hydrating Facial Cleanser are common fragrance-free options — see CeraVe vs Cetaphil cleanser.",
+          "Wash with lukewarm water or a gentle cleanser only. Cetaphil Gentle Skin Cleanser on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0014CQ90I?tag=glowguidelove-20)) or CeraVe Hydrating Facial Cleanser are common fragrance-free options — see CeraVe vs Cetaphil cleanser.",
           "Pat dry. Do not rub with a rough towel.",
           "If skin is cracked and weeping, skip experiments and seek care.",
         ],
@@ -6506,7 +6578,7 @@ export const guides: Guide[] = [
         heading: "Moisturizer and occlusive instincts",
         paragraphs: [
           "Apply a plain fragrance-free moisturizer while skin is slightly damp.",
-          "CeraVe Moisturizing Cream (Amazon ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20))) or Toleriane Double Repair (Amazon ([shop on Amazon](https://www.amazon.com/dp/B01N9SPQHQ?tag=glowguidelove-20))) are frequent calm-shelf picks on Amazon.",
+          "CeraVe Moisturizing Cream (Amazon ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)) or Toleriane Double Repair (Amazon ([shop on Amazon](https://www.amazon.com/dp/B01N9SPQHQ?tag=glowguidelove-20)) are frequent calm-shelf picks on Amazon.",
           "A thin layer is enough. Smothering inflamed skin with five oils can trap heat for some people.",
           "If everything stings, stop and call a clinician rather than cycling ten moisturizers.",
         ],
@@ -6514,7 +6586,7 @@ export const guides: Guide[] = [
       {
         heading: "Sunscreen during a flare",
         paragraphs: [
-          "UV still matters. Use a mineral SPF you already know if possible — EltaMD UV Physical (Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20))) or another tolerated mineral.",
+          "UV still matters. Use a mineral SPF you already know if possible — EltaMD UV Physical (Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)) or another tolerated mineral.",
           "Do not debut Unseen or a new chemical SPF on the worst sting day.",
           "Hats and shade help while skin settles.",
           "See mineral vs chemical sunscreen for sensitive skin once you are choosing a long-term bottle again.",
@@ -6662,7 +6734,7 @@ export const guides: Guide[] = [
       "Centella vs niacinamide for the look of redness: quick verdict, textures, who should pick which, and honest FAQ with shoppable options.",
     eyebrow: "Comparison",
     intro:
-      "Centella vs niacinamide for redness is a soothing-serum versus multi-task serum decision. This page compares a centella-forward ampoule such as SKIN1004 Madagascar Centella Ampoule on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09B7DZVHS?tag=glowguidelove-20)) with The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20))). Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin are noted as a lower-strength, dewy niacinamide option. This is shopping guidance for the look of redness and comfort — not a rosacea cure. Take the quiz for a full routine.",
+      "Centella vs niacinamide for redness is a soothing-serum versus multi-task serum decision. This page compares a centella-forward ampoule such as SKIN1004 Madagascar Centella Ampoule on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09B7DZVHS?tag=glowguidelove-20)) with The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin are noted as a lower-strength, dewy niacinamide option ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)). This is shopping guidance for the look of redness and comfort — not a rosacea cure. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -6697,7 +6769,7 @@ export const guides: Guide[] = [
           "Patch test on the jaw for a few nights.",
           "Apply after cleansing, before moisturizer. Use a few drops, not half the bottle.",
           "Morning sunscreen still matters.",
-          "Shop SKIN1004 and The Ordinary through verified Amazon listings. Shop Dew Drops on Glow Recipe via Awin.",
+          "Shop SKIN1004 and The Ordinary through verified Amazon listings ([shop SKIN1004 on Amazon](https://www.amazon.com/dp/B09B7DZVHS?tag=glowguidelove-20); [shop Ordinary on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Shop Dew Drops on Glow Recipe via Awin ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)).",
         ],
       },
       {
@@ -6834,9 +6906,9 @@ export const guides: Guide[] = [
       {
         heading: "The three-step core",
         paragraphs: [
-          "Cleanser: Cetaphil Gentle Skin Cleanser (Amazon ([shop on Amazon](https://www.amazon.com/dp/B0014CQ90I?tag=glowguidelove-20))) or CeraVe Hydrating Facial Cleanser on Amazon — both are widely used fragrance-free starting points. See CeraVe vs Cetaphil cleanser.",
-          "Moisturizer: CeraVe Moisturizing Cream (Amazon ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20))) or La Roche-Posay Toleriane Double Repair (Amazon ([shop on Amazon](https://www.amazon.com/dp/B01N9SPQHQ?tag=glowguidelove-20))). Oily sensitive skin may prefer Paula's Choice CLEAR Oil-Free Moisturizer via CJ.",
-          "SPF: EltaMD UV Physical (Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20))) for a mineral tinted option, or another fragrance-free SPF you tolerate. Compare filters in mineral vs chemical sunscreen for sensitive skin.",
+          "Cleanser: Cetaphil Gentle Skin Cleanser (Amazon ([shop on Amazon](https://www.amazon.com/dp/B0014CQ90I?tag=glowguidelove-20)) or CeraVe Hydrating Facial Cleanser on Amazon — both are widely used fragrance-free starting points. See CeraVe vs Cetaphil cleanser.",
+          "Moisturizer: CeraVe Moisturizing Cream (Amazon ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)) or La Roche-Posay Toleriane Double Repair (Amazon ([shop on Amazon](https://www.amazon.com/dp/B01N9SPQHQ?tag=glowguidelove-20)). Oily sensitive skin may prefer Paula's Choice CLEAR Oil-Free Moisturizer via CJ.",
+          "SPF: EltaMD UV Physical (Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)) for a mineral tinted option, or another fragrance-free SPF you tolerate. Compare filters in mineral vs chemical sunscreen for sensitive skin.",
           "That trio is enough for weeks while skin settles.",
         ],
       },
@@ -7178,7 +7250,7 @@ export const guides: Guide[] = [
       {
         heading: "Product options",
         paragraphs: [
-          "The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20))) is the budget workhorse. Use a few drops — more product often pills and does not mean better results.",
+          "The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) is the budget workhorse. Use a few drops — more product often pills and does not mean better results.",
           "Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin suit people who want a dewy finish and a lower niacinamide percentage. See Glow Recipe Dew Drops vs Ordinary niacinamide.",
           "Paula's Choice CLEAR Oil-Free Moisturizer already includes niacinamide if you want the ingredient in your cream instead of a separate serum at first.",
           "Do not debut 10% niacinamide and a strong BHA on the same night while learning.",
@@ -7371,7 +7443,7 @@ export const guides: Guide[] = [
           "AHA (glycolic) aims at surface dullness; BHA (salicylic) aims at oily congestion. See AHA vs BHA for dull skin.",
           "Two to three nights a week is enough for most beginners.",
           "If skin stings all day, stop acids and repair — see how to calm irritated red skin and skin barrier repair routine.",
-          "Paula's Choice 2% BHA via CJ or The Ordinary Glycolic Acid 7% Exfoliating Toner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20))) are shoppable directions after patch testing.",
+          "Paula's Choice 2% BHA via CJ or The Ordinary Glycolic Acid 7% Exfoliating Toner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)) are shoppable directions after patch testing.",
         ],
       },
       {
@@ -7676,7 +7748,7 @@ export const guides: Guide[] = [
       "AHA vs BHA for the look of dull skin: glycolic-style surface exfoliation versus salicylic oil-friendly exfoliation, who should pick which, and safe schedules.",
     eyebrow: "Comparison",
     intro:
-      "AHA vs BHA for dull skin is the classic surface-radiance versus pore-congestion exfoliant decision. This page compares AHA directions such as The Ordinary Glycolic Acid 7% Exfoliating Toner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)) with BHA directions such as Paula's Choice 2% BHA Liquid via CJ and The Ordinary Salicylic Acid 2% Anhydrous on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20))). It complements Paula's Choice BHA vs Ordinary salicylic acid. It is not medical advice. Take the quiz for a full routine.",
+      "AHA vs BHA for dull skin is the classic surface-radiance versus pore-congestion exfoliant decision. This page compares AHA directions such as The Ordinary Glycolic Acid 7% Exfoliating Toner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)) with BHA directions such as Paula's Choice 2% BHA Liquid via CJ and The Ordinary Salicylic Acid 2% Anhydrous on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). It complements Paula's Choice BHA vs Ordinary salicylic acid. It is not medical advice. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -7865,8 +7937,8 @@ export const guides: Guide[] = [
       {
         heading: "Light moisture and SPF on the center of the face",
         paragraphs: [
-          "Use a gel or oil-free moisturizer — Paula's Choice CLEAR via CJ is a frequent fit.",
-          "Supergoop Unseen SPF 50 via Rakuten is a clear finish many oily T-zones prefer; Dermstore search can locate it too.",
+          "Use a gel or oil-free moisturizer — Paula's Choice CLEAR via CJ is a frequent fit ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html)).",
+          "Supergoop Unseen SPF 50 via Rakuten is a clear finish many oily T-zones prefer ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426)); Dermstore search can locate it too ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DSupergoop%2520Unseen%2520Sunscreen%2520SPF%252050)).",
           "Powder SPF or blotting papers are helpers, not replacements for a base sunscreen layer.",
           "See Supergoop Unseen vs La Roche-Posay Anthelios if you are choosing lotion versus clear primer-like SPF.",
         ],
@@ -8432,7 +8504,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "The Ordinary Niacinamide 10% + Zinc 1% — best budget watery serum for oily or combination beginners ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)).",
           "CeraVe PM Facial Moisturizing Lotion — best if you want niacinamide inside a lightweight moisturizer instead of a separate serum ([shop on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)).",
-          "Glow Recipe Watermelon Glow Niacinamide Dew Drops — best for a dewy, lower-strength emulsion if you accept fragrance after a patch test. Shop Glow Recipe via Awin.",
+          "Glow Recipe Watermelon Glow Niacinamide Dew Drops — best for a dewy, lower-strength emulsion if you accept fragrance after a patch test ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)).",
           "Paula's Choice CLEAR Oil-Free Moisturizer — best when oil control and barrier support matter more than a standalone serum. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
           "The Ordinary Azelaic Acid Suspension 10% — best alternate lane if redness is louder than oil and you want to delay high-percentage niacinamide ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
         ],
