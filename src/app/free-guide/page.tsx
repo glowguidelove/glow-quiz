@@ -57,8 +57,8 @@ export default function FreeGuidePage() {
           <p className="mt-3 text-sm text-foreground/75 leading-relaxed">
             Take the free GlowGuide quiz. At the end, leave your email to save
             your routine — that is the same Kit signup that delivers the 7-Day
-            Glow Reset. After you submit, you can also download the PDF from
-            your results page.
+            Glow Reset. After you submit, you can download the PDF and open your
+            personalized printable AM/PM routine chart from the results page.
           </p>
           <Link
             href="/quiz"
