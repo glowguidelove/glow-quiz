@@ -8,58 +8,63 @@ import { siteOrigin } from "@/lib/site";
 const BASE_URL = siteOrigin();
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  // All locs use https://www.glowguide.love with no trailing slash.
+  // Trailing-slash paths 308 to the non-slash form; apex glowguide.love
+  // 307s to www — never put those variants in the sitemap.
+  const lastModified = new Date();
+
   const staticPages: MetadataRoute.Sitemap = [
     {
       url: BASE_URL,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "weekly",
       priority: 1,
     },
     {
       url: `${BASE_URL}/quiz`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/free-guide`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
       url: `${BASE_URL}/guides`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "weekly",
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/tools`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "monthly",
       priority: 0.7,
     },
     {
       url: `${BASE_URL}/tools/ingredient-checker`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/about`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${BASE_URL}/privacy`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${BASE_URL}/terms`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "yearly",
       priority: 0.3,
     },
@@ -67,14 +72,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const toolPairPages: MetadataRoute.Sitemap = getAllSeoPairs().map((pair) => ({
     url: `${BASE_URL}/tools/ingredient-checker/${pair.slug}`,
-    lastModified: new Date(),
+    lastModified,
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
 
   const guidePages: MetadataRoute.Sitemap = guides.map((guide) => ({
     url: `${BASE_URL}/guides/${guide.slug}`,
-    lastModified: new Date(),
+    lastModified,
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
@@ -82,13 +87,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routinePages: MetadataRoute.Sitemap = [
     {
       url: `${BASE_URL}/routines`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "weekly",
       priority: 0.8,
     },
     ...routineProfiles.map((profile) => ({
       url: `${BASE_URL}/routines/${profile.id}`,
-      lastModified: new Date(),
+      lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
@@ -96,7 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const resultPages: MetadataRoute.Sitemap = allResultSlugs().map((slug) => ({
     url: `${BASE_URL}/result/${slug}`,
-    lastModified: new Date(),
+    lastModified,
     changeFrequency: "monthly" as const,
     priority: 0.6,
   }));

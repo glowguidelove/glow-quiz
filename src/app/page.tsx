@@ -10,14 +10,14 @@ export const metadata: Metadata = {
   description:
     "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget. Free, science-backed recommendations.",
   alternates: {
-    canonical: `${SITE}/`,
+    canonical: SITE,
   },
   openGraph: {
     title: "GlowGuide — Find Your Perfect Skincare Routine",
     description:
       "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget.",
     type: "website",
-    url: `${SITE}/`,
+    url: SITE,
     siteName: "GlowGuide",
     images: [
       {
@@ -253,22 +253,46 @@ export default function Home() {
             Read the routine, then shop it
           </h2>
           <p className="mt-3 text-center text-muted text-lg max-w-2xl mx-auto">
-            Guides for product order, acne, dry skin, sensitivity, dark spots,
-            and a routine under $50.
+            Buyer guides and routines for acne, dry skin, sensitivity, dark
+            spots, and more — then take the quiz to shop a matched list.
           </p>
           <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {guides.map((guide) => (
-              <Link
-                key={guide.slug}
-                href={`/guides/${guide.slug}`}
-                className="p-5 rounded-2xl bg-card border border-border hover:border-primary/40 transition-colors"
-              >
-                <p className="text-xs font-semibold uppercase tracking-wider text-primary">
-                  {guide.eyebrow}
-                </p>
-                <h3 className="mt-2 font-bold text-foreground">{guide.title}</h3>
-              </Link>
-            ))}
+            {guides
+              .filter((guide) =>
+                [
+                  "skincare-routine-order",
+                  "best-eye-cream-for-dark-circles",
+                  "best-hyaluronic-acid-serum",
+                  "best-cleanser-for-dry-skin",
+                  "best-glycolic-acid-toner-for-beginners",
+                  "best-benzoyl-peroxide-cleanser-for-beginners",
+                  "best-retinol-for-beginners",
+                  "acne-skincare-routine",
+                ].includes(guide.slug),
+              )
+              .map((guide) => (
+                <Link
+                  key={guide.slug}
+                  href={`/guides/${guide.slug}`}
+                  className="p-5 rounded-2xl bg-card border border-border hover:border-primary/40 transition-colors"
+                >
+                  <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+                    {guide.eyebrow}
+                  </p>
+                  <h3 className="mt-2 font-bold text-foreground">
+                    {guide.title}
+                  </h3>
+                </Link>
+              ))}
+          </div>
+          <div className="mt-8 text-center">
+            <Link
+              href="/guides"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+            >
+              Browse all guides
+              <span aria-hidden>→</span>
+            </Link>
           </div>
         </div>
       </section>

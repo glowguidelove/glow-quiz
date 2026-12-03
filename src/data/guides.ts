@@ -76,6 +76,12 @@ export const guides: Guide[] = [
           "The same short order, with a mineral sunscreen, if a lot of products sting.",
       },
     ],
+    relatedGuides: [
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
+    ],
   },
   {
     slug: "acne-skincare-routine",
@@ -113,6 +119,12 @@ export const guides: Guide[] = [
         blurb: "A milder breakout routine if fragrance-heavy or harsh formulas bother you.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
+      { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
+    ],
   },
   {
     slug: "dry-skin-routine",
@@ -144,6 +156,12 @@ export const guides: Guide[] = [
         blurb: "Vitamin C, retinol, and a heavier cream when dryness and lines are both the goal.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
+      { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+    ],
   },
   {
     slug: "sensitive-skin-routine",
@@ -169,6 +187,12 @@ export const guides: Guide[] = [
         title: "The Calm Restore",
         blurb: "A short redness routine with a mineral sunscreen and a light moisturizer.",
       },
+    ],
+    relatedGuides: [
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+      { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free skincare routine for sensitive skin" },
     ],
   },
   {
@@ -196,6 +220,12 @@ export const guides: Guide[] = [
         blurb: "A brightening routine paired with a daily sunscreen.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
+      { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+      { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
+      { slug: "how-to-get-rid-of-melasma-at-home", label: "How to get rid of melasma at home" },
+    ],
   },
   {
     slug: "drugstore-skincare-routine",
@@ -220,6 +250,12 @@ export const guides: Guide[] = [
         title: "The Smart Start",
         blurb: "Cleanser, niacinamide, moisturizer, and a daily SPF, priced as a starter set.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
     ],
   },
   {
@@ -252,6 +288,12 @@ export const guides: Guide[] = [
         blurb: "For skin that is shiny but mostly calm, and just needs a simple daily routine.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
+      { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
+    ],
   },
   {
     slug: "combination-skin-routine",
@@ -277,6 +319,12 @@ export const guides: Guide[] = [
         title: "The Radiance Booster",
         blurb: "For combination skin that looks tired and uneven.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -309,6 +357,12 @@ export const guides: Guide[] = [
         blurb: "A stronger night retinol for dry skin that already tolerates actives.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
+      { slug: "retinol-vs-bakuchiol", label: "Retinol vs bakuchiol" },
+      { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol" },
+    ],
   },
   {
     slug: "niacinamide-routine",
@@ -339,6 +393,12 @@ export const guides: Guide[] = [
         title: "The Breakout Fighter",
         blurb: "Niacinamide next to salicylic acid when oil and breakouts show up together.",
       },
+    ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
     ],
   },
   {
@@ -371,6 +431,12 @@ export const guides: Guide[] = [
         blurb: "A mineral sunscreen for skin that reacts to a lot of filters.",
       },
     ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
+    ],
   },
   {
     slug: "anti-aging-skincare-routine",
@@ -401,6 +467,12 @@ export const guides: Guide[] = [
         title: "The Luxury Reset",
         blurb: "A higher-strength version of the same idea, at a higher price.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -489,6 +561,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A milder option if fragrance-heavy or harsh formulas bother you.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -581,6 +659,12 @@ export const guides: Guide[] = [
         blurb: "A richer routine for dry, mature skin that needs barrier support and a mild retinol alternative.",
       },
     ],
+    relatedGuides: [
+      { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
+    ],
   },
   {
     slug: "best-moisturizer-for-acne-prone-skin",
@@ -663,6 +747,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A clean, probiotic-powered routine for breakout-prone skin that reacts to harsh formulas.",
       },
+    ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
     ],
   },
   {
@@ -857,6 +947,12 @@ export const guides: Guide[] = [
         blurb: "A clean routine with salicylic acid and probiotics for breakout-prone skin that reacts to harsh formulas.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "best-drugstore-vitamin-c-serum",
@@ -943,6 +1039,12 @@ export const guides: Guide[] = [
         blurb: "Vitamin C, retinol, and a heavier cream for dry skin that wants to address lines and dullness.",
       },
     ],
+    relatedGuides: [
+      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
+      { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
+      { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
+    ],
   },
   {
     slug: "dehydrated-oily-skin-routine",
@@ -1025,6 +1127,12 @@ export const guides: Guide[] = [
         title: "The Everyday Glow",
         blurb: "A simple, hydrating routine for skin that is mostly balanced but needs a gentle reset.",
       },
+    ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
     ],
   },
   {
@@ -1117,6 +1225,12 @@ export const guides: Guide[] = [
         blurb: "A gentle, simple routine with ceramides and a mineral sunscreen for reactive skin.",
       },
     ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
+    ],
   },
   {
     slug: "benzoyl-peroxide-and-retinol",
@@ -1199,6 +1313,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A clean routine for breakout-prone skin that reacts to harsh formulas.",
       },
+    ],
+    relatedGuides: [
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "retinol-routine-for-beginners", label: "How to start a retinol routine" },
+      { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
+      { slug: "retinol-vs-bakuchiol", label: "Retinol vs bakuchiol" },
     ],
   },
   {
@@ -1283,6 +1403,12 @@ export const guides: Guide[] = [
         title: "The Nourishing Glow",
         blurb: "A richer routine with ceramides and a retinol alternative for dry, mature skin.",
       },
+    ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
     ],
   },
   {
@@ -1370,6 +1496,12 @@ export const guides: Guide[] = [
         blurb: "Oil-free products including a mineral sunscreen option that works for acne-prone skin.",
       },
     ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+    ],
   },
   {
     slug: "best-cleanser-for-oily-acne-prone-skin",
@@ -1452,6 +1584,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A clean, probiotic-powered routine for breakout-prone skin that reacts to harsh formulas.",
       },
+    ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
     ],
   },
   {
@@ -1536,6 +1674,12 @@ export const guides: Guide[] = [
         title: "The Everyday Glow",
         blurb: "A simple, hydrating routine for skin that is mostly balanced.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
     ],
   },
   {
@@ -1622,6 +1766,13 @@ export const guides: Guide[] = [
         blurb: "Hyaluronic acid, vitamin C, retinol, and a heavier cream for dry, mature skin.",
       },
     ],
+    relatedGuides: [
+      { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+      { slug: "best-hyaluronic-acid-serum", label: "Best hyaluronic acid serum" }
+    ],
   },
   {
     slug: "skincare-routine-in-your-20s-drugstore",
@@ -1704,6 +1855,12 @@ export const guides: Guide[] = [
         title: "The Breakout Fighter",
         blurb: "A drugstore acne routine with salicylic acid, niacinamide, oil-free moisturizer, and SPF.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -1806,6 +1963,12 @@ export const guides: Guide[] = [
         title: "The Smart Start",
         blurb: "A drugstore four-step alternative if you want to keep spend lower before adding an essence.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -1935,8 +2098,15 @@ export const guides: Guide[] = [
         blurb: "A mineral-sunscreen path if chemical-filter Korean SPFs are too reactive for you.",
       },
     ],
-  }
-,
+    relatedGuides: [
+      { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
+      { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
+      { slug: "korean-skincare-routine-for-beginners", label: "Korean skincare routine for beginners" },
+      { slug: "supergoop-unseen-sunscreen-for-oily-skin", label: "Supergoop Unseen for oily skin" },
+    ],
+
+    
+  },
   {
     slug: "how-to-patch-test-skincare",
     title: "How to patch test skincare",
@@ -2037,6 +2207,12 @@ export const guides: Guide[] = [
         blurb: "A simple four-step set once you know which basics your skin accepts.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
+    ],
   },
   {
     slug: "how-to-layer-niacinamide-and-vitamin-c",
@@ -2133,6 +2309,12 @@ export const guides: Guide[] = [
         title: "The Spot Eraser",
         blurb: "A brightening-leaning set when uneven tone is the main reason you are layering actives.",
       },
+    ],
+    relatedGuides: [
+      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
+      { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
+      { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
     ],
   },
   {
@@ -2235,6 +2417,12 @@ export const guides: Guide[] = [
         blurb: "A minimal base routine once your skin is calm enough for simple steps.",
       },
     ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+    ],
   },
   {
     slug: "glow-recipe-watermelon-niacinamide-routine",
@@ -2329,6 +2517,12 @@ export const guides: Guide[] = [
         title: "The Smart Start",
         blurb: "A simpler path with budget niacinamide if Dew Drops are not the right fit.",
       },
+    ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
     ],
   },
   {
@@ -2443,9 +2637,14 @@ export const guides: Guide[] = [
         blurb: "An oil-conscious routine if you need breakout support around your SPF choice.",
       },
     ],
-  }
+    relatedGuides: [
+      { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
+      { slug: "supergoop-unseen-vs-la-roche-posay-anthelios", label: "Supergoop Unseen vs Anthelios" },
+      { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
+      { slug: "oily-skin-routine", label: "Oily skin routine" },
+    ],
 
-,
+  },
   {
     slug: "winter-skincare-routine-for-dry-skin",
     title: "Winter skincare routine for dry skin",
@@ -2573,6 +2772,12 @@ export const guides: Guide[] = [
         title: "The Everyday Glow",
         blurb: "A MISSHA-leaning hydrating set if you want essence plus cream for cold weather.",
       },
+    ],
+    relatedGuides: [
+      { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
     ],
   },
   {
@@ -2711,6 +2916,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A lighter clean routine that already includes Glow Recipe Pink Juice moisturizer.",
       },
+    ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
     ],
   },
   {
@@ -2860,6 +3071,13 @@ export const guides: Guide[] = [
         blurb: "Keep new breakouts down while you work on leftover marks.",
       },
     ],
+    relatedGuides: [
+      { slug: "dark-spots-routine", label: "A skincare routine for dark spots" },
+      { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
+      { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+      { slug: "how-to-get-rid-of-melasma-at-home", label: "How to get rid of melasma at home" },
+      { slug: "best-eye-cream-for-dark-circles", label: "Best eye cream for dark circles" }
+    ],
   },
   {
     slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne",
@@ -3008,6 +3226,13 @@ export const guides: Guide[] = [
         blurb: "A gentler clean acne path if stronger drugstore formulas feel too harsh.",
       },
     ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
+      { slug: "best-benzoyl-peroxide-cleanser-for-beginners", label: "Best benzoyl peroxide cleanser for beginners" }
+    ],
   },
   {
     slug: "how-to-use-missha-first-essence",
@@ -3155,6 +3380,12 @@ export const guides: Guide[] = [
         blurb: "A richer clean routine if dry skin needs more than an essence-and-gel approach.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "cerave-vs-la-roche-posay-moisturizer",
@@ -3273,6 +3504,12 @@ export const guides: Guide[] = [
         blurb: "A short routine aimed at reactive skin that still needs daily moisture.",
       },
     ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+    ],
   },
   {
     slug: "paulas-choice-bha-vs-ordinary-salicylic-acid",
@@ -3390,6 +3627,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A routine that already uses The Ordinary salicylic acid in the treatment slot.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -3513,6 +3756,12 @@ export const guides: Guide[] = [
         blurb: "An oily-skin routine where daily SPF still has to feel wearable.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "glow-recipe-dew-drops-vs-ordinary-niacinamide",
@@ -3635,6 +3884,12 @@ export const guides: Guide[] = [
         title: "The Radiance Booster",
         blurb: "A combination-friendly routine when dullness and uneven tone are also in play.",
       },
+    ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
     ],
   },
   {
@@ -3788,6 +4043,12 @@ export const guides: Guide[] = [
         title: "The Smart Start",
         blurb: "A simple base routine if you want fewer steps while you learn vitamin C.",
       },
+    ],
+    relatedGuides: [
+      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
+      { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
+      { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
     ],
   },
   {
@@ -3958,6 +4219,12 @@ export const guides: Guide[] = [
         blurb: "A clean mid-range path with Unseen SPF for daytime wear.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "bakuchiol-skincare-routine-for-beginners",
@@ -4126,6 +4393,12 @@ export const guides: Guide[] = [
         blurb: "A shorter reactive-skin path if you need to calm down before any night serum.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "azelaic-acid-vs-niacinamide-for-redness",
@@ -4291,6 +4564,12 @@ export const guides: Guide[] = [
         blurb: "When breakouts and congestion travel with redness concerns.",
       },
     ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
+    ],
   },
   {
     slug: "retinol-vs-bakuchiol",
@@ -4455,6 +4734,12 @@ export const guides: Guide[] = [
         blurb: "A richer aging-focused routine when dryness is part of the picture.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "retinol-routine-for-beginners", label: "How to start a retinol routine" },
+      { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
+      { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol" },
+    ],
   },
   {
     slug: "cerave-vs-cetaphil-cleanser",
@@ -4617,6 +4902,12 @@ export const guides: Guide[] = [
         title: "The Breakout Fighter",
         blurb: "When oily, breakout-prone skin still needs a cleanser that does not strip.",
       },
+    ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
     ],
   },
   {
@@ -7473,6 +7764,7 @@ export const guides: Guide[] = [
       { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
       { slug: "how-to-use-paulas-choice-2-percent-bha", label: "How to use Paula's Choice 2% BHA" },
       { slug: "paulas-choice-bha-vs-ordinary-salicylic-acid", label: "Paula's Choice BHA vs Ordinary salicylic acid" },
+      { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" }
     ],
   },
   {
@@ -8045,6 +8337,7 @@ export const guides: Guide[] = [
       { slug: "dry-skin-routine", label: "Dry skin routine" },
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "cerave-vs-la-roche-posay-moisturizer", label: "CeraVe vs La Roche-Posay moisturizer" },
+      { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" }
     ],
   },
   {
@@ -8756,6 +9049,515 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+    ],
+  },
+  {
+    slug: "best-eye-cream-for-dark-circles",
+    title: "Best eye cream for dark circles",
+    description:
+      "How to choose an eye cream for the look of dark circles: caffeine, peptides, retinol, and nearby tone-support options with shoppable picks.",
+    eyebrow: "Eye care",
+    intro:
+      "The best eye cream for dark circles is usually a gentle caffeine, peptide, or beginner-retinol formula you can patch test — not a miracle eraser for every shadow. Genetics, thin under-eye skin, and lack of sleep all change what a cream can do. This guide covers how to choose, five shoppable directions with verified Amazon links (including one nearby tone serum that is not an eye cream), who each pick suits, and a quick comparison. It pairs with [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose an eye cream for dark circles",
+        paragraphs: [
+          "Decide what you are shopping for: the look of puffiness, dryness lines, or uneven tone. One cream rarely covers every concern equally.",
+          "Caffeine and cooling textures are common first tries for the look of morning puffiness. Peptides and ceramides lean toward comfort and the look of fine dryness lines.",
+          "Retinol eye creams need a slow schedule, sunscreen by day, and a pause if sting lasts. See [best retinol for beginners](/guides/best-retinol-for-beginners) for face-wide habits.",
+          "Allergy-prone lids often do better fragrance-free and ophthalmologist-tested formulas. Patch test on the outer orbital bone first.",
+          "Face tone serums with alpha arbutin are not eye creams. Keep them away from the waterline and only use where the brand intends.",
+        ],
+      },
+      {
+        heading: "Our picks",
+        paragraphs: [
+          "The Ordinary Caffeine Solution 5% + EGCG — best budget watery eye serum for the look of morning puffiness ([shop on Amazon](https://www.amazon.com/dp/B01MUZVE1C?tag=glowguidelove-20)). Use a tiny drop; more liquid is not more benefit.",
+          "CeraVe Eye Cream — best drugstore peptide, caffeine, and niacinamide cream for dry under-eyes ([shop on Amazon](https://www.amazon.com/dp/B0B3GCCRVH?tag=glowguidelove-20)).",
+          "Neutrogena Rapid Wrinkle Repair Retinol Eye Cream — best widely available retinol-leaning eye cream when you already tolerate gentle retinoids ([shop on Amazon](https://www.amazon.com/dp/B004D24818?tag=glowguidelove-20)).",
+          "Obagi Elastiderm Eye Cream — best premium clinical-lane option if budget allows and you want a richer eye cream texture ([shop on Amazon](https://www.amazon.com/dp/B00303GLXY?tag=glowguidelove-20)).",
+          "The Ordinary Alpha Arbutin 2% + HA — nearby tone-support serum for the look of uneven pigment on the face, not an eye cream ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). Do not treat it as under-eye safe by default; keep it off the lash line.",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose Ordinary Caffeine Solution if you want a cheap watery step for the look of puffiness and will seal with moisturizer.",
+          "Choose CeraVe Eye Cream if dryness and a fragrance-aware cream texture matter more than a strong active.",
+          "Choose Neutrogena retinol eye cream only after face retinol nights already feel quiet.",
+          "Choose Obagi Elastiderm if you prefer a premium cream and will pay for that lane.",
+          "Use Ordinary Alpha Arbutin on face tone goals — not as a substitute eye cream for circles.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "Ordinary Caffeine 5% + EGCG — watery serum — puffiness look / budget — Amazon.",
+          "CeraVe Eye Cream — peptide cream — dry under-eyes — Amazon.",
+          "Neutrogena Rapid Wrinkle Repair Eye — retinol eye cream — later beginners — Amazon.",
+          "Obagi Elastiderm Eye — richer cream — premium clinical lane — Amazon.",
+          "Ordinary Alpha Arbutin 2% + HA — face tone serum — not an eye cream — Amazon.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20) links may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Eye creams may support the look of dryness, puffiness, or fine lines for some people. They do not erase genetic hollows, vascular shadows, or every pigment pattern.",
+          "We do not invent clinical trial claims, star ratings, or before-and-after guarantees.",
+          "Sudden swelling, vision changes, or painful rashes need clinical care — not another cream.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
+          "See [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin).",
+          "See [best retinol for beginners](/guides/best-retinol-for-beginners).",
+          "See [best hyaluronic acid serum](/guides/best-hyaluronic-acid-serum) if under-eye dryness is the main story.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Will caffeine erase dark circles? It may help the look of puffiness for some people; deep pigment and hollows often need different strategies.",
+          "Can I use face retinol under my eyes? Only if the formula and your skin tolerate it — start slower than face nights.",
+          "Is alpha arbutin an eye cream? No. It is a face tone serum in this guide for honesty.",
+          "Take the quiz for a full routine match. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-darkspots-clinical",
+        title: "A tone-focused clinical path",
+        blurb: "When uneven tone is the main shopping story alongside eye care.",
+      },
+      {
+        id: "dry-aging-clinical-premium",
+        title: "A richer aging-leaning set",
+        blurb: "When dryness and early aging concerns show up under the eyes too.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
+      { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "best-hyaluronic-acid-serum", label: "Best hyaluronic acid serum" },
+    ],
+  },
+  {
+    slug: "best-hyaluronic-acid-serum",
+    title: "Best hyaluronic acid serum",
+    description:
+      "How to choose a hyaluronic acid serum: damp-skin layering, sealing cream, and shoppable HA and companion picks for dry or dehydrated skin.",
+    eyebrow: "Hydration",
+    intro:
+      "The best hyaluronic acid serum is usually a simple humectant layer you apply on damp skin and seal with moisturizer — not a standalone bottle left to dry in winter air. This guide covers how to choose, five shoppable directions with verified Amazon links (including cream seals that finish the HA step), who each pick suits, and a quick comparison. It pairs with [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin) and [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a hyaluronic acid serum",
+        paragraphs: [
+          "Hyaluronic acid binds water. On damp skin with a cream seal it can feel plumping; on dry skin in arid air it can feel tight if you skip moisturizer.",
+          "Look for HA plus helpers such as panthenol (B5), glycerin, or ceramides — not a long fragrance list if your barrier is reactive.",
+          "Essence textures with snail mucin or multi-weight HA can do a similar job to a classic HA serum for many dry faces.",
+          "Creams with HA are seals, not replacements for a watery serum — use them after, not instead of, if you want both slip and cushion.",
+          "If you are mid-flare or peeling, keep the liquid simple and pause strong acids until comfort returns.",
+        ],
+      },
+      {
+        heading: "Our picks",
+        paragraphs: [
+          "The Ordinary Hyaluronic Acid 2% + B5 — best budget classic HA serum for damp-skin layering ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)).",
+          "COSRX Advanced Snail 96 Mucin Power Essence — best slippery essence alternative when you want more slip than a thin HA gel ([shop on Amazon](https://www.amazon.com/dp/B00PBX3L7K?tag=glowguidelove-20)).",
+          "Peter Thomas Roth Water Drench Hyaluronic Cloud Cream — best richer HA-forward cream when you want a cloud-soft seal ([shop on Amazon](https://www.amazon.com/dp/B00YP4XGOO?tag=glowguidelove-20)).",
+          "The Ordinary Natural Moisturizing Factors + HA — best lightweight cream-gel seal after a watery HA step ([shop on Amazon](https://www.amazon.com/dp/B07N74F8NP?tag=glowguidelove-20)).",
+          "CeraVe Moisturizing Cream — best richer drugstore cream to seal HA on very dry cheeks ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose Ordinary HA 2% + B5 if you want a cheap, fragrance-aware serum and will moisturize after.",
+          "Choose COSRX Snail 96 if you prefer an essence feel over a sticky thin serum.",
+          "Choose Peter Thomas Roth Water Drench if you want a plush HA cream as the main cushion.",
+          "Choose Ordinary NMF if oily or combination skin needs a light seal after HA.",
+          "Choose CeraVe cream if winter dryness never feels finished with a gel alone.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "Ordinary HA 2% + B5 — watery serum — budget classic — Amazon.",
+          "COSRX Snail 96 — essence — slip / dehydrated feel — Amazon.",
+          "PTR Water Drench — HA cream — plush seal — Amazon.",
+          "Ordinary NMF + HA — cream-gel — light seal — Amazon.",
+          "CeraVe Moisturizing Cream — rich cream — very dry seal — Amazon.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20) links may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Hyaluronic acid supports the feel of hydration and plumpness for many people. It is not a medical treatment for eczema, dermatitis, or barrier disease.",
+          "We do not invent dew scores, molecular-weight rankings, or clinical hydration percentages.",
+          "See a clinician for cracking, oozing, or persistent facial dermatitis.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin).",
+          "See [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin).",
+          "See [best hydrating toner for dry skin](/guides/best-hydrating-toner-for-dry-skin).",
+          "See [best cleanser for dry skin](/guides/best-cleanser-for-dry-skin) so cleansing does not undo your HA layer.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Why does HA feel tight? Apply on damp skin and seal with cream, especially in dry air.",
+          "Serum or cream first? Watery HA serum first, then cream seal.",
+          "Can oily skin use HA? Yes — pair with a light gel-cream seal.",
+          "Take the quiz for a full dry-skin or combination routine match.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A richer path when dryness shows up with early aging concerns.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A simple base before you add extra watery layers.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
+      { slug: "dry-skin-routine", label: "Dry skin routine" },
+    ],
+  },
+  {
+    slug: "best-cleanser-for-dry-skin",
+    title: "Best cleanser for dry skin",
+    description:
+      "How to choose a gentle cleanser for dry skin: cream and non-foaming textures, what to skip, and shoppable hydrating wash options.",
+    eyebrow: "Cleansers",
+    intro:
+      "The best cleanser for dry skin is usually a non-stripping cream, milk, or gentle gel that leaves your face comfortable — not a squeaky foam that tightens within minutes. This guide covers how to choose, five shoppable directions with verified Amazon links, who each pick suits, and a quick comparison. It pairs with [CeraVe vs Cetaphil cleanser](/guides/cerave-vs-cetaphil-cleanser) and [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a cleanser for dry skin",
+        paragraphs: [
+          "Prefer cream, lotion, or mild gel cleansers over high-foam sulfates if tightness is your usual after-wash feeling.",
+          "Fragrance-aware formulas are easier to troubleshoot when your barrier is already dry or reactive.",
+          "One gentle cleanse at night is enough for many dry faces; morning can be water or a light pass if you are not oily.",
+          "Oil or balm cleansers can remove sunscreen without a second harsh foam — rinse thoroughly and follow with cream.",
+          "If you are mid-flare, see [skin barrier repair routine](/guides/skin-barrier-repair-routine) before adding actives to the wash step.",
+        ],
+      },
+      {
+        heading: "Our picks",
+        paragraphs: [
+          "CeraVe Hydrating Facial Cleanser — best ceramides-and-glycerin cream cleanser for everyday dry skin ([shop on Amazon](https://www.amazon.com/dp/B01MSSDEPK?tag=glowguidelove-20)).",
+          "Cetaphil Gentle Skin Cleanser — best classic non-foaming lotion cleanser many dry faces already know ([shop on Amazon](https://www.amazon.com/dp/B0014CQ90I?tag=glowguidelove-20)).",
+          "Vanicream Gentle Facial Cleanser — best free-of-many-common-irritants option for reactive dry skin ([shop on Amazon](https://www.amazon.com/dp/B00QY1XZ4W?tag=glowguidelove-20)).",
+          "La Roche-Posay Toleriane Hydrating Gentle Cleanser — best cream cleanser when you want a pharmacy hydrating wash with a soft finish ([shop on Amazon](https://www.amazon.com/dp/B01N7T7JKJ?tag=glowguidelove-20)).",
+          "The Ordinary Squalane Cleanser — best balm-to-oil style cleanse for makeup and sunscreen on dry skin ([shop on Amazon](https://www.amazon.com/dp/B07PSKR85S?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose CeraVe Hydrating if you want ceramides in a widely available cream wash.",
+          "Choose Cetaphil if you want a long-standing lotion cleanser and a simple ingredient story.",
+          "Choose Vanicream if fragrance and common additives are frequent triggers for you.",
+          "Choose La Roche-Posay Toleriane if you prefer a richer cream cleanse with a soft afterfeel.",
+          "Choose Ordinary Squalane Cleanser if balm texture helps you drop a second foaming wash.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "CeraVe Hydrating — cream cleanser — everyday dry — Amazon.",
+          "Cetaphil Gentle — lotion cleanser — classic simple — Amazon.",
+          "Vanicream Gentle Facial — gentle gel-cream — reactive dry — Amazon.",
+          "LRP Toleriane Hydrating — cream cleanser — pharmacy soft wash — Amazon.",
+          "Ordinary Squalane Cleanser — balm-to-oil — makeup / SPF nights — Amazon.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20) links may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "A gentler cleanser supports comfort. It does not cure eczema, rosacea, or barrier disease on its own.",
+          "We do not invent stripping scores or clinical dryness percentages for these bottles.",
+          "See a clinician for cracking, oozing, or persistent facial dermatitis.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [CeraVe vs Cetaphil cleanser](/guides/cerave-vs-cetaphil-cleanser).",
+          "See [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin).",
+          "See [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin).",
+          "See [best hyaluronic acid serum](/guides/best-hyaluronic-acid-serum) for the step after cleansing.",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Should dry skin double cleanse every morning? Usually no — save richer cleanses for night SPF and makeup.",
+          "Foam or cream? Cream or lotion is usually kinder when tightness is the complaint.",
+          "Can I use a balm cleanser alone? Yes if it rinses clean; follow with moisturizer.",
+          "Take the quiz for a full dry-skin routine match.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A richer path when dryness shows up with early aging concerns.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A quiet base when dryness and reactivity travel together.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "cerave-vs-cetaphil-cleanser", label: "CeraVe vs Cetaphil cleanser" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "dry-skin-routine", label: "Dry skin routine" },
+      { slug: "best-hyaluronic-acid-serum", label: "Best hyaluronic acid serum" },
+    ],
+  },
+  {
+    slug: "best-glycolic-acid-toner-for-beginners",
+    title: "Best glycolic acid toner for beginners",
+    description:
+      "How to choose a first glycolic acid toner: low-and-slow use, sunscreen, gentler backups, and shoppable beginner options.",
+    eyebrow: "Exfoliation",
+    intro:
+      "The best glycolic acid toner for beginners is usually a measured AHA liquid a few nights a week with moisturizer and morning SPF — not a daily peel-strength habit on night one. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It pairs with [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin) and [how to fix dull skin](/guides/how-to-fix-dull-skin). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a beginner glycolic toner",
+        paragraphs: [
+          "Start with a known over-the-counter percentage such as The Ordinary 7% and use it a few nights a week after patch testing — not every morning and night.",
+          "If your barrier is dry, peeling, or stinging, wait. Glycolic is an AHA; comfort first.",
+          "Plan sunscreen every morning you use glycolic at night. Skipping SPF undercuts the whole experiment.",
+          "BHA (salicylic) is a different job for pores and oil. Compare in [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin).",
+          "Azelaic acid can be a gentler leave-on path when glycolic feels too sharp — see [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners).",
+        ],
+      },
+      {
+        heading: "Our picks",
+        paragraphs: [
+          "The Ordinary Glycolic Acid 7% Exfoliating Toner — best budget beginner AHA toner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)). Use a cotton pad or clean hands; less liquid is fine.",
+          "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — best pore-focused alternative when oil and congestion are the dullness story; shop via our CJ helper on paulaschoice.com first, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)).",
+          "The Ordinary Azelaic Acid Suspension 10% — best leave-on backup when you want a non-toner active for the look of uneven tone ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
+          "CeraVe Moisturizing Cream — best buffer cream after AHA nights if dryness shows up ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+          "Supergoop Unseen Sunscreen SPF 50 — best invisible morning SPF finish for many oily and combo faces; shop via Rakuten/Supergoop when available, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose Ordinary Glycolic 7% if you want a clear beginner AHA toner and will keep sunscreen daily.",
+          "Choose Paula's Choice 2% BHA if pores and oil are the main dullness drivers instead of surface texture.",
+          "Choose Ordinary azelaic if glycolic stings and you want a different leave-on experiment.",
+          "Keep CeraVe cream nearby for buffer nights between acids.",
+          "Wear Unseen SPF or another tolerated sunscreen every morning during AHA weeks.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "Ordinary Glycolic 7% — AHA toner — beginner texture nights — Amazon.",
+          "Paula's Choice 2% BHA — BHA liquid — pores / oil — CJ + Amazon.",
+          "Ordinary Azelaic 10% — cream-gel — gentler leave-on backup — Amazon.",
+          "CeraVe Moisturizing Cream — rich cream — buffer — Amazon.",
+          "Supergoop Unseen SPF 50 — face SPF — morning seal — Rakuten + Amazon.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20), Paula's Choice via CJ, and Supergoop via Rakuten links may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Glycolic toner may support the look of dullness and uneven texture for some people. It is not a chemical peel replacement or a cure for melasma.",
+          "We do not invent peel depths, star ratings, or guaranteed glow timelines.",
+          "Painful burns, blistering, or eye contact need clinical care immediately.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin).",
+          "See [how to fix dull skin](/guides/how-to-fix-dull-skin).",
+          "See [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).",
+          "See [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can beginners use glycolic every night? Usually no — start a few nights a week.",
+          "Toner or serum AHA? A measured toner is an easy first format for many people.",
+          "Do I need SPF the next day? Yes — every morning during AHA use.",
+          "Take the quiz for a full routine match. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "combo-dullness-clinical",
+        title: "A dullness-focused clinical path",
+        blurb: "When texture and lack of glow are the main shopping story.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A simple base before you add an AHA night.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
+      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "best-azelaic-acid-for-beginners", label: "Best azelaic acid for beginners" },
+      { slug: "supergoop-unseen-sunscreen-for-oily-skin", label: "Supergoop Unseen for oily skin" },
+    ],
+  },
+  {
+    slug: "best-benzoyl-peroxide-cleanser-for-beginners",
+    title: "Best benzoyl peroxide cleanser for beginners",
+    description:
+      "How to choose a first benzoyl peroxide wash: strength, contact time, dryness buffers, and shoppable beginner acne-care options.",
+    eyebrow: "Acne care",
+    intro:
+      "The best benzoyl peroxide cleanser for beginners is usually a short-contact wash you can rinse thoroughly — often starting lower or less often — with moisturizer and sunscreen around it. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It pairs with [salicylic acid vs benzoyl peroxide for acne](/guides/salicylic-acid-vs-benzoyl-peroxide-for-acne) and [acne skincare routine](/guides/acne-skincare-routine). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a beginner benzoyl peroxide cleanser",
+        paragraphs: [
+          "Benzoyl peroxide washes are short-contact tools. Follow the label on how long to leave the lather on before rinsing.",
+          "Higher percentages can feel more drying. Beginners often do better with fewer nights per week first, then building up if skin stays comfortable.",
+          "Expect possible fabric bleaching — use white towels and let the wash rinse fully before pillow contact.",
+          "Salicylic acid is a different lane for pores and oil. Compare in [salicylic acid vs benzoyl peroxide for acne](/guides/salicylic-acid-vs-benzoyl-peroxide-for-acne).",
+          "Do not stack a new BP wash with a new retinoid the same week. See [benzoyl peroxide and retinol](/guides/benzoyl-peroxide-and-retinol).",
+        ],
+      },
+      {
+        heading: "Our picks",
+        paragraphs: [
+          "PanOxyl Acne Foaming Wash 10% Benzoyl Peroxide — best widely known BP foaming wash when you will short-contact and moisturize after ([shop on Amazon](https://www.amazon.com/dp/B081KL2QYJ?tag=glowguidelove-20)). Start a few nights a week if you are new to BP.",
+          "The Ordinary Salicylic Acid 2% Anhydrous Solution — best leave-on BHA companion for the look of congestion on non-wash nights ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). Not a BP cleanser; listed so you do not stack both every night.",
+          "Paula's Choice CLEAR Pore Normalizing Cleanser — best gentler clear-line wash when you want a milder cleanse between BP nights; shop via our CJ helper on paulaschoice.com first, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20)).",
+          "Paula's Choice CLEAR Oil-Free Moisturizer — best lightweight moisturizer after BP nights; shop via CJ first, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
+          "EltaMD UV Clear Broad-Spectrum SPF 46 — best daytime finish many acne-prone faces already tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose PanOxyl 10% if you want a classic BP wash and will respect short contact time plus moisturizer.",
+          "Choose Ordinary SA 2% Anhydrous on alternate nights if pores are the main story and BP wash nights already feel dry.",
+          "Choose Paula's Choice CLEAR cleanser when you need a milder wash between BP sessions.",
+          "Choose Paula's Choice CLEAR moisturizer if gel-cream hydration helps after foaming BP.",
+          "Wear EltaMD UV Clear or another tolerated SPF every morning — see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin).",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "PanOxyl 10% BP Wash — foaming BP cleanser — short-contact acne nights — Amazon.",
+          "Ordinary SA 2% Anhydrous — leave-on BHA — alternate congestion nights — Amazon.",
+          "Paula's Choice CLEAR Cleanser — gentler wash — between BP nights — CJ + Amazon.",
+          "Paula's Choice CLEAR Moisturizer — oil-free cream — post-BP buffer — CJ + Amazon.",
+          "EltaMD UV Clear SPF 46 — face SPF — acne-prone daytime — Amazon.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20) and Paula's Choice via CJ links may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Benzoyl peroxide washes may support the look of blemish-prone skin for some people. They are not a cure for hormonal acne, cystic acne, or scarring.",
+          "We do not invent clearance rates, star ratings, or guaranteed week-two results.",
+          "Painful, scarring, or sudden widespread flares need clinical care.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [salicylic acid vs benzoyl peroxide for acne](/guides/salicylic-acid-vs-benzoyl-peroxide-for-acne).",
+          "See [acne skincare routine](/guides/acne-skincare-routine).",
+          "See [best acne spot treatment](/guides/best-acne-spot-treatment).",
+          "See [benzoyl peroxide and retinol](/guides/benzoyl-peroxide-and-retinol).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Should beginners start at 10% every night? Often no — fewer nights and short contact time first.",
+          "Can I use BP wash with leave-on salicylic acid the same night? Usually alternate to limit dryness.",
+          "Will BP bleach towels? It can — use white cloths and rinse well.",
+          "Take the quiz for a full acne-prone routine match. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Pairs oil control with daily SPF around treatment nights.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "A cleaner acne-leaning set",
+        blurb: "When you want a simpler wash-and-moisturize frame around BP nights.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide" },
+      { slug: "acne-skincare-routine", label: "Acne skincare routine" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "benzoyl-peroxide-and-retinol", label: "Benzoyl peroxide and retinol" },
+      { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
     ],
   },
 ];

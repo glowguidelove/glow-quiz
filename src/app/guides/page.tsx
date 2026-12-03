@@ -33,27 +33,35 @@ export default function GuidesPage() {
         <p className="mt-4 text-lg text-muted leading-relaxed">
           Short guides for the searches people actually have. Each one ends
           with a product list you can shop, or you can take the quiz and get
-          matched.
+          matched. Written by Maya Hart.
         </p>
 
         <div className="mt-10 flex flex-col gap-4">
-          {guides.map((guide) => (
-            <Link
-              key={guide.slug}
-              href={`/guides/${guide.slug}`}
-              className="block p-6 rounded-2xl bg-card border border-border hover:border-primary/40 hover:shadow-sm transition-all"
-            >
-              <p className="text-xs font-semibold uppercase tracking-wider text-primary">
-                {guide.eyebrow}
-              </p>
-              <h2 className="mt-2 text-xl font-bold text-foreground">
-                {guide.title}
-              </h2>
-              <p className="mt-2 text-sm text-muted leading-relaxed">
-                {guide.description}
-              </p>
-            </Link>
-          ))}
+          {guides
+            .slice()
+            .sort((a, b) => {
+              const aBest = a.slug.startsWith("best-") ? 0 : 1;
+              const bBest = b.slug.startsWith("best-") ? 0 : 1;
+              if (aBest !== bBest) return aBest - bBest;
+              return a.title.localeCompare(b.title);
+            })
+            .map((guide) => (
+              <Link
+                key={guide.slug}
+                href={`/guides/${guide.slug}`}
+                className="block p-6 rounded-2xl bg-card border border-border hover:border-primary/40 hover:shadow-sm transition-all"
+              >
+                <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+                  {guide.eyebrow}
+                </p>
+                <h2 className="mt-2 text-xl font-bold text-foreground">
+                  {guide.title}
+                </h2>
+                <p className="mt-2 text-sm text-muted leading-relaxed">
+                  {guide.description}
+                </p>
+              </Link>
+            ))}
         </div>
 
         <div className="mt-12 text-center">
