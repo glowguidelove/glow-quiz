@@ -14,7 +14,7 @@ import {
 // Dermstore: Rakuten, 2% (US only) for brands carried there.
 // Everything else still uses Amazon Associates store ID glowguidelove-20.
 // Batch 7 guide products (ASINs/paths): B0CM4JVK6H Anthelios UV Hydra, B08RJ4ZHXJ Good Molecules
-// Discoloration, B07VWSN95S CeraVe Resurfacing Retinol, B077DWJ4H5 Ordinary Retinol 0.2%
+// Discoloration, B09NM9TFF2 CeraVe Resurfacing Retinol, B077DWJ4H5 Ordinary Retinol 0.2%
 // (stock varies), PC azelaic 775.html, PC CLINICAL 1% retinol 801.html, Guava via Awin.
 
 export const routineProfiles: RoutineProfile[] = [
@@ -218,7 +218,7 @@ export const routineProfiles: RoutineProfile[] = [
         name: "Bakuchiol Retinol Alternative Serum",
         brand: "Herbivore",
         price: "$54",
-        affiliateUrl: "https://www.amazon.com/dp/B07YZNT3RV?tag=glowguidelove-20",
+        affiliateUrl: "https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20",
         imageUrl: "/products/herbivore-bakuchiol.jpg",
         whyThisProduct:
           "Plant-based retinol alternative that smooths fine lines without irritation. Perfect for sensitive or dry skin.",

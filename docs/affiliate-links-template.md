@@ -47,7 +47,7 @@ These keys were updated because the prior Amazon listing was often **unavailable
 | `obagi-sun-shield-matte-spf50` | Obagi | Sun Shield **Mineral** Broad Spectrum SPF 50 *(replaces Matte when unavailable)* | `https://www.amazon.com/dp/B017T7B08M` · Obagi: `https://www.obagi.com/products/mineral-broad-spectrum-spf-50` | |
 | `obagi-elastiderm-eye` | Obagi | Elastiderm Eye Cream | `https://www.amazon.com/dp/B00303GLXY` | |
 | `fresh-soy-cleanser` | Fresh | Soy Makeup Removing Face Wash | `https://www.amazon.com/dp/B00AU9EBTC` (~150 ml; confirm size on PDP) | |
-| `herbivore-bakuchiol` | Herbivore | Bakuchiol Retinol Alternative Serum | `https://www.amazon.com/dp/B07YZNT3RV` | |
+| `herbivore-bakuchiol` | Herbivore | Bakuchiol Retinol Alternative Serum | `https://www.amazon.com/dp/B09XN69W4M` | |
 | `drunk-elephant-protini` | Drunk Elephant | Protini Polypeptide Cream | `https://www.amazon.com/dp/B07934S6WK` (full size; alt `B07DVYKN1K`) | |
 | `supergoop-unseen-spf40` | Supergoop! | Unseen Sunscreen SPF 50 *(SPF 40 page is gone)* | `https://supergoop.com/products/unseen-sunscreen-spf-50` | Rakuten 10% |
 | `paulas-choice-clear-cleanser` | Paula's Choice | CLEAR Pore Normalizing Cleanser | `https://www.paulaschoice.com/clear-pore-normalizing-cleanser/600.html` | CJ 7% |
@@ -88,7 +88,7 @@ obagi-hydrate-luxe: "https://www.amazon.com/dp/B00GR835AG?tag=glowguidelove-20"
 obagi-sun-shield-matte-spf50: "https://www.amazon.com/dp/B017T7B08M?tag=glowguidelove-20"
 obagi-elastiderm-eye: "https://www.amazon.com/dp/B00303GLXY?tag=glowguidelove-20"
 fresh-soy-cleanser: "https://www.amazon.com/dp/B00AU9EBTC?tag=glowguidelove-20"
-herbivore-bakuchiol: "https://www.amazon.com/dp/B07YZNT3RV?tag=glowguidelove-20"
+herbivore-bakuchiol: "https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20"
 drunk-elephant-protini: "https://www.amazon.com/dp/B07934S6WK?tag=glowguidelove-20"
 supergoop-unseen-spf40: "https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426"
 paulas-choice-clear-cleanser: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-pore-normalizing-cleanser%2F600.html"
@@ -134,7 +134,7 @@ Send this block back (filled) in chat or commit the file—either way is easy to
 | `glow-recipe-guava-txa` | Glow Recipe | Guava Vitamin C Dark Spot Serum | `https://www.glowrecipe.com/products/guava-vitamin-c-dark-spot-serum` | Awin |
 | `ordinary-azelaic-10` | The Ordinary | Azelaic Acid Suspension 10% | `https://www.amazon.com/dp/B06WD5J8KY` | Amazon (existing) |
 | `paulas-choice-azelaic-10` | Paula's Choice | 10% Azelaic Acid Booster | `https://www.paulaschoice.com/10pct-azelaic-acid-booster/775.html` | CJ |
-| `cerave-resurfacing-retinol` | CeraVe | Resurfacing Retinol Serum | `https://www.amazon.com/dp/B07VWSN95S` | Amazon |
+| `cerave-resurfacing-retinol` | CeraVe | Resurfacing Retinol Serum | `https://www.amazon.com/dp/B09NM9TFF2` | Amazon |
 | `ordinary-retinol-02` | The Ordinary | Retinol 0.2% in Squalane | `https://www.amazon.com/dp/B077DWJ4H5` | Amazon |
 | `paulas-choice-clinical-1-retinol` | Paula's Choice | CLINICAL 1% Retinol Treatment | `https://www.paulaschoice.com/clinical-1pct-retinol-treatment/801.html` | CJ |
 
@@ -143,7 +143,7 @@ anthelios-uv-hydra-spf50: "https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelov
 good-molecules-discoloration: "https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20"
 glow-recipe-guava-txa: "https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum"
 paulas-choice-azelaic-10: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html"
-cerave-resurfacing-retinol: "https://www.amazon.com/dp/B07VWSN95S?tag=glowguidelove-20"
+cerave-resurfacing-retinol: "https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20"
 ordinary-retinol-02: "https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20"
 paulas-choice-clinical-1-retinol: "https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1pct-retinol-treatment%2F801.html"
 ```
@@ -153,13 +153,13 @@ paulas-choice-clinical-1-retinol: "https://www.anrdoezrs.net/click-101724771-152
 
 | Product key | Brand | Product | Canonical PDP | Network |
 |-------------|-------|---------|---------------|---------|
-| `cerave-moisturizing-cream` | CeraVe | Moisturizing Cream | `https://www.amazon.com/dp/B00TTD9BRC` | Amazon |
+| `cerave-moisturizing-cream` | CeraVe | Moisturizing Cream | `https://www.amazon.com/dp/B087GNBPXT` | Amazon |
 | `lrp-toleriane-double-repair` | La Roche-Posay | Toleriane Double Repair | `https://www.amazon.com/dp/B01N9SPQHQ` | Amazon |
 | `eltamd-uv-physical-41` | EltaMD | UV Physical SPF 41 | `https://www.amazon.com/dp/B00C8FVZZY` | Amazon (existing) |
 | `ordinary-azelaic-10` | The Ordinary | Azelaic 10% | `https://www.amazon.com/dp/B06WD5J8KY` | Amazon (existing) |
 | `paulas-choice-azelaic-10` | Paula's Choice | 10% Azelaic Booster | `775.html` | CJ (existing) |
 | `ordinary-niacinamide` | The Ordinary | Niacinamide 10% + Zinc 1% | `https://www.amazon.com/dp/B01MDTVZTZ` | Amazon (existing) |
-| `skin1004-centella-ampoule` | SKIN1004 | Madagascar Centella Ampoule | `https://www.amazon.com/dp/B07ZKHPV9Y` | Amazon |
+| `skin1004-centella-ampoule` | SKIN1004 | Madagascar Centella Ampoule | `https://www.amazon.com/dp/B09B7DZVHS` | Amazon |
 | `cetaphil-gentle-cleanser` | Cetaphil | Gentle Skin Cleanser | `https://www.amazon.com/dp/B0014CQ90I` | Amazon |
 
 
@@ -171,6 +171,6 @@ paulas-choice-clinical-1-retinol: "https://www.anrdoezrs.net/click-101724771-152
 | `glow-recipe-pink-juice` | Glow Recipe | Pink Juice Moisturizer | `https://www.glowrecipe.com/products/watermelon-glow-pink-juice-oil-free-refillable-moisturizer` | Awin (existing) |
 | `ordinary-niacinamide` | The Ordinary | Niacinamide 10% + Zinc 1% | `https://www.amazon.com/dp/B01MDTVZTZ` | Amazon (existing) |
 | `glow-recipe-dew-drops` | Glow Recipe | Niacinamide Dew Drops | Glow Recipe official Dew Drops PDP | Awin |
-| `ordinary-glycolic-7` | The Ordinary | Glycolic Acid 7% Exfoliating Toner | `https://www.amazon.com/dp/B071LTBT9V` | Amazon |
+| `ordinary-glycolic-7` | The Ordinary | Glycolic Acid 7% Exfoliating Toner | `https://www.amazon.com/dp/B071914GGL` | Amazon |
 | `ordinary-salicylic-2` | The Ordinary | Salicylic Acid 2% Anhydrous | `https://www.amazon.com/dp/B09NGJ1PRP` | Amazon (existing) |
 | `paulas-choice-bha` | Paula's Choice | 2% BHA Liquid | `https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201.html` | CJ (existing) |
