@@ -97,6 +97,9 @@ export const guides: Guide[] = [
       { slug: "do-you-need-toner", label: "Do you need toner" },
       { slug: "how-to-layer-serums", label: "How to layer serums" },
       { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
+      { slug: "how-to-double-cleanse", label: "How to double cleanse" },
+      { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
+
     ],
   },
   {
@@ -179,6 +182,8 @@ export const guides: Guide[] = [
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+      { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
+
     ],
   },
   {
@@ -245,6 +250,8 @@ export const guides: Guide[] = [
       { slug: "how-to-get-rid-of-melasma-at-home", label: "How to get rid of melasma at home" },
       { slug: "pitted-acne-scars-vs-dark-marks", label: "Pitted acne scars vs dark marks" },
       { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
+      { slug: "best-serum-for-dark-spots", label: "Best serum for dark spots" },
+
     ],
   },
   {
@@ -313,6 +320,8 @@ export const guides: Guide[] = [
       { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
       { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
+      { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
+
     ],
   },
   {
@@ -345,6 +354,8 @@ export const guides: Guide[] = [
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
       { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
+
     ],
   },
   {
@@ -592,6 +603,8 @@ export const guides: Guide[] = [
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
       { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
+
     ],
   },
   {
@@ -1649,6 +1662,9 @@ export const guides: Guide[] = [
       { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
       { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
       { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
+      { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
+      { slug: "how-to-double-cleanse", label: "How to double cleanse" },
+
     ],
   },
   {
@@ -1745,6 +1761,8 @@ export const guides: Guide[] = [
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
       { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
+      { slug: "how-to-double-cleanse", label: "How to double cleanse" },
+
     ],
   },
   {
@@ -1842,7 +1860,9 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
-      { slug: "best-hyaluronic-acid-serum", label: "Best hyaluronic acid serum" }
+      { slug: "best-hyaluronic-acid-serum", label: "Best hyaluronic acid serum" },
+      { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
+
     ],
   },
   {
@@ -2052,6 +2072,8 @@ export const guides: Guide[] = [
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
       { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "how-to-double-cleanse", label: "How to double cleanse" },
+
     ],
   },
   {
@@ -2301,6 +2323,8 @@ export const guides: Guide[] = [
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
+      { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
+
     ],
   },
   {
@@ -2739,6 +2763,8 @@ export const guides: Guide[] = [
       { slug: "supergoop-unseen-vs-la-roche-posay-anthelios", label: "Supergoop Unseen vs Anthelios" },
       { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
+      { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
+
     ],
 
   },
@@ -2881,6 +2907,8 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
+      { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
+
     ],
   },
   {
@@ -3031,6 +3059,8 @@ export const guides: Guide[] = [
       { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
       { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
       { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+      { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
+
     ],
   },
   {
@@ -3195,6 +3225,8 @@ export const guides: Guide[] = [
       { slug: "pitted-acne-scars-vs-dark-marks", label: "Pitted acne scars vs dark marks" },
       { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
       { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
+      { slug: "best-serum-for-dark-spots", label: "Best serum for dark spots" },
+
     ],
   },
   {
@@ -4187,6 +4219,8 @@ export const guides: Guide[] = [
       { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
       { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
       { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
+      { slug: "best-serum-for-dark-spots", label: "Best serum for dark spots" },
+
     ],
   },
   {
@@ -5046,6 +5080,8 @@ export const guides: Guide[] = [
       { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
       { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
       { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+      { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
+
     ],
   },
   {
@@ -5215,6 +5251,8 @@ export const guides: Guide[] = [
       { slug: "dark-spots-routine", label: "A skincare routine for dark spots" },
       { slug: "how-to-get-rid-of-melasma-at-home", label: "How to approach melasma at home" },
       { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+      { slug: "best-serum-for-dark-spots", label: "Best serum for dark spots" },
+
     ],
   },
   {
@@ -5385,6 +5423,8 @@ export const guides: Guide[] = [
       { slug: "dark-spots-routine", label: "Dark spots routine basics" },
       { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
       { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
+      { slug: "best-serum-for-dark-spots", label: "Best serum for dark spots" },
+
     ],
   },
   {
@@ -6078,6 +6118,8 @@ export const guides: Guide[] = [
       { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
       { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
       { slug: "anti-aging-skincare-routine", label: "Anti-aging skincare routine" },
+      { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling for beginners" },
+
     ],
   },
   {
@@ -8072,6 +8114,8 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
       { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
       { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
+      { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
+
     ],
   },
 {
@@ -8251,6 +8295,7 @@ export const guides: Guide[] = [
           "See [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin).",
           "See [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).",
           "See [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin).",
+          "See [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin) when shine — not breakouts — is the main SPF problem.",
         ],
       },
       {
@@ -8279,6 +8324,8 @@ export const guides: Guide[] = [
       { slug: "sunscreen-for-acne-prone-skin", label: "Sunscreen for acne-prone skin" },
       { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
       { slug: "best-moisturizer-for-acne-prone-skin", label: "Best moisturizer for acne-prone skin" },
+      { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
+
     ],
   },
   {
@@ -8449,6 +8496,7 @@ export const guides: Guide[] = [
           "See [dry skin routine](/guides/dry-skin-routine).",
           "See [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).",
           "See [best ceramide moisturizer for sensitive skin](/guides/best-ceramide-moisturizer-for-sensitive-skin).",
+          "See [best sunscreen for dry skin](/guides/best-sunscreen-for-dry-skin) for hydrating SPF finishes over cream.",
         ],
       },
       {
@@ -8477,7 +8525,9 @@ export const guides: Guide[] = [
       { slug: "dry-skin-routine", label: "Dry skin routine" },
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "cerave-vs-la-roche-posay-moisturizer", label: "CeraVe vs La Roche-Posay moisturizer" },
-      { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" }
+      { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
+      { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
+
     ],
   },
   {
@@ -8657,6 +8707,7 @@ export const guides: Guide[] = [
           "See [retinol routine for beginners](/guides/retinol-routine-for-beginners).",
           "See [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40).",
           "See [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol).",
+          "See [skin cycling routine for beginners](/guides/skin-cycling-routine-for-beginners) to schedule retinol with recovery nights.",
         ],
       },
       {
@@ -8688,6 +8739,8 @@ export const guides: Guide[] = [
       { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
       { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
+      { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
+
     ],
   },
   {
@@ -8895,6 +8948,8 @@ export const guides: Guide[] = [
       { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
       { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
+      { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
+
     ],
   },
   {
@@ -9500,6 +9555,10 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "dry-skin-routine", label: "Dry skin routine" },
       { slug: "best-hyaluronic-acid-serum", label: "Best hyaluronic acid serum" },
+      { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
+      { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
+      { slug: "how-to-double-cleanse", label: "How to double cleanse" },
+
     ],
   },
   {
@@ -10695,6 +10754,805 @@ export const guides: Guide[] = [
       },
     ],
   },
+
+  {
+    slug: "best-sunscreen-for-oily-skin",
+    title: "Best sunscreen for oily skin",
+    description:
+      "How to choose a lightweight face SPF for oily and shiny skin: finish, filters, and shoppable options that do not feel greasy.",
+    eyebrow: "Sunscreen",
+    intro:
+      "The best sunscreen for oily skin is usually a clear gel, fluid lotion, or soft-blur priming SPF you will wear every morning — not a thick body sunscreen. This guide is about shine and wearability on oily and combination faces, not a medical acne protocol. For breakout-focused picks, see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin). For a deep dive on one clear gel, see [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose SPF when your face runs oily",
+        paragraphs: [
+          "Prioritize facial formulas labeled broad spectrum SPF 30 or higher. Beach body lotions are often too rich for a shiny T-zone.",
+          "Finish beats marketing. Clear gels, fluid lotions, and priming SPFs usually feel better than thick cream sunscreens on oily skin.",
+          "Oil-free or non-comedogenic labels are useful filters, not guarantees that your pores will stay clear.",
+          "If chemical filters sting, try a lighter mineral fluid and accept some cast rather than skipping SPF.",
+          "Apply SPF last in the morning after moisturizer. For oil control around SPF, see [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone).",
+        ],
+      },
+      {
+        heading: "Our SPF picks for oily skin",
+        paragraphs: [
+          "Supergoop Unseen Sunscreen SPF 50 — best clear, primer-like finish for oily makeup days ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DSupergoop%2520Unseen%2520Sunscreen%2520SPF%252050); [also on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)).",
+          "MISSHA Glow Weightless Priming Sunscreen SPF50+ — best soft-blur K-beauty finish under makeup ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin); [also on Amazon](https://www.amazon.com/dp/B0GZSP8VR3?tag=glowguidelove-20)).",
+          "La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 — best drugstore lotion slip when you want something less “gel primer” ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)).",
+          "EltaMD UV Clear Broad-Spectrum SPF 46 — best when you want a lighter, often oil-free facial SPF many shiny faces already tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)).",
+          "Paula's Choice CLEAR Oil-Free Moisturizer under SPF — not a sunscreen, but the oil-free moisture step many oily routines need before SPF ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html); [also on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose Unseen if chemical filters are fine and you hate white cast. Read the Unseen oily-skin guide if you want texture details.",
+          "Choose MISSHA Glow Weightless if you want a soft-focus K-beauty priming feel.",
+          "Choose Anthelios UV Hydra if you prefer a classic lotion SPF at drugstore pricing.",
+          "Choose EltaMD UV Clear if you want a familiar facial SPF with niacinamide for oilier or redness-prone days.",
+          "Keep CLEAR moisturizer if your face feels tight under SPF even when it looks shiny.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "Supergoop Unseen SPF 50 — clear gel — oily / makeup — Rakuten + Amazon + Dermstore.",
+          "MISSHA Glow Weightless SPF50+ — priming blur — K-beauty finish — Awin + Amazon.",
+          "La Roche-Posay Anthelios UV Hydra SPF 50 — lotion — drugstore everyday — Amazon.",
+          "EltaMD UV Clear SPF 46 — fluid face SPF — oily / acne-adjacent — Amazon + Dermstore.",
+          "Paula's Choice CLEAR moisturizer — oil-free gel-cream under SPF — CJ + Amazon.",
+        ],
+      },
+      {
+        heading: "How this differs from acne-focused SPF guides",
+        paragraphs: [
+          "Acne-prone SPF roundups emphasize clogging risk and breakout history. This page emphasizes shine, slip under makeup, and finishes oily skin will rebuy.",
+          "You can still break out in an “oily skin” SPF. If congestion is the main story, switch to the acne-prone sunscreen guide and simplify the rest of the routine.",
+          "A matched gel moisturizer helps: see [best moisturizer for oily skin](/guides/best-moisturizer-for-oily-skin).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links may earn commissions through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "No sunscreen permanently matifies oily skin all day. Blotting and a gel moisturizer still matter.",
+          "We are not ranking SPF with private lab scores — wearability wins.",
+          "See a clinician for cystic acne, scarring, or SPF allergy questions.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin).",
+          "See [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).",
+          "See [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone).",
+          "See [oily skin routine](/guides/oily-skin-routine).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is matte SPF always better for oily skin? Not if it pills or you skip it. A finish you wear beats a matte bottle you avoid.",
+          "Can I skip moisturizer under SPF if I am oily? Usually no. A thin oil-free moisturizer helps SPF sit more evenly.",
+          "Do I need SPF indoors? Daytime routines with windows and screens still benefit from daily face SPF.",
+          "Take the quiz if you want cleanser and moisturizer matched around SPF. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "An oil-aware path that still ends with daily face SPF.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "Combination clinical path",
+        blurb: "When oily zones and dullness share the same face.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
+      { slug: "supergoop-unseen-sunscreen-for-oily-skin", label: "Supergoop Unseen for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "oily-skin-routine", label: "Oily skin routine" },
+    ],
+    faqs: [
+      {
+        question: "What is the best sunscreen for oily skin?",
+        answer:
+          "Usually a clear gel, fluid lotion, or priming face SPF labeled broad spectrum SPF 30 or higher that you will wear daily. Finish and comfort matter more than prestige branding.",
+      },
+      {
+        question: "Is sunscreen for oily skin the same as sunscreen for acne?",
+        answer:
+          "Not always. Acne-focused guides emphasize clogging risk. Oily-skin guides emphasize shine and wear under makeup. Many faces need both ideas.",
+      },
+      {
+        question: "Should oily skin use mineral sunscreen?",
+        answer:
+          "Yes if chemical filters sting. Choose a lighter fluid and accept possible cast rather than skipping SPF.",
+      },
+      {
+        question: "Can I use Unseen every day?",
+        answer:
+          "If chemical filters agree with you and the finish feels comfortable, yes. Patch test new SPF on the jaw first.",
+      },
+    ],
+  },
+  {
+    slug: "best-sunscreen-for-dry-skin",
+    title: "Best sunscreen for dry skin",
+    description:
+      "How to choose a hydrating face SPF for dry and tight skin: cream finishes, mineral options, and shoppable bottles you will actually reapply.",
+    eyebrow: "Sunscreen",
+    intro:
+      "The best sunscreen for dry skin is usually a moisturizing lotion, essence-like SPF, or cushioned mineral formula you will wear — not a matte gel that leaves cheeks chalky. This guide covers how to choose, five shoppable directions, and how SPF fits a dry-skin morning. It pairs with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose SPF when your skin is dry",
+        paragraphs: [
+          "Look for facial SPF 30+ with a cream, lotion, or hydrating essence finish. Matte oily-skin gels can emphasize flakes.",
+          "Moisturizer first, then sunscreen. Skipping cream under SPF often makes dry skin look dustier.",
+          "Fragrance-free formulas are easier to troubleshoot if your barrier is already reactive.",
+          "Tinted mineral options can hide cast while adding a little coverage on dry, dull days.",
+          "If your SPF pills, use less moisturizer, wait a minute, then apply SPF with pressing motions.",
+        ],
+      },
+      {
+        heading: "Our SPF picks for dry skin",
+        paragraphs: [
+          "MISSHA Glow Dewy Hydrating Sunscreen SPF40+ — best essence-like K-beauty finish for dry or tight mornings ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-dewy-hydrating-sunscreen-spf40-50ml-otc-hydrating-essence-sunscreen-no-white-cast-makeup-friendly)).",
+          "CeraVe Hydrating Mineral Sunscreen SPF 30 — best drugstore mineral option with ceramides for dry or sensitive faces ([shop on Amazon](https://www.amazon.com/dp/B07KL5K96X?tag=glowguidelove-20)).",
+          "La Roche-Posay Anthelios Mineral Sunscreen SPF 50 — best lightly tinted mineral fluid when you want less chalk ([shop on Amazon](https://www.amazon.com/dp/B007U54P36?tag=glowguidelove-20)).",
+          "EltaMD UV Clear Broad-Spectrum SPF 46 — best when dry cheeks still want a lighter facial SPF that many people already tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)).",
+          "CeraVe Moisturizing Cream under SPF — not a sunscreen, but the seal many dry faces need before SPF ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose MISSHA Glow Dewy if you like dewy K-beauty SPF and chemical filters are fine.",
+          "Choose CeraVe mineral SPF 30 if you want drugstore zinc-and-titanium with ceramides.",
+          "Choose Anthelios tinted mineral if cast is your main complaint about mineral SPF.",
+          "Choose EltaMD UV Clear if you want a lighter fluid that still sits over a cream.",
+          "Keep CeraVe cream in the morning stack if your face feels tight after cleansing.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "MISSHA Glow Dewy SPF40+ — hydrating essence SPF — dry / dewy finish — Awin.",
+          "CeraVe Hydrating Mineral SPF 30 — mineral cream — dry / sensitive drugstore — Amazon.",
+          "La Roche-Posay Anthelios Mineral SPF 50 — tinted mineral — cast reduction — Amazon.",
+          "EltaMD UV Clear SPF 46 — fluid face SPF — flexible dry-to-combo — Amazon + Dermstore.",
+          "CeraVe Moisturizing Cream — rich cream under SPF — barrier seal — Amazon.",
+        ],
+      },
+      {
+        heading: "Dry-skin morning order",
+        paragraphs: [
+          "Cleanse gently or rinse. See [best cleanser for dry skin](/guides/best-cleanser-for-dry-skin).",
+          "Optional watery hydrator on damp skin, then cream moisturizer, then sunscreen last.",
+          "Makeup after SPF. If foundation clings, add a little more cream on dry patches only — not more scrubbing.",
+          "For winter dryness, see [winter skincare routine for dry skin](/guides/winter-skincare-routine-for-dry-skin).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links may earn commissions through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Hydrating SPF helps comfort. It is not a cure for eczema, dermatitis, or medical dryness.",
+          "We do not invent lab hydration scores for these bottles.",
+          "Cracking, oozing, or painful flares need clinical care.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin).",
+          "See [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin).",
+          "See [best korean sunscreen for daily wear](/guides/best-korean-sunscreen-for-daily-wear).",
+          "See [dry skin routine](/guides/dry-skin-routine).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Should dry skin use mineral SPF? Often yes if chemical filters sting — just pick a moisturizing mineral and moisturizer underneath.",
+          "Can I mix moisturizer into sunscreen? Better to layer: cream first, SPF second, so you keep labeled SPF behavior.",
+          "Why does SPF emphasize dry patches? Usually not enough moisture underneath or a matte formula fighting flakes.",
+          "Take the quiz for a matched dry-skin stack. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "A hydrating clean path",
+        blurb: "Cream-forward mornings that still end with SPF.",
+      },
+      {
+        id: "dry-aging-clinical-premium",
+        title: "A clinical dry-skin path",
+        blurb: "When dryness and aging concerns share a routine.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
+      { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
+      { slug: "best-korean-sunscreen-for-daily-wear", label: "Best Korean sunscreen for daily wear" },
+      { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+    ],
+    faqs: [
+      {
+        question: "What is the best sunscreen for dry skin?",
+        answer:
+          "Usually a hydrating lotion, essence SPF, or cushioned mineral formula over moisturizer. Matte oily-skin gels often feel too drying on cheeks.",
+      },
+      {
+        question: "Should I moisturize before sunscreen if I am dry?",
+        answer:
+          "Yes. Apply moisturizer first, wait briefly, then apply face SPF as the last skincare step.",
+      },
+      {
+        question: "Is mineral sunscreen better for dry skin?",
+        answer:
+          "It can be if chemical filters sting. Choose a moisturizing mineral and accept that some cast may still show.",
+      },
+      {
+        question: "Can dry skin use Korean SPF?",
+        answer:
+          "Yes when the finish is hydrating and filters agree with you. Dewy Korean SPFs are a common dry-skin preference.",
+      },
+    ],
+  },
+  {
+    slug: "best-serum-for-dark-spots",
+    title: "Best serum for dark spots",
+    description:
+      "How to choose a dark-spot serum: niacinamide, alpha arbutin, vitamin C, azelaic acid, and tranexamic options with shoppable beginner picks.",
+    eyebrow: "Serums",
+    intro:
+      "The best serum for dark spots is usually one tone-focused bottle you will use consistently with daily sunscreen — not three brighteners on night one. This is a product roundup for the look of uneven tone and post-blemish marks. For the step-by-step fading plan, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots). For a head-to-head on two popular paths, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice or a melasma cure. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a dark-spot serum",
+        paragraphs: [
+          "Pick one primary brightening serum for four to eight weeks before you stack another.",
+          "Sunscreen is not optional. A serum cannot outrun daily UV that keeps marks looking dark.",
+          "Fragrance-free watery serums are easier to troubleshoot than heavily scented glow emulsions if your barrier is reactive.",
+          "Expect gradual change in the look of marks — not overnight erasure.",
+          "If marks are sudden, spreading, or you suspect melasma, see [how to get rid of melasma at home](/guides/how-to-get-rid-of-melasma-at-home) and consider a clinician.",
+        ],
+      },
+      {
+        heading: "Our dark-spot serum picks",
+        paragraphs: [
+          "The Ordinary Alpha Arbutin 2% + HA — best simple watery tone serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)).",
+          "Good Molecules Discoloration Correcting Serum — best budget tranexamic-forward option on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20)).",
+          "The Ordinary Azelaic Acid Suspension 10% — best when marks and breakouts overlap ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
+          "Paula's Choice 10% Azelaic Acid Booster — best mid-range azelaic booster texture ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html); [also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)).",
+          "Glow Recipe Guava Vitamin C Dark Spot Serum — best prestige multi-form vitamin C plus tranexamic messaging after a patch test ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)).",
+          "CeraVe Skin Brightening Vitamin C Serum — best drugstore cushioned vitamin C with ceramides ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose Ordinary Alpha Arbutin if you want a minimal, fragrance-free watery serum.",
+          "Choose Good Molecules if you want a budget tranexamic-style option on Amazon.",
+          "Choose Ordinary or Paula's Choice azelaic if clogged pores and marks travel together.",
+          "Choose Guava if you want a Glow Recipe texture and accept a prestige price after patch testing.",
+          "Choose CeraVe vitamin C if you want ceramides in the same morning step.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "Ordinary Alpha Arbutin 2% + HA — watery serum — simple tone support — Amazon.",
+          "Good Molecules Discoloration Correcting — serum — tranexamic-forward budget — Amazon.",
+          "Ordinary Azelaic 10% — cream-gel — marks + bumps — Amazon.",
+          "Paula's Choice 10% Azelaic Booster — booster — mid-range — CJ + Amazon.",
+          "Glow Recipe Guava — prestige serum — vitamin C + tranexamic — Awin.",
+          "CeraVe Skin Brightening Vitamin C — drugstore serum — cushioned C — Amazon.",
+        ],
+      },
+      {
+        heading: "How to place a dark-spot serum in a short routine",
+        paragraphs: [
+          "Morning: cleanse or rinse → dark-spot serum → moisturizer → sunscreen. See [best sunscreen for dark spots](/guides/best-sunscreen-for-dark-spots).",
+          "Night: cleanse → serum or a scheduled acid/retinoid night → moisturizer. Do not stack every active the same week.",
+          "Niacinamide can support barrier comfort; The Ordinary Niacinamide 10% + Zinc 1% is a common partner after patch testing ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)).",
+          "For beginner vitamin C habits, see [best vitamin C serum for beginners](/guides/best-vitamin-c-serum-for-beginners).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links may earn commissions through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Serums may support a more even look of tone for some people. They are not guaranteed erasers and not melasma cures.",
+          "We do not invent clinical percentages or before-and-after timelines for these bottles.",
+          "Sudden pigmentation changes deserve clinical evaluation.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
+          "See [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin).",
+          "See [best vitamin C serum for beginners](/guides/best-vitamin-c-serum-for-beginners).",
+          "See [dark spots routine](/guides/dark-spots-routine).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "How long until dark spots look better? Often weeks to months with sunscreen. Stop guessing after two quiet weeks of inconsistency.",
+          "Can I use vitamin C and azelaic together? Many people split AM/PM until each is tolerated — see the azelaic and vitamin C guide.",
+          "Do I need a serum if I already wear SPF? SPF protects; a serum is optional support for the look of existing marks.",
+          "Take the quiz for a full matched list. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-darkspots-clinical",
+        title: "A dark-spot focused clinical path",
+        blurb: "Tone support with daily SPF in the same plan.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "Combination dullness path",
+        blurb: "When uneven tone and dullness share the goal.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
+      { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+      { slug: "best-vitamin-c-serum-for-beginners", label: "Best vitamin C serum for beginners" },
+      { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
+      { slug: "dark-spots-routine", label: "Dark spots routine" },
+    ],
+    faqs: [
+      {
+        question: "What is the best serum for dark spots?",
+        answer:
+          "The best starter is usually one tone-focused serum you will use with daily sunscreen — such as alpha arbutin, a tranexamic-forward serum, azelaic acid, or a stable vitamin C — not several brighteners at once.",
+      },
+      {
+        question: "Do dark-spot serums work without sunscreen?",
+        answer:
+          "Results are limited. UV keeps marks looking darker. Wear broad spectrum SPF 30+ every morning while you treat the look of spots.",
+      },
+      {
+        question: "Is vitamin C or niacinamide better for dark spots?",
+        answer:
+          "Both can support a more even look for some people. Choose one primary treatment and give it consistent weeks before stacking.",
+      },
+      {
+        question: "When should I see a dermatologist for dark spots?",
+        answer:
+          "If marks are sudden, changing, painful, or you need prescription options for melasma or scarring pigment.",
+      },
+    ],
+  },
+  {
+    slug: "best-cleanser-for-combination-skin",
+    title: "Best cleanser for combination skin",
+    description:
+      "How to choose a face wash for combination skin: oily T-zone, dry cheeks, and shoppable cleansers that do not over-strip.",
+    eyebrow: "Cleansers",
+    intro:
+      "The best cleanser for combination skin is usually a gentle gel or balanced foam that clears the T-zone without leaving cheeks tight. This guide is about zoning comfort — not a pure acne wash guide. For oily, breakout-heavy faces, see [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin). For dry, reactive washes, see [best cleanser for dry skin](/guides/best-cleanser-for-dry-skin). Pair with [best moisturizer for combination skin](/guides/best-moisturizer-for-combination-skin). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a cleanser for combination skin",
+        paragraphs: [
+          "Aim for clean, not squeaky. Tight cheeks after washing usually mean the cleanser is too harsh for your dry zones.",
+          "Light gels and balanced foams often beat heavy cream cleansers on an oily T-zone — and beat harsh acne scrubs on dry cheeks.",
+          "Fragrance-free is the safer default while you learn what your face tolerates.",
+          "One cleanser used with different amounts can work: less on cheeks, a little more on the T-zone.",
+          "Morning can be a water rinse or a quick cleanse. Night is when sunscreen and the day need removing.",
+        ],
+      },
+      {
+        heading: "Our combination-skin cleanser picks",
+        paragraphs: [
+          "CeraVe Foaming Facial Cleanser — best drugstore foam for oilier combination days ([shop on Amazon](https://www.amazon.com/dp/B00NQ3463K?tag=glowguidelove-20)).",
+          "CeraVe Hydrating Facial Cleanser — best when cheeks feel dry and you still want ceramides ([shop on Amazon](https://www.amazon.com/dp/B01MSSDEPK?tag=glowguidelove-20)).",
+          "La Roche-Posay Effaclar Purifying Foaming Gel — best gel cleanser when the T-zone is oily but reactive ([shop on Amazon](https://www.amazon.com/dp/B002P3L99G?tag=glowguidelove-20)).",
+          "Vanicream Gentle Facial Cleanser — best minimal option when combination skin has been over-stripped ([shop on Amazon](https://www.amazon.com/dp/B00QY1XZ4W?tag=glowguidelove-20)).",
+          "MISSHA Super Aqua Ultra Hyalron Cleansing Foam — best soft K-beauty foam when you want a gentler wash texture ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cleansing-foam)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose CeraVe Foaming if your T-zone is the main story and cheeks stay comfortable.",
+          "Choose CeraVe Hydrating if dry cheeks win most mornings.",
+          "Choose Effaclar gel if you want a European drugstore gel without a heavy cream feel.",
+          "Choose Vanicream if your barrier is irritated and you need a pause from foaming actives.",
+          "Choose MISSHA foam if you like K-beauty cleansers and will buy via MISSHA US.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "CeraVe Foaming — light foam — oilier combination — Amazon.",
+          "CeraVe Hydrating — cream cleanser — dry cheeks — Amazon.",
+          "LRP Effaclar Foaming Gel — gel — oily reactive T-zone — Amazon.",
+          "Vanicream Gentle — cream wash — over-stripped / sensitive — Amazon.",
+          "MISSHA Hyalron Cleansing Foam — soft foam — K-beauty — Awin.",
+        ],
+      },
+      {
+        heading: "After cleansing on combination skin",
+        paragraphs: [
+          "Zone your moisturizer: lighter on the T-zone, richer on dry cheeks. See [combination skin routine](/guides/combination-skin-routine).",
+          "If clogged pores persist on the nose, a few nights of leave-on BHA can help after a patch test ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html); [also on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)).",
+          "Finish mornings with SPF. Oily zones often like clear gels — see [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin).",
+          "Compare drugstore classics in [CeraVe vs Cetaphil cleanser](/guides/cerave-vs-cetaphil-cleanser).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links may earn commissions through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "A cleanser cannot permanently rebalance oil glands. It removes the day; leave-ons and moisturizer do the rest.",
+          "We do not invent lab scores for foam height or “pore detox.”",
+          "Painful cystic acne needs clinical care, not a stronger wash.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [best moisturizer for combination skin](/guides/best-moisturizer-for-combination-skin).",
+          "See [combination skin routine](/guides/combination-skin-routine).",
+          "See [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin).",
+          "See [how to double cleanse](/guides/how-to-double-cleanse).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Should combination skin double cleanse every night? Only when you wore sunscreen, makeup, or water-resistant SPF. See the double cleanse guide.",
+          "Can I use two different cleansers? Yes — cream on dry cheeks and a gel on the T-zone — but one balanced wash is simpler.",
+          "Is foaming always bad? No. Light foams can suit oily zones if cheeks stay comfortable.",
+          "Take the quiz for a matched combination routine. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "combo-dullness-clinical",
+        title: "Combination clinical path",
+        blurb: "Balanced cleansing before serum and SPF.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A simple cleanser-first budget start.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "best-moisturizer-for-combination-skin", label: "Best moisturizer for combination skin" },
+      { slug: "combination-skin-routine", label: "Combination skin routine" },
+      { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne-prone skin" },
+      { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
+      { slug: "how-to-double-cleanse", label: "How to double cleanse" },
+    ],
+    faqs: [
+      {
+        question: "What is the best cleanser for combination skin?",
+        answer:
+          "Usually a fragrance-free light gel or balanced foam that clears the T-zone without leaving dry cheeks tight. Adjust amount by zone if needed.",
+      },
+      {
+        question: "Should combination skin use a cream cleanser?",
+        answer:
+          "Yes when cheeks are dry or reactive. Switch to a light foam on oilier seasons if cream leaves the T-zone filmed.",
+      },
+      {
+        question: "How often should combination skin cleanse?",
+        answer:
+          "Once at night for most people. Morning can be a rinse or a quick cleanse if the face feels oily.",
+      },
+      {
+        question: "Does combination skin need a salicylic acid cleanser?",
+        answer:
+          "Not required. Leave-on BHA usually helps clogged pores more than a rinse-off wash.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-double-cleanse",
+    title: "How to double cleanse",
+    description:
+      "How to double cleanse the right way: oil or balm first, water-based cleanser second, who needs it, and how to avoid over-stripping.",
+    eyebrow: "Cleansing",
+    intro:
+      "Double cleansing means an oil-based first cleanse to dissolve sunscreen and makeup, then a water-based second cleanse to finish. You do not need it every morning — and you do not need it if a single gentle wash already removes your day. This guide covers when it helps, how to do it, and product directions. It pairs with [skincare routine order](/guides/skincare-routine-order) and cleanser roundups for oily and dry skin. It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Short answer",
+        paragraphs: [
+          "At night, if you wore sunscreen, makeup, or water-resistant SPF: first massage an oil or balm cleanser on dry skin, emulsify with water, rinse — then use your regular cleanser.",
+          "In the morning, one gentle cleanse or a water rinse is enough for most people.",
+          "If your single cleanser already removes SPF without residue, you can skip the oil step.",
+          "Stop double cleansing if your face feels tight, shiny-and-sore, or newly reactive — that is over-cleansing, not “deeper clean.”",
+        ],
+      },
+      {
+        heading: "When double cleansing helps",
+        paragraphs: [
+          "Water-resistant sunscreen, long-wear foundation, or a humid day that left a film.",
+          "K-beauty or glass-skin routines that use multiple cream layers under SPF.",
+          "Oily skin that still feels coated after one foaming wash — the first oil step can lift residue so the second wash can be gentler.",
+          "It is less useful for bare-faced, low-SPF days with dry or sensitive skin that already struggles with one wash.",
+        ],
+      },
+      {
+        heading: "How to double cleanse step by step",
+        paragraphs: [
+          "Step one: on dry hands and a dry face, massage an oil or balm cleanser for about 30–60 seconds, including the hairline and sides of the nose.",
+          "Add a little water to emulsify, then rinse thoroughly with lukewarm water.",
+          "Step two: use a gentle water-based cleanser. For oily or combination skin, a light foam like CeraVe Foaming Facial Cleanser works for many people ([shop on Amazon](https://www.amazon.com/dp/B00NQ3463K?tag=glowguidelove-20)). For dry skin, prefer CeraVe Hydrating Facial Cleanser ([shop on Amazon](https://www.amazon.com/dp/B01MSSDEPK?tag=glowguidelove-20)) or Vanicream Gentle Facial Cleanser ([shop on Amazon](https://www.amazon.com/dp/B00QY1XZ4W?tag=glowguidelove-20)).",
+          "Pat dry. Continue with treatment, moisturizer, and — in the morning only — sunscreen.",
+          "For Korean-style layering after cleansing, see [korean skincare routine for beginners](/guides/korean-skincare-routine-for-beginners).",
+        ],
+      },
+      {
+        heading: "Product directions for each step",
+        paragraphs: [
+          "First cleanse: choose a rinseable balm or cleansing oil without a heavy fragrance if your skin is reactive. If you do not have a dedicated balm yet, micellar water on a cotton pad can be a temporary first pass — then still follow with a water-based wash.",
+          "Second cleanse: MISSHA Super Aqua Ultra Hyalron Cleansing Foam is a soft K-beauty option when you want a gentler foam ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cleansing-foam)).",
+          "After cleansing on oily nights, an oil-free moisturizer such as Paula's Choice CLEAR helps many T-zones ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclear-oil-free-moisturizer%2F380.html)).",
+          "Keep the routine minimal: double cleanse does not require a scrub, brush, or acid wash in the same session.",
+        ],
+      },
+      {
+        heading: "Mistakes that over-strip skin",
+        paragraphs: [
+          "Double cleansing every morning and night when you barely wore SPF.",
+          "Using a harsh acne scrub as the second cleanse every night.",
+          "Hot water and long showers that leave cheeks red and tight.",
+          "Skipping moisturizer afterward because your face “feels clean.”",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links may earn commissions through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Double cleansing is a removal method, not a treatment for acne, rosacea, or eczema.",
+          "We do not claim oil cleansers dissolve every filter system equally — rinse well and judge residue.",
+          "See a clinician if cleansing leaves cracks, oozing, or lasting pain.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [skincare routine order](/guides/skincare-routine-order).",
+          "See [best cleanser for combination skin](/guides/best-cleanser-for-combination-skin).",
+          "See [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin).",
+          "See [best cleanser for dry skin](/guides/best-cleanser-for-dry-skin).",
+          "See [minimalist 3 step skincare routine](/guides/minimalist-3-step-skincare-routine).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Do I need a special oil cleanser? A rinseable balm or oil made for the face is ideal. Cooking oils are a poor plan.",
+          "Can oily skin use an oil first cleanse? Yes — rinse thoroughly and follow with a gentle water-based wash.",
+          "Is micellar water enough alone? Often not for water-resistant SPF. Use it as a first pass, then a real cleanser.",
+          "Take the quiz for cleanser matching. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "normal-maintenance-any",
+        title: "A maintenance path",
+        blurb: "Simple cleansing before serum and SPF.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When sunscreen and treatments need a careful night cleanse.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
+      { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne-prone skin" },
+      { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
+      { slug: "korean-skincare-routine-for-beginners", label: "Korean skincare routine for beginners" },
+    ],
+    faqs: [
+      {
+        question: "What is double cleansing?",
+        answer:
+          "An oil or balm cleanse first to dissolve sunscreen and makeup, then a water-based cleanser second to finish. It is mainly a nighttime method.",
+      },
+      {
+        question: "Do I need to double cleanse every day?",
+        answer:
+          "No. Use it when you wore sunscreen, makeup, or water-resistant SPF. Many mornings only need a rinse or one gentle cleanse.",
+      },
+      {
+        question: "Is double cleansing bad for dry skin?",
+        answer:
+          "It can be if both steps are harsh. Use a gentle first cleanse, a cream second cleanse, and moisturizer after.",
+      },
+      {
+        question: "Can I double cleanse with just one product twice?",
+        answer:
+          "Better to use an oil/balm then a water-based wash. Using a foaming cleanser twice often strips more than it helps.",
+      },
+    ],
+  },
+  {
+    slug: "skin-cycling-routine-for-beginners",
+    title: "Skin cycling routine for beginners",
+    description:
+      "How to start a beginner skin cycling routine: exfoliant night, retinoid night, recovery nights, and how to keep sunscreen every morning.",
+    eyebrow: "Routine planning",
+    intro:
+      "Skin cycling is a simple night schedule: one exfoliant night, one retinoid night, then recovery nights before you repeat. It is a way to use actives without stacking them every evening. This beginner guide covers a four-night cycle, product directions, and when to pause. It pairs with [best retinol for beginners](/guides/best-retinol-for-beginners) and [how to use Paula's Choice 2% BHA](/guides/how-to-use-paulas-choice-2-percent-bha). Patch test first — see [how to patch test skincare](/guides/how-to-patch-test-skincare). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "What skin cycling means",
+        paragraphs: [
+          "Night A: a chemical exfoliant such as a BHA or gentle AHA, then moisturizer.",
+          "Night B: a retinoid such as a low-strength retinol, then moisturizer.",
+          "Nights C and D: recovery only — cleanser, moisturizer, no new acids or retinoids.",
+          "Mornings stay boring: gentle cleanse or rinse, moisturizer, sunscreen. Actives do not replace SPF.",
+          "You can lengthen recovery nights if your barrier complains. The cycle is a template, not a contest.",
+        ],
+      },
+      {
+        heading: "A beginner four-night cycle",
+        paragraphs: [
+          "Night 1 — exfoliant: after cleansing, apply Paula's Choice 2% BHA Liquid Exfoliant if clogged pores are the goal ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html); [also on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)). Moisturizer after it dries.",
+          "Night 2 — retinoid: after cleansing, use a thin layer of CeraVe Resurfacing Retinol Serum ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). Buffer with moisturizer if you are new.",
+          "Nights 3–4 — recovery: cleanse, then CeraVe Moisturizing Cream or CeraVe PM ([shop cream on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20); [shop PM on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)). No acids, no retinoid.",
+          "Morning every day: moisturizer and SPF. EltaMD UV Clear SPF 46 is a frequent daytime finish ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
+          "Repeat the four nights. If stinging lasts, add more recovery nights before you restart actives.",
+        ],
+      },
+      {
+        heading: "Who should wait or modify the cycle",
+        paragraphs: [
+          "Broken, peeling, or freshly waxed skin should recover first — actives later.",
+          "Prescription tretinoin users should follow their clinician’s schedule, not swap blindly into a blog cycle.",
+          "Pregnant or breastfeeding people should ask a clinician before retinoids.",
+          "If you only want one active, use retinoid nights and keep other nights recovery — you do not have to run both A and B.",
+        ],
+      },
+      {
+        heading: "Product picks that fit a beginner cycle",
+        paragraphs: [
+          "Exfoliant: Paula's Choice 2% BHA for oily or clogged-pore skin ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html)).",
+          "Retinoid: CeraVe Resurfacing Retinol Serum for a gentle encapsulated start ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)).",
+          "Recovery cream: CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+          "Optional support serum on recovery nights only after the cycle feels quiet: The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)).",
+          "Compare stronger retinol later in [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol).",
+        ],
+      },
+      {
+        heading: "Common skin cycling mistakes",
+        paragraphs: [
+          "Using exfoliant and retinoid on the same night “to go faster.”",
+          "Skipping sunscreen because nights feel structured.",
+          "Adding vitamin C, azelaic acid, and a peel into the same week while learning the cycle.",
+          "Calling every purge week a success — lasting pain, swelling, or cracked skin means stop and simplify.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: product links may earn commissions through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Skin cycling is a scheduling habit. It does not guarantee clearer skin or younger-looking skin on a fixed calendar.",
+          "We do not invent clinical proof that a four-night cycle outperforms every other schedule.",
+          "Cystic acne, scarring, or severe irritation need clinical care.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [best retinol for beginners](/guides/best-retinol-for-beginners).",
+          "See [how to use Paula's Choice 2% BHA](/guides/how-to-use-paulas-choice-2-percent-bha).",
+          "See [how to patch test skincare](/guides/how-to-patch-test-skincare).",
+          "See [skincare routine order](/guides/skincare-routine-order).",
+          "See [minimalist 3 step skincare routine](/guides/minimalist-3-step-skincare-routine).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can beginners skin cycle? Yes — with low-strength products, patch tests, and extra recovery nights if needed.",
+          "What if I miss a night? Continue with recovery, then restart the next planned active night. Do not double up.",
+          "Can I use azelaic acid on recovery nights? Only after the basic cycle feels quiet. One new variable at a time.",
+          "Take the quiz for a matched beginner routine. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A short base before you add cycling actives.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When BHA nights are part of an acne-aware plan.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "how-to-use-paulas-choice-2-percent-bha", label: "How to use Paula's Choice 2% BHA" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe vs Paula's Choice retinol" },
+    ],
+    faqs: [
+      {
+        question: "What is a skin cycling routine for beginners?",
+        answer:
+          "A repeating night schedule: one exfoliant night, one retinoid night, then one or more recovery nights with moisturizer only, plus sunscreen every morning.",
+      },
+      {
+        question: "How many recovery nights do I need?",
+        answer:
+          "Beginners often use two recovery nights in a four-night cycle. Add more recovery nights if your barrier stings or peels.",
+      },
+      {
+        question: "Can I skin cycle without retinol?",
+        answer:
+          "Yes. Use an exfoliant night and recovery nights only, or retinoid nights and recovery nights only, until your skin is steady.",
+      },
+      {
+        question: "Does skin cycling replace moisturizer and SPF?",
+        answer:
+          "No. Moisturizer belongs on every night of the cycle, and sunscreen belongs every morning.",
+      },
+    ],
+  },
+
 ];
 
 
