@@ -43,3 +43,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# pin generator (local render cache + derived extract)
+/scripts/pins/.build/
+/scripts/pins/content.json
+/scripts/pins/tools/node_modules/
+/scripts/pins/samples-v2/

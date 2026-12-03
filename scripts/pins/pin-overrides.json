@@ -1,0 +1,18 @@
+{
+  "_note": "Curated pin copy. Every stat / myth / milestone below is quoted or closely paraphrased from the live page text. Any field of PinSpec can be overridden per slug, including 'layout' and 'theme' (e.g. {\"layout\": \"stat\", \"theme\": \"sage\"}). Overridden slugs are flagged override=true in pins-manifest.json.",
+  "how-to-double-cleanse": {"stat": {"value": "30–60s", "unit": "oil cleanse on dry skin", "context": "then rinse and follow with a gentle water-based wash"}},
+  "skin-cycling-routine-for-beginners": {"stat": {"value": "4", "unit": "night cycle", "context": "exfoliant, retinoid, then two recovery nights"}},
+  "how-to-patch-test-skincare": {"stat": {"value": "48h", "unit": "patch test before the whole face", "context": "check leave-ons at 24 hours and again at 48 hours"}},
+  "purging-vs-breakout": {"stat": {"value": "2–6 wks", "unit": "how long purging is often discussed", "context": "still climbing after 6–8 weeks? Stop and reassess"}},
+  "how-to-fade-acne-dark-spots": {"stat": {"value": "8 wks", "unit": "a realistic fading timeline", "context": "sunscreen plus one brightening serum, photographed monthly"}},
+  "skin-barrier-repair-routine": {"stat": {"value": "4–6 wks", "unit": "for full barrier repair", "context": "most people feel better in one to two weeks"}},
+  "how-to-get-rid-of-closed-comedones": {"stat": {"value": "3–4 wks", "unit": "to see improvement", "context": "with consistent salicylic acid use"}},
+  "how-long-does-it-take-for-skincare-to-work": {"timeline": [
+    ["Days", "Comfort from a gentler cleanser or cream", ""],
+    ["Weeks", "Oil and pore look with niacinamide, daily", ""],
+    ["8–12 wks", "Retinoid texture goals, on a schedule you can keep", ""],
+    ["Months", "Dark marks fade slowly, with SPF every morning", ""]]},
+  "can-you-use-niacinamide-with-retinol": {"myth": {"myth": "Niacinamide and retinol can never be mixed", "fact": "Most people can use both. Niacinamide morning and night, retinol a few nights a week. Slow down if you burn or peel."}},
+  "do-you-need-toner": {"myth": {"myth": "A good routine needs a toner step", "fact": "Toner is optional. A good routine doesn't require a cotton-pad step."}},
+  "how-to-layer-niacinamide-and-vitamin-c": {"myth": {"myth": "Niacinamide and vitamin C cancel each other out", "fact": "Modern leave-on formulas are usually fine together for tolerant skin."}}
+}
