@@ -47,7 +47,7 @@ export const guides: Guide[] = [
         heading: "Morning order",
         paragraphs: [
           "Cleanser first, or just a water rinse if your skin is dry and you cleansed well the night before. Pat dry. Do not rub until the face feels squeaky.",
-          "A treatment serum goes on next, if you use one. Vitamin C or niacinamide belongs here. If you are new, pick one. You do not need both on day one. If you are building a simplified Korean routine, a first treatment essence can sit here before a serum. MISSHA First Essence is one verified option when you want that watery step. For thin-to-thick stacking details, see [how to layer serums](/guides/how-to-layer-serums).",
+          "A treatment serum goes on next, if you use one. Vitamin C or niacinamide belongs here. If you are new, pick one. You do not need both on day one. If you are building a simplified Korean routine, a first treatment essence can sit here before a serum. MISSHA First Essence is one verified option when you want that watery step ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)). For thin-to-thick stacking details, see [how to layer serums](/guides/how-to-layer-serums).",
           "Moisturizer third. Skipping it does not make oily skin less oily. It makes the sunscreen pill or sting.",
           "Sunscreen last, on the whole face, including the nose and hairline. Makeup goes over it. Do not put moisturizer on top of sunscreen. For lightweight daily Korean SPF options, see which formulas wear well under makeup. Give each new step enough time before you judge it — see [how long does it take for skincare to work](/guides/how-long-does-it-take-for-skincare-to-work).",
         ],
@@ -66,6 +66,12 @@ export const guides: Guide[] = [
           "Add one new product at a time and give it a week. Three new bottles on Monday means you cannot tell which one caused Thursday's flush.",
           "A strong active can go on after moisturizer if your skin is reactive. That makes the treatment milder. It is a better first month than a raw face.",
           "Stinging that fades in a minute can be the product. Stinging that lasts, or a rash, means stop that product. Painful cysts, a changing spot, or acne that has not moved after a couple of months of a consistent routine are reasons to see a dermatologist.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: MISSHA US links use our Awin helper (advertiser 94039). Other network links on this site may also earn commissions. The price you pay stays the same.",
         ],
       },
     ],
@@ -1914,10 +1920,10 @@ export const guides: Guide[] = [
       {
         heading: "Beginner product picks that fit",
         paragraphs: [
-          "Cleanser: MISSHA Super Aqua Ultra Hyalron Cleansing Foam is a gentle foaming cleanser with several hyaluronic acid compounds. It is a reasonable starter if you want a K-beauty foam that does not leave skin squeaky. If your skin is very dry or reactive, a cream cleanser may feel better. Available from MISSHA US.",
-          "Essence: MISSHA Time Revolution The First Essence 5X is the brand's flagship first treatment essence. It uses a high percentage of fermented yeast filtrate plus niacinamide and ceramides. It suits normal, dry, dull, or aging-leaning skin that wants hydration and a more even look over time. It is not an acne treatment and it will not replace a retinoid. Listed at $39 on MISSHA US.",
-          "Moisturizer: MISSHA Super Aqua Ultra Hyalron Cream is a hyaluronic acid cream that pairs with the essence without feeling heavy for normal or combination skin. If your skin is very dry, you may still want a richer cream on top at night. Available from MISSHA US.",
-          "Sunscreen: For daily wear under makeup, MISSHA Glow Weightless Priming Sunscreen SPF50+ is a lightweight Korean SPF that also softens the look of pores. For drier skin, MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is the more moisturizing option. Both are sold on MISSHA US. If you prefer a mineral filter for sensitive or reactive skin, EltaMD UV Clear SPF 46 remains a solid non-K-beauty alternative on Amazon and Dermstore.",
+          "Cleanser: MISSHA Super Aqua Ultra Hyalron Cleansing Foam is a gentle foaming cleanser with several hyaluronic acid compounds. It is a reasonable starter if you want a K-beauty foam that does not leave skin squeaky. If your skin is very dry or reactive, a cream cleanser may feel better ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cleansing-foam)).",
+          "Essence: MISSHA Time Revolution The First Essence 5X is the brand's flagship first treatment essence. It uses a high percentage of fermented yeast filtrate plus niacinamide and ceramides. It suits normal, dry, dull, or aging-leaning skin that wants hydration and a more even look over time. It is not an acne treatment and it will not replace a retinoid ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)).",
+          "Moisturizer: MISSHA Super Aqua Ultra Hyalron Cream is a hyaluronic acid cream that pairs with the essence without feeling heavy for normal or combination skin. If your skin is very dry, you may still want a richer cream on top at night ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cream-1)).",
+          "Sunscreen: For daily wear under makeup, MISSHA Glow Weightless Priming Sunscreen SPF50+ is a lightweight Korean SPF that also softens the look of pores ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)). For drier skin, MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is the more moisturizing option ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-dewy-hydrating-sunscreen-spf40-50ml-otc-hydrating-essence-sunscreen-no-white-cast-makeup-friendly)). If you prefer a mineral filter for sensitive or reactive skin, EltaMD UV Clear SPF 46 remains a solid non-K-beauty alternative on Amazon and Dermstore.",
           "Optional treatment: Keep this empty for the first two weeks. After that, add one product for one concern. Niacinamide for oil and pores, a gentle vitamin C for dullness, or a low-strength retinoid at night if aging is the goal. Do not stack acids, retinoids, and brightening ampoules in week one.",
         ],
       },
@@ -1962,6 +1968,12 @@ export const guides: Guide[] = [
           "A MISSHA-centered beginner set of cleanser, First Essence, cream, and daily SPF often lands around one hundred dollars before tax and shipping, depending on sales. That is more than a pure drugstore three-step, and less than many prestige Western sets with similar textures.",
           "If budget is tight, keep sunscreen and cleanser non-negotiable. Add the essence next. Moisturizer can be a simple cream you already own while you test the essence, as long as it does not pill under SPF.",
           "Buy from the official MISSHA US site for the products named in this guide. Stock, shade-adjacent SPF finishes, and prices change. Do not rely on screenshots or old blog links.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: MISSHA US links use our Awin helper (advertiser 94039). Amazon Associates (tag glowguidelove-20) and other network links on this page may also earn commissions. The price you pay stays the same.",
         ],
       },
       {
@@ -2014,10 +2026,10 @@ export const guides: Guide[] = [
       {
         heading: "MISSHA daily SPF options that are actually in stock",
         paragraphs: [
-          "MISSHA Glow Weightless Priming Sunscreen SPF50+ is the everyday pick for normal, combination, or oily-leaning skin that wants a soft-focus finish under makeup. It is sold as an OTC sunscreen on MISSHA US and is positioned as lightweight and pore-blurring. It is a better match if your current SPF feels greasy or if you want one product that acts a little like primer.",
-          "MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is the better daily option if your skin is dry or makeup clings to dry patches. The finish is more moisturizing and dewy than the weightless formula. Choose this when matte SPFs make you look flaky by midday.",
-          "MISSHA Essence Sunscreen SPF43+ is a lotion-type daily SPF aimed at lightweight family use. It is a practical backup if you want something simple without a priming claim. Check the MISSHA US product page for current pricing and OTC labeling.",
-          "MISSHA All Around Vita C Sunscreen SPF 50 adds a vitamin C angle for people who like antioxidant marketing in their SPF. Vitamin C in sunscreen is not a substitute for a dedicated vitamin C serum if brightening is your main goal, and citrus-adjacent formulas can bother very sensitive skin. Patch test if you react easily.",
+          "MISSHA Glow Weightless Priming Sunscreen SPF50+ is the everyday pick for normal, combination, or oily-leaning skin that wants a soft-focus finish under makeup. It is sold as an OTC sunscreen on MISSHA US and is positioned as lightweight and pore-blurring ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)). It is a better match if your current SPF feels greasy or if you want one product that acts a little like primer.",
+          "MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is the better daily option if your skin is dry or makeup clings to dry patches. The finish is more moisturizing and dewy than the weightless formula ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-dewy-hydrating-sunscreen-spf40-50ml-otc-hydrating-essence-sunscreen-no-white-cast-makeup-friendly)). Choose this when matte SPFs make you look flaky by midday.",
+          "MISSHA All Around Vita C Sunscreen SPF 50 is a sheer daily option when you want a lightweight lotion finish with vitamin C marketing in the SPF step ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fall-around-vita-c-sunscreen-spf50)). It is not a substitute for a dedicated vitamin C serum if brightening is the main goal.",
+          "Skip stacking a second vitamin C SPF if All Around Vita C is already your morning sunscreen — patch test if citrus-adjacent formulas bother you, and keep a separate serum only if your barrier stays calm.",
         ],
       },
       {
@@ -2040,7 +2052,7 @@ export const guides: Guide[] = [
         heading: "How to wear Korean SPF in a real routine",
         paragraphs: [
           "Apply sunscreen as the last skincare step in the morning. Use about a quarter teaspoon for face and neck. That looks like more than a \"pea size.\"",
-          "If you use an essence or serum, let those absorb first. MISSHA Time Revolution The First Essence 5X can sit earlier in the routine for hydration, then moisturizer, then SPF. Do not mix essence and sunscreen in the same palm.",
+          "If you use an essence or serum, let those absorb first. MISSHA Time Revolution The First Essence 5X can sit earlier in the routine for hydration ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)), then moisturizer, then SPF. Do not mix essence and sunscreen in the same palm.",
           "Under makeup, the weightless priming SPF is usually easier than a dewy SPF if your foundation already looks shiny. If you go barefaced, either finish can work. Pick based on how your skin feels at hour six, not minute one.",
         ],
       },
@@ -2096,6 +2108,12 @@ export const guides: Guide[] = [
           "If you are new to GlowGuide and opening products from a quiz result, test the newest active first. Cleanser and plain moisturizer are usually lower risk than acids, retinoids, and unfamiliar SPFs.",
           "Do not patch test on top of a sunburn, a fresh wax, or a week of over-exfoliation. Wait until skin is ordinary again.",
           "Share the method with anyone borrowing your products. A viral serum is still a new serum on their face.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: MISSHA US links use our Awin helper (advertiser 94039). Amazon Associates (tag glowguidelove-20) and other network links on this page may also earn commissions. The price you pay stays the same.",
         ],
       },
       {
@@ -2693,7 +2711,7 @@ export const guides: Guide[] = [
           "Morning: rinse or use a gentle cream cleanser if you are oily overnight, apply a hydrating serum on damp skin, seal with a richer cream, then sunscreen. Night: cleanse once, hydrating serum, cream, and an optional ointment on the driest patches.",
           "Hyaluronic acid still helps in winter if you apply it to damp skin and follow with cream. On bone-dry skin in a dry room, it can feel tighter. See the guide on how to use hyaluronic acid on dry skin for the damp-skin method.",
           "Keep actives slower. Retinol and strong acids increase water loss while the barrier is already stressed. If you use a retinoid, buffer with moisturizer and drop frequency when flaking starts.",
-          "Sunscreen stays non-negotiable on daytime outdoor days and bright snow days. UV reflects off snow. A comfortable facial SPF you will wear beats a heavy mineral layer you skip. Supergoop Unseen Sunscreen SPF 50 is one lightweight option via Supergoop and Dermstore search if chemical filters agree with you. MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is a more moisturizing daily direction on MISSHA US if you want a dewier finish.",
+          "Sunscreen stays non-negotiable on daytime outdoor days and bright snow days. UV reflects off snow. A comfortable facial SPF you will wear beats a heavy mineral layer you skip. Supergoop Unseen Sunscreen SPF 50 is one lightweight option via Supergoop and Dermstore search if chemical filters agree with you. MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is a more moisturizing daily direction if you want a dewier finish ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-dewy-hydrating-sunscreen-spf40-50ml-otc-hydrating-essence-sunscreen-no-white-cast-makeup-friendly)).",
           "This winter plan sits on top of a basic dry skin routine and a skin barrier repair mindset: fewer foaming cleansers, more sealing cream, and no new acids until the sting settles. For cream shopping details, the ceramide moisturizer guide is useful when fragrance-free lipids are the priority.",
         ],
       },
@@ -2701,8 +2719,8 @@ export const guides: Guide[] = [
         heading: "Product textures that fit winter dryness",
         paragraphs: [
           "Cleanser: cream or milky, fragrance-light. Save strong foaming gels for summer oil. MISSHA Super Aqua Ultra Hyalron Cleansing Foam can work for people who still want foam without a stripped finish; if it feels tight, switch to a cream cleanser.",
-          "Serum: hyaluronic acid or a first treatment essence on damp skin. MISSHA Time Revolution The First Essence 5X is a fermented essence option on MISSHA US for hydration and tone support, not a cure for eczema.",
-          "Moisturizer: a ceramide cream or a richer hyaluronic cream. MISSHA Super Aqua Ultra Hyalron Cream is a mid-weight option on MISSHA US. If cheeks still crack, add a thin layer of plain ointment on top at night.",
+          "Serum: hyaluronic acid or a first treatment essence on damp skin. MISSHA Time Revolution The First Essence 5X is a fermented essence option for hydration and tone support, not a cure for eczema ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)).",
+          "Moisturizer: a ceramide cream or a richer hyaluronic cream. MISSHA Super Aqua Ultra Hyalron Cream is a mid-weight option ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cream-1)). If cheeks still crack, add a thin layer of plain ointment on top at night.",
           "Avoid stacking fragrance-heavy glow serums just because winter skin looks dull. Dull winter skin is often dehydration. Repair moisture first, then reconsider brightening.",
         ],
       },
@@ -2776,6 +2794,12 @@ export const guides: Guide[] = [
         ],
       },
       {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: MISSHA US links use our Awin helper (advertiser 94039). Amazon Associates (tag glowguidelove-20) and other network links on this page may also earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
         heading: "Frequently asked questions",
         paragraphs: [
           "Do I need a separate winter moisturizer? Often yes if your summer lotion leaves you tight. One richer cream can replace the light gel until spring.",
@@ -2834,7 +2858,7 @@ export const guides: Guide[] = [
         heading: "Product options that fit",
         paragraphs: [
           "Glow Recipe Watermelon Glow Pink Juice Oil-Free Moisturizer is an oil-free gel cream with a light finish that many combination and oily faces like under makeup. It includes fragrance, so patch test if you are sensitive. Shop the official Glow Recipe page via Awin.",
-          "MISSHA Super Aqua Ultra Hyalron Cream is a hyaluronic cream on MISSHA US that seals essence without feeling like a winter balm. It suits normal-to-combination skin that wants simple hydration.",
+          "MISSHA Super Aqua Ultra Hyalron Cream is a hyaluronic cream that seals essence without feeling like a winter balm ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cream-1)). It suits normal-to-combination skin that wants simple hydration.",
           "Budget path: a fragrance-free gel-lotion from a drugstore brand you can verify on Amazon can work if you prefer no scent. Texture matters more than the marketing story.",
           "If breakouts are active, keep the moisturizer boring and put treatment in a separate leave-on like Paula's Choice 2% BHA a few nights a week after a patch test, not inside a heavy cream.",
         ],
@@ -2917,6 +2941,12 @@ export const guides: Guide[] = [
           "Humectant gel creams help more than harsh foaming cleansers in that case.",
           "If blotting five times a day still leaves cheeks uncomfortable, moisturize more on cheeks rather than cleansing more often.",
           "Dehydrated oily patterns also show up in the dehydrated oily skin routine guide if that sounds like you year-round, not only in humid summers.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: MISSHA US links use our Awin helper (advertiser 94039). Amazon Associates (tag glowguidelove-20) and other network links on this page may also earn commissions. The price you pay stays the same.",
         ],
       },
       {
@@ -3274,7 +3304,7 @@ export const guides: Guide[] = [
       {
         heading: "What First Essence 5X is",
         paragraphs: [
-          "MISSHA Time Revolution The First Essence 5X is a watery essence with a high level of fermented yeast filtrate plus supporting ingredients such as niacinamide and ceramides, per the MISSHA US product page. It is positioned for hydration, tone, and texture support.",
+          "MISSHA Time Revolution The First Essence 5X is a watery essence with a high level of fermented yeast filtrate plus supporting ingredients such as niacinamide and ceramides, per the MISSHA US product page ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)). It is positioned for hydration, tone, and texture support.",
           "It is not a sunscreen, not a spot eraser by itself, and not a medical treatment. Think of it as a hydrating treatment step after cleansing.",
           "Fragrance-free positioning and a pH around the mid-fives are part of why many beginners try it as their first K-beauty essence. Still patch test if your skin is reactive.",
         ],
@@ -3285,7 +3315,7 @@ export const guides: Guide[] = [
           "Morning and night after cleansing, before thicker serums and creams. Thin to thick still applies. See the skincare routine order guide if you want the wider map.",
           "On damp skin: cleanse, pat until slightly damp, pour into hands or a cotton pad, press or wipe gently, then continue.",
           "Follow with moisturizer. Essence alone is not a seal. In dry weather, skip this step and you may feel tighter, not glowy.",
-          "Morning finish with sunscreen. MISSHA Glow Weightless or Glow Dewy SPF options on MISSHA US can follow if you want to keep the routine in one brand family, or use Supergoop Unseen if you already like that finish.",
+          "Morning finish with sunscreen. MISSHA Glow Weightless ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)) or Glow Dewy ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-dewy-hydrating-sunscreen-spf40-50ml-otc-hydrating-essence-sunscreen-no-white-cast-makeup-friendly)) can follow if you want to keep the routine in one brand family, or use Supergoop Unseen if you already like that finish.",
           "If you are brand-new to K-beauty layering, pair this with the Korean skincare routine for beginners guide and keep First Essence as your only new bottle in week one.",
         ],
       },
@@ -3300,8 +3330,8 @@ export const guides: Guide[] = [
       {
         heading: "What to pair with it",
         paragraphs: [
-          "Cleanser: MISSHA Super Aqua Ultra Hyalron Cleansing Foam is a matching gentle foam on MISSHA US if you want a simple set.",
-          "Cream: Super Aqua Ultra Hyalron Cream seals the essence for normal and combination skin. Dry winter cheeks may want something richer on top.",
+          "Cleanser: MISSHA Super Aqua Ultra Hyalron Cleansing Foam is a matching gentle foam if you want a simple set ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cleansing-foam)).",
+          "Cream: Super Aqua Ultra Hyalron Cream seals the essence for normal and combination skin ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cream-1)). Dry winter cheeks may want something richer on top.",
           "Optional serum: if you need a targeted active, add one after essence. Do not stack five ampoules because the essence made layering feel fun.",
           "Makeup: wait until the essence and cream set. Using essence as a sticky primer usually pills under foundation.",
         ],
@@ -3384,12 +3414,18 @@ export const guides: Guide[] = [
         ],
       },
       {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: MISSHA US links use our Awin helper (advertiser 94039). Amazon Associates (tag glowguidelove-20) and other network links on this page may also earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
         heading: "Frequently asked questions",
         paragraphs: [
           "Do I need a toner and First Essence? Not at the beginning. Pick one watery hydrating step.",
           "Can I use it with niacinamide serums? Often yes, because the essence already includes niacinamide support. If you add a strong 10% serum, watch for irritation.",
           "Morning or night? Both are fine if tolerated. Many people use it twice daily.",
-          "Where to buy? Use the verified MISSHA US product page for Time Revolution The First Essence 5X through our misshaLink Awin helper.",
+          "Where to buy? Use the verified MISSHA US listing for Time Revolution The First Essence 5X ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)).",
           "Can I mix First Essence with a powdered vitamin C? Apply them as separate layers if you use both. Mixing in the palm makes pilling more likely.",
           "Can I use First Essence only at night? Yes. Once daily is enough for many beginners.",
           "Does First Essence expire quickly after opening? Follow the package period-after-opening guidance and discard if smell or color changes oddly.",
@@ -4971,7 +5007,7 @@ export const guides: Guide[] = [
         heading: "Product options you can shop",
         paragraphs: [
           "Supergoop Unseen Sunscreen SPF 50 is a clear, primer-like chemical SPF popular for oily and combination skin. Shop via our Rakuten Supergoop helper and Dermstore search for retailer backups.",
-          "MISSHA Glow Weightless Priming Sunscreen SPF50+ is a verified misshaus.com daily SPF through our misshaLink Awin helper — useful if you like a soft-blur K-beauty finish.",
+          "MISSHA Glow Weightless Priming Sunscreen SPF50+ is a verified misshaus.com daily SPF — useful if you like a soft-blur K-beauty finish ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)).",
           "La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 is a lightweight drugstore face lotion on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)) when you want lotion slip without prestige pricing.",
           "Mineral path: if chemical filters sting, use a zinc-forward face SPF you tolerate. See best mineral sunscreen for sensitive skin rather than forcing Unseen.",
           "Pick one SPF bottle and finish it. Switching weekly hides what actually gets worn.",
@@ -8815,7 +8851,7 @@ export const guides: Guide[] = [
           "EltaMD UV Clear Broad-Spectrum SPF 46 — best when you want a lighter, often untinted-or-light-tint daily oil-free finish for acne-prone skin ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)). Confirm tint vs untinted on the listing.",
           "Supergoop Unseen Sunscreen SPF 50 — best clear, primer-like non-tint finish if you will add your own sheer tint later. Shop Supergoop via Rakuten, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)).",
           "La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 — best lightweight drugstore lotion when you want slip without prestige pricing ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)). Not strongly tinted — use under a sheer tinted moisturizer if needed.",
-          "MISSHA Glow Weightless Priming Sunscreen SPF50+ — best soft-blur K-beauty priming finish via Awin, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0GZSP8VR3?tag=glowguidelove-20)).",
+          "MISSHA Glow Weightless Priming Sunscreen SPF50+ — best soft-blur K-beauty priming finish ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)), with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0GZSP8VR3?tag=glowguidelove-20)).",
         ],
       },
       {
@@ -9837,7 +9873,7 @@ export const guides: Guide[] = [
         heading: "Tinted SPF or tinted moisturizer vs foundation",
         paragraphs: [
           "Tinted sunscreen softens cast and adds sheer evening — it is still sunscreen first. EltaMD UV Physical SPF 41 is a mineral-tinted option on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)). See also [best tinted sunscreen](/guides/best-tinted-sunscreen).",
-          "Tinted moisturizer or a light skin tint gives a bit more coverage than SPF alone without the weight of full foundation — useful when dryness makes thick base crack.",
+          "Tinted moisturizer or a light skin tint gives a bit more coverage than SPF alone without the weight of full foundation — useful when dryness makes thick base crack. When skin is calm and you want medium coverage with SPF in one step, MISSHA M Perfect Cover BB Cream SPF 42 is a verified misshaus.com option ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fm-perfect-cover-bb-cream-spf-42-pa-50ml-new)) — patch a shade on the jaw first and skip it on sting days.",
           "Foundation is optional on flare days. Full coverage on flaking cheeks often looks patchy by lunch. Spot-conceal only where you need it.",
           "If mineral filters feel chalky, a lightweight lotion SPF under a sheer tint can work better than forcing a thick tinted mineral you will scrub off. La Roche-Posay Anthelios UV Hydra SPF 50 is a lotion option ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)).",
         ],
@@ -9864,7 +9900,7 @@ export const guides: Guide[] = [
       {
         heading: "Affiliate disclosure",
         paragraphs: [
-          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same; MISSHA US via Awin links may also earn commissions.",
         ],
       },
       {
@@ -10498,7 +10534,7 @@ export const guides: Guide[] = [
       {
         heading: "Product picks that illustrate the idea",
         paragraphs: [
-          "Watery serum example: The Ordinary Hyaluronic Acid 2% + B5 on damp skin ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)), then cream.",
+          "Watery serum example: The Ordinary Hyaluronic Acid 2% + B5 on damp skin ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)), then cream. Prefer a K-beauty essence instead? MISSHA Time Revolution The First Essence 5X is a verified watery step ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)).",
           "Treatment example: The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) before moisturizer.",
           "Seal: CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)). Daytime finish: EltaMD UV Clear SPF 46 ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
         ],
@@ -10515,7 +10551,7 @@ export const guides: Guide[] = [
       {
         heading: "Affiliate disclosure",
         paragraphs: [
-          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same; MISSHA US via Awin links may also earn commissions.",
         ],
       },
       {
