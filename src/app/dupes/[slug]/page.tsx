@@ -33,6 +33,14 @@ export async function generateMetadata({
       type: "article",
       url: `${SITE}/dupes/${dupe.slug}`,
       siteName: "GlowGuide",
+      images: [
+        {
+          url: `${SITE}/pins/${dupe.slug}.png`,
+          width: 1000,
+          height: 1500,
+          alt: dupe.title,
+        },
+      ],
     },
   };
 }
@@ -62,10 +70,25 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
           Comparing:{" "}
           <span className="font-medium text-foreground">{dupe.originalName}</span>
         </p>
+        <img
+          src={`/pins/${dupe.slug}.png`}
+          alt={dupe.title}
+          width={1000}
+          height={1500}
+          className="mt-8 w-full max-w-sm rounded-2xl"
+        />
         <GuideRichText
           text={dupe.intro}
           className="mt-5 text-lg text-foreground/80 leading-relaxed"
         />
+        <a
+          href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/dupes/${dupe.slug}`)}&media=${encodeURIComponent(`${SITE}/pins/${dupe.slug}.png`)}&description=${encodeURIComponent(`${dupe.title}. Take the free GlowGuide quiz.`)}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex text-sm font-semibold text-primary hover:underline"
+        >
+          Save this dupe on Pinterest
+        </a>
 
         <script
           type="application/ld+json"
@@ -75,6 +98,7 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
               "@type": "Article",
               headline: dupe.title,
               description: dupe.description,
+              image: `${SITE}/pins/${dupe.slug}.png`,
               mainEntityOfPage: `${SITE}/dupes/${dupe.slug}`,
               author: { "@type": "Person", name: "Maya Hart" },
               publisher: {
