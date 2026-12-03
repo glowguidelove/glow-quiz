@@ -84,7 +84,7 @@ export const guides: Guide[] = [
       "How to order a cleanser, treatment, moisturizer, and sunscreen when you get breakouts — plus two ready-made routines.",
     eyebrow: "Acne",
     intro:
-      "Breakouts get worse when a routine strips the skin and then piles on heavy cream to compensate. The useful version is short: one cleanser, one leave-on exfoliant, a light moisturizer, and sunscreen every morning.",
+      "Breakouts get worse when a routine strips the skin and then piles on heavy cream to compensate. The useful version is short: one cleanser, one leave-on exfoliant, a light moisturizer, and sunscreen every morning. For leave-on acid shopping, see [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).",
     sections: [
       {
         heading: "What to use, in order",
@@ -121,7 +121,7 @@ export const guides: Guide[] = [
       "How to stop the tight feeling after washing, and which steps actually hold water in dry skin.",
     eyebrow: "Dry skin",
     intro:
-      "Dry skin is usually a barrier problem. Foaming cleansers and skipping moisturizer make it worse. The routine that helps is boring: a milky cleanser, a hydrating serum, a cream that seals water in, and sunscreen that is not a matte alcohol spray. If your cream shortlist is CeraVe versus La Roche-Posay, use the CeraVe vs La Roche-Posay moisturizer comparison before you buy both.",
+      "Dry skin is usually a barrier problem. Foaming cleansers and skipping moisturizer make it worse. The routine that helps is boring: a milky cleanser, a hydrating serum, a cream that seals water in, and sunscreen that is not a matte alcohol spray. If your cream shortlist is CeraVe versus La Roche-Posay, use the CeraVe vs La Roche-Posay moisturizer comparison before you buy both. For a wider cream shortlist, see [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin).",
     sections: [
       {
         heading: "Morning and night",
@@ -152,7 +152,7 @@ export const guides: Guide[] = [
       "A short routine for redness and stingy products, built around mineral sunscreen and one calming active.",
     eyebrow: "Sensitive skin",
     intro:
-      "Reactive skin does better with fewer products, not a longer list of soothing serums. Fragrance, essential oils, and strong acids are the usual triggers. Start with a cleanser that does not foam hard, a simple moisturizer, and a mineral sunscreen. For a full no-perfume shelf map, see the [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin).",
+      "Reactive skin does better with fewer products, not a longer list of soothing serums. Fragrance, essential oils, and strong acids are the usual triggers. Start with a cleanser that does not foam hard, a simple moisturizer, and a mineral sunscreen. For a full no-perfume shelf map, see the [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). For wash shopping, see [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin).",
     sections: [
       {
         heading: "How to add anything new",
@@ -229,7 +229,7 @@ export const guides: Guide[] = [
       "How to cut midday shine without stripping your face, using a cleanser, niacinamide, a light moisturizer, and sunscreen.",
     eyebrow: "Oily skin",
     intro:
-      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. For moisturizer shopping alone, see the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin). For zone habits, see [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). For serum focus, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores).",
+      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. For moisturizer shopping alone, see the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin). For zone habits, see [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). For serum focus, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). Congestion shoppers can also read [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).",
     sections: [
       {
         heading: "Morning and night",
@@ -286,7 +286,7 @@ export const guides: Guide[] = [
       "When to use a retinol, how often to start, and which step it replaces. Not a medical prescription.",
     eyebrow: "Retinol",
     intro:
-      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are over 40 and want a gentler first bottle, see the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both. Beginners over 40 can start with the best retinol for beginners over 40 guide, and compare CeraVe Resurfacing retinol vs Paula's Choice 1% retinol before jumping to a strong CLINICAL formula.",
+      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are over 40 and want a gentler first bottle, see the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages starter shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both. Beginners over 40 can start with the best retinol for beginners over 40 guide, and compare CeraVe Resurfacing retinol vs Paula's Choice 1% retinol before jumping to a strong CLINICAL formula.",
     sections: [
       {
         heading: "The order",
@@ -317,7 +317,7 @@ export const guides: Guide[] = [
       "Where niacinamide fits for pores, oil, and uneven tone, and the rest of the routine around it.",
     eyebrow: "Niacinamide",
     intro:
-      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both. For oily pore goals specifically, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). For dullness forks, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin).",
+      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both. For oily pore goals specifically, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). For a beginner serum shortlist, see [best niacinamide serum for beginners](/guides/best-niacinamide-serum-for-beginners). For dullness forks, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin).",
     sections: [
       {
         heading: "How to use it",
@@ -348,7 +348,7 @@ export const guides: Guide[] = [
       "How to pick a face sunscreen that will not clog pores, and where it sits in a breakout routine.",
     eyebrow: "Sunscreen",
     intro:
-      "A breakout routine without sunscreen is half a routine. Several of the treatments that help acne also make the sun do more damage, and sun exposure makes dark marks from old spots last longer. The sunscreen has to be one you will actually wear on your face.",
+      "A breakout routine without sunscreen is half a routine. Several of the treatments that help acne also make the sun do more damage, and sun exposure makes dark marks from old spots last longer. The sunscreen has to be one you will actually wear on your face. For a buyer shortlist, see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin).",
     sections: [
       {
         heading: "What to look for",
@@ -379,7 +379,7 @@ export const guides: Guide[] = [
       "The morning and night order for fine lines: vitamin C or a retinoid, a cream, and sunscreen. Not a ten-step shelf.",
     eyebrow: "Anti-aging",
     intro:
-      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Shoppers over 40 who want a true beginner bottle can start with the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic.",
+      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Shoppers over 40 who want a true beginner bottle can start with the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic.",
     sections: [
       {
         heading: "Morning and night",
@@ -4458,7 +4458,7 @@ export const guides: Guide[] = [
       "CeraVe vs Cetaphil cleanser: hydrating and foaming CeraVe options versus Cetaphil Gentle Skin Cleanser — verdict, table, who should pick which, FAQ.",
     eyebrow: "Comparison",
     intro:
-      "CeraVe vs Cetaphil cleanser is a high-intent drugstore decision for people who want a gentle face wash without a foaming strip. This page compares CeraVe Hydrating Facial Cleanser and CeraVe Foaming Facial Cleanser with Cetaphil Gentle Skin Cleanser on Amazon. It complements the oily acne cleanser guide with a brand-versus-brand focus. It is not medical advice. Take the quiz for a full routine.",
+      "CeraVe vs Cetaphil cleanser is a high-intent drugstore decision for people who want a gentle face wash without a foaming strip. This page compares CeraVe Hydrating Facial Cleanser and CeraVe Foaming Facial Cleanser with Cetaphil Gentle Skin Cleanser on Amazon. If you want a broader gentle-wash shortlist, see [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin). It complements the oily acne cleanser guide with a brand-versus-brand focus. It is not medical advice. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -5128,7 +5128,7 @@ export const guides: Guide[] = [
       "How to start retinol after 40: slower schedules, gentler drugstore options, moisturizer and SPF, and when 1% is too strong.",
     eyebrow: "Anti-aging",
     intro:
-      "The best retinol for beginners over 40 is usually a gentle, encapsulated or low-strength formula you can schedule two to three nights a week — not the strongest bottle on day one. This guide leads with CeraVe Resurfacing Retinol Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B07VWSN95S?tag=glowguidelove-20)). The Ordinary Retinol 0.2% in Squalane (Amazon ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20))) is a backup beginner option when that listing is in stock. Paula's Choice CLINICAL 1% Retinol Treatment via CJ is a later step. Moisturizer and sunscreen keep the plan wearable. It builds on the retinol beginners guide with an over-40 focus. It is not medical advice. Take the quiz for a full match.",
+      "The best retinol for beginners over 40 is usually a gentle, encapsulated or low-strength formula you can schedule two to three nights a week — not the strongest bottle on day one. This guide leads with CeraVe Resurfacing Retinol Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B07VWSN95S?tag=glowguidelove-20)). The Ordinary Retinol 0.2% in Squalane (Amazon ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20))) is a backup beginner option when that listing is in stock. Paula's Choice CLINICAL 1% Retinol Treatment via CJ is a later step. Moisturizer and sunscreen keep the plan wearable. It builds on the retinol beginners guide with an over-40 focus. See also [best retinol for beginners](/guides/best-retinol-for-beginners) for the all-ages shortlist. It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "What changes after 40 for beginners",
@@ -5284,6 +5284,7 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
       { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
       { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe vs Paula's Choice retinol" },
       { slug: "retinol-vs-bakuchiol", label: "Retinol vs bakuchiol" },
@@ -5958,6 +5959,7 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
       { slug: "paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid", label: "Paula's Choice vs The Ordinary azelaic acid" },
       { slug: "centella-vs-niacinamide-for-redness", label: "Centella vs niacinamide for redness" },
       { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
@@ -6776,6 +6778,7 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
       { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
@@ -7633,7 +7636,619 @@ export const guides: Guide[] = [
       { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
     ],
-  }
+  },
+{
+    slug: "best-bha-exfoliant-for-beginners",
+    title: "Best BHA exfoliant for beginners",
+    description:
+      "How to choose a first leave-on salicylic acid (BHA): strength, frequency, who should wait, and shoppable beginner options.",
+    eyebrow: "Exfoliation",
+    intro:
+      "The best BHA exfoliant for beginners is usually a leave-on 2% salicylic acid you can use a few nights a week — not a scrub and not an every-night blast. This guide covers how to choose, five beginner-friendly directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It complements the [Paula's Choice BHA vs Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid) comparison and the [acne skincare routine](/guides/acne-skincare-routine). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a first BHA",
+        paragraphs: [
+          "Prefer a leave-on liquid or lotion over a wash-off scrub. Salicylic acid needs contact time inside the pore.",
+          "2% is the common over-the-counter leave-on strength. Lower percentages can feel gentler; higher rinse-off peels are not beginner night-one products.",
+          "Fragrance-free formulas are easier to troubleshoot if your barrier is reactive.",
+          "Plan for sunscreen every morning. Exfoliation can make sun sensitivity feel worse.",
+          "If your main issue is painful cystic acne, rosacea flares, or a broken barrier, pause and calm first — or see a clinician.",
+        ],
+      },
+      {
+        heading: "Our beginner picks",
+        paragraphs: [
+          "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — best for oily or combination beginners who want a well-known leave-on liquid. Shop Paula's Choice via our CJ helper, with Amazon also available ([shop on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)). Dermstore search is a retailer backup.",
+          "The Ordinary Salicylic Acid 2% Anhydrous Solution — best for budget shoppers who want a verified Amazon listing ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). Confirm DECIEM branding before buying.",
+          "Paula's Choice CLEAR Pore Normalizing Cleanser — best as a gentle wash support, not a replacement for leave-on BHA. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20)).",
+          "Paula's Choice 25% AHA + 2% BHA Exfoliant Peel — not a week-one beginner leave-on. Suits people who already tolerate acids and want an occasional rinse-off peel. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B089973QWM?tag=glowguidelove-20)).",
+          "The Ordinary Azelaic Acid Suspension 10% — best when redness and breakout marks travel together and you want a gentler multi-task lane instead of stacking acids ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). See also Paula's Choice 10% Azelaic Acid Booster via CJ ([also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose Paula's Choice 2% BHA Liquid if clogged pores and blackheads are the main story and your skin is not mid-flare.",
+          "Choose The Ordinary 2% anhydrous if budget and Amazon shipping matter most and you will patch test carefully.",
+          "Keep CLEAR cleanser if your wash is too harsh; still add a true leave-on BHA only after the wash feels comfortable.",
+          "Save the 25% AHA + 2% BHA peel for later. It is a weekly rinse-off, not a daily toner.",
+          "Lean azelaic if flushing and the look of marks bother you more than classic blackheads.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "Paula's Choice 2% BHA Liquid — leave-on liquid — clogged pores — CJ + Amazon.",
+          "The Ordinary Salicylic Acid 2% Anhydrous — leave-on — budget Amazon path — Amazon.",
+          "Paula's Choice CLEAR cleanser — wash — gentle support — CJ + Amazon.",
+          "Paula's Choice 25% AHA + 2% BHA peel — rinse-off weekly — advanced texture — CJ + Amazon.",
+          "Ordinary / Paula's Choice azelaic — cream-gel — redness and tone look — Amazon / CJ.",
+        ],
+      },
+      {
+        heading: "A slow starter schedule",
+        paragraphs: [
+          "Patch test on the jaw for two nights.",
+          "Then use leave-on BHA two to three nights a week after cleansing, before moisturizer.",
+          "Skip stacking retinol, strong vitamin C, and BHA in the same week while you learn.",
+          "Morning: moisturizer and sunscreen. Supergoop Unseen via Rakuten ([also on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)) is one clear finish if chemical filters agree with you.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: we may earn commissions on qualifying purchases through Amazon Associates (tag glowguidelove-20), Paula's Choice via CJ, Supergoop via Rakuten, and Dermstore search via Rakuten. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "BHA can support the look of clearer pores for many people. It is not a cure for hormonal or cystic acne.",
+          "We do not invent ratings, prices, or clinical percentages for these bottles.",
+          "Painful, scarring, or sudden breakouts need clinical care.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [Paula's Choice BHA vs Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid).",
+          "See [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin).",
+          "See [acne skincare routine](/guides/acne-skincare-routine).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use BHA every night immediately? Usually no. Start a few nights a week.",
+          "Is a BHA cleanser enough? Usually not for clogged pores — leave-on contact time matters more.",
+          "Can sensitive skin use BHA? Sometimes, carefully. If you flush easily, consider azelaic first.",
+          "Medical advice? No. Take the quiz for a full routine match.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Pairs leave-on BHA with oil-free moisture and daily SPF.",
+      },
+      {
+        id: "oily-acne-clean-budget",
+        title: "The Gentle Clarifier",
+        blurb: "A lighter oily path if fragrance-aware gels appeal after patch testing.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "paulas-choice-bha-vs-ordinary-salicylic-acid", label: "Paula's Choice BHA vs Ordinary salicylic acid" },
+      { slug: "acne-skincare-routine", label: "Acne skincare routine" },
+      { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne-prone skin" },
+    ],
+  },
+  {
+    slug: "best-sunscreen-for-acne-prone-skin",
+    title: "Best sunscreen for acne-prone skin",
+    description:
+      "How to choose a face SPF for breakout-prone skin: finish, filters, non-comedogenic labels, and shoppable options you will actually wear.",
+    eyebrow: "Sunscreen",
+    intro:
+      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It builds on the shorter [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin) habit guide. It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose SPF for breakout-prone skin",
+        paragraphs: [
+          "Look for a facial formula labeled broad spectrum SPF 30 or higher — body beach lotions are often too heavy.",
+          "Oil-free or non-comedogenic labels are useful filters, not guarantees for your pores.",
+          "Finish matters: clear gels and fluid lotions usually beat thick creams for oily, congested faces.",
+          "If chemical filters sting, try a mineral option and accept possible white cast rather than skipping SPF.",
+          "Apply last in the morning after moisturizer, covering the whole face including the nose and hairline.",
+        ],
+      },
+      {
+        heading: "Our SPF picks",
+        paragraphs: [
+          "Supergoop Unseen Sunscreen SPF 50 — best for oily or makeup users who want a clear, primer-like finish. Shop Supergoop via Rakuten, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)) and Dermstore search as a retailer backup.",
+          "La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 — best for a lightweight drugstore lotion feel on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)).",
+          "MISSHA Glow Weightless Priming Sunscreen SPF50+ — best for a soft-blur K-beauty finish under makeup. Shop MISSHA via Awin, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0GZSP8VR3?tag=glowguidelove-20)).",
+          "EltaMD UV Physical SPF 41 — best when you want a 100% mineral tinted option for reactive skin ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)). Dermstore search can locate EltaMD too.",
+          "Paula's Choice CLEAR Oil-Free Moisturizer under SPF — not a sunscreen, but the moisture layer many acne routines need before SPF. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose Unseen if chemical filters are fine and you hate white cast.",
+          "Choose Anthelios UV Hydra if you want drugstore lotion slip without prestige pricing.",
+          "Choose MISSHA Glow Weightless if you like primer-sunscreen hybrids and will buy via MISSHA or Amazon.",
+          "Choose EltaMD UV Physical if mineral-only is non-negotiable or chemical filters sting.",
+          "Keep CLEAR moisturizer in the routine if your face feels tight under SPF.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "Supergoop Unseen SPF 50 — clear gel — oily / makeup — Rakuten + Amazon.",
+          "La Roche-Posay Anthelios UV Hydra SPF 50 — lotion — everyday drugstore — Amazon.",
+          "MISSHA Glow Weightless SPF50+ — priming blur — K-beauty finish — Awin + Amazon.",
+          "EltaMD UV Physical SPF 41 — mineral tinted — sensitive / reactive — Amazon + Dermstore.",
+          "Paula's Choice CLEAR moisturizer — oil-free gel-cream under SPF — CJ + Amazon.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20), Supergoop Rakuten, MISSHA Awin, Paula's Choice CJ, and Dermstore Rakuten links may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "No sunscreen permanently prevents every breakout. Congestion still needs a calm cleanse and treatment plan.",
+          "We are not ranking SPF with private lab scores — wearability wins.",
+          "See a clinician for cystic acne, scarring, or SPF allergy questions.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin).",
+          "See [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).",
+          "See [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can sunscreen cause breakouts? Sometimes the formula disagrees with you — patch new SPF on the jaw first.",
+          "Is SPF 30 enough? Broad spectrum 30+ used well beats SPF 100 left in the bag.",
+          "Do I need SPF on cloudy days? Yes for daytime routines that include acids or retinoids.",
+          "Take the quiz if you want cleanser and treatment matched around SPF.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "An oil-free path that still ends with daily face SPF.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "Mineral-leaning SPF when filters sting.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "sunscreen-for-acne-prone-skin", label: "Sunscreen for acne-prone skin" },
+      { slug: "supergoop-unseen-sunscreen-for-oily-skin", label: "Supergoop Unseen for oily skin" },
+      { slug: "best-moisturizer-for-acne-prone-skin", label: "Best moisturizer for acne-prone skin" },
+    ],
+  },
+  {
+    slug: "best-gentle-cleanser-for-sensitive-skin",
+    title: "Best gentle cleanser for sensitive skin",
+    description:
+      "How to choose a fragrance-free, non-stripping face wash for reactive skin, with shoppable drugstore and derm-favorite options.",
+    eyebrow: "Cleansers",
+    intro:
+      "The best gentle cleanser for sensitive skin is usually a fragrance-free cream or milky wash that leaves your face comfortable — not squeaky. This guide covers how to choose, five verified options with Amazon links, who each pick suits, and a quick comparison. It pairs with [CeraVe vs Cetaphil cleanser](/guides/cerave-vs-cetaphil-cleanser) and the [sensitive skin routine](/guides/sensitive-skin-routine). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a gentle cleanser",
+        paragraphs: [
+          "Fragrance-free is the safer default for reactive faces.",
+          "Cream, lotion, or low-foam washes usually beat strong foaming acne cleansers for sensitive barriers.",
+          "Avoid scrub particles and menthol tingles while you are calming skin.",
+          "Lukewarm water and patting dry matter as much as the bottle.",
+          "If you have a diagnosed skin condition, follow your clinician — this is shopping guidance, not treatment.",
+        ],
+      },
+      {
+        heading: "Our gentle cleanser picks",
+        paragraphs: [
+          "CeraVe Hydrating Facial Cleanser — best for normal-to-dry sensitive skin that wants ceramides in a non-foaming wash ([shop on Amazon](https://www.amazon.com/dp/B00D7BZJ3C?tag=glowguidelove-20)).",
+          "Cetaphil Gentle Skin Cleanser — best for a classic drugstore milky wash many reactive faces already tolerate ([shop on Amazon](https://www.amazon.com/dp/B0014CQ90I?tag=glowguidelove-20)).",
+          "Vanicream Gentle Facial Cleanser — best when you want a minimal, fragrance-free formula aimed at sensitive skin ([shop on Amazon](https://www.amazon.com/dp/B00QY1XZ4W?tag=glowguidelove-20)).",
+          "La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser — best for a cream cleanser with ceramides and niacinamide for normal-to-dry sensitive skin ([shop on Amazon](https://www.amazon.com/dp/B01N7T7JKJ?tag=glowguidelove-20)).",
+          "Paula's Choice CLEAR Pore Normalizing Cleanser — best only if sensitivity is mild and congestion is also present; still patch test. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose CeraVe Hydrating if dryness and barrier comfort are the priority.",
+          "Choose Cetaphil if you want a widely available milky wash and already know you tolerate it.",
+          "Choose Vanicream if you are avoiding fragrance and many botanical extras.",
+          "Choose Toleriane Hydrating Gentle if you like a cream cleanser texture and LRP formulas.",
+          "Choose CLEAR cleanser only after a quiet barrier week if pores are also clogged.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "CeraVe Hydrating — non-foaming — dry / sensitive — Amazon.",
+          "Cetaphil Gentle — milky — reactive beginners — Amazon.",
+          "Vanicream Gentle Facial — minimal formula — fragrance-avoidant — Amazon.",
+          "LRP Toleriane Hydrating Gentle — cream — normal-to-dry sensitive — Amazon.",
+          "Paula's Choice CLEAR cleanser — gentle foam support — mild congestion — CJ + Amazon.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use tag glowguidelove-20. Paula's Choice links may use our CJ helper. We may earn commissions on qualifying purchases.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "A gentle cleanser cannot replace prescription care for eczema, rosacea, or infection.",
+          "We do not list star ratings or prices that will go stale.",
+          "Stop any wash that causes lasting sting or rash.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [CeraVe vs Cetaphil cleanser](/guides/cerave-vs-cetaphil-cleanser).",
+          "See [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin).",
+          "See [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Should I double cleanse every night? Only if sunscreen or makeup remains after one gentle pass.",
+          "Is foam always bad for sensitive skin? Not always, but creamy washes are the safer first try.",
+          "Can I wash with water only in the morning? Often yes if you cleansed well at night.",
+          "Take the quiz for moisturizer and SPF matched to sensitive answers.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Restore",
+        blurb: "A short sensitive routine that starts with a gentle cleanse.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "A calmer dry path",
+        blurb: "When dryness and sensitivity overlap.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "cerave-vs-cetaphil-cleanser", label: "CeraVe vs Cetaphil cleanser" },
+      { slug: "sensitive-skin-routine", label: "Sensitive skin routine" },
+      { slug: "best-ceramide-moisturizer-for-sensitive-skin", label: "Best ceramide moisturizer for sensitive skin" },
+    ],
+  },
+  {
+    slug: "best-moisturizer-for-dry-skin",
+    title: "Best moisturizer for dry skin",
+    description:
+      "How to choose a face cream for dry skin: ceramides, textures, what to avoid, and shoppable drugstore options.",
+    eyebrow: "Dry skin",
+    intro:
+      "The best moisturizer for dry skin is a cream you will use morning and night — rich enough to stop tightness without a long ingredient circus. This guide covers how to choose, five shoppable picks with verified Amazon links, who each suits, and a quick comparison. It complements the [dry skin routine](/guides/dry-skin-routine) and [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a dry-skin moisturizer",
+        paragraphs: [
+          "Look for ceramides, glycerin, or hyaluronic acid in fragrance-free formulas when your barrier feels tight.",
+          "Creams and lotions usually beat gel-only textures on truly dry cheeks.",
+          "Apply on slightly damp skin after cleansing so humectants have water to hold.",
+          "Daytime still needs sunscreen on top — moisturizer is not SPF.",
+          "If cracking, bleeding, or infection signs appear, see a clinician.",
+        ],
+      },
+      {
+        heading: "Our dry-skin moisturizer picks",
+        paragraphs: [
+          "CeraVe Moisturizing Cream — best for a rich, fragrance-free ceramide cream many dry faces use on face and body ([shop on Amazon](https://www.amazon.com/dp/B00TTD9BRC?tag=glowguidelove-20)).",
+          "La Roche-Posay Toleriane Double Repair Face Moisturizer — best when you want a lighter face lotion with ceramides and niacinamide ([shop on Amazon](https://www.amazon.com/dp/B01N9SPQHQ?tag=glowguidelove-20)).",
+          "CeraVe PM Facial Moisturizing Lotion — best for a lighter night lotion with niacinamide if rich tubs feel too heavy ([shop on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)).",
+          "COSRX Advanced Snail 96 Mucin Power Essence — best as a hydrating essence under cream for dehydrated dryness ([shop on Amazon](https://www.amazon.com/dp/B00PBX3L7K?tag=glowguidelove-20)). Patch test if you are new to snail mucin.",
+          "MISSHA Super Aqua Ultra Hyalron Cream — best for a K-beauty cream texture via Awin, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07W5NBTF9?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose CeraVe Moisturizing Cream if cheeks feel tight and flaky.",
+          "Choose Toleriane Double Repair if you want lotion slip under makeup.",
+          "Choose CeraVe PM if nights need niacinamide support without a heavy tub.",
+          "Add Cosrx snail essence if water-loss dehydration sits under dryness.",
+          "Choose MISSHA Hyalron Cream if you prefer that K-beauty cream finish after a patch test.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "CeraVe Moisturizing Cream — rich cream — classic dry face/body — Amazon.",
+          "LRP Toleriane Double Repair — face lotion — lighter under makeup — Amazon.",
+          "CeraVe PM — night lotion — niacinamide + ceramides — Amazon.",
+          "COSRX Snail 96 essence — watery essence under cream — Amazon.",
+          "MISSHA Super Aqua cream — K-beauty cream — Awin + Amazon.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20) and MISSHA Awin links may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Moisturizer supports comfort. It does not diagnose eczema or ichthyosis.",
+          "We avoid star ratings and prices that go stale quickly.",
+          "If a cream stings, stop and simplify to cleanser plus a previously tolerated cream.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [dry skin routine](/guides/dry-skin-routine).",
+          "See [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).",
+          "See [best ceramide moisturizer for sensitive skin](/guides/best-ceramide-moisturizer-for-sensitive-skin).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can oily T-zones use rich cream? Spot-apply on dry cheeks if the T-zone is oily.",
+          "Do I need a separate night cream? Only if your day lotion is not enough at night.",
+          "Is hyaluronic acid enough alone? Usually no on dry skin — seal with cream.",
+          "Take the quiz to match cleanser and SPF around your cream.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clinical-premium",
+        title: "A richer dry, aging-leaning set",
+        blurb: "When dryness and early aging concerns show up together.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "A cleaner mid dry path",
+        blurb: "Fragrance-aware dry routines that still need a real cream.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "dry-skin-routine", label: "Dry skin routine" },
+      { slug: "cerave-vs-la-roche-posay-moisturizer", label: "CeraVe vs La Roche-Posay moisturizer" },
+      { slug: "best-ceramide-moisturizer-for-sensitive-skin", label: "Best ceramide moisturizer for sensitive skin" },
+    ],
+  },
+  {
+    slug: "best-niacinamide-serum-for-beginners",
+    title: "Best niacinamide serum for beginners",
+    description:
+      "How to choose a first niacinamide serum: strength, texture, fragrance, and beginner-friendly shoppable options.",
+    eyebrow: "Niacinamide",
+    intro:
+      "The best niacinamide serum for beginners is usually a simple formula you will use consistently — not every glow emulsion on your shelf at once. This guide covers how to choose, five directions with Amazon and approved network links, who each suits, and a quick comparison. It pairs with the [niacinamide routine](/guides/niacinamide-routine) and [Glow Recipe Dew Drops vs Ordinary niacinamide](/guides/glow-recipe-dew-drops-vs-ordinary-niacinamide). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a beginner niacinamide",
+        paragraphs: [
+          "Many beginners do fine with about 5–10% niacinamide; more is not automatically better if your barrier is reactive.",
+          "Fragrance-free watery serums are easier to troubleshoot than heavily scented glow emulsions.",
+          "Use on clean skin before moisturizer, morning and/or night once tolerated.",
+          "Do not debut niacinamide, a strong acid, and a retinoid in the same week.",
+          "Pores and oil look change slowly — give a bottle a few quiet weeks.",
+        ],
+      },
+      {
+        heading: "Our beginner niacinamide picks",
+        paragraphs: [
+          "The Ordinary Niacinamide 10% + Zinc 1% — best budget watery serum for oily or combination beginners ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)).",
+          "CeraVe PM Facial Moisturizing Lotion — best if you want niacinamide inside a lightweight moisturizer instead of a separate serum ([shop on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)).",
+          "Glow Recipe Watermelon Glow Niacinamide Dew Drops — best for a dewy, lower-strength emulsion if you accept fragrance after a patch test. Shop Glow Recipe via Awin.",
+          "Paula's Choice CLEAR Oil-Free Moisturizer — best when oil control and barrier support matter more than a standalone serum. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
+          "The Ordinary Azelaic Acid Suspension 10% — best alternate lane if redness is louder than oil and you want to delay high-percentage niacinamide ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose The Ordinary 10% if you want a minimal, fragrance-free treatment serum.",
+          "Choose CeraVe PM if you prefer fewer bottles and a lotion texture.",
+          "Choose Dew Drops if glow finish matters and fragrance passes a patch test.",
+          "Choose CLEAR moisturizer if your quiz leans oily acne and you want niacinamide in cream form.",
+          "Choose azelaic if flushing and the look of marks are the bigger complaint.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "Ordinary Niacinamide 10% + Zinc — watery serum — oil / pores look — Amazon.",
+          "CeraVe PM — lotion with niacinamide — fewer steps — Amazon.",
+          "Glow Recipe Dew Drops — dewy emulsion — glow finish — Awin.",
+          "Paula's Choice CLEAR moisturizer — gel-cream — oily acne routines — CJ + Amazon.",
+          "Ordinary azelaic 10% — cream-gel — redness-forward — Amazon.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20), Glow Recipe Awin, and Paula's Choice CJ links may earn commissions.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Niacinamide may support the look of oil control and even tone for some people. It is not a prescription.",
+          "We do not invent ratings or before-and-after claims.",
+          "Stop if you get lasting itch or rash.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [niacinamide routine](/guides/niacinamide-routine).",
+          "See [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores).",
+          "See [Glow Recipe Dew Drops vs Ordinary niacinamide](/guides/glow-recipe-dew-drops-vs-ordinary-niacinamide).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use niacinamide with vitamin C? Often yes once each is tolerated — see the layering guide.",
+          "Is 10% too strong? Some beginners start every other night; others do fine daily.",
+          "Do I need zinc with niacinamide? Not required — it is one formula choice.",
+          "Take the quiz for a full routine around your serum.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Niacinamide-friendly oily acne path.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "The Radiance Booster",
+        blurb: "When dullness and oil both show up.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "niacinamide-routine", label: "Niacinamide routine" },
+      { slug: "glow-recipe-dew-drops-vs-ordinary-niacinamide", label: "Dew Drops vs Ordinary niacinamide" },
+      { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
+    ],
+  },
+  {
+    slug: "best-retinol-for-beginners",
+    title: "Best retinol for beginners",
+    description:
+      "How to choose a first retinol: low-and-slow schedules, gentle formulas, moisturizer and SPF pairing, and shoppable starter options.",
+    eyebrow: "Retinol",
+    intro:
+      "The best retinol for beginners is usually a gentle, low-strength or encapsulated formula on two to three nights a week — not the strongest CLINICAL bottle on night one. This guide covers how to choose, five directions with Amazon and CJ links, who each suits, and a quick comparison. For an over-40 focus see [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). Habit details live in the [retinol routine for beginners](/guides/retinol-routine-for-beginners). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "How to choose a beginner retinol",
+        paragraphs: [
+          "Start low and slow. Peeling every night is a reason to buffer or pause, not to push harder.",
+          "Encapsulated or low-percentage formulas are friendlier first bottles for most beginners.",
+          "Moisturizer and morning sunscreen are part of the plan, not optional extras.",
+          "Pregnancy and breastfeeding need clinician guidance on retinoids — do not self-prescribe from a blog.",
+          "If your barrier is mid-repair, wait until sting settles.",
+        ],
+      },
+      {
+        heading: "Our beginner retinol picks",
+        paragraphs: [
+          "CeraVe Resurfacing Retinol Serum — best fragrance-free encapsulated starter for the look of texture and post-blemish marks ([shop on Amazon](https://www.amazon.com/dp/B07VWSN95S?tag=glowguidelove-20)).",
+          "The Ordinary Retinol 0.2% in Squalane — best entry strength in a nourishing base when that Amazon listing is in stock ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20)). Stock can be intermittent.",
+          "Paula's Choice CLINICAL 1% Retinol Treatment — later step for people who already tolerate retinol; shop via our CJ helper, not night one for most beginners.",
+          "Herbivore Bakuchiol Retinol Alternative Serum — best plant-alternative lane if retinol repeatedly fails after patch testing ([shop on Amazon](https://www.amazon.com/dp/B07YZNT3RV?tag=glowguidelove-20)). See [retinol vs bakuchiol](/guides/retinol-vs-bakuchiol).",
+          "CeraVe Moisturizing Cream as the buffer — not a retinol, but the cream many beginners need under and over retinoid nights ([shop on Amazon](https://www.amazon.com/dp/B00TTD9BRC?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Who each pick suits",
+        paragraphs: [
+          "Choose CeraVe Resurfacing Retinol if you want a widely available gentle starter.",
+          "Choose Ordinary 0.2% if you prefer a low percentage in squalane and the listing is available.",
+          "Save Paula's Choice CLINICAL 1% for after months of comfort — compare in [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol).",
+          "Choose bakuchiol if you want a non-retinol night serum experiment after honest expectations.",
+          "Keep a rich cream nearby if dryness shows up in week one.",
+        ],
+      },
+      {
+        heading: "Quick comparison",
+        paragraphs: [
+          "CeraVe Resurfacing Retinol — encapsulated serum — true beginners — Amazon.",
+          "Ordinary Retinol 0.2% — low % in squalane — budget entry — Amazon.",
+          "Paula's Choice CLINICAL 1% — high strength — later upgrade — CJ.",
+          "Herbivore bakuchiol — plant alternative — retinol-intolerant experiments — Amazon.",
+          "CeraVe Moisturizing Cream — buffer cream — dryness support — Amazon.",
+        ],
+      },
+      {
+        heading: "A slow starter schedule",
+        paragraphs: [
+          "Nights 1 to 2 each week for two weeks: cleanse, dry face, thin retinol, moisturizer.",
+          "Add a third night only if there is no lasting sting or peel.",
+          "Morning: moisturizer and sunscreen every day you use retinol at night.",
+          "Do not add BHA and strong vitamin C in the same onboarding week.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20) and Paula's Choice CJ links may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Retinol may support the look of texture and fine lines over time. It is not a facelift.",
+          "We do not invent clinical trial claims or star ratings.",
+          "See a clinician for prescription retinoids, pregnancy questions, or severe irritation.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [retinol routine for beginners](/guides/retinol-routine-for-beginners).",
+          "See [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40).",
+          "See [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can beginners start at 1%? Usually no — start gentler.",
+          "Is peeling required? No. Persistent peel means you are moving too fast.",
+          "Can I use retinol with niacinamide? Often yes once each is tolerated, at different times if needed.",
+          "Take the quiz for moisturizer and SPF matched to your answers.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clinical-premium",
+        title: "A richer aging-leaning set",
+        blurb: "When dryness and early aging concerns show up together.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A simple base before you add a retinoid night.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
+      { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
+      { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe vs Paula's Choice retinol" },
+    ],
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
