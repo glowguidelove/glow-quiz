@@ -4,7 +4,7 @@ Rules
   1. If the spec already carries layout/theme (pin-overrides.json or CLI), those win.
   2. If slug already exists in pins-manifest.json, keep its assignment (so Pinterest analytics stay comparable
      across re-renders). Use --reassign to recompute.
-  3. Otherwise: candidate layouts come from the content kind (dupe, comparison, question, best-list, routine ...),
+  3. Otherwise: candidate layouts come from the content kind (dupe, comparison, question, best-list, gift, tool, routine ...),
      filtered to layouts the content can actually fill (e.g. 'stat' needs a real number), then a weighted pick
      seeded by sha256(slug) – same slug, same answer, on any machine.
   4. Neighbour variety: while walking the pins in order, recently used layouts/themes are down-weighted so
@@ -37,6 +37,8 @@ KIND_WEIGHTS = {
     "pair": [("versus", 4), ("question", 3), ("soft", 0.6)],
     "question": [("question", 5), ("soft", 1.2), ("checklist", 1.2), ("timeline", 2)],
     "best-list": [("bold", 3), ("soft", 2.4), ("checklist", 2.4), ("spotlight", 1)],
+    "gift": [("stat", 3.2), ("bold", 2.8), ("soft", 2.2), ("checklist", 1.6), ("timeline", 1)],
+    "tool": [("checklist", 3), ("bold", 2.4), ("soft", 2.2)],
     "ingredient": [("spotlight", 4), ("soft", 1.6), ("checklist", 1.6), ("bold", 1.2), ("timeline", 1)],
     "routine": [("timeline", 4), ("stat", 2.5), ("checklist", 1.5), ("bold", 1)],
     "routine-guide": [("checklist", 3), ("timeline", 2.4), ("soft", 2.4), ("bold", 1.6)],
@@ -47,7 +49,9 @@ EXTRA_WEIGHTS = {"mythfact": 9, "stat": 2.2}   # added when the page has myth/fa
 
 THEME_PREF = {
     "dupe": ["rose", "berry", "gold"], "dupe-hub": ["rose", "gold"], "comparison": ["mist", "gold", "berry"], "pair": ["mist", "sage", "berry"],
-    "question": ["berry", "mist", "rose"], "best-list": ["rose", "peach", "sage", "gold"], "ingredient": ["sage", "mist", "berry"],
+    "question": ["berry", "mist", "rose"], "best-list": ["rose", "peach", "sage", "gold"],
+    "gift": ["gold", "rose", "peach", "berry"], "tool": ["mist", "sage", "berry"],
+    "ingredient": ["sage", "mist", "berry"],
     "routine": ["peach", "gold", "sage"], "routine-guide": ["sage", "rose", "peach", "mist"], "howto": ["mist", "sage", "peach", "gold"],
     "other": THEME_ORDER,
 }

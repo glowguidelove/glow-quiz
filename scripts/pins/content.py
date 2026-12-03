@@ -1,7 +1,8 @@
 """Turn the glow-quiz repo data (extracted to content.json) into PinSpec records, one per pin.
 
-Sources (see tools/extract_content.mjs):  guides.ts  dupes.ts  products.ts (routineProfiles)  ingredient-conflicts.ts
+Sources (see tools/extract_content.mjs):  guides.ts  gift-guides.ts (merged into guides)  dupes.ts  products.ts (routineProfiles)  ingredient-conflicts.ts
 Copy is mined from the live page text (never invented). Curated additions live in pin-overrides.json.
+The pore-clogging-checker tool page is a first-class PinSpec in build_all (not in the TS catalogs).
 """
 from __future__ import annotations
 
@@ -17,8 +18,8 @@ SITE = "https://www.glowguide.love"
 @dataclass
 class PinSpec:
     slug: str
-    source: str                       # guide | dupe | routine | pair
-    kind: str                         # dupe | dupe-hub | comparison | pair | question | best-list | ingredient | routine | routine-guide | howto | other
+    source: str                       # guide | dupe | routine | pair | tool
+    kind: str                         # dupe | dupe-hub | comparison | pair | question | best-list | gift | ingredient | routine | routine-guide | howto | tool | other
     path: str                         # URL path on the site
     title: str
     subtitle: str = ""
@@ -233,7 +234,7 @@ CATEGORY_LABEL = {"retinoid": "Retinoid", "antioxidant": "Antioxidant", "exfolia
                   "hydrating": "Hydrator", "brightening": "Brightener", "acne": "Acne active", "barrier": "Barrier support",
                   "sunscreen": "Sun protection", "peptide": "Peptide"}
 
-ART_KEYS = [(r"sunscreen|spf|sun", "sun"), (r"cleans|wash|double", "pump"), (r"moisturizer|cream|barrier|dupe.*(mer|tatcha)|water-cream|balm", "jar"),
+ART_KEYS = [(r"sunscreen|spf|sun", "sun"), (r"cleans|wash|double", "pump"), (r"gift", "jar"), (r"moisturizer|cream|barrier|dupe.*(mer|tatcha)|water-cream|balm", "jar"),
             (r"toner|essence|mist", "toner"), (r"serum|vitamin|niacinamide|retinol|acid|bha|aha|azelaic|bakuchiol|peptide|drops|protini|ferulic|genes", "dropper"),
             (r"eye", "tube"), (r"mask|spot|patch", "tube")]
 
@@ -246,8 +247,8 @@ def art_for(slug: str, title: str) -> str:
     return "dropper"
 
 
-_STOPWORDS = {"the", "and", "for", "your", "with", "how", "best", "what", "why", "can", "you", "use", "skin", "skincare", "routine", "guide", "vs", "to", "a", "an", "of", "in", "on", "do", "does", "is", "are", "my", "after", "need"}
-HILITE_PRI = ["oily", "dry", "sensitive", "acne-prone", "combination", "rosacea-prone", "dark spots", "redness", "beginners", "double", "dupe", "toner", "retinol", "niacinamide", "azelaic acid", "vitamin C", "sunscreen", "moisturizer", "cleanser", "serum", "purging", "layer", "patch test", "winter", "korean", "barrier"]
+_STOPWORDS = {"the", "and", "for", "your", "with", "how", "best", "what", "why", "can", "you", "use", "skin", "skincare", "routine", "guide", "vs", "to", "a", "an", "of", "in", "on", "do", "does", "is", "are", "my", "after", "need", "ideas"}
+HILITE_PRI = ["under $25", "under $50", "oily", "dry", "sensitive", "acne-prone", "combination", "rosacea-prone", "dark spots", "redness", "beginners", "double", "dupe", "toner", "retinol", "niacinamide", "azelaic acid", "vitamin C", "sunscreen", "moisturizer", "cleanser", "serum", "purging", "layer", "patch test", "winter", "korean", "barrier", "gifts", "gift"]
 
 
 def pick_highlight(title: str, kind: str) -> str:
@@ -270,6 +271,8 @@ def classify(g: dict) -> str:
         return "comparison"
     if re.match(r"^(can|do|does|why|is|are|how long|what|should)\b", low) or low.endswith("?"):
         return "question"
+    if re.search(r"\bgifts?\b", slug) or re.search(r"\bgifts?\b", low) or (g.get("eyebrow") or "").lower() == "gift guide":
+        return "gift"
     if slug.startswith("best-"):
         return "best-list"
     stem = re.sub(r"^(how-to-use-|how-to-)", "", slug)
@@ -426,6 +429,42 @@ def derive_pair(p: dict, ing: dict, rules: list, verdict_labels: dict) -> PinSpe
     return spec
 
 
+def derive_pore_tool() -> PinSpec:
+    """Pin for /tools/pore-clogging-checker. Copy is quoted or closely paraphrased from the page."""
+    spec = PinSpec(
+        slug="pore-clogging-checker",
+        source="tool",
+        kind="tool",
+        path="/tools/pore-clogging-checker",
+        title="Pore-Clogging Ingredient Checker",
+        subtitle="Paste a product's full ingredient list. We flag names that often show up on comedogenicity charts, plus fragrance and a few common irritants.",
+        eyebrow="Free tool",
+        art="dropper",
+        cta="Check a label →",
+    )
+    spec.list_label = "What it flags"
+    spec.highlight = "Pore-Clogging"
+    spec.badge = "Free tool"
+    spec.bullets = [
+        "Names that often show up on comedogenicity charts",
+        "Fragrance (parfum, aroma, or allergens like linalool)",
+        "Drying alcohols like alcohol denat. — not fatty alcohols such as cetyl alcohol",
+    ]
+    spec.beats = [
+        "Commonly cited pore-clogging ingredients",
+        "Fragrance and a few common irritants",
+        "A yellow flag, not a ban for everyone",
+        "Runs in your browser — nothing is stored",
+    ]
+    spec.groups = [("What it flags", [
+        "Names that often show up on comedogenicity charts",
+        "Fragrance (parfum, aroma, or allergens like linalool)",
+        "Drying alcohols like alcohol denat. — not fatty alcohols such as cetyl alcohol",
+    ])]
+    spec.quality = "rich"
+    return spec
+
+
 def derive_spotlight(ing_id: str, ing: dict, rules: list, g: dict) -> dict | None:
     if ing_id not in ing:
         return None
@@ -487,16 +526,25 @@ def derive_guide(g: dict, ing: dict, rules: list) -> PinSpec:
 
     spec.bullets = generic[:3]
     spec.quality = "basic"
-    if kind == "best-list":
-        spec.list_label = "What to look for"
+    if kind in ("best-list", "gift"):
+        spec.list_label = "What to look for" if kind == "best-list" else ("How to pick" if choose else "Gift picks")
+        if kind == "gift":
+            spec.eyebrow = g.get("eyebrow") or "Gift guide"
         if choose:
             spec.bullets = choose[:3]
-            spec.groups = [("How to choose", choose[:4])]
+            spec.groups = [("How to pick" if kind == "gift" else "How to choose", choose[:4])]
             spec.quality = "rich"
         if picks:
             spec.beats = [n for n, _ in picks][:4]
-            spec.badge = f"{len(picks[:4])} picks" if len(picks) > 1 else "top pick"
-            spec.timeline = None
+            spec.badge = f"{len(picks)} picks" if kind == "gift" and len(picks) > 1 else (f"{len(picks[:4])} picks" if len(picks) > 1 else "top pick")
+            if kind == "gift":
+                # Saveable pick list + short price tags taken from the page ("usually around $6–10").
+                spec.groups = [("Gift picks", [f"{n} — {t}" if t else n for n, t in picks[:4]])]
+                spec.timeline = [(n, t, "") for n, t in picks[:4]]
+                if not choose:
+                    spec.bullets = [f"{n} — {t}" if t else n for n, t in picks[:4]]
+            else:
+                spec.timeline = None
         else:
             spec.beats = spec.bullets
             spec.badge = f"{len(spec.bullets)} tips"
@@ -557,7 +605,10 @@ def derive_guide(g: dict, ing: dict, rules: list) -> PinSpec:
         spec.stat = dict(value=m.group(1), unit="steps, that's it", context=spec.subtitle)
     m = re.search(r"under \$(\d+)", t, re.I)
     if m and not spec.stat:
-        spec.stat = dict(value=f"${m.group(1)}", unit="for the whole routine", context=spec.subtitle)
+        if kind == "gift":
+            spec.stat = dict(value=f"Under ${m.group(1)}", unit="skincare gifts", context=spec.subtitle)
+        else:
+            spec.stat = dict(value=f"${m.group(1)}", unit="for the whole routine", context=spec.subtitle)
     # spotlight
     if spec.ingredient and kind in ("ingredient", "best-list", "howto", "routine-guide", "other"):
         spec.spotlight = derive_spotlight(spec.ingredient, ing, rules, g)
@@ -589,14 +640,16 @@ def build_all(content_path: Path | None = None, overrides_path: Path | None = No
     specs.append(hub)
     for r in c["routines"]:
         specs.append(derive_routine(r))
+    specs.append(derive_pore_tool())
     if include_tools:
         for p in c["seoPairPages"]:
             s = derive_pair(p, ing, c["conflictRules"], c["verdictLabels"])
             s.slug = f"tool-{p['slug']}"
             specs.append(s)
     CTAS = {"dupe": "See the swaps →", "dupe-hub": "Browse all dupes →", "comparison": "See who wins →", "pair": "Check your mix →",
-            "question": "Get the full answer →", "best-list": "See our picks →", "ingredient": "Learn how to use it →",
-            "routine": "Get this routine →", "routine-guide": "Read the guide →", "howto": "Read the guide →", "other": "Read the guide →"}
+            "question": "Get the full answer →", "best-list": "See our picks →", "gift": "See the gifts →", "ingredient": "Learn how to use it →",
+            "routine": "Get this routine →", "routine-guide": "Read the guide →", "howto": "Read the guide →",
+            "tool": "Check a label →", "other": "Read the guide →"}
     for s in specs:
         s.cta = s.cta or CTAS.get(s.kind, "Find your routine →")
     apply_overrides(specs, overrides_path or ROOT / "pin-overrides.json")

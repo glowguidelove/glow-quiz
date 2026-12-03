@@ -1300,52 +1300,52 @@
       "image": "best-skincare-gifts-under-25.png",
       "url": "https://www.glowguide.love/guides/best-skincare-gifts-under-25",
       "source": "guide",
-      "kind": "best-list",
-      "layout": "checklist",
+      "kind": "gift",
+      "layout": "bold",
       "theme": "gold",
       "override": false,
       "content_quality": "rich",
       "title": "Best skincare gifts under $25",
-      "cta": "See our picks →"
+      "cta": "See the gifts →"
     },
     {
       "slug": "best-skincare-gifts-under-50",
       "image": "best-skincare-gifts-under-50.png",
       "url": "https://www.glowguide.love/guides/best-skincare-gifts-under-50",
       "source": "guide",
-      "kind": "best-list",
-      "layout": "bold",
+      "kind": "gift",
+      "layout": "stat",
       "theme": "rose",
       "override": false,
       "content_quality": "rich",
       "title": "Best skincare gifts under $50",
-      "cta": "See our picks →"
+      "cta": "See the gifts →"
     },
     {
       "slug": "skincare-gift-ideas-for-sensitive-skin",
       "image": "skincare-gift-ideas-for-sensitive-skin.png",
       "url": "https://www.glowguide.love/guides/skincare-gift-ideas-for-sensitive-skin",
       "source": "guide",
-      "kind": "other",
-      "layout": "soft",
+      "kind": "gift",
+      "layout": "checklist",
       "theme": "berry",
       "override": false,
-      "content_quality": "basic",
+      "content_quality": "rich",
       "title": "Skincare gift ideas for sensitive skin",
-      "cta": "Read the guide →"
+      "cta": "See the gifts →"
     },
     {
       "slug": "skincare-gifts-for-acne-prone-skin",
       "image": "skincare-gifts-for-acne-prone-skin.png",
       "url": "https://www.glowguide.love/guides/skincare-gifts-for-acne-prone-skin",
       "source": "guide",
-      "kind": "other",
+      "kind": "gift",
       "layout": "bold",
       "theme": "peach",
       "override": false,
-      "content_quality": "basic",
+      "content_quality": "rich",
       "title": "Skincare gifts for acne-prone skin",
-      "cta": "Read the guide →"
+      "cta": "See the gifts →"
     },
     {
       "slug": "glow-recipe-dew-drops-dupe",
@@ -1580,6 +1580,19 @@
       "content_quality": "rich",
       "title": "The Luxury Reset",
       "cta": "Get this routine →"
+    },
+    {
+      "slug": "pore-clogging-checker",
+      "image": "pore-clogging-checker.png",
+      "url": "https://www.glowguide.love/tools/pore-clogging-checker",
+      "source": "tool",
+      "kind": "tool",
+      "layout": "soft",
+      "theme": "berry",
+      "override": false,
+      "content_quality": "rich",
+      "title": "Pore-Clogging Ingredient Checker",
+      "cta": "Check a label →"
     },
     {
       "slug": "tool-retinol-and-vitamin-c",

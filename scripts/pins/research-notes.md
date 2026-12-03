@@ -32,6 +32,8 @@ Nine layouts, picked to fit the page rather than forced onto it:
 
 The chooser (`chooser.py`) is deterministic per slug (sha256) and down-weights layouts and themes used on the previous few pins so neighbors don’t look alike. An entry in `pin-overrides.json` always wins. After a slug is recorded in the manifest, its layout and theme stay put on later re-renders so Pinterest analytics stay comparable. Use `--reassign` only when you intend to start a new experiment.
 
+Gift guides (kind `gift`, from `gift-guides.ts`, URL `/guides/{slug}`) use the same nine layouts. The chooser prefers soft, bold, and stat (a price number like “Under $25” when the title has one), plus checklist or timeline when the page lists picks. The pore-clogging checker is a first-class tool pin at `pore-clogging-checker.png` (URL `/tools/pore-clogging-checker`), not a `tool-` pair-page prefix.
+
 Dupe pages do not contain exact prices, so versus dupes show a price tier ($–$$$$) rather than a dollar amount. Pin copy is mined from the live page text; nothing is invented.
 
 ## How to read the manifest
@@ -48,8 +50,8 @@ Each row is one pin:
 | `slug` | Filename stem (`{slug}.png`). Tool / pair pages are prefixed `tool-` |
 | `image` | `{slug}.png` |
 | `url` | Canonical GlowGuide URL the pin should point at (`https://www.glowguide.love` + path) |
-| `source` | `guide`, `dupe`, `routine`, or `pair` |
-| `kind` | Finer type used by the chooser (`best-list`, `comparison`, `question`, `routine`, …) |
+| `source` | `guide`, `dupe`, `routine`, `pair`, or `tool` |
+| `kind` | Finer type used by the chooser (`best-list`, `gift`, `tool`, `comparison`, `question`, `routine`, …) |
 | `layout` | One of the nine layout ids above |
 | `theme` | One of rose, sage, peach, gold, mist, berry |
 | `override` | `true` when `pin-overrides.json` set a field for this slug (including a forced layout/theme) |
