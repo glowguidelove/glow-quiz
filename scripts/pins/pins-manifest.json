@@ -1296,6 +1296,58 @@
       "cta": "Read the guide →"
     },
     {
+      "slug": "best-skincare-gifts-under-25",
+      "image": "best-skincare-gifts-under-25.png",
+      "url": "https://www.glowguide.love/guides/best-skincare-gifts-under-25",
+      "source": "guide",
+      "kind": "best-list",
+      "layout": "checklist",
+      "theme": "gold",
+      "override": false,
+      "content_quality": "rich",
+      "title": "Best skincare gifts under $25",
+      "cta": "See our picks →"
+    },
+    {
+      "slug": "best-skincare-gifts-under-50",
+      "image": "best-skincare-gifts-under-50.png",
+      "url": "https://www.glowguide.love/guides/best-skincare-gifts-under-50",
+      "source": "guide",
+      "kind": "best-list",
+      "layout": "bold",
+      "theme": "rose",
+      "override": false,
+      "content_quality": "rich",
+      "title": "Best skincare gifts under $50",
+      "cta": "See our picks →"
+    },
+    {
+      "slug": "skincare-gift-ideas-for-sensitive-skin",
+      "image": "skincare-gift-ideas-for-sensitive-skin.png",
+      "url": "https://www.glowguide.love/guides/skincare-gift-ideas-for-sensitive-skin",
+      "source": "guide",
+      "kind": "other",
+      "layout": "soft",
+      "theme": "berry",
+      "override": false,
+      "content_quality": "basic",
+      "title": "Skincare gift ideas for sensitive skin",
+      "cta": "Read the guide →"
+    },
+    {
+      "slug": "skincare-gifts-for-acne-prone-skin",
+      "image": "skincare-gifts-for-acne-prone-skin.png",
+      "url": "https://www.glowguide.love/guides/skincare-gifts-for-acne-prone-skin",
+      "source": "guide",
+      "kind": "other",
+      "layout": "bold",
+      "theme": "peach",
+      "override": false,
+      "content_quality": "basic",
+      "title": "Skincare gifts for acne-prone skin",
+      "cta": "Read the guide →"
+    },
+    {
       "slug": "glow-recipe-dew-drops-dupe",
       "image": "glow-recipe-dew-drops-dupe.png",
       "url": "https://www.glowguide.love/dupes/glow-recipe-dew-drops-dupe",
