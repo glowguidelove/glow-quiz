@@ -19,6 +19,14 @@ export const metadata: Metadata = {
     type: "website",
     url: `${SITE}/dupes`,
     siteName: "GlowGuide",
+    images: [
+      {
+        url: `${SITE}/pins/dupes.png`,
+        width: 1000,
+        height: 1500,
+        alt: "Skincare Dupes Worth Trying",
+      },
+    ],
   },
 };
 
@@ -35,6 +43,21 @@ export default function DupesHubPage() {
           2–4 alternatives by ingredients, texture, and finish. Nothing here is
           claimed identical. Written by Maya Hart for GlowGuide.
         </p>
+        <img
+          src="/pins/dupes.png"
+          alt="Skincare Dupes Worth Trying"
+          width={1000}
+          height={1500}
+          className="mt-8 w-full max-w-sm rounded-2xl"
+        />
+        <a
+          href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/dupes`)}&media=${encodeURIComponent(`${SITE}/pins/dupes.png`)}&description=${encodeURIComponent("Skincare Dupes Worth Trying. Take the free GlowGuide quiz.")}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex text-sm font-semibold text-primary hover:underline"
+        >
+          Save this on Pinterest
+        </a>
 
         <div className="mt-10 flex flex-col gap-4">
           {dupes
