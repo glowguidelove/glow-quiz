@@ -8,14 +8,14 @@ const SITE = siteOrigin();
 export const metadata: Metadata = {
   title: "Free Skincare Tools — GlowGuide",
   description:
-    "Free GlowGuide tools for smarter routines — start with the skincare ingredient conflict checker.",
+    "Free GlowGuide tools for smarter routines — ingredient conflict checks and a pore-clogging ingredient list checker.",
   alternates: {
     canonical: `${SITE}/tools`,
   },
   openGraph: {
     title: "Free Skincare Tools — GlowGuide",
     description:
-      "Check whether popular actives play nicely together, then take the quiz for a full routine.",
+      "Check active conflicts or paste an ingredient list for pore-clog and fragrance flags, then take the quiz for a full routine.",
     type: "website",
     url: `${SITE}/tools`,
     siteName: "GlowGuide",
@@ -28,6 +28,12 @@ const tools = [
     title: "Ingredient conflict checker",
     description:
       "Pick two or more common actives — retinol, vitamin C, niacinamide, AHAs, BHA, and more — and see whether to combine, alternate, or avoid layering.",
+  },
+  {
+    href: "/tools/pore-clogging-checker",
+    title: "Pore-clogging ingredient checker",
+    description:
+      "Paste a full ingredient list to flag commonly cited pore-clogging ingredients, fragrance, and possible irritants — browser-only, with a clear disclaimer.",
   },
 ];
 
