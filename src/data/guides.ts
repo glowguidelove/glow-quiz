@@ -14,6 +14,11 @@ export interface GuideRelatedLink {
   label: string;
 }
 
+export interface GuideFaq {
+  question: string;
+  answer: string;
+}
+
 export interface Guide {
   slug: string;
   title: string;
@@ -24,6 +29,8 @@ export interface Guide {
   routines: GuideRoutineLink[];
   /** Optional concern-matched guides shown as real internal links. */
   relatedGuides?: GuideRelatedLink[];
+  /** Structured FAQ for FAQPage JSON-LD (also shown in the FAQ section when present). */
+  faqs?: GuideFaq[];
 }
 
 export const guides: Guide[] = [
@@ -34,15 +41,15 @@ export const guides: Guide[] = [
       "The morning and night order for cleanser, serum, moisturizer, and sunscreen, and where a retinoid fits if you are just starting.",
     eyebrow: "Routine order",
     intro:
-      "Skincare works when the thin, watery steps go on first and the creams go on last. Sunscreen is the last step in the morning. Most irritation comes from using two strong treatments on the same night, not from getting the order slightly wrong.",
+      "Skincare works when the thin, watery steps go on first and the creams go on last. Sunscreen is the last step in the morning. Most irritation comes from using two strong treatments on the same night, not from getting the order slightly wrong. Toner is optional — see [do you need toner](/guides/do-you-need-toner). For serum stacking, see [how to layer serums](/guides/how-to-layer-serums).",
     sections: [
       {
         heading: "Morning order",
         paragraphs: [
           "Cleanser first, or just a water rinse if your skin is dry and you cleansed well the night before. Pat dry. Do not rub until the face feels squeaky.",
-          "A treatment serum goes on next, if you use one. Vitamin C or niacinamide belongs here. If you are new, pick one. You do not need both on day one. If you are building a simplified Korean routine, a first treatment essence can sit here before a serum. MISSHA First Essence is one verified option when you want that watery step.",
+          "A treatment serum goes on next, if you use one. Vitamin C or niacinamide belongs here. If you are new, pick one. You do not need both on day one. If you are building a simplified Korean routine, a first treatment essence can sit here before a serum. MISSHA First Essence is one verified option when you want that watery step. For thin-to-thick stacking details, see [how to layer serums](/guides/how-to-layer-serums).",
           "Moisturizer third. Skipping it does not make oily skin less oily. It makes the sunscreen pill or sting.",
-          "Sunscreen last, on the whole face, including the nose and hairline. Makeup goes over it. Do not put moisturizer on top of sunscreen. For lightweight daily Korean SPF options, see which formulas wear well under makeup.",
+          "Sunscreen last, on the whole face, including the nose and hairline. Makeup goes over it. Do not put moisturizer on top of sunscreen. For lightweight daily Korean SPF options, see which formulas wear well under makeup. Give each new step enough time before you judge it — see [how long does it take for skincare to work](/guides/how-long-does-it-take-for-skincare-to-work).",
         ],
       },
       {
@@ -81,6 +88,9 @@ export const guides: Guide[] = [
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
       { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
+      { slug: "do-you-need-toner", label: "Do you need toner" },
+      { slug: "how-to-layer-serums", label: "How to layer serums" },
+      { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
     ],
   },
   {
@@ -90,7 +100,7 @@ export const guides: Guide[] = [
       "How to order a cleanser, treatment, moisturizer, and sunscreen when you get breakouts — plus two ready-made routines.",
     eyebrow: "Acne",
     intro:
-      "Breakouts get worse when a routine strips the skin and then piles on heavy cream to compensate. The useful version is short: one cleanser, one leave-on exfoliant, a light moisturizer, and sunscreen every morning. For leave-on acid shopping, see [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).",
+      "Breakouts get worse when a routine strips the skin and then piles on heavy cream to compensate. The useful version is short: one cleanser, one leave-on exfoliant, a light moisturizer, and sunscreen every morning. For leave-on acid shopping, see [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners). If a new active brings bumps, read [purging vs breakout](/guides/purging-vs-breakout). For leftover dents versus flat marks, see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks).",
     sections: [
       {
         heading: "What to use, in order",
@@ -124,6 +134,8 @@ export const guides: Guide[] = [
       { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
       { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
+      { slug: "purging-vs-breakout", label: "Purging vs breakout" },
+      { slug: "pitted-acne-scars-vs-dark-marks", label: "Pitted acne scars vs dark marks" },
     ],
   },
   {
@@ -202,7 +214,7 @@ export const guides: Guide[] = [
       "Why sunscreen does more for dark spots than another brightening serum, and a routine that uses both.",
     eyebrow: "Dark spots",
     intro:
-      "Dark spots fade slowly, and they come back if the skin keeps getting UV. A brightening serum without daily sunscreen is how people spend a year seeing no change. The routine is sunscreen every morning, a pigment-focused serum, and patience measured in weeks. Stubborn mask-like patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home).",
+      "Dark spots fade slowly, and they come back if the skin keeps getting UV. A brightening serum without daily sunscreen is how people spend a year seeing no change. The routine is sunscreen every morning, a pigment-focused serum, and patience measured in weeks. Stubborn mask-like patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home). Pits are not the same as flat color marks — see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks).",
     sections: [
       {
         heading: "What actually moves the needle",
@@ -225,6 +237,8 @@ export const guides: Guide[] = [
       { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
       { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
       { slug: "how-to-get-rid-of-melasma-at-home", label: "How to get rid of melasma at home" },
+      { slug: "pitted-acne-scars-vs-dark-marks", label: "Pitted acne scars vs dark marks" },
+      { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
     ],
   },
   {
@@ -334,14 +348,14 @@ export const guides: Guide[] = [
       "When to use a retinol, how often to start, and which step it replaces. Not a medical prescription.",
     eyebrow: "Retinol",
     intro:
-      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are over 40 and want a gentler first bottle, see the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages starter shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both. Beginners over 40 can start with the best retinol for beginners over 40 guide, and compare CeraVe Resurfacing retinol vs Paula's Choice 1% retinol before jumping to a strong CLINICAL formula.",
+      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are over 40 and want a gentler first bottle, see the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages starter shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both. Beginners over 40 can start with the best retinol for beginners over 40 guide, and compare CeraVe Resurfacing retinol vs Paula's Choice 1% retinol before jumping to a strong CLINICAL formula. If new bumps show up, read [purging vs breakout](/guides/purging-vs-breakout). If you flake, see [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
     sections: [
       {
         heading: "The order",
         paragraphs: [
-          "Night, on the nights you use it: cleanse, let the face dry, apply a pea-sized amount of retinol, then moisturizer. Dry skin first reduces the sting. Moisturizer after reduces the peel.",
-          "Morning: cleanser or a rinse, moisturizer, and sunscreen. Sunscreen is not optional on a retinol routine. The skin is easier to burn, and sun exposure works against the reason you started.",
-          "Do not also start a strong acid and a vitamin C serum in the same week. If your face burns, skip the retinol until it feels normal, then go back to twice a week. A plant alternative such as bakuchiol is the slower option if retinol is too much. If you are treating acne with retinol and benzoyl peroxide, they can be layered carefully, but not at first.",
+          "Night, on the nights you use it: cleanse, let the face dry, apply a pea-sized amount of retinol, then moisturizer. Dry skin first reduces the sting. Moisturizer after reduces the peel. If flakes show up anyway, read [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
+          "Morning: cleanser or a rinse, moisturizer, and sunscreen. Sunscreen is not optional on a retinol routine. The skin is easier to burn, and sun exposure works against the reason you started. Niacinamide can sit here for many people — see [can you use niacinamide with retinol](/guides/can-you-use-niacinamide-with-retinol).",
+          "Do not also start a strong acid and a vitamin C serum in the same week. If your face burns, skip the retinol until it feels normal, then go back to twice a week. A plant alternative such as bakuchiol is the slower option if retinol is too much. If you are treating acne with retinol and benzoyl peroxide, they can be layered carefully, but not at first. New bumps in usual zones may be [purging vs breakout](/guides/purging-vs-breakout) — not a reason to stack more actives.",
         ],
       },
     ],
@@ -362,6 +376,9 @@ export const guides: Guide[] = [
       { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
       { slug: "retinol-vs-bakuchiol", label: "Retinol vs bakuchiol" },
       { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol" },
+      { slug: "purging-vs-breakout", label: "Purging vs breakout" },
+      { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
+      { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
     ],
   },
   {
@@ -371,7 +388,7 @@ export const guides: Guide[] = [
       "Where niacinamide fits for pores, oil, and uneven tone, and the rest of the routine around it.",
     eyebrow: "Niacinamide",
     intro:
-      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both. For oily pore goals specifically, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). For a beginner serum shortlist, see [best niacinamide serum for beginners](/guides/best-niacinamide-serum-for-beginners). For dullness forks, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin).",
+      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both. For oily pore goals specifically, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). For a beginner serum shortlist, see [best niacinamide serum for beginners](/guides/best-niacinamide-serum-for-beginners). For dullness forks, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin). Wondering about retinoids too? See [can you use niacinamide with retinol](/guides/can-you-use-niacinamide-with-retinol).",
     sections: [
       {
         heading: "How to use it",
@@ -399,6 +416,8 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
       { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
+      { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
+      { slug: "how-to-layer-serums", label: "How to layer serums" },
     ],
   },
   {
@@ -576,7 +595,7 @@ export const guides: Guide[] = [
       "How to fix a damaged skin barrier: the routine that rebuilds it, the ingredients that help, and how long it takes.",
     eyebrow: "Barrier repair",
     intro:
-      "A damaged barrier shows up as tight skin, stinging products, redness that does not fade, and sudden sensitivity to things that used to work. The fix is not a new serum. It is pulling back to basics: a gentle cleanser, a ceramide-rich moisturizer, and a few weeks of no strong actives. For an acute flare week, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin).ves. This guide walks through the routine that lets your skin rebuild itself. If you are starting from scratch, our quiz can match the rest of your steps.",
+      "A damaged barrier shows up as tight skin, stinging products, redness that does not fade, and sudden sensitivity to things that used to work. The fix is not a new serum. It is pulling back to basics: a gentle cleanser, a ceramide-rich moisturizer, and a few weeks of no strong actives. For an acute flare week, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin).ves. This guide walks through the routine that lets your skin rebuild itself. If you are starting from scratch, our quiz can match the rest of your steps. If retinol caused the flare, read [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
     sections: [
       {
         heading: "What a damaged barrier looks like",
@@ -664,6 +683,8 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
+      { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
+      { slug: "makeup-over-red-dry-skin", label: "Makeup over red, dry skin" },
     ],
   },
   {
@@ -762,7 +783,7 @@ export const guides: Guide[] = [
       "How to start using azelaic acid for acne, redness, or uneven tone: the right strength, how often, and where it fits in your routine.",
     eyebrow: "Azelaic acid",
     intro:
-      "Azelaic acid is a multi-tasking active that helps with acne, redness, and dark spots without the irritation of stronger acids or retinoids. When you are ready to pick a bottle, read [Paula's Choice azelaic acid vs The Ordinary azelaic acid](/guides/paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid). It is gentler than salicylic acid and less drying than benzoyl peroxide, which makes it a good first treatment if your skin is reactive. This guide covers how to use it, what to expect, and what to pair it with. If you are building a full routine, our quiz can match the rest of your steps. If redness is your main goal and you are choosing between actives, see azelaic acid vs niacinamide for redness.",
+      "Azelaic acid is a multi-tasking active that helps with acne, redness, and dark spots without the irritation of stronger acids or retinoids. When you are ready to pick a bottle, read [Paula's Choice azelaic acid vs The Ordinary azelaic acid](/guides/paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid). It is gentler than salicylic acid and less drying than benzoyl peroxide, which makes it a good first treatment if your skin is reactive. This guide covers how to use it, what to expect, and what to pair it with. If you are building a full routine, our quiz can match the rest of your steps. If redness is your main goal and you are choosing between actives, see azelaic acid vs niacinamide for redness. Pairing with vitamin C? See [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c).",
     sections: [
       {
         heading: "What it does",
@@ -848,6 +869,8 @@ export const guides: Guide[] = [
       { slug: "best-azelaic-acid-for-beginners", label: "Best azelaic acid for beginners" },
       { slug: "paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid", label: "Paula's Choice vs Ordinary azelaic" },
       { slug: "how-to-use-azelaic-acid-for-redness", label: "How to use azelaic acid for redness" },
+      { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
+      { slug: "how-to-layer-serums", label: "How to layer serums" },
     ],
   },
   {
@@ -2221,7 +2244,7 @@ export const guides: Guide[] = [
       "Whether you can use niacinamide and vitamin C together, what order to try, and when to separate them morning and night.",
     eyebrow: "Layering",
     intro:
-      "How to layer niacinamide and vitamin C is a common question because both show up in brightening routines. If the goal is simply less dullness, start with [how to fix dull skin](/guides/how-to-fix-dull-skin) before complex stacks. You can often use them in the same week, and many people use them in the same routine, if your skin is calm and the formulas are not both aggressively acidic. This guide covers order options, who should separate them, and product examples. For a personalized short list, take the quiz.",
+      "How to layer niacinamide and vitamin C is a common question because both show up in brightening routines. If the goal is simply less dullness, start with [how to fix dull skin](/guides/how-to-fix-dull-skin) before complex stacks. You can often use them in the same week, and many people use them in the same routine, if your skin is calm and the formulas are not both aggressively acidic. This guide covers order options, who should separate them, and product examples. For a personalized short list, take the quiz. For general serum order, see [how to layer serums](/guides/how-to-layer-serums).",
     sections: [
       {
         heading: "Can you use them together?",
@@ -2315,6 +2338,8 @@ export const guides: Guide[] = [
       { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
       { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
       { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
+      { slug: "how-to-layer-serums", label: "How to layer serums" },
+      { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
     ],
   },
   {
@@ -2931,7 +2956,7 @@ export const guides: Guide[] = [
       "A patient plan for post-acne marks: daily sunscreen, one brightening ingredient, and what not to scrub away.",
     eyebrow: "Acne marks",
     intro:
-      "How to fade acne dark spots is mostly about sunscreen plus one steady brightening step, not a week of peels. Dark marks after breakouts are common and fade slowly. This guide covers a simple routine, ingredient options we can link, and when to see a clinician. It is more specific than a general dark-spots routine because it focuses on marks left after pimples. It is not a treatment plan for melasma or changing moles. For product matching, take the quiz.",
+      "How to fade acne dark spots is mostly about sunscreen plus one steady brightening step, not a week of peels. Dark marks after breakouts are common and fade slowly. This guide covers a simple routine, ingredient options we can link, and when to see a clinician. It is more specific than a general dark-spots routine because it focuses on marks left after pimples. It is not a treatment plan for melasma or changing moles. For product matching, take the quiz. If the mark feels like a dent, see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks). For timelines, see [how long does it take for skincare to work](/guides/how-long-does-it-take-for-skincare-to-work).",
     sections: [
       {
         heading: "Know what kind of mark you have",
@@ -3076,7 +3101,10 @@ export const guides: Guide[] = [
       { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
       { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
       { slug: "how-to-get-rid-of-melasma-at-home", label: "How to get rid of melasma at home" },
-      { slug: "best-eye-cream-for-dark-circles", label: "Best eye cream for dark circles" }
+      { slug: "best-eye-cream-for-dark-circles", label: "Best eye cream for dark circles" },
+      { slug: "pitted-acne-scars-vs-dark-marks", label: "Pitted acne scars vs dark marks" },
+      { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
+      { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
     ],
   },
   {
@@ -3899,7 +3927,7 @@ export const guides: Guide[] = [
       "How to choose a first vitamin C serum: gentler strengths, stable packaging, morning use with SPF, and honest beginner product directions.",
     eyebrow: "Vitamin C",
     intro:
-      "The best vitamin C serum for beginners is usually a stable, moderate-strength formula you will actually finish — not the highest percentage on the shelf. This guide covers who should start, what to look for, and how to place vitamin C in a short morning routine with moisturizer and sunscreen. It complements the drugstore vitamin C guide with a beginner-first angle. It is not medical advice. For a full routine match, take the quiz.",
+      "The best vitamin C serum for beginners is usually a stable, moderate-strength formula you will actually finish — not the highest percentage on the shelf. This guide covers who should start, what to look for, and how to place vitamin C in a short morning routine with moisturizer and sunscreen. It complements the drugstore vitamin C guide with a beginner-first angle. It is not medical advice. For a full routine match, take the quiz. Layering with azelaic acid is covered in [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c).",
     sections: [
       {
         heading: "Who this guide is for",
@@ -4049,6 +4077,8 @@ export const guides: Guide[] = [
       { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
       { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
       { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
+      { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
+      { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
     ],
   },
   {
@@ -6425,7 +6455,7 @@ export const guides: Guide[] = [
       "A short, non-medical plan for calming the look of irritated, stinging, red skin: strip the routine, soothe, SPF, and when to see a dermatologist.",
     eyebrow: "Sensitive skin",
     intro:
-      "How to calm irritated red skin starts with subtraction, not a new ten-step calm serum stack. When your face stings, burns, or looks abruptly red after products, the job is to stop aggressors, moisturize simply, and protect with SPF you tolerate. This guide covers a flare-week plan with fragrance-free cleansers and creams on Amazon, plus links to longer barrier repair. It is not a diagnosis. Painful, spreading, blistering, or eye-involved rashes need a clinician. Take the quiz once skin is calm enough to answer honestly.",
+      "How to calm irritated red skin starts with subtraction, not a new ten-step calm serum stack. When your face stings, burns, or looks abruptly red after products, the job is to stop aggressors, moisturize simply, and protect with SPF you tolerate. This guide covers a flare-week plan with fragrance-free cleansers and creams on Amazon, plus links to longer barrier repair. It is not a diagnosis. Painful, spreading, blistering, or eye-involved rashes need a clinician. Take the quiz once skin is calm enough to answer honestly. When you need sheer coverage on a calm day, see [makeup over red, dry skin](/guides/makeup-over-red-dry-skin).",
     sections: [
       {
         heading: "First 24 hours: stop digging",
@@ -6585,6 +6615,8 @@ export const guides: Guide[] = [
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
       { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
       { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free sensitive-skin routine" },
+      { slug: "makeup-over-red-dry-skin", label: "Makeup over red, dry skin" },
+      { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
     ],
   },
   {
@@ -8446,7 +8478,7 @@ export const guides: Guide[] = [
       "How to choose a first retinol: low-and-slow schedules, gentle formulas, moisturizer and SPF pairing, and shoppable starter options.",
     eyebrow: "Retinol",
     intro:
-      "The best retinol for beginners is usually a gentle, low-strength or encapsulated formula on two to three nights a week — not the strongest CLINICAL bottle on night one. This guide covers how to choose, five directions with Amazon and CJ links, who each suits, and a quick comparison. For an over-40 focus see [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). Habit details live in the [retinol routine for beginners](/guides/retinol-routine-for-beginners). It is not medical advice. Take the quiz for a full match.",
+      "The best retinol for beginners is usually a gentle, low-strength or encapsulated formula on two to three nights a week — not the strongest CLINICAL bottle on night one. This guide covers how to choose, five directions with Amazon and CJ links, who each suits, and a quick comparison. For an over-40 focus see [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). Habit details live in the [retinol routine for beginners](/guides/retinol-routine-for-beginners). It is not medical advice. Flaking? See [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol). New bumps? See [purging vs breakout](/guides/purging-vs-breakout). Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose a beginner retinol",
@@ -8545,6 +8577,9 @@ export const guides: Guide[] = [
       { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
       { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
       { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe vs Paula's Choice retinol" },
+      { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
+      { slug: "purging-vs-breakout", label: "Purging vs breakout" },
+      { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
     ],
   },
   {
@@ -8761,7 +8796,7 @@ export const guides: Guide[] = [
       "How to choose a sheer tinted face SPF: mineral vs hybrid filters, undertone fit, and shoppable options you will actually wear.",
     eyebrow: "Sunscreen",
     intro:
-      "The best tinted sunscreen is the one that disappears on your undertone and still gets worn every morning. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It pairs with [best mineral sunscreen for sensitive skin](/guides/best-mineral-sunscreen-for-sensitive-skin) and [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin). It is not medical advice. Take the quiz for a full match.",
+      "The best tinted sunscreen is the one that disappears on your undertone and still gets worn every morning. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It pairs with [best mineral sunscreen for sensitive skin](/guides/best-mineral-sunscreen-for-sensitive-skin) and [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin). It is not medical advice. For makeup over flaky redness, see [makeup over red, dry skin](/guides/makeup-over-red-dry-skin). Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose a tinted SPF",
@@ -8851,6 +8886,7 @@ export const guides: Guide[] = [
       { slug: "best-mineral-sunscreen-for-sensitive-skin", label: "Best mineral sunscreen for sensitive skin" },
       { slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin", label: "Mineral vs chemical sunscreen" },
       { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
+      { slug: "makeup-over-red-dry-skin", label: "Makeup over red, dry skin" },
     ],
   },
   {
@@ -8959,7 +8995,7 @@ export const guides: Guide[] = [
       "How to choose a hydrating toner or essence for dry skin: humectants vs exfoliating toners, layering tips, and shoppable options.",
     eyebrow: "Toners",
     intro:
-      "The best hydrating toner for dry skin is usually a humectant-rich, fragrance-aware liquid you pat on after cleansing — not a stinging alcohol astringent. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It pairs with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). It is not medical advice. Take the quiz for a full match.",
+      "The best hydrating toner for dry skin is usually a humectant-rich, fragrance-aware liquid you pat on after cleansing — not a stinging alcohol astringent. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It pairs with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). It is not medical advice. Not sure toner is required at all? Start with [do you need toner](/guides/do-you-need-toner). Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose a hydrating toner",
@@ -9049,6 +9085,8 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+      { slug: "do-you-need-toner", label: "Do you need toner" },
+      { slug: "how-to-layer-serums", label: "How to layer serums" },
     ],
   },
   {
@@ -9567,7 +9605,7 @@ export const guides: Guide[] = [
       "How to tell whether retinoids or acids are making you purge or breaking you out, how long purging usually lasts, and when to stop a product.",
     eyebrow: "Actives",
     intro:
-      "Purging vs breakout is the question people ask the week they start a retinoid or acid and new bumps show up. Purging is a short-lived traffic jam of clogged pores coming to the surface where you usually break out. A true breakout from irritation can look angrier, last longer, and show up in new places. This guide covers how to tell them apart, how long a purge often lasts, and when to stop. It pairs with [retinol routine for beginners](/guides/retinol-routine-for-beginners) and [acne skincare routine](/guides/acne-skincare-routine). It is not medical advice. Take the quiz for a full match.",
+      "Purging vs breakout is the question people ask the week they start a retinoid or acid and new bumps show up. Purging is a short-lived traffic jam of clogged pores coming to the surface where you usually break out. A true breakout from irritation can look angrier, last longer, and show up in new places. This guide covers how to tell them apart, how long a purge often lasts, and when to stop. It pairs with [retinol routine for beginners](/guides/retinol-routine-for-beginners) and [acne skincare routine](/guides/acne-skincare-routine). It is not medical advice. Peeling while you wait? See [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol). Take the quiz for a full match.",
     sections: [
       {
         heading: "What purging usually looks like",
@@ -9665,6 +9703,8 @@ export const guides: Guide[] = [
       { slug: "benzoyl-peroxide-and-retinol", label: "Benzoyl peroxide and retinol" },
       { slug: "acne-skincare-routine", label: "Acne skincare routine" },
       { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
+      { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
     ],
   },
   {
@@ -9674,7 +9714,7 @@ export const guides: Guide[] = [
       "How to tell atrophic or pitted acne scars from PIH and PIE marks, what skincare can and cannot change, and when to see a dermatologist.",
     eyebrow: "Acne marks",
     intro:
-      "Pitted acne scars vs dark marks are two different leftovers after breakouts. Flat brown PIH or pink/red PIE marks live in color. Atrophic or pitted scars change the surface shape of the skin. Skincare can support the look of tone and texture over time for marks. It cannot fill true pits the way people hope a serum will. This guide explains the difference, what over-the-counter habits can do, and why pitted scars need a dermatologist — without recommending specific procedures. It links [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [dark spots routine](/guides/dark-spots-routine). It is not medical advice. Take the quiz for a full match.",
+      "Pitted acne scars vs dark marks are two different leftovers after breakouts. Flat brown PIH or pink/red PIE marks live in color. Atrophic or pitted scars change the surface shape of the skin. Skincare can support the look of tone and texture over time for marks. It cannot fill true pits the way people hope a serum will. This guide explains the difference, what over-the-counter habits can do, and why pitted scars need a dermatologist — without recommending specific procedures. It links [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [dark spots routine](/guides/dark-spots-routine). It is not medical advice. For realistic fading timelines on flat marks, see [how long does it take for skincare to work](/guides/how-long-does-it-take-for-skincare-to-work). Take the quiz for a full match.",
     sections: [
       {
         heading: "Color marks: PIH and PIE",
@@ -9772,6 +9812,7 @@ export const guides: Guide[] = [
       { slug: "acne-skincare-routine", label: "Acne skincare routine" },
       { slug: "best-azelaic-acid-for-beginners", label: "Best azelaic acid for beginners" },
       { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+      { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
     ],
   },
   {
@@ -9781,7 +9822,7 @@ export const guides: Guide[] = [
       "How to prep red, dry skin for makeup: barrier-first skincare, tinted SPF or tinted moisturizer versus foundation, and how to avoid clinging and flaking.",
     eyebrow: "Makeup & skin",
     intro:
-      "Makeup over red, dry skin fails when the base is still stinging or flaking. Prep comes first: calm cleanser, cream, and sunscreen — then a sheer tinted SPF or tinted moisturizer before you reach for full foundation. This guide covers a simple prep routine, coverage choices, and habits that reduce clinging. It links [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin). It is not medical advice. Take the quiz for a full match.",
+      "Makeup over red, dry skin fails when the base is still stinging or flaking. Prep comes first: calm cleanser, cream, and sunscreen — then a sheer tinted SPF or tinted moisturizer before you reach for full foundation. This guide covers a simple prep routine, coverage choices, and habits that reduce clinging. It links [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin). It is not medical advice. Skip harsh toners on flare days — see [do you need toner](/guides/do-you-need-toner). Take the quiz for a full match.",
     sections: [
       {
         heading: "Calm the skin before you cover it",
@@ -9871,6 +9912,7 @@ export const guides: Guide[] = [
       { slug: "best-mineral-sunscreen-for-sensitive-skin", label: "Best mineral sunscreen for sensitive skin" },
       { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
       { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free sensitive routine" },
+      { slug: "do-you-need-toner", label: "Do you need toner" },
     ],
   },
   {
@@ -9880,7 +9922,7 @@ export const guides: Guide[] = [
       "Whether and how to layer azelaic acid and vitamin C, AM/PM split versus the same routine, and beginner product picks.",
     eyebrow: "Actives",
     intro:
-      "Azelaic acid and vitamin C are a common pair for the look of uneven tone and dullness. Many people can use both once each product is tolerated alone. The safest beginner default is an AM/PM split; same-routine layering is optional after a quiet week. This guide covers how to layer, who should wait, and beginner picks. It pairs with our ingredient checker page for [azelaic acid and vitamin C](/tools/ingredient-checker/azelaic-acid-and-vitamin-c) and [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners). It is not medical advice. Take the quiz for a full match.",
+      "Azelaic acid and vitamin C are a common pair for the look of uneven tone and dullness. Many people can use both once each product is tolerated alone. The safest beginner default is an AM/PM split; same-routine layering is optional after a quiet week. This guide covers how to layer, who should wait, and beginner picks. It pairs with our ingredient checker page for [azelaic acid and vitamin C](/tools/ingredient-checker/azelaic-acid-and-vitamin-c) and [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners). It is not medical advice. For general serum order beyond this pair, see [how to layer serums](/guides/how-to-layer-serums). Take the quiz for a full match.",
     sections: [
       {
         heading: "Can you use them together?",
@@ -9970,9 +10012,584 @@ export const guides: Guide[] = [
       { slug: "best-vitamin-c-serum-for-beginners", label: "Best vitamin C serum for beginners" },
       { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
       { slug: "how-to-layer-niacinamide-and-vitamin-c", label: "How to layer niacinamide and vitamin C" },
+      { slug: "how-to-layer-serums", label: "How to layer serums" },
+      { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
+    ],
+  },
+
+  {
+    slug: "can-you-use-niacinamide-with-retinol",
+    title: "Can you use niacinamide with retinol?",
+    description:
+      "Yes — most people can use niacinamide with retinol. How to layer them, when to split AM/PM, and when to slow down.",
+    eyebrow: "Actives",
+    intro:
+      "Yes — you can use niacinamide with retinol. Many routines put niacinamide in the morning or under moisturizer at night, and retinol on measured night schedules. The mistake is starting both at full strength in the same week while skipping moisturizer and sunscreen. This guide covers a simple answer up top, layering steps, a few beginner picks, and when to pause. It pairs with [retinol routine for beginners](/guides/retinol-routine-for-beginners) and [niacinamide routine](/guides/niacinamide-routine). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Short answer",
+        paragraphs: [
+          "Niacinamide and retinol are commonly used in the same overall routine. They are not a hard “never mix” pair for most people.",
+          "If your barrier is calm, you can use niacinamide morning and night, and retinol a few nights a week after cleansing on dry skin, then moisturizer.",
+          "If your skin is new to retinol, introduce retinol alone for one to two weeks before you add a strong new niacinamide serum — or keep niacinamide only in the morning at first.",
+          "Burning, peeling, or lasting redness means slow down. See [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol) and [purging vs breakout](/guides/purging-vs-breakout).",
+        ],
+      },
+      {
+        heading: "How to layer them",
+        paragraphs: [
+          "Option A (beginner-friendly): niacinamide in the morning under moisturizer and SPF; retinol at night on scheduled nights only.",
+          "Option B (same night): cleanse, let skin dry, thin niacinamide, wait a minute, pea-size retinol, then moisturizer. Some people prefer moisturizer before retinol as a buffer — either can work if irritation stays low.",
+          "Do not also debut a strong AHA, BHA, or benzoyl peroxide wash the same week. One variable at a time.",
+          "For serum order habits beyond this pair, see [how to layer serums](/guides/how-to-layer-serums).",
+        ],
+      },
+      {
+        heading: "Product picks when it helps",
+        paragraphs: [
+          "The Ordinary Niacinamide 10% + Zinc 1% — budget morning or buffer option ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)).",
+          "CeraVe Resurfacing Retinol Serum — gentle encapsulated retinol many beginners start with ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)).",
+          "CeraVe Moisturizing Cream — seal dry nights after retinol ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "This is shopping and routine guidance, not a prescription. Prescription retinoids follow your clinician’s plan.",
+          "We do not invent lab scores or “niacinamide cancels retinol” myths as medical fact.",
+          "See a dermatologist for painful, scarring, or sudden widespread flares.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [retinol routine for beginners](/guides/retinol-routine-for-beginners).",
+          "See [best niacinamide serum for beginners](/guides/best-niacinamide-serum-for-beginners).",
+          "See [best retinol for beginners](/guides/best-retinol-for-beginners).",
+          "See [how to layer serums](/guides/how-to-layer-serums).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Can I use them every night? Retinol usually needs a build-up schedule; niacinamide is often fine daily once tolerated.",
+          "Does zinc in Ordinary niacinamide clash with retinol? Most people use them without a hard conflict — watch for dryness.",
+          "Should sensitive skin split AM/PM? Yes — that is the safer default.",
+          "Take the quiz for a matched routine. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clinical-premium",
+        title: "The Age-Defying Ritual",
+        blurb: "When retinol nights already fit your plan.",
+      },
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When oil and congestion travel with your retinol goals.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
+      { slug: "niacinamide-routine", label: "Niacinamide routine" },
+      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
+      { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
+      { slug: "how-to-layer-serums", label: "How to layer serums" },
+    ],
+    faqs: [
+      {
+        question: "Can you use niacinamide with retinol?",
+        answer:
+          "Yes. Most people can use niacinamide and retinol in the same overall routine. A common beginner plan is niacinamide in the morning and retinol a few nights a week, or both at night with moisturizer if your barrier is calm.",
+      },
+      {
+        question: "Which goes on first?",
+        answer:
+          "Use the thinner watery niacinamide first, then retinol, then moisturizer — or buffer with moisturizer before retinol if you are sensitive. Keep sunscreen every morning.",
+      },
+      {
+        question: "What if my skin peels?",
+        answer:
+          "Cut retinol frequency, moisturize more, and pause other acids. Peeling is often dryness or overuse, not a required “detox.” See a clinician if skin cracks, weeps, or stays painful.",
+      },
+      {
+        question: "Do I need a special niacinamide made for retinol?",
+        answer:
+          "No. A simple fragrance-aware niacinamide serum and a gentle retinoid with moisturizer and SPF is enough for most beginners.",
+      },
+    ],
+  },
+  {
+    slug: "how-long-does-it-take-for-skincare-to-work",
+    title: "How long does it take for skincare to work?",
+    description:
+      "Realistic timelines for moisturizer comfort, acne treatments, retinoids, dark marks, and sunscreen — plus when to change course.",
+    eyebrow: "Expectations",
+    intro:
+      "How long skincare takes to work depends on the goal. Moisturizer comfort can show up in days. Retinoids and dark-mark fading often need weeks to months of boring consistency — not a new bottle every weekend. This guide gives plain timelines, a simple tracking plan, and when to see a dermatologist. It pairs with [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [retinol routine for beginners](/guides/retinol-routine-for-beginners). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Short answer",
+        paragraphs: [
+          "Comfort from a gentler cleanser or cream can show up within a few days.",
+          "Acne-focused leave-ons and retinoids often need several weeks of a steady schedule before you judge them — and early bumps may be purging or irritation, not “failure.” See [purging vs breakout](/guides/purging-vs-breakout).",
+          "Flat dark marks (PIH) commonly take months with daily SPF. Pitted scars do not fill in from serums alone — see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks).",
+          "If something is painful, spreading, or scarring, do not wait out a three-month clock — see a clinician.",
+        ],
+      },
+      {
+        heading: "Typical timelines by goal",
+        paragraphs: [
+          "Barrier comfort and less tightness: days to two weeks with a short, fragrance-aware routine.",
+          "Oil look and pore look with niacinamide: often a few weeks of daily use, not overnight pore “closing.”",
+          "Retinoid texture goals: many people reassess after about eight to twelve weeks of a schedule they can actually keep.",
+          "Dark marks: think months, with sunscreen every morning. Skipping SPF resets the clock.",
+          "Sunscreen “results” are prevention. You notice them as fewer new burns and slower new spots — not a filter effect in three days.",
+        ],
+      },
+      {
+        heading: "How to judge progress without panic shopping",
+        paragraphs: [
+          "Change one product at a time. Photograph the same lighting every two weeks.",
+          "Write down frequency. “I used retinol sometimes” is not a fair test.",
+          "If irritation climbs while “results” stay flat, repair first — see [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
+          "CeraVe Moisturizing Cream is a simple comfort seal while you wait ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)). EltaMD UV Clear SPF 46 is a daytime finish many people stick with ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Timelines here are educational averages people use to set expectations. Your skin may be faster or slower.",
+          "We do not invent guaranteed week-two transformations.",
+          "See a dermatologist for cystic acne, suspected infection, or scars that bother you.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [skincare routine order](/guides/skincare-routine-order).",
+          "See [retinol routine for beginners](/guides/retinol-routine-for-beginners).",
+          "See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
+          "See [purging vs breakout](/guides/purging-vs-breakout).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Should I quit if nothing changes in seven days? Usually no — unless you are irritated or the product clearly disagrees with you.",
+          "Can I stack five new actives to go faster? That usually slows you down with irritation.",
+          "Does expensive mean faster? Not reliably. Consistency and SPF beat prestige packaging.",
+          "Take the quiz for a routine you can stick with. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A simple base while you give one treatment enough time.",
+      },
+      {
+        id: "any-darkspots-clinical",
+        title: "A tone-focused clinical path",
+        blurb: "When dark marks are the slow goal you are measuring.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
+      { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
+      { slug: "purging-vs-breakout", label: "Purging vs breakout" },
+      { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
+    ],
+    faqs: [
+      {
+        question: "How long does it take for skincare to work?",
+        answer:
+          "It depends on the goal. Moisturizer comfort can appear in days. Retinoids and acne leave-ons often need several weeks. Dark marks commonly take months with daily sunscreen. Painful or scarring problems should not wait on a long clock — see a clinician.",
+      },
+      {
+        question: "How long before I judge a retinol?",
+        answer:
+          "Many people reassess after about eight to twelve weeks of a schedule they can keep, as long as irritation stays manageable. If skin is raw or worsening, stop and repair sooner.",
+      },
+      {
+        question: "Why do dark spots take so long?",
+        answer:
+          "Pigment fades slowly, and UV keeps reinforcing it. Daily broad-spectrum SPF matters as much as the serum you layer underneath.",
+      },
+      {
+        question: "When should I see a dermatologist instead of waiting?",
+        answer:
+          "See a clinician for cystic or scarring acne, sudden rashes, eye involvement, or marks and dents that worry you after a calm over-the-counter plan.",
+      },
+    ],
+  },
+  {
+    slug: "why-is-my-skin-peeling-after-retinol",
+    title: "Why is my skin peeling after retinol?",
+    description:
+      "Why retinol causes peeling, how to tell dryness from damage, how to repair, and when to stop or see a dermatologist.",
+    eyebrow: "Retinol",
+    intro:
+      "Peeling after retinol is usually dryness and faster surface turnover — not proof the product is “working harder.” It often means you went too strong, too often, or without enough moisturizer and sunscreen. This guide explains why it happens, how to calm it, and when peeling is a stop sign. It pairs with [retinol routine for beginners](/guides/retinol-routine-for-beginners) and [purging vs breakout](/guides/purging-vs-breakout). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Short answer",
+        paragraphs: [
+          "Retinol speeds how quickly surface cells turn over. If the barrier cannot keep up, you see flakes, tightness, and shine that looks “dehydrated.”",
+          "Mild flaking that settles when you cut frequency and moisturize is common. Raw, cracked, burning skin is overuse — pause retinol and repair.",
+          "Peeling is not the same as purging. Purging is congestion traffic; peeling is barrier stress. Read both guides if you are guessing.",
+          "Do not scrub flakes off. That makes the next retinol night worse.",
+        ],
+      },
+      {
+        heading: "What to do tonight",
+        paragraphs: [
+          "Skip retinol until sting and shine calm down.",
+          "Cleanse gently or rinse. Apply a plain cream. CeraVe Moisturizing Cream is a reliable buffer ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+          "Morning: moisturizer and sunscreen even if you stay indoors near windows. EltaMD UV Clear SPF 46 is one option many faces tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
+          "When you restart, use a pea-size two nights a week on dry skin, or buffer with moisturizer first. CeraVe Resurfacing Retinol Serum is a gentler restart candidate ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)).",
+          "For a full quiet reset, see [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
+        ],
+      },
+      {
+        heading: "Mistakes that keep the peel going",
+        paragraphs: [
+          "Using retinol every night from week one.",
+          "Stacking acids, strong vitamin C, and retinol in the same week.",
+          "Applying on soaking-wet skin so penetration spikes.",
+          "Picking flakes or using a gritty scrub “to polish.”",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Peeling guidance here is general. It is not a diagnosis of allergy, eczema, or infection.",
+          "We do not invent peel percentages that mean “keep going.”",
+          "See a dermatologist if skin cracks, weeps, swells, or peeling spreads after you stop retinol.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [retinol routine for beginners](/guides/retinol-routine-for-beginners).",
+          "See [purging vs breakout](/guides/purging-vs-breakout).",
+          "See [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
+          "See [can you use niacinamide with retinol](/guides/can-you-use-niacinamide-with-retinol).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is peeling required for retinol to work? No. Comfortable consistency beats a face that sheds for weeks.",
+          "Can I use oil to stop peeling? A bland moisturizer is enough for most people; heavy fragrance oils can irritate.",
+          "Should I switch to a stronger retinol to “get through” peeling? No — that usually worsens barrier damage.",
+          "Take the quiz once your barrier feels calm. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "A gentler path when dryness shows up with early aging goals.",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A boring base while you recover from overdoing actives.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
+      { slug: "purging-vs-breakout", label: "Purging vs breakout" },
+      { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
+    ],
+    faqs: [
+      {
+        question: "Why is my skin peeling after retinol?",
+        answer:
+          "Retinol increases surface turnover. If you use it too often or without enough moisturizer and sunscreen, the barrier lags and flakes appear. Mild flaking can settle with a slower schedule; raw burning skin means pause and repair.",
+      },
+      {
+        question: "Should I keep using retinol through heavy peeling?",
+        answer:
+          "No. Stop until comfort returns, then restart less often with a pea-size amount and moisturizer. See a clinician if cracking, swelling, or weeping appears.",
+      },
+      {
+        question: "Is peeling the same as purging?",
+        answer:
+          "No. Purging is short-lived congestion in usual breakout zones. Peeling is dryness and barrier stress. They can overlap, but the fixes differ.",
+      },
+      {
+        question: "Can niacinamide help while I restart?",
+        answer:
+          "Many people use niacinamide once the sting settles, often in the morning while retinol stays at night. Do not add it on the same night you push a too-strong retinol schedule.",
+      },
+    ],
+  },
+  {
+    slug: "do-you-need-toner",
+    title: "Do you need toner?",
+    description:
+      "Whether toner is required in a skincare routine, which types help, which to skip, and how to place toner in morning and night order.",
+    eyebrow: "Routine basics",
+    intro:
+      "No — you do not need toner for a complete routine. Cleanser, moisturizer, and sunscreen cover the basics. Toner is optional: hydrating toners can feel nice on dry or dehydrated skin, while strong acid toners are treatments, not a mandatory “prep” step. This guide explains when toner helps, when to skip it, and where it fits. It pairs with [skincare routine order](/guides/skincare-routine-order) and [best hydrating toner for dry skin](/guides/best-hydrating-toner-for-dry-skin). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Short answer",
+        paragraphs: [
+          "Toner is optional. A good routine does not require a cotton-pad step.",
+          "If you like a watery hydrating layer after cleansing, a gentle toner or essence can sit before serum and cream — see [how to layer serums](/guides/how-to-layer-serums).",
+          "If your “toner” is glycolic or another strong AHA, treat it like an acid night, not a daily splash. See [best glycolic acid toner for beginners](/guides/best-glycolic-acid-toner-for-beginners).",
+          "Skip alcohol-heavy astringent toners if your skin is dry, red, or peeling.",
+        ],
+      },
+      {
+        heading: "When toner is worth it",
+        paragraphs: [
+          "Dry or tight skin that likes a watery layer before cream.",
+          "You want a measured AHA a few nights a week and prefer toner format over a serum acid.",
+          "You enjoy the ritual and it does not sting — consistency beats dogma.",
+        ],
+      },
+      {
+        heading: "When to skip toner",
+        paragraphs: [
+          "Your routine is already long and you keep quitting. Shorten it.",
+          "Skin is mid barrier repair — see [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
+          "The toner stings, smells strongly fragrant, or leaves you tighter than before you used it.",
+        ],
+      },
+      {
+        heading: "Where it goes in the order",
+        paragraphs: [
+          "Morning or night after cleansing: toner or essence, then serum, then moisturizer. Sunscreen last in the morning.",
+          "Acid toners belong on limited nights. Do not stack them with a new retinol the same week you are still peeling — see [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
+          "Product example: The Ordinary Glycolic Acid 7% Exfoliating Toner for occasional texture nights ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)). Pair dry-skin hydration goals with a cream seal such as CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Toner is a format, not a magic category. Ingredients and irritation matter more than the word on the bottle.",
+          "We do not invent “pore tightening” claims for astringents.",
+          "See a clinician for burning that does not stop when you discontinue a toner.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [skincare routine order](/guides/skincare-routine-order).",
+          "See [best hydrating toner for dry skin](/guides/best-hydrating-toner-for-dry-skin).",
+          "See [best glycolic acid toner for beginners](/guides/best-glycolic-acid-toner-for-beginners).",
+          "See [how to layer serums](/guides/how-to-layer-serums).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "Is toner the same as essence? Similar watery role — names vary by brand.",
+          "Do I need toner if I double cleanse? Not required; cleanse well and moisturize.",
+          "Can toner replace moisturizer? No. Seal with cream or gel-cream.",
+          "Take the quiz for a short routine match. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "Proof that a short routine can skip toner and still work.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "When dryness makes a hydrating watery step feel useful.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
+      { slug: "how-to-layer-serums", label: "How to layer serums" },
+      { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
+    ],
+    faqs: [
+      {
+        question: "Do you need toner?",
+        answer:
+          "No. Toner is optional. Cleanser, moisturizer, and sunscreen are the core. Add a hydrating toner if you like it, or use an acid toner only as a scheduled treatment — not as a required daily step.",
+      },
+      {
+        question: "What kind of toner is best for beginners?",
+        answer:
+          "A fragrance-aware hydrating toner is the gentlest start. Strong glycolic toners are actives — use them a few nights a week with sunscreen, not as a splash morning and night on day one.",
+      },
+      {
+        question: "Where does toner go in a routine?",
+        answer:
+          "After cleansing and before serums and moisturizer. Morning routines still end with sunscreen.",
+      },
+      {
+        question: "Can I skip toner forever?",
+        answer:
+          "Yes. Plenty of effective routines never use one. Keep the steps you will repeat.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-layer-serums",
+    title: "How to layer serums",
+    description:
+      "How to layer serums in the right order: thin to thick, water before oil, how many serums to use, and common stacking mistakes.",
+    eyebrow: "Routine order",
+    intro:
+      "Layer serums thin to thick after cleansing: watery treatments first, richer creams last, sunscreen last in the morning. You rarely need more than one or two serums at a time. This guide covers order, AM/PM splits, and mistakes that cause pilling and irritation. It pairs with [skincare routine order](/guides/skincare-routine-order) and [how to layer niacinamide and vitamin C](/guides/how-to-layer-niacinamide-and-vitamin-c). It is not medical advice. Take the quiz for a full match.",
+    sections: [
+      {
+        heading: "Short answer",
+        paragraphs: [
+          "Cleanse, then apply the thinnest watery serum, then thicker treatments, then moisturizer. Sunscreen is the last morning skincare step.",
+          "If two serums both feel watery, either order usually works — pick the one that stings less first, or split them AM/PM.",
+          "One active serum per routine is enough while you learn. Stacking vitamin C, acid, retinol, and azelaic in one night is how barriers fail.",
+          "For specific pairs, see [can you use niacinamide with retinol](/guides/can-you-use-niacinamide-with-retinol) and [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c).",
+        ],
+      },
+      {
+        heading: "A simple layering map",
+        paragraphs: [
+          "Morning: cleanse or rinse → optional hydrating toner → vitamin C or niacinamide → moisturizer → sunscreen. Makeup after SPF.",
+          "Night: cleanse → optional toner → treatment serum or retinoid on scheduled nights → moisturizer.",
+          "Oil-based or balm steps go after water-based serums. Occlusive creams go last at night.",
+          "Wait a minute between sting-prone acids and the next layer if your skin is reactive — patience beats rubbing.",
+        ],
+      },
+      {
+        heading: "Product picks that illustrate the idea",
+        paragraphs: [
+          "Watery serum example: The Ordinary Hyaluronic Acid 2% + B5 on damp skin ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)), then cream.",
+          "Treatment example: The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) before moisturizer.",
+          "Seal: CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)). Daytime finish: EltaMD UV Clear SPF 46 ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
+        ],
+      },
+      {
+        heading: "Mistakes that cause pilling and irritation",
+        paragraphs: [
+          "Using too much of each serum so layers ball up.",
+          "Mixing silicone-heavy primers into wet serums before they settle.",
+          "Adding toner, essence, ampule, serum, oil, and cream when your goal was “simple glow.”",
+          "Ignoring timelines — see [how long does it take for skincare to work](/guides/how-long-does-it-take-for-skincare-to-work) before you swap the whole shelf.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links (US tag glowguidelove-20; Amazon.ca tag glowguidelo0a-20 via our CA helper when used) may earn commissions. The price you pay stays the same.",
+        ],
+      },
+      {
+        heading: "Honest limits",
+        paragraphs: [
+          "Layering rules are practical defaults, not laboratory laws for every formula.",
+          "We do not invent a mandatory ten-step order.",
+          "See a clinician if stinging persists after you simplify.",
+        ],
+      },
+      {
+        heading: "Related reading",
+        paragraphs: [
+          "See [skincare routine order](/guides/skincare-routine-order).",
+          "See [how to layer niacinamide and vitamin C](/guides/how-to-layer-niacinamide-and-vitamin-c).",
+          "See [do you need toner](/guides/do-you-need-toner).",
+          "See [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c).",
+        ],
+      },
+      {
+        heading: "Frequently asked questions",
+        paragraphs: [
+          "How many serums should I use? One or two is plenty for most beginners.",
+          "Serum before or after moisturizer? Serum before, unless you are buffering a strong retinoid on purpose.",
+          "Can I mix serums in the palm? Better to layer so you control amounts and watch for pilling.",
+          "Take the quiz for a short matched list. This is not medical advice.",
+        ],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A short stack before you add extra watery steps.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "A dullness-focused clinical path",
+        blurb: "When serum choices are about glow and texture, not a ten-step shelf.",
+      },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "how-to-layer-niacinamide-and-vitamin-c", label: "How to layer niacinamide and vitamin C" },
+      { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
+      { slug: "do-you-need-toner", label: "Do you need toner" },
+      { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
+    ],
+    faqs: [
+      {
+        question: "How do you layer serums?",
+        answer:
+          "After cleansing, apply the thinnest watery serum first, then thicker treatments, then moisturizer. Finish mornings with sunscreen. Split strong actives AM/PM when stacking stings or peels.",
+      },
+      {
+        question: "How many serums can I use at once?",
+        answer:
+          "One or two is enough for most people. More layers increase pilling and irritation risk without guaranteed extra benefit.",
+      },
+      {
+        question: "Does toner go before serum?",
+        answer:
+          "Yes, if you use one. Toner is optional — see the do-you-need-toner guide.",
+      },
+      {
+        question: "What if my serums pill?",
+        answer:
+          "Use less product, wait briefly between layers, and avoid rubbing wet silicone primers into unsettled serums.",
+      },
     ],
   },
 ];
+
+
 
 export function getGuide(slug: string): Guide | undefined {
   return guides.find((guide) => guide.slug === slug);

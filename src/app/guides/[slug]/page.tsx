@@ -128,6 +128,25 @@ export default async function GuidePage({ params }: GuidePageProps) {
             }),
           }}
         />
+        {guide.faqs && guide.faqs.length > 0 && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: guide.faqs.map((faq) => ({
+                  "@type": "Question",
+                  name: faq.question,
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: faq.answer,
+                  },
+                })),
+              }),
+            }}
+          />
+        )}
 
         <div className="mt-10 space-y-8">
           {guide.sections.map((section) => (

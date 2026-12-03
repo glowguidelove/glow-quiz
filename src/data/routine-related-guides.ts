@@ -25,6 +25,14 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
       slug: "niacinamide-for-oily-skin-and-pores",
       label: "Niacinamide for oily skin and pores",
     },
+    {
+      slug: "purging-vs-breakout",
+      label: "Purging vs breakout",
+    },
+    {
+      slug: "pitted-acne-scars-vs-dark-marks",
+      label: "Pitted acne scars vs dark marks",
+    },
   ],
   "oily-acne-clean-budget": [
     {
@@ -38,6 +46,10 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
     {
       slug: "best-acne-spot-treatment",
       label: "Best acne spot treatment",
+    },
+    {
+      slug: "purging-vs-breakout",
+      label: "Purging vs breakout",
     },
   ],
   "combo-dullness-clinical": [
@@ -57,6 +69,14 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
       slug: "aha-vs-bha-for-dull-skin",
       label: "AHA vs BHA for dull skin",
     },
+    {
+      slug: "how-to-layer-serums",
+      label: "How to layer serums",
+    },
+    {
+      slug: "how-long-does-it-take-for-skincare-to-work",
+      label: "How long does skincare take to work",
+    },
   ],
   "any-darkspots-clinical": [
     {
@@ -71,6 +91,14 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
       slug: "how-to-get-rid-of-melasma-at-home",
       label: "Melasma at-home care basics",
     },
+    {
+      slug: "pitted-acne-scars-vs-dark-marks",
+      label: "Pitted acne scars vs dark marks",
+    },
+    {
+      slug: "azelaic-acid-and-vitamin-c",
+      label: "Azelaic acid and vitamin C",
+    },
   ],
   "dry-aging-clinical-premium": [
     {
@@ -84,6 +112,14 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
     {
       slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol",
       label: "CeraVe vs Paula's Choice retinol comparison",
+    },
+    {
+      slug: "why-is-my-skin-peeling-after-retinol",
+      label: "Why is my skin peeling after retinol",
+    },
+    {
+      slug: "can-you-use-niacinamide-with-retinol",
+      label: "Can you use niacinamide with retinol",
     },
   ],
   "sensitive-redness-clean": [
@@ -103,6 +139,10 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
       slug: "best-moisturizer-for-rosacea-prone-skin",
       label: "Best moisturizer for rosacea-prone skin",
     },
+    {
+      slug: "makeup-over-red-dry-skin",
+      label: "Makeup over red, dry skin",
+    },
   ],
   "dry-aging-clean-mid": [
     {
@@ -116,6 +156,14 @@ export const routineRelatedGuides: Record<string, RoutineRelatedGuide[]> = {
     {
       slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin",
       label: "Mineral vs chemical sunscreen for sensitive skin",
+    },
+    {
+      slug: "do-you-need-toner",
+      label: "Do you need toner",
+    },
+    {
+      slug: "why-is-my-skin-peeling-after-retinol",
+      label: "Why is my skin peeling after retinol",
     },
   ],
 };
