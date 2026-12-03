@@ -1,10 +1,12 @@
 import Link from "next/link";
+import GlowResetSignup from "@/components/GlowResetSignup";
 
 export default function Footer() {
   return (
     <footer className="w-full border-t border-border mt-auto py-8 bg-white/50">
       <div className="max-w-5xl mx-auto px-4">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <GlowResetSignup source="footer" compact />
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <span className="text-lg">✨</span>
             <span className="text-sm font-medium text-foreground">

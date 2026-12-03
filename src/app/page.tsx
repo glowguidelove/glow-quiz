@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import HolidayGiftBanner from "@/components/HolidayGiftBanner";
 import { guides } from "@/data/guides";
 import { siteOrigin } from "@/lib/site";
 
@@ -110,6 +111,7 @@ const faqs = [
 export default function Home() {
   return (
     <div className="flex flex-col">
+      <HolidayGiftBanner />
       {/* Hero */}
       <section className="relative py-20 sm:py-28 px-4">
         <div className="max-w-3xl mx-auto text-center">
