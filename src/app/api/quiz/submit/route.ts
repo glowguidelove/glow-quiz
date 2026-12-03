@@ -10,6 +10,8 @@ interface QuizSubmitBody {
   firstName?: string;
   routineId: string;
   eventId: string;
+  /** Optional capture context: quiz | footer | guide-end */
+  source?: string;
   utm?: Record<string, string>;
   fbc?: string;
   fbp?: string;
@@ -24,10 +26,13 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Invalid JSON" }, { status: 400 });
   }
 
-  const { answers, email, firstName, routineId, eventId, utm, fbc, fbp } = body;
+  const { answers, email, firstName, routineId, eventId, source, utm, fbc, fbp } =
+    body;
 
   const trimmedFirst =
     typeof firstName === "string" ? firstName.trim().slice(0, 80) : "";
+  const trimmedSource =
+    typeof source === "string" ? source.trim().slice(0, 40) : "";
 
   if (!answers || !email || !routineId) {
     return NextResponse.json({ error: "Missing fields" }, { status: 400 });
@@ -50,8 +55,16 @@ export async function POST(request: NextRequest) {
       ingredient_pref: answers.ingredientPref,
       budget: answers.budget,
       routine_id: routineId,
+      ...(trimmedSource ? { source: trimmedSource } : {}),
     },
   });
+
+  const contentName =
+    trimmedSource === "footer"
+      ? "footer_email_capture"
+      : trimmedSource === "guide-end"
+        ? "guide_email_capture"
+        : "quiz_email_capture";
 
   const capiPromise = sendServerEvent({
     event_name: "Lead",
@@ -67,10 +80,11 @@ export async function POST(request: NextRequest) {
       fbp: fbp ?? undefined,
     },
     custom_data: {
-      content_name: "quiz_email_capture",
+      content_name: contentName,
       skin_type: answers.skinType,
       concern: answers.concern,
       routine_id: routineId,
+      ...(trimmedSource ? { signup_source: trimmedSource } : {}),
       ...utm,
     },
   });

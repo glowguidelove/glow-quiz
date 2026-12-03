@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import HolidayGiftBanner from "@/components/HolidayGiftBanner";
 import { guides } from "@/data/guides";
 import { siteOrigin } from "@/lib/site";
 
@@ -24,7 +25,9 @@ export const metadata: Metadata = {
 
 export default function GuidesPage() {
   return (
-    <section className="py-16 sm:py-20 px-4">
+    <>
+      <HolidayGiftBanner />
+      <section className="py-16 sm:py-20 px-4">
       <div className="max-w-3xl mx-auto">
         <p className="text-sm font-semibold text-primary">Guides</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight">
@@ -41,7 +44,10 @@ export default function GuidesPage() {
           .
         </p>
 
-        <div className="mt-10 rounded-2xl border border-border bg-card p-6">
+        <div
+          id="gift-guides"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
           <p className="text-xs font-semibold uppercase tracking-wider text-primary">
             Gift guides
           </p>
@@ -49,8 +55,9 @@ export default function GuidesPage() {
             Holiday skincare gift ideas
           </h2>
           <p className="mt-2 text-sm text-muted leading-relaxed">
-            Under-$25 and under-$50 picks, plus calm options for sensitive skin
-            and oil-aware gifts for acne-prone skin.
+            Stocking stuffers under $15, under-$25 and under-$50 lists, luxury
+            picks, gifts for him, plus calm options for sensitive skin and
+            oil-aware gifts for acne-prone skin.
           </p>
           <ul className="mt-4 flex flex-col gap-2">
             {guides
@@ -107,5 +114,6 @@ export default function GuidesPage() {
         </div>
       </div>
     </section>
+    </>
   );
 }

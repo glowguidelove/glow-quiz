@@ -53,6 +53,24 @@ const MISSHA_SPF = misshaLink(
 );
 const MISSHA_SPF_AMZ = amazonUrl("B0GZSP8VR3");
 const ELTAMD_DERM = dermstoreSearchLink("EltaMD UV Clear SPF 46");
+const TO_HA = amazonUrl("B01MYEZPC8");
+const TO_ARBUTIN = amazonUrl("B06XCZFCFZ");
+const OBAGI_C15 = amazonUrl("B00F6XZVHS");
+const OBAGI_C15_DERM = dermstoreSearchLink("Obagi Professional-C Serum 15%");
+const OBAGI_RETINOL = amazonUrl("B00IBDCYWK");
+const OBAGI_RETINOL_DERM = dermstoreSearchLink("Obagi Retinol 1.0");
+const OBAGI_HYDRATE = amazonUrl("B00GR835AG");
+const OBAGI_HYDRATE_DERM = dermstoreSearchLink(
+  "Obagi Hydrate Luxe Moisture-Rich Cream",
+);
+const OBAGI_SPF = amazonUrl("B017T7B08M");
+const OBAGI_SPF_DERM = dermstoreSearchLink("Obagi Sun Shield Mineral SPF 50");
+const OBAGI_CLEANSER = amazonUrl("B00F6XZNLM");
+const OBAGI_CLEANSER_DERM = dermstoreSearchLink("Obagi Gentle Cleanser");
+const PROTINI = amazonUrl("B07934S6WK");
+const PROTINI_DERM = dermstoreSearchLink("Drunk Elephant Protini Polypeptide Cream");
+const FRESH_SOY = amazonUrl("B00AU9EBTC");
+const FRESH_SOY_DERM = dermstoreSearchLink("Fresh Soy Makeup Removing Face Wash");
 
 const DISCLOSURE =
   "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20 / CA glowguidelo0a-20), Paula's Choice (CJ), Glow Recipe or MISSHA (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same. Holiday prices move — treat ranges as approximate.";
@@ -109,6 +127,10 @@ export const giftGuides: Guide[] = [
     ],
     relatedGuides: [
       {
+        slug: "skincare-stocking-stuffers-under-15",
+        label: "Skincare stocking stuffers under $15",
+      },
+      {
         slug: "best-skincare-gifts-under-50",
         label: "Best skincare gifts under $50",
       },
@@ -117,12 +139,12 @@ export const giftGuides: Guide[] = [
         label: "Skincare gift ideas for sensitive skin",
       },
       {
-        slug: "drugstore-skincare-routine",
-        label: "A skincare routine under $50",
+        slug: "skincare-gifts-for-him",
+        label: "Skincare gifts for him",
       },
       {
-        slug: "best-niacinamide-serum-for-beginners",
-        label: "Best niacinamide serum for beginners",
+        slug: "drugstore-skincare-routine",
+        label: "A skincare routine under $50",
       },
     ],
     faqs: [
@@ -202,16 +224,20 @@ export const giftGuides: Guide[] = [
         label: "Best skincare gifts under $25",
       },
       {
+        slug: "luxury-skincare-gifts",
+        label: "Luxury skincare gifts",
+      },
+      {
         slug: "skincare-gifts-for-acne-prone-skin",
         label: "Skincare gifts for acne-prone skin",
       },
       {
-        slug: "supergoop-unseen-sunscreen-for-oily-skin",
-        label: "Supergoop Unseen for oily skin",
+        slug: "skincare-stocking-stuffers-under-15",
+        label: "Skincare stocking stuffers under $15",
       },
       {
-        slug: "best-sunscreen-for-oily-skin",
-        label: "Best sunscreen for oily skin",
+        slug: "supergoop-unseen-sunscreen-for-oily-skin",
+        label: "Supergoop Unseen for oily skin",
       },
     ],
     faqs: [
@@ -285,16 +311,20 @@ export const giftGuides: Guide[] = [
     ],
     relatedGuides: [
       {
+        slug: "skincare-stocking-stuffers-under-15",
+        label: "Skincare stocking stuffers under $15",
+      },
+      {
+        slug: "skincare-gifts-for-him",
+        label: "Skincare gifts for him",
+      },
+      {
         slug: "sensitive-skin-routine",
         label: "A skincare routine for skin that reacts easily",
       },
       {
         slug: "best-gentle-cleanser-for-sensitive-skin",
         label: "Best gentle cleanser for sensitive skin",
-      },
-      {
-        slug: "best-mineral-sunscreen-for-sensitive-skin",
-        label: "Best mineral sunscreen for sensitive skin",
       },
       {
         slug: "fragrance-free-skincare-routine-for-sensitive-skin",
@@ -377,6 +407,14 @@ export const giftGuides: Guide[] = [
     ],
     relatedGuides: [
       {
+        slug: "skincare-gifts-for-him",
+        label: "Skincare gifts for him",
+      },
+      {
+        slug: "skincare-stocking-stuffers-under-15",
+        label: "Skincare stocking stuffers under $15",
+      },
+      {
         slug: "acne-skincare-routine",
         label: "A simple skincare routine for acne-prone skin",
       },
@@ -387,10 +425,6 @@ export const giftGuides: Guide[] = [
       {
         slug: "best-moisturizer-for-acne-prone-skin",
         label: "Best moisturizer for acne-prone skin",
-      },
-      {
-        slug: "best-sunscreen-for-acne-prone-skin",
-        label: "Best sunscreen for acne-prone skin",
       },
     ],
     faqs: [
@@ -413,6 +447,285 @@ export const giftGuides: Guide[] = [
         question: "Is this medical advice?",
         answer:
           "No. Cystic, scarring, or sudden severe acne needs a clinician — not a stocking stuffer.",
+      },
+    ],
+  },
+  {
+    slug: "skincare-stocking-stuffers-under-15",
+    title: "Skincare stocking stuffers under $15",
+    description:
+      "Tiny skincare gifts that still feel useful — drugstore cleansers, The Ordinary serums, and barrier basics that usually land under fifteen dollars.",
+    eyebrow: "Gift guide",
+    intro:
+      "Stocking stuffers should be small, finishable, and hard to mess up. Skip novelty face masks that smell like candy. Reach for fragrance-light serums and cleansers people actually repurchase. Treat “under $15” as a shopping band — holiday pricing moves. For a fuller list under twenty-five, see [best skincare gifts under $25](/guides/best-skincare-gifts-under-25). Paste any mystery formula into the [pore-clogging checker](/tools/pore-clogging-checker) before you wrap it.",
+    sections: [
+      {
+        heading: "What makes a good stocking stuffer",
+        paragraphs: [
+          "Pick one bottle that slots into a routine they already have — a serum, a wash, or a light cream — not a ten-step kit.",
+          "Avoid strong acids and retinoids unless you know their tolerance. Stick to niacinamide, hyaluronic acid, or gentle cleansers for surprises.",
+          "Include a sticky note: start slow, patch-test, and keep sunscreen in the morning.",
+        ],
+      },
+      {
+        heading: "Under-$15 stocking picks",
+        paragraphs: [
+          `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: a cult oil-control serum that fits most stockings. Suits shiny, pore-focused skin.`,
+          `The Ordinary Hyaluronic Acid 2% + B5 — usually around $8–12 ([shop on Amazon](${TO_HA})). Why gift it: a damp-skin hydrator that layers under cream. Suits dry or dehydrated faces.`,
+          `The Ordinary Natural Moisturizing Factors + HA — usually around $8–12 ([shop on Amazon](${TO_NMF})). Why gift it: a no-fuss daily cream in a tiny footprint. Suits beginners who need moisture, not drama.`,
+          `The Ordinary 100% Plant-Derived Squalane — usually around $8–12 ([shop on Amazon](${TO_SQUALANE})). Why gift it: a simple oil seal for dry cheeks. Suits people who already moisturize and want a last step.`,
+          `The Ordinary Azelaic Acid Suspension 10% — usually around $10–15 ([shop on Amazon](${TO_AZELAIC})). Why gift it: a beginner-friendly brightening texture for uneven tone. Suits mild redness or dullness — start slow.`,
+          `The Ordinary Alpha Arbutin 2% + HA — usually around $8–12 ([shop on Amazon](${TO_ARBUTIN})). Why gift it: a watery dark-spot serum without a big brand markup. Suits tone-focused beginners.`,
+          `The Ordinary Salicylic Acid 2% Anhydrous Solution — usually around $8–12 ([shop on Amazon](${TO_BHA})). Why gift it: a budget leave-on for clogged pores. Suits mild congestion — remind them to start a few nights a week.`,
+          `Vanicream Gentle Facial Cleanser — drugstore pricing often under $15 ([shop on Amazon](${VANICREAM})). Why gift it: a fragrance-free wash reactive skin already trusts. Suits sensitive or eczema-adjacent faces.`,
+          `PanOxyl Acne Foaming Wash — drugstore pricing often under $15 ([shop on Amazon](${PANOXYL})). Why gift it: a targeted benzoyl peroxide wash when they already use BP carefully. Suits body or face habits — note bleaching fabrics.`,
+          `CeraVe Foaming Facial Cleanser — often around the under-$15 band on sale ([shop on Amazon](${CERAVE_FOAMING})). Why gift it: a reliable oil-control cleanse with ceramides. Suits oily mornings — check live price at checkout.`,
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [DISCLOSURE],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A short budget routine when the stocking gift is only step one.",
+      },
+    ],
+    relatedGuides: [
+      {
+        slug: "best-skincare-gifts-under-25",
+        label: "Best skincare gifts under $25",
+      },
+      {
+        slug: "best-skincare-gifts-under-50",
+        label: "Best skincare gifts under $50",
+      },
+      {
+        slug: "skincare-gifts-for-him",
+        label: "Skincare gifts for him",
+      },
+      {
+        slug: "drugstore-skincare-routine",
+        label: "A skincare routine under $50",
+      },
+      {
+        slug: "best-niacinamide-serum-for-beginners",
+        label: "Best niacinamide serum for beginners",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is under $15 too cheap to feel like a real gift?",
+        answer:
+          "Not if the bottle is useful. A finished niacinamide or cleanser beats a dusty prestige sample.",
+      },
+      {
+        question: "Should I gift benzoyl peroxide in a stocking?",
+        answer:
+          "Only if you know they already tolerate it. Otherwise pick Vanicream, NMF, or niacinamide.",
+      },
+      {
+        question: "How do I check if a formula might clog pores?",
+        answer:
+          "Paste the ingredient list into our pore-clogging checker, then still patch-test — lists are guidance, not a guarantee.",
+      },
+      {
+        question: "Are these exact prices?",
+        answer:
+          "No. They are approximate bands. Check the retailer at checkout — holiday pricing moves.",
+      },
+    ],
+  },
+  {
+    slug: "luxury-skincare-gifts",
+    title: "Luxury skincare gifts",
+    description:
+      "Higher-end skincare gifts worth wrapping — clinical vitamin C, peptide cream, cult SPF, and glow serums with Dermstore, Supergoop, Glow Recipe, and Paula's Choice links where they fit.",
+    eyebrow: "Gift guide",
+    intro:
+      "Luxury skincare gifts work when the formula matches a real habit — morning vitamin C, nightly retinol, or a facial SPF they will not cheap out on. Prefer Dermstore search links for clinical picks, plus brand helpers for Supergoop, Glow Recipe, and Paula's Choice. Price bands only. Cross-check mystery oils with the [pore-clogging checker](/tools/pore-clogging-checker). For tighter budgets, see [gifts under $50](/guides/best-skincare-gifts-under-50).",
+    sections: [
+      {
+        heading: "How to shop luxury without wasting money",
+        paragraphs: [
+          "Gift one hero product, not a vanity set of samples they will never finish.",
+          "Match strength to experience: Obagi-level retinol or 15% vitamin C is for people who already use actives — not first-timers.",
+          "SPF and moisturizer are safer surprises than prescription-adjacent treatments when you are unsure.",
+        ],
+      },
+      {
+        heading: "Luxury gift picks",
+        paragraphs: [
+          `Obagi Professional-C Serum 15% — usually in a premium band around $100+ ([shop on Amazon](${OBAGI_C15}); [search Dermstore](${OBAGI_C15_DERM})). Why gift it: clinical-strength morning vitamin C for brightening fans. Suits experienced antioxidant users — remind them about SPF.`,
+          `Obagi Retinol 1.0 — usually in a premium night-treatment band ([shop on Amazon](${OBAGI_RETINOL}); [search Dermstore](${OBAGI_RETINOL_DERM})). Why gift it: a strong over-the-counter retinol for people who already tolerate retinoids. Suits anti-aging routines — start slow, nights only.`,
+          `Obagi Hydrate Luxe Moisture-Rich Cream — usually premium cream pricing ([shop on Amazon](${OBAGI_HYDRATE}); [search Dermstore](${OBAGI_HYDRATE_DERM})). Why gift it: a rich seal cream for dry, mature skin. Suits winter dryness after actives.`,
+          `Obagi Sun Shield Mineral Broad Spectrum SPF 50 — usually mid-to-premium SPF pricing ([shop on Amazon](${OBAGI_SPF}); [search Dermstore](${OBAGI_SPF_DERM})). Why gift it: mineral SPF that pairs with retinol and vitamin C routines. Suits daytime clinical shelves.`,
+          `Obagi Gentle Cleanser — usually mid-to-premium wash pricing ([shop on Amazon](${OBAGI_CLEANSER}); [search Dermstore](${OBAGI_CLEANSER_DERM})). Why gift it: a soft professional cleanser that does not strip. Suits dry or mature skin starting an Obagi-leaning kit.`,
+          `Drunk Elephant Protini Polypeptide Cream — usually around the mid-$60s band ([shop on Amazon](${PROTINI}); [search Dermstore](${PROTINI_DERM})). Why gift it: a peptide moisturizer with a clean-leaning reputation. Suits fragrance-avoidant firmness goals.`,
+          `Fresh Soy Makeup Removing Face Wash — usually around the low-$40s band ([shop on Amazon](${FRESH_SOY}); [search Dermstore](${FRESH_SOY_DERM})). Why gift it: a cult makeup melt-away cleanser that feels like a treat. Suits dry or makeup-heavy evenings.`,
+          `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear primer-feel SPF people hesitate to buy themselves. Suits oily or makeup days.`,
+          `Glow Recipe Watermelon Glow Niacinamide Dew Drops — usually mid-tier serum pricing ([shop on Glow Recipe](${DEW})). Why gift it: a dewy niacinamide texture for glow-chasers. Suits combination skin that wants shine, not a matte clinical serum.`,
+          `Paula's Choice 2% BHA Liquid Exfoliant — usually around $30–40 ([shop Paula's Choice](${PC_BHA}); [also on Amazon](${PC_BHA_AMZ})). Why gift it: the leave-on pore classic prestige drugstore shoppers still treat as a “nice” gift. Suits textured, blackhead-prone skin that already knows acids.`,
+          `EltaMD UV Clear Broad-Spectrum SPF 46 — usually around $35–45 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})). Why gift it: a facial SPF many derm-adjacent shelves already trust. Suits acne-prone or redness-prone daytime routines.`,
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [DISCLOSURE],
+      },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clinical-premium",
+        title: "The Clinical Lift",
+        blurb: "A matched clinical path when the luxury gift is the first step.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "Clean-leaning anti-aging when peptide cream is the vibe.",
+      },
+    ],
+    relatedGuides: [
+      {
+        slug: "best-skincare-gifts-under-50",
+        label: "Best skincare gifts under $50",
+      },
+      {
+        slug: "best-skincare-gifts-under-25",
+        label: "Best skincare gifts under $25",
+      },
+      {
+        slug: "skincare-gifts-for-him",
+        label: "Skincare gifts for him",
+      },
+      {
+        slug: "best-vitamin-c-serum-for-beginners",
+        label: "Best vitamin C serum for beginners",
+      },
+      {
+        slug: "supergoop-unseen-sunscreen-for-oily-skin",
+        label: "Supergoop Unseen for oily skin",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is Obagi Retinol 1.0 a safe surprise gift?",
+        answer:
+          "Only if they already use retinoids. Otherwise gift moisturizer, cleanser, or SPF and let them choose strength later.",
+      },
+      {
+        question: "Why prefer Dermstore for some picks?",
+        answer:
+          "Clinical brands often stock cleanly there. We also list Amazon when we have verified ASINs — compare shipping and authenticity yourself.",
+      },
+      {
+        question: "Are Dew Drops “luxury” enough?",
+        answer:
+          "They sit in a mid-to-prestige gift band with a fun texture. Pair with Unseen SPF if you want a glow-forward duo.",
+      },
+      {
+        question: "Is this medical advice?",
+        answer:
+          "No. Strong vitamin C and retinol need sunscreen and a clinician’s help if irritation persists.",
+      },
+    ],
+  },
+  {
+    slug: "skincare-gifts-for-him",
+    title: "Skincare gifts for him",
+    description:
+      "Simple skincare gifts men will actually use — short routines, fragrance-light cleansers, light moisturizers, and SPF without a ten-step lecture.",
+    eyebrow: "Gift guide",
+    intro:
+      "Most men want fewer steps, not a vanity tray. Gift a cleanser, a light moisturizer, and SPF — or one serum that solves a named problem like oil or dryness. Keep fragrance low. Approximate ranges only. For acne-leaning picks see [gifts for acne-prone skin](/guides/skincare-gifts-for-acne-prone-skin). Check mystery “beard oils” in the [pore-clogging checker](/tools/pore-clogging-checker) before you wrap them.",
+    sections: [
+      {
+        heading: "Keep the routine short",
+        paragraphs: [
+          "Three steps beat ten: cleanse, moisturize, sunscreen. Add one treatment only if he asked for it.",
+          "Skip heavy fragrance kits and glitter masks. Boring textures get used.",
+          "Write the order on a card: wash → (optional serum) → cream → SPF in the morning.",
+        ],
+      },
+      {
+        heading: "Gifts he will actually finish",
+        paragraphs: [
+          `CeraVe Foaming Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_FOAMING})). Why gift it: a no-story wash for oily or combination faces. Suits gym-to-sink habits.`,
+          `CeraVe Hydrating Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_HYDRATING})). Why gift it: a creamier cleanse for dry or tight skin after shaving. Suits sensitive washers.`,
+          `Cetaphil Gentle Skin Cleanser — drugstore pricing usually under $15 ([shop on Amazon](${CETAPHIL})). Why gift it: the classic “just wash your face” bottle. Suits beginners who hate foam.`,
+          `CeraVe PM Facial Moisturizing Lotion — usually around $15–20 ([shop on Amazon](${CERAVE_PM})). Why gift it: light night cream with ceramides so he does not skip moisture. Suits oily or combination skin.`,
+          `CeraVe Moisturizing Cream — usually around $15–25 ([shop on Amazon](${CERAVE_CREAM})). Why gift it: a tub for dry faces and post-shave cheeks. Suits cold-weather dryness.`,
+          `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: one serum for oil and the look of pores without a long routine. Suits shiny T-zones.`,
+          `The Ordinary Natural Moisturizing Factors + HA — usually around $8–12 ([shop on Amazon](${TO_NMF})). Why gift it: a plain daily cream with zero branding lecture. Suits minimalists.`,
+          `La Roche-Posay Effaclar Purifying Foaming Gel — usually around $15–25 ([shop on Amazon](${LRP_EFFACLAR})). Why gift it: a gel cleanser aimed at oily, blemish-prone skin. Suits breakout-prone teens and adults.`,
+          `Paula's Choice CLEAR Oil-Free Moisturizer — usually around $35–45 ([shop Paula's Choice](${PC_CLEAR_MOIST}); [also on Amazon](${PC_CLEAR_MOIST_AMZ})). Why gift it: moisture without a greasy finish after treatments. Suits acne-aware combination skin.`,
+          `EltaMD UV Clear Broad-Spectrum SPF 46 — usually around $35–45 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})). Why gift it: facial SPF that does not feel like beach lotion. Suits anyone who “forgets” sunscreen.`,
+          `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear SPF that disappears under the day. Suits oily skin and no-white-cast priorities.`,
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [DISCLOSURE],
+      },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "When oil and breakouts are the real request behind “something for his face.”",
+      },
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A short starter set when he wants the fewest bottles possible.",
+      },
+    ],
+    relatedGuides: [
+      {
+        slug: "skincare-stocking-stuffers-under-15",
+        label: "Skincare stocking stuffers under $15",
+      },
+      {
+        slug: "best-skincare-gifts-under-25",
+        label: "Best skincare gifts under $25",
+      },
+      {
+        slug: "skincare-gifts-for-acne-prone-skin",
+        label: "Skincare gifts for acne-prone skin",
+      },
+      {
+        slug: "luxury-skincare-gifts",
+        label: "Luxury skincare gifts",
+      },
+      {
+        slug: "acne-skincare-routine",
+        label: "A simple skincare routine for acne-prone skin",
+      },
+    ],
+    faqs: [
+      {
+        question: "Will he use more than three products?",
+        answer:
+          "Often no. Lead with cleanser + moisturizer + SPF. Add a serum only if he named a concern.",
+      },
+      {
+        question: "Is sunscreen a weird gift for him?",
+        answer:
+          "It is one of the most useful. Pick a facial formula and write “morning, after moisturizer” on the card.",
+      },
+      {
+        question: "What if he has acne?",
+        answer:
+          "Lean oil-free moisturizer, a gentle foaming wash, and skip heavy beard oils until he checks ingredients.",
+      },
+      {
+        question: "Is this medical advice?",
+        answer:
+          "No. Persistent rashes, cystic acne, or shaving wounds that will not heal need a clinician.",
       },
     ],
   },
