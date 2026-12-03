@@ -79,6 +79,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
           {guide.title}
         </h1>
+        <p className="mt-3 text-sm text-muted">
+          By <span className="font-semibold text-foreground">Maya Hart</span>
+        </p>
         <img
           src={`/pins/${guide.slug}.png`}
           alt={guide.title}
@@ -120,6 +123,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               description: guide.description,
               image: `${SITE}/pins/${guide.slug}.png`,
               mainEntityOfPage: `${SITE}/guides/${guide.slug}`,
+              author: { "@type": "Person", name: "Maya Hart" },
               publisher: { "@type": "Organization", name: "GlowGuide", url: SITE },
             }),
           }}

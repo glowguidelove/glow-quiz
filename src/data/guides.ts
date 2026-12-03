@@ -76,6 +76,12 @@ export const guides: Guide[] = [
           "The same short order, with a mineral sunscreen, if a lot of products sting.",
       },
     ],
+    relatedGuides: [
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
+    ],
   },
   {
     slug: "acne-skincare-routine",
@@ -113,6 +119,12 @@ export const guides: Guide[] = [
         blurb: "A milder breakout routine if fragrance-heavy or harsh formulas bother you.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
+      { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
+    ],
   },
   {
     slug: "dry-skin-routine",
@@ -144,6 +156,12 @@ export const guides: Guide[] = [
         blurb: "Vitamin C, retinol, and a heavier cream when dryness and lines are both the goal.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
+      { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+    ],
   },
   {
     slug: "sensitive-skin-routine",
@@ -169,6 +187,12 @@ export const guides: Guide[] = [
         title: "The Calm Restore",
         blurb: "A short redness routine with a mineral sunscreen and a light moisturizer.",
       },
+    ],
+    relatedGuides: [
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+      { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free skincare routine for sensitive skin" },
     ],
   },
   {
@@ -196,6 +220,12 @@ export const guides: Guide[] = [
         blurb: "A brightening routine paired with a daily sunscreen.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
+      { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+      { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
+      { slug: "how-to-get-rid-of-melasma-at-home", label: "How to get rid of melasma at home" },
+    ],
   },
   {
     slug: "drugstore-skincare-routine",
@@ -220,6 +250,12 @@ export const guides: Guide[] = [
         title: "The Smart Start",
         blurb: "Cleanser, niacinamide, moisturizer, and a daily SPF, priced as a starter set.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
     ],
   },
   {
@@ -252,6 +288,12 @@ export const guides: Guide[] = [
         blurb: "For skin that is shiny but mostly calm, and just needs a simple daily routine.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
+      { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
+    ],
   },
   {
     slug: "combination-skin-routine",
@@ -277,6 +319,12 @@ export const guides: Guide[] = [
         title: "The Radiance Booster",
         blurb: "For combination skin that looks tired and uneven.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -309,6 +357,12 @@ export const guides: Guide[] = [
         blurb: "A stronger night retinol for dry skin that already tolerates actives.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
+      { slug: "retinol-vs-bakuchiol", label: "Retinol vs bakuchiol" },
+      { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol" },
+    ],
   },
   {
     slug: "niacinamide-routine",
@@ -339,6 +393,12 @@ export const guides: Guide[] = [
         title: "The Breakout Fighter",
         blurb: "Niacinamide next to salicylic acid when oil and breakouts show up together.",
       },
+    ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
     ],
   },
   {
@@ -371,6 +431,12 @@ export const guides: Guide[] = [
         blurb: "A mineral sunscreen for skin that reacts to a lot of filters.",
       },
     ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
+    ],
   },
   {
     slug: "anti-aging-skincare-routine",
@@ -401,6 +467,12 @@ export const guides: Guide[] = [
         title: "The Luxury Reset",
         blurb: "A higher-strength version of the same idea, at a higher price.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -489,6 +561,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A milder option if fragrance-heavy or harsh formulas bother you.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -581,6 +659,12 @@ export const guides: Guide[] = [
         blurb: "A richer routine for dry, mature skin that needs barrier support and a mild retinol alternative.",
       },
     ],
+    relatedGuides: [
+      { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
+    ],
   },
   {
     slug: "best-moisturizer-for-acne-prone-skin",
@@ -663,6 +747,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A clean, probiotic-powered routine for breakout-prone skin that reacts to harsh formulas.",
       },
+    ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
     ],
   },
   {
@@ -857,6 +947,12 @@ export const guides: Guide[] = [
         blurb: "A clean routine with salicylic acid and probiotics for breakout-prone skin that reacts to harsh formulas.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "best-drugstore-vitamin-c-serum",
@@ -943,6 +1039,12 @@ export const guides: Guide[] = [
         blurb: "Vitamin C, retinol, and a heavier cream for dry skin that wants to address lines and dullness.",
       },
     ],
+    relatedGuides: [
+      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
+      { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
+      { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
+    ],
   },
   {
     slug: "dehydrated-oily-skin-routine",
@@ -1025,6 +1127,12 @@ export const guides: Guide[] = [
         title: "The Everyday Glow",
         blurb: "A simple, hydrating routine for skin that is mostly balanced but needs a gentle reset.",
       },
+    ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
     ],
   },
   {
@@ -1117,6 +1225,12 @@ export const guides: Guide[] = [
         blurb: "A gentle, simple routine with ceramides and a mineral sunscreen for reactive skin.",
       },
     ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
+    ],
   },
   {
     slug: "benzoyl-peroxide-and-retinol",
@@ -1199,6 +1313,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A clean routine for breakout-prone skin that reacts to harsh formulas.",
       },
+    ],
+    relatedGuides: [
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "retinol-routine-for-beginners", label: "How to start a retinol routine" },
+      { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
+      { slug: "retinol-vs-bakuchiol", label: "Retinol vs bakuchiol" },
     ],
   },
   {
@@ -1283,6 +1403,12 @@ export const guides: Guide[] = [
         title: "The Nourishing Glow",
         blurb: "A richer routine with ceramides and a retinol alternative for dry, mature skin.",
       },
+    ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
     ],
   },
   {
@@ -1370,6 +1496,12 @@ export const guides: Guide[] = [
         blurb: "Oil-free products including a mineral sunscreen option that works for acne-prone skin.",
       },
     ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+    ],
   },
   {
     slug: "best-cleanser-for-oily-acne-prone-skin",
@@ -1452,6 +1584,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A clean, probiotic-powered routine for breakout-prone skin that reacts to harsh formulas.",
       },
+    ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
     ],
   },
   {
@@ -1536,6 +1674,12 @@ export const guides: Guide[] = [
         title: "The Everyday Glow",
         blurb: "A simple, hydrating routine for skin that is mostly balanced.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
     ],
   },
   {
@@ -1622,6 +1766,13 @@ export const guides: Guide[] = [
         blurb: "Hyaluronic acid, vitamin C, retinol, and a heavier cream for dry, mature skin.",
       },
     ],
+    relatedGuides: [
+      { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+      { slug: "best-hyaluronic-acid-serum", label: "Best hyaluronic acid serum" }
+    ],
   },
   {
     slug: "skincare-routine-in-your-20s-drugstore",
@@ -1704,6 +1855,12 @@ export const guides: Guide[] = [
         title: "The Breakout Fighter",
         blurb: "A drugstore acne routine with salicylic acid, niacinamide, oil-free moisturizer, and SPF.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -1806,6 +1963,12 @@ export const guides: Guide[] = [
         title: "The Smart Start",
         blurb: "A drugstore four-step alternative if you want to keep spend lower before adding an essence.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -1935,8 +2098,15 @@ export const guides: Guide[] = [
         blurb: "A mineral-sunscreen path if chemical-filter Korean SPFs are too reactive for you.",
       },
     ],
-  }
-,
+    relatedGuides: [
+      { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
+      { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
+      { slug: "korean-skincare-routine-for-beginners", label: "Korean skincare routine for beginners" },
+      { slug: "supergoop-unseen-sunscreen-for-oily-skin", label: "Supergoop Unseen for oily skin" },
+    ],
+
+    
+  },
   {
     slug: "how-to-patch-test-skincare",
     title: "How to patch test skincare",
@@ -2037,6 +2207,12 @@ export const guides: Guide[] = [
         blurb: "A simple four-step set once you know which basics your skin accepts.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
+    ],
   },
   {
     slug: "how-to-layer-niacinamide-and-vitamin-c",
@@ -2133,6 +2309,12 @@ export const guides: Guide[] = [
         title: "The Spot Eraser",
         blurb: "A brightening-leaning set when uneven tone is the main reason you are layering actives.",
       },
+    ],
+    relatedGuides: [
+      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
+      { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
+      { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
     ],
   },
   {
@@ -2235,6 +2417,12 @@ export const guides: Guide[] = [
         blurb: "A minimal base routine once your skin is calm enough for simple steps.",
       },
     ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+    ],
   },
   {
     slug: "glow-recipe-watermelon-niacinamide-routine",
@@ -2329,6 +2517,12 @@ export const guides: Guide[] = [
         title: "The Smart Start",
         blurb: "A simpler path with budget niacinamide if Dew Drops are not the right fit.",
       },
+    ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
     ],
   },
   {
@@ -2443,9 +2637,14 @@ export const guides: Guide[] = [
         blurb: "An oil-conscious routine if you need breakout support around your SPF choice.",
       },
     ],
-  }
+    relatedGuides: [
+      { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
+      { slug: "supergoop-unseen-vs-la-roche-posay-anthelios", label: "Supergoop Unseen vs Anthelios" },
+      { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
+      { slug: "oily-skin-routine", label: "Oily skin routine" },
+    ],
 
-,
+  },
   {
     slug: "winter-skincare-routine-for-dry-skin",
     title: "Winter skincare routine for dry skin",
@@ -2573,6 +2772,12 @@ export const guides: Guide[] = [
         title: "The Everyday Glow",
         blurb: "A MISSHA-leaning hydrating set if you want essence plus cream for cold weather.",
       },
+    ],
+    relatedGuides: [
+      { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
+      { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
+      { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
     ],
   },
   {
@@ -2711,6 +2916,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A lighter clean routine that already includes Glow Recipe Pink Juice moisturizer.",
       },
+    ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
     ],
   },
   {
@@ -2860,6 +3071,13 @@ export const guides: Guide[] = [
         blurb: "Keep new breakouts down while you work on leftover marks.",
       },
     ],
+    relatedGuides: [
+      { slug: "dark-spots-routine", label: "A skincare routine for dark spots" },
+      { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
+      { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
+      { slug: "how-to-get-rid-of-melasma-at-home", label: "How to get rid of melasma at home" },
+      { slug: "best-eye-cream-for-dark-circles", label: "Best eye cream for dark circles" }
+    ],
   },
   {
     slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne",
@@ -3008,6 +3226,13 @@ export const guides: Guide[] = [
         blurb: "A gentler clean acne path if stronger drugstore formulas feel too harsh.",
       },
     ],
+    relatedGuides: [
+      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
+      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
+      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
+      { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
+      { slug: "best-benzoyl-peroxide-cleanser-for-beginners", label: "Best benzoyl peroxide cleanser for beginners" }
+    ],
   },
   {
     slug: "how-to-use-missha-first-essence",
@@ -3155,6 +3380,12 @@ export const guides: Guide[] = [
         blurb: "A richer clean routine if dry skin needs more than an essence-and-gel approach.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "cerave-vs-la-roche-posay-moisturizer",
@@ -3273,6 +3504,12 @@ export const guides: Guide[] = [
         blurb: "A short routine aimed at reactive skin that still needs daily moisture.",
       },
     ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+    ],
   },
   {
     slug: "paulas-choice-bha-vs-ordinary-salicylic-acid",
@@ -3390,6 +3627,12 @@ export const guides: Guide[] = [
         title: "The Gentle Clarifier",
         blurb: "A routine that already uses The Ordinary salicylic acid in the treatment slot.",
       },
+    ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -3513,6 +3756,12 @@ export const guides: Guide[] = [
         blurb: "An oily-skin routine where daily SPF still has to feel wearable.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "glow-recipe-dew-drops-vs-ordinary-niacinamide",
@@ -3635,6 +3884,12 @@ export const guides: Guide[] = [
         title: "The Radiance Booster",
         blurb: "A combination-friendly routine when dullness and uneven tone are also in play.",
       },
+    ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
     ],
   },
   {
@@ -3788,6 +4043,12 @@ export const guides: Guide[] = [
         title: "The Smart Start",
         blurb: "A simple base routine if you want fewer steps while you learn vitamin C.",
       },
+    ],
+    relatedGuides: [
+      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
+      { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
+      { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
     ],
   },
   {
@@ -3958,6 +4219,12 @@ export const guides: Guide[] = [
         blurb: "A clean mid-range path with Unseen SPF for daytime wear.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "bakuchiol-skincare-routine-for-beginners",
@@ -4126,6 +4393,12 @@ export const guides: Guide[] = [
         blurb: "A shorter reactive-skin path if you need to calm down before any night serum.",
       },
     ],
+    relatedGuides: [
+      { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
+      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
   },
   {
     slug: "azelaic-acid-vs-niacinamide-for-redness",
@@ -4291,6 +4564,12 @@ export const guides: Guide[] = [
         blurb: "When breakouts and congestion travel with redness concerns.",
       },
     ],
+    relatedGuides: [
+      { slug: "oily-skin-routine", label: "A skincare routine for oily skin" },
+      { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
+      { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
+      { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
+    ],
   },
   {
     slug: "retinol-vs-bakuchiol",
@@ -4455,6 +4734,12 @@ export const guides: Guide[] = [
         blurb: "A richer aging-focused routine when dryness is part of the picture.",
       },
     ],
+    relatedGuides: [
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+      { slug: "retinol-routine-for-beginners", label: "How to start a retinol routine" },
+      { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
+      { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol" },
+    ],
   },
   {
     slug: "cerave-vs-cetaphil-cleanser",
@@ -4617,6 +4902,12 @@ export const guides: Guide[] = [
         title: "The Breakout Fighter",
         blurb: "When oily, breakout-prone skin still needs a cleanser that does not strip.",
       },
+    ],
+    relatedGuides: [
+      { slug: "sensitive-skin-routine", label: "A skincare routine for skin that reacts easily" },
+      { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
+      { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
+      { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
     ],
   },
   {
@@ -7473,6 +7764,7 @@ export const guides: Guide[] = [
       { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
       { slug: "how-to-use-paulas-choice-2-percent-bha", label: "How to use Paula's Choice 2% BHA" },
       { slug: "paulas-choice-bha-vs-ordinary-salicylic-acid", label: "Paula's Choice BHA vs Ordinary salicylic acid" },
+      { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" }
     ],
   },
   {
@@ -8045,6 +8337,7 @@ export const guides: Guide[] = [
       { slug: "dry-skin-routine", label: "Dry skin routine" },
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "cerave-vs-la-roche-posay-moisturizer", label: "CeraVe vs La Roche-Posay moisturizer" },
+      { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" }
     ],
   },
   {
