@@ -4,6 +4,7 @@ import { useEffect, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import { trackCustomEvent } from "@/lib/pixel";
 import { answersFromRoutine, loadQuizAnswers } from "@/lib/quiz-session";
+import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import type { RoutineProfile, SkinConcern, SkinType } from "@/types";
 import ProductCard from "./ProductCard";
 import SaveRoutine from "./SaveRoutine";
@@ -173,9 +174,15 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
           href={firstProductUrl}
           target="_blank"
           rel="sponsored noopener noreferrer"
-          onClick={() =>
-            trackCustomEvent("StickyBarClick", { routine_id: routine.id })
-          }
+          onClick={() => {
+            trackCustomEvent("StickyBarClick", { routine_id: routine.id });
+            if (firstProductUrl !== "#") {
+              trackAffiliateClick({
+                url: firstProductUrl,
+                page: `/routines/${routine.id}`,
+              });
+            }
+          }}
           className="block w-full text-center px-6 py-3 rounded-xl bg-primary text-white font-semibold hover:bg-primary-dark transition-colors shadow-lg"
         >
           Shop step 1 — {routine.products[0]?.name ?? "your cleanser"}

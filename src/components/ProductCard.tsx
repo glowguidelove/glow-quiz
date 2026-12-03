@@ -1,15 +1,9 @@
 "use client";
 
-import { track } from "@vercel/analytics";
 import { AFFILIATE_REL } from "@/lib/affiliate";
 import { trackCustomEvent } from "@/lib/pixel";
-import { trackAffiliateClick } from "@/lib/gtag";
+import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import type { Product } from "@/types";
-
-function asinFromAmazonUrl(url: string): string | null {
-  const match = url.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
-  return match?.[1] ?? null;
-}
 
 interface ProductCardProps {
   product: Product;
@@ -18,7 +12,7 @@ interface ProductCardProps {
 }
 
 function retailerFromUrl(url: string): string {
-  if (url.includes("amazon.com")) return "Amazon";
+  if (url.includes("amazon.com") || url.includes("amazon.ca")) return "Amazon";
   if (url.includes("paulaschoice.com") || url.includes("anrdoezrs.net")) {
     return "Paula's Choice";
   }
@@ -42,6 +36,8 @@ export default function ProductCard({
   stepNumber,
   routineId,
 }: ProductCardProps) {
+  const page = `/routines/${routineId}`;
+
   const trackClick = (url: string) => {
     trackCustomEvent("ProductClick", {
       product_name: product.name,
@@ -52,22 +48,7 @@ export default function ProductCard({
       retailer: retailerFromUrl(url),
     });
 
-    trackAffiliateClick({
-      product: product.name,
-      brand: product.brand,
-      retailer: retailerFromUrl(url),
-      page: `/routines/${routineId}`,
-      routine_id: routineId,
-      price: product.price,
-    });
-
-    const asin = asinFromAmazonUrl(url);
-    if (asin) {
-      track("affiliate_click", {
-        asin,
-        page: `/routines/${routineId}`,
-      });
-    }
+    trackAffiliateClick({ url, page });
   };
 
   const stepColors: Record<string, string> = {
@@ -82,7 +63,9 @@ export default function ProductCard({
   };
 
   const colorClass = stepColors[product.step] ?? "bg-border text-muted";
-  const primaryIsAmazon = product.affiliateUrl.includes("amazon.com");
+  const primaryIsAmazon =
+    product.affiliateUrl.includes("amazon.com") ||
+    product.affiliateUrl.includes("amazon.ca");
   const showAmazonSecondary =
     Boolean(product.amazonUrl) &&
     !primaryIsAmazon &&

@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { AFFILIATE_REL, awinSolviUrl } from "@/lib/affiliate";
-import { trackAffiliateClick } from "@/lib/gtag";
+import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 
 type SolviCtaProps = {
   /** Path used in affiliate_click analytics (e.g. /quiz/results or /guides/…) */
@@ -29,7 +29,6 @@ function getServerSnapshot(): boolean {
 
 export default function SolviCta({
   page,
-  routineId,
   compact = false,
 }: SolviCtaProps) {
   const visible = useSyncExternalStore(
@@ -39,14 +38,7 @@ export default function SolviCta({
   );
 
   const handleClick = () => {
-    trackAffiliateClick({
-      product: "Solvi AI skin analysis",
-      brand: "Solvi",
-      retailer: "Solvi",
-      page,
-      routine_id: routineId,
-      price: "free",
-    });
+    trackAffiliateClick({ url: SOLVI_URL, page });
   };
 
   if (!visible) return null;

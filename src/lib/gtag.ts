@@ -62,29 +62,6 @@ export function trackEmailSignup(context: string): void {
 }
 
 /**
- * Track affiliate link click event
- */
-export function trackAffiliateClick(params: {
-  product: string;
-  brand: string;
-  retailer: string;
-  page: string;
-  routine_id?: string;
-  price?: string;
-}): void {
-  trackGaEvent("affiliate_click", {
-    event_category: "monetization",
-    event_label: "affiliate_link_clicked",
-    product_name: params.product,
-    product_brand: params.brand,
-    retailer: params.retailer,
-    page_path: params.page,
-    routine_id: params.routine_id ?? "unknown",
-    product_price: params.price ?? "unknown",
-  });
-}
-
-/**
  * Track share of a public quiz result card
  */
 export function trackShareResult(params: {
