@@ -1,0 +1,86 @@
+{
+  "generated": "2026-12-04",
+  "note": "Second Pinterest pin designs for the 10 strongest guides. Existing first pins are unchanged. Images are 1000×1500, 256-color PNG.",
+  "pins": [
+    {
+      "slug": "acne-skincare-routine",
+      "layout": "checklist",
+      "theme": "sage",
+      "headline": "Keep the acne routine short",
+      "url": "https://www.glowguide.love/guides/acne-skincare-routine",
+      "image": "acne-skincare-routine-2.png"
+    },
+    {
+      "slug": "how-to-patch-test-skincare",
+      "layout": "timeline",
+      "theme": "gold",
+      "headline": "Patch test in 48 hours",
+      "url": "https://www.glowguide.love/guides/how-to-patch-test-skincare",
+      "image": "how-to-patch-test-skincare-2.png"
+    },
+    {
+      "slug": "how-to-calm-irritated-red-skin",
+      "layout": "stat",
+      "theme": "mist",
+      "headline": "A short plan for irritated red skin",
+      "url": "https://www.glowguide.love/guides/how-to-calm-irritated-red-skin",
+      "image": "how-to-calm-irritated-red-skin-2.png"
+    },
+    {
+      "slug": "dehydrated-oily-skin-routine",
+      "layout": "question",
+      "theme": "berry",
+      "headline": "Oily but tight?",
+      "url": "https://www.glowguide.love/guides/dehydrated-oily-skin-routine",
+      "image": "dehydrated-oily-skin-routine-2.png"
+    },
+    {
+      "slug": "niacinamide-routine",
+      "layout": "soft",
+      "theme": "peach",
+      "headline": "How to use niacinamide",
+      "url": "https://www.glowguide.love/guides/niacinamide-routine",
+      "image": "niacinamide-routine-2.png"
+    },
+    {
+      "slug": "sunscreen-for-acne-prone-skin",
+      "layout": "mythfact",
+      "theme": "rose",
+      "headline": "Sunscreen myths for breakout-prone skin",
+      "url": "https://www.glowguide.love/guides/sunscreen-for-acne-prone-skin",
+      "image": "sunscreen-for-acne-prone-skin-2.png"
+    },
+    {
+      "slug": "retinol-routine-for-beginners",
+      "layout": "spotlight",
+      "theme": "sage",
+      "headline": "How often to start retinol",
+      "url": "https://www.glowguide.love/guides/retinol-routine-for-beginners",
+      "image": "retinol-routine-for-beginners-2.png"
+    },
+    {
+      "slug": "best-tinted-sunscreen",
+      "layout": "soft",
+      "theme": "mist",
+      "headline": "Tinted SPF is not foundation",
+      "url": "https://www.glowguide.love/guides/best-tinted-sunscreen",
+      "image": "best-tinted-sunscreen-2.png"
+    },
+    {
+      "slug": "best-hydrating-toner-for-dry-skin",
+      "layout": "versus",
+      "theme": "peach",
+      "headline": "Hydrating toner or an exfoliant?",
+      "url": "https://www.glowguide.love/guides/best-hydrating-toner-for-dry-skin",
+      "image": "best-hydrating-toner-for-dry-skin-2.png"
+    },
+    {
+      "slug": "best-acne-spot-treatment",
+      "layout": "bold",
+      "theme": "gold",
+      "headline": "How to choose a spot treatment",
+      "url": "https://www.glowguide.love/guides/best-acne-spot-treatment",
+      "image": "best-acne-spot-treatment-2.png"
+    }
+  ]
+}

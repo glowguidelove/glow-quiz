@@ -1,0 +1,198 @@
+{
+  "_note": "Second-pin variants only. Loaded by make_pins.py --variant 2. Does not change first pins or pins-manifest.json. Copy is quoted or closely paraphrased from the live guide text.",
+  "acne-skincare-routine": {
+    "layout": "checklist",
+    "theme": "sage",
+    "title": "Keep the acne routine short",
+    "subtitle": "One cleanser, one leave-on exfoliant, a light moisturizer, and sunscreen every morning",
+    "highlight": "short",
+    "eyebrow": "Acne",
+    "badge": "4 steps",
+    "list_label": "The short routine",
+    "groups": [
+      {
+        "label": "Morning",
+        "items": [
+          "Rinse or a gentle cleanser, then niacinamide if oil and pores are the issue",
+          "Oil-free moisturizer, then a sunscreen that does not clog pores"
+        ]
+      },
+      {
+        "label": "Night",
+        "items": [
+          "Cleanse, then a leave-on BHA a few nights a week",
+          "Skip physical scrubs and stacking several strong acids"
+        ]
+      }
+    ]
+  },
+  "how-to-patch-test-skincare": {
+    "layout": "timeline",
+    "theme": "gold",
+    "title": "Patch test in 48 hours",
+    "subtitle": "One product, one spot, then check twice before the whole face",
+    "highlight": "48 hours",
+    "eyebrow": "Patch testing",
+    "timeline": [
+      [
+        "Hour 0",
+        "Wash the test area, dry, and apply a pea-size amount of only the new product",
+        ""
+      ],
+      [
+        "Hour 1",
+        "Immediate sharp pain is a fail. Wipe off and stop.",
+        ""
+      ],
+      [
+        "Hour 24",
+        "Look for redness, itch, swelling, or bumps",
+        ""
+      ],
+      [
+        "Hour 48",
+        "Check again before you call it a pass",
+        ""
+      ]
+    ]
+  },
+  "how-to-calm-irritated-red-skin": {
+    "layout": "stat",
+    "theme": "mist",
+    "title": "A short plan for irritated red skin",
+    "subtitle": "",
+    "highlight": "irritated",
+    "eyebrow": "Sensitive skin",
+    "stat": {
+      "value": "3–7",
+      "unit": "days on a calm-only routine",
+      "context": "Cleanser, moisturizer, and SPF only. Add nothing else until sting-free days stack up."
+    }
+  },
+  "dehydrated-oily-skin-routine": {
+    "layout": "question",
+    "theme": "berry",
+    "title": "Oily but tight?",
+    "subtitle": "",
+    "highlight": "tight",
+    "eyebrow": "Dehydrated oily",
+    "question": {
+      "chip": "The short answer",
+      "answer": "That can be dehydrated oily skin: a lack of water, not oil. The fix is not stronger cleansers or skipping moisturizer. It is gentle hydration without a heavy cream."
+    }
+  },
+  "niacinamide-routine": {
+    "layout": "soft",
+    "theme": "peach",
+    "title": "How to use niacinamide",
+    "subtitle": "A few drops on clean skin, morning and night, under moisturizer",
+    "highlight": "niacinamide",
+    "eyebrow": "Niacinamide",
+    "art": "dropper",
+    "list_label": "The method",
+    "badge": "3 steps",
+    "bullets": [
+      "After cleansing, apply a few drops and wait until it is dry before moisturizer",
+      "It pairs with sunscreen in the morning and with a plain moisturizer at night",
+      "If it itches, use it once a day or a lower strength. Itching is a reason to stop."
+    ]
+  },
+  "sunscreen-for-acne-prone-skin": {
+    "layout": "mythfact",
+    "theme": "rose",
+    "title": "Sunscreen myths for breakout-prone skin",
+    "subtitle": "",
+    "highlight": "breakout-prone",
+    "eyebrow": "Sunscreen",
+    "myth": {
+      "myth": "Skip SPF when you're breaking out",
+      "fact": "A breakout routine without sunscreen is half a routine. Several of the treatments that help acne also make the sun do more damage."
+    }
+  },
+  "retinol-routine-for-beginners": {
+    "layout": "spotlight",
+    "theme": "sage",
+    "title": "How often to start retinol",
+    "subtitle": "",
+    "highlight": "retinol",
+    "eyebrow": "Retinol",
+    "art": "dropper",
+    "spotlight": {
+      "name": "Retinol",
+      "category": "Retinoid",
+      "does": "Start twice a week at night. Keep the rest of the routine boring. Sunscreen is not optional in the morning.",
+      "fine": [
+        "Moisturizer",
+        "Morning SPF",
+        "Niacinamide"
+      ],
+      "care": [
+        "Strong acids",
+        "Vitamin C same week",
+        "Every night at first"
+      ]
+    }
+  },
+  "best-tinted-sunscreen": {
+    "layout": "soft",
+    "theme": "mist",
+    "title": "Tinted SPF is not foundation",
+    "subtitle": "Tint reduces white cast on many mineral formulas. It is still sunscreen first.",
+    "highlight": "foundation",
+    "eyebrow": "Sunscreen",
+    "art": "sun",
+    "list_label": "What to know",
+    "badge": "3 tips",
+    "bullets": [
+      "Tint reduces white cast on many mineral formulas — it is not foundation coverage",
+      "Look for broad spectrum SPF 30 or higher labeled for the face",
+      "If chemical filters sting, lean mineral-tinted rather than skipping SPF"
+    ]
+  },
+  "best-hydrating-toner-for-dry-skin": {
+    "layout": "versus",
+    "theme": "peach",
+    "title": "Hydrating toner or an exfoliant?",
+    "subtitle": "",
+    "highlight": "Hydrating",
+    "eyebrow": "Toners",
+    "versus": {
+      "mode": "compare",
+      "left": {
+        "label": "Option A",
+        "name": "Hydrating",
+        "tier": 0,
+        "points": [
+          "Look for glycerin, hyaluronic acid, or panthenol",
+          "Essence textures count for many routines",
+          "Apply on damp skin, then seal with moisturizer"
+        ]
+      },
+      "right": {
+        "label": "Option B",
+        "name": "Exfoliating",
+        "tier": 0,
+        "points": [
+          "AHA toners are a different job",
+          "Skip glycolic until dryness and flaking are gone",
+          "Witch hazel astringents are not hydrating toners"
+        ]
+      }
+    }
+  },
+  "best-acne-spot-treatment": {
+    "layout": "bold",
+    "theme": "gold",
+    "title": "How to choose a spot treatment",
+    "subtitle": "Leave-on contact time matters more than a harsh wash-off scrub",
+    "highlight": "spot treatment",
+    "eyebrow": "Acne",
+    "badge": "4 tips",
+    "beats": [
+      "Leave-on contact time matters more than a harsh wash-off scrub",
+      "Salicylic acid suits clogged spots; azelaic can suit red, mark-prone spots",
+      "Do not stack a spot treatment, a strong retinoid, and leave-on BHA the same night",
+      "A quiet moisturizer and morning SPF keep the plan wearable"
+    ]
+  }
+}
