@@ -34,6 +34,73 @@ export function amazonCaUrl(asin: string): string {
   return `https://www.amazon.ca/dp/${asin}?tag=${AMAZON_CA_TAG}`;
 }
 
+/** Pull a 10-character ASIN from an Amazon product URL when present. */
+export function extractAmazonAsin(url: string): string | null {
+  const match = url.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+  return match ? match[1].toUpperCase() : null;
+}
+
+/**
+ * US Amazon ASINs that do not have a reliable Amazon.ca buy box.
+ * Map each to a working Canadian shopping option (same ASIN on .ca when
+ * verified, otherwise CJ / Awin / brand site).
+ *
+ * Verified Dec 2026:
+ * - B09NM9TFF2 CeraVe Resurfacing Retinol — sells on Amazon.ca (same ASIN)
+ * - B07HZWXGJ7 Paula's Choice CLEAR Oil-Free Moisturizer — .ca 404 → CJ
+ * - B0GZSP8VR3 MISSHA Glow Weightless Priming SPF — .ca 404 → Awin MISSHA
+ * - B07W5NBTF9 MISSHA Super Aqua Ultra Hyalron Cream — .ca page exists but
+ *   currently unavailable → Awin MISSHA
+ * - B086RGJT4F TULA Protect + Glow SPF 30 — .ca 404 → brand site
+ */
+const AMAZON_CA_OPTIONS: Record<string, { label: string; url: string }> = {
+  B09NM9TFF2: {
+    label: "Amazon.ca",
+    url: `https://www.amazon.ca/dp/B09NM9TFF2?tag=${AMAZON_CA_TAG}`,
+  },
+  B07HZWXGJ7: {
+    label: "Paula's Choice",
+    url: `https://www.anrdoezrs.net/click-${CJ_PUBLISHER_ID}-15259361?sid=${CJ_SUBID}&url=${encodeURIComponent("https://www.paulaschoice.com/clear-oil-free-moisturizer/380.html")}`,
+  },
+  B0GZSP8VR3: {
+    label: "MISSHA",
+    url: `https://www.awin1.com/cread.php?awinmid=94039&awinaffid=${AWIN_PUBLISHER_ID}&ued=${encodeURIComponent("https://www.misshaus.com/products/missha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin")}`,
+  },
+  B07W5NBTF9: {
+    label: "MISSHA",
+    url: `https://www.awin1.com/cread.php?awinmid=94039&awinaffid=${AWIN_PUBLISHER_ID}&ued=${encodeURIComponent("https://www.misshaus.com/products/super-aqua-ultra-hyalron-cream-1")}`,
+  },
+  B086RGJT4F: {
+    label: "TULA",
+    url: "https://tula.com/products/protect-and-glow",
+  },
+};
+
+/**
+ * Canada shopping option for a US Amazon ASIN that was audited as missing a
+ * usable Amazon.ca listing (or that has a confirmed .ca PDP under the same ID).
+ * Returns null when the ASIN is not in the curated map.
+ */
+export function canadaOptionForAsin(
+  asin: string,
+): { label: string; url: string } | null {
+  return AMAZON_CA_OPTIONS[asin.toUpperCase()] ?? null;
+}
+
+/**
+ * If `url` is an amazon.com PDP for a curated ASIN, return the Canada option.
+ * Used by product cards / shop boxes so Canadian visitors are not stuck on a
+ * dead .ca ASIN or a US-only secondary link.
+ */
+export function canadaOptionForAmazonUrl(
+  url: string,
+): { label: string; url: string } | null {
+  if (!url.includes("amazon.com")) return null;
+  const asin = extractAmazonAsin(url);
+  if (!asin) return null;
+  return canadaOptionForAsin(asin);
+}
+
 /**
  * Formats an Awin affiliate URL for Glow Recipe
  * @param productPath - The path to the product on glowrecipe.com

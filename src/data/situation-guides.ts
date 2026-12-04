@@ -97,6 +97,9 @@ export const situationGuides: Guide[] = [
         slug: "winter-skincare-routine-for-dry-skin",
         label: "Winter skincare for dry skin",
       },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
+      { slug: "keratosis-pilaris-routine", label: "Keratosis pilaris routine" },
+      { slug: "best-drugstore-skincare-in-canada", label: "Best drugstore skincare in Canada" },
     ],
     faqs: [
       {
@@ -179,6 +182,12 @@ export const situationGuides: Guide[] = [
         slug: "skincare-routine-for-travel",
         label: "Skincare routine for travel",
       },
+      { slug: "best-cerave-products-for-oily-acne-prone-skin", label: "Best CeraVe for oily acne-prone skin" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary for acne" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
+      { slug: "rough-elbows-and-knees", label: "Rough elbows and knees" },
+      { slug: "boxing-day-skincare-sales-2026", label: "Boxing Day skincare sales 2026" },
     ],
     faqs: [
       {
@@ -261,6 +270,11 @@ export const situationGuides: Guide[] = [
         slug: "skincare-for-hard-water",
         label: "Skincare for hard water",
       },
+      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
+      { slug: "best-sunscreens-you-can-buy-in-canada", label: "Best sunscreens you can buy in Canada" },
+      { slug: "after-christmas-skincare-sales-2026", label: "After-Christmas skincare sales 2026" },
+      { slug: "is-supergoop-unseen-sunscreen-worth-it", label: "Is Supergoop Unseen worth it?" },
+      { slug: "skincare-routine-in-your-40s", label: "Skincare routine in your 40s" },
     ],
     faqs: [
       {
@@ -418,6 +432,12 @@ export const situationGuides: Guide[] = [
         slug: "skincare-for-dry-heated-apartments",
         label: "Skincare for dry heated apartments",
       },
+      { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
+      { slug: "is-cosrx-snail-mucin-worth-it", label: "Is COSRX snail mucin worth it?" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
+      { slug: "perioral-dermatitis-routine", label: "Perioral dermatitis routine" },
+      { slug: "best-la-roche-posay-products-for-sensitive-skin", label: "Best La Roche-Posay for sensitive skin" },
+      { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
     ],
     faqs: [
       {

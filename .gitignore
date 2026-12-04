@@ -49,3 +49,4 @@ next-env.d.ts
 /scripts/pins/content.json
 /scripts/pins/tools/node_modules/
 /scripts/pins/samples-v2/
+__pycache__/

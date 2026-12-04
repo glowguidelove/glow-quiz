@@ -28,6 +28,8 @@ const ITEM_LIST_EYEBROWS = new Set([
   "Gift guide",
   "Valentine's Day",
   "Brand guide",
+  "Canada",
+  "Budget",
 ]);
 
 function guideItemList(

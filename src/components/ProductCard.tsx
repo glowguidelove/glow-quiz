@@ -1,6 +1,9 @@
 "use client";
 
-import { AFFILIATE_REL } from "@/lib/affiliate";
+import {
+  AFFILIATE_REL,
+  canadaOptionForAmazonUrl,
+} from "@/lib/affiliate";
 import { trackCustomEvent } from "@/lib/pixel";
 import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import type { Product } from "@/types";
@@ -70,6 +73,11 @@ export default function ProductCard({
     Boolean(product.amazonUrl) &&
     !primaryIsAmazon &&
     product.amazonUrl !== product.affiliateUrl;
+  const canadaFromPrimary = canadaOptionForAmazonUrl(product.affiliateUrl);
+  const canadaFromSecondary = product.amazonUrl
+    ? canadaOptionForAmazonUrl(product.amazonUrl)
+    : null;
+  const canadaOption = canadaFromPrimary ?? canadaFromSecondary;
 
   return (
     <div className="bg-card rounded-2xl border border-border overflow-hidden hover:shadow-lg transition-shadow duration-300 group">
@@ -133,6 +141,19 @@ export default function ProductCard({
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-foreground border-2 border-border text-sm font-semibold hover:border-primary/40 transition-colors"
             >
               Also on Amazon
+            </a>
+          )}
+          {canadaOption && (
+            <a
+              href={canadaOption.url}
+              target="_blank"
+              rel={AFFILIATE_REL}
+              onClick={() => trackClick(canadaOption.url)}
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-foreground border-2 border-border text-sm font-semibold hover:border-primary/40 transition-colors"
+            >
+              {canadaOption.label === "Amazon.ca"
+                ? "Shop on Amazon.ca"
+                : `Canada: ${canadaOption.label}`}
             </a>
           )}
           {product.dermstoreUrl && (

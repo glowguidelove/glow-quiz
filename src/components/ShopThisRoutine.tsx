@@ -1,6 +1,9 @@
 "use client";
 
-import { AFFILIATE_REL } from "@/lib/affiliate";
+import {
+  AFFILIATE_REL,
+  canadaOptionForAmazonUrl,
+} from "@/lib/affiliate";
 import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import type { GuideShopProduct } from "@/data/guides";
 import { usePathname } from "next/navigation";
@@ -23,6 +26,7 @@ function retailerLabel(url: string): string {
   if (url.includes("dermstore.com") || url.includes("mid=53945")) {
     return "Search Dermstore";
   }
+  if (url.includes("tula.com")) return "Shop TULA";
   return "Shop now";
 }
 
@@ -52,7 +56,15 @@ export default function ShopThisRoutine({
         you pay the same price.
       </p>
       <ul className="mt-4 flex flex-col divide-y divide-border">
-        {shown.map((product) => (
+        {shown.map((product) => {
+          const canadaOption =
+            product.canadaAffiliateUrl
+              ? {
+                  label: retailerLabel(product.canadaAffiliateUrl),
+                  url: product.canadaAffiliateUrl,
+                }
+              : canadaOptionForAmazonUrl(product.affiliateUrl);
+          return (
           <li
             key={`${product.brand}-${product.name}`}
             className="py-3 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2"
@@ -66,23 +78,45 @@ export default function ShopThisRoutine({
               </p>
               <p className="text-sm text-muted leading-snug">{product.reason}</p>
             </div>
-            <a
-              href={product.affiliateUrl}
-              target="_blank"
-              rel={AFFILIATE_REL}
-              className="shrink-0 inline-flex items-center justify-center px-4 py-2 rounded-xl bg-foreground text-white text-sm font-semibold hover:opacity-90 transition-opacity"
-              onClick={() =>
-                trackAffiliateClick({
-                  url: product.affiliateUrl,
-                  page: pathname,
-                  placement: "shop_box",
-                })
-              }
-            >
-              {retailerLabel(product.affiliateUrl)}
-            </a>
+            <div className="shrink-0 flex flex-col sm:items-end gap-2">
+              <a
+                href={product.affiliateUrl}
+                target="_blank"
+                rel={AFFILIATE_REL}
+                className="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-foreground text-white text-sm font-semibold hover:opacity-90 transition-opacity"
+                onClick={() =>
+                  trackAffiliateClick({
+                    url: product.affiliateUrl,
+                    page: pathname,
+                    placement: "shop_box",
+                  })
+                }
+              >
+                {retailerLabel(product.affiliateUrl)}
+              </a>
+              {canadaOption && canadaOption.url !== product.affiliateUrl && (
+                <a
+                  href={canadaOption.url}
+                  target="_blank"
+                  rel={AFFILIATE_REL}
+                  className="inline-flex items-center justify-center px-4 py-2 rounded-xl border border-border text-sm font-semibold text-primary-ink hover:border-primary/40 transition-colors"
+                  onClick={() =>
+                    trackAffiliateClick({
+                      url: canadaOption.url,
+                      page: pathname,
+                      placement: "shop_box_canada",
+                    })
+                  }
+                >
+                  {canadaOption.label.startsWith("Shop")
+                    ? canadaOption.label
+                    : `Canada: ${canadaOption.label}`}
+                </a>
+              )}
+            </div>
           </li>
-        ))}
+          );
+        })}
       </ul>
     </aside>
   );

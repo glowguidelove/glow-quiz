@@ -27,6 +27,7 @@ const CERAVE_PM = amazonUrl("B00365DABC");
 const CERAVE_MINERAL = amazonUrl("B07KL5K96X");
 const CERAVE_VITC = amazonUrl("B07PNCCLD2");
 const CERAVE_RET = amazonUrl("B09NM9TFF2");
+const CERAVE_RET_CA = amazonCaUrl("B09NM9TFF2");
 
 const LRP_TOLERIANE = amazonUrl("B01N9SPQHQ");
 const LRP_EFFACLAR = amazonUrl("B002P3L99G");
@@ -57,7 +58,7 @@ const ELTAMD = amazonUrl("B002MSN3QQ");
 const PANOXYL = amazonUrl("B081KL2QYJ");
 
 const DISCLOSURE =
-  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked), Paula's Choice (CJ), and Dermstore (Rakuten). The price you pay stays the same. We do not invent live prices, star ratings, review counts, or clinical test claims.";
+  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked), Paula's Choice (CJ), and Dermstore (Rakuten). The price you pay stays the same. Check the retailer for live prices and availability.";
 
 function pick(
   category: string,
@@ -140,6 +141,9 @@ export const brandGuides: Guide[] = [
         label: "Is The Ordinary Niacinamide worth it?",
       },
       { slug: "acne-skincare-routine", label: "Acne skincare routine" },
+      { slug: "canadian-skincare-brands", label: "Canadian skincare brands" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "body-and-back-acne-routine", label: "Body and back acne routine" },
     ],
     faqs: [
       {
@@ -305,7 +309,7 @@ export const brandGuides: Guide[] = [
     slug: "best-cerave-products-for-dry-skin",
     title: "Best CeraVe products for dry skin",
     description:
-      "CeraVe picks for dry, tight skin: hydrating cleanser, cream seal, optional PM lotion, and mineral SPF — without invented prices or awards.",
+      "CeraVe picks for dry, tight skin: hydrating cleanser, cream seal, optional PM lotion, and mineral SPF.",
     eyebrow: "Brand guide",
     intro: `CeraVe works for dry skin when you prioritize ceramides and a real cream seal. Keep actives secondary until tightness settles. Cross-link with [skin barrier repair](/guides/skin-barrier-repair-routine) and the [quiz](/quiz).`,
     quickPicks: [
@@ -330,9 +334,9 @@ export const brandGuides: Guide[] = [
         paragraphs: [
           "Cleanse, optional serum on damp skin, cream, then SPF in the morning.",
           "Compare cream vs lighter lotion in [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).",
-          "Use the [routine builder](/tools/routine-builder) if you add retinol later ([CeraVe Resurfacing Retinol](" +
-            CERAVE_RET +
-            ")).",
+          "Use the [routine builder](/tools/routine-builder) if you add retinol later (" +
+            shopLine("CeraVe Resurfacing Retinol", CERAVE_RET, CERAVE_RET_CA) +
+            ").",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -391,7 +395,7 @@ export const brandGuides: Guide[] = [
         paragraphs: [
           `${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)}. Morning and night wash that rinses clean without a ten-ingredient acid cocktail.`,
           `${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)}. Oil-free lotion so you do not skip moisturizer after treatments.`,
-          `${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET)}. A few nights a week after cleanser, before lotion — not with strong acids the same night at first.`,
+          `${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)}. A few nights a week after cleanser, before lotion — not with strong acids the same night at first.`,
           "For clogged pores, add a separate BHA such as Paula's Choice 2% Liquid ([Paula's Choice](" +
             PC_BHA +
             "); [Amazon](" +
@@ -503,6 +507,7 @@ export const brandGuides: Guide[] = [
         slug: "best-moisturizer-for-rosacea-prone-skin",
         label: "Best moisturizer for rosacea-prone skin",
       },
+      { slug: "pregnancy-safe-skincare-routine", label: "Pregnancy-safe skincare routine" },
     ],
     faqs: [
       {
@@ -642,6 +647,7 @@ export const brandGuides: Guide[] = [
         slug: "body-and-back-acne-routine",
         label: "Body and back acne routine",
       },
+      { slug: "teen-skincare-routine", label: "Teen skincare routine" },
     ],
     faqs: [
       {
@@ -731,7 +737,7 @@ export const brandGuides: Guide[] = [
     slug: "best-drugstore-brands-for-sensitive-skin",
     title: "Best drugstore brands for sensitive skin",
     description:
-      "A practical drugstore map for sensitive skin: CeraVe, La Roche-Posay, Vanicream, and Neutrogena — what each brand is for, with product examples and no fake ratings.",
+      "A practical drugstore map for sensitive skin: CeraVe, La Roche-Posay, Vanicream, and Neutrogena — what each brand is for, with product examples.",
     eyebrow: "Brand guide",
     intro: `Sensitive skin usually needs fragrance-free basics from a few reliable drugstore brands — not twelve new serums. Here is how CeraVe, La Roche-Posay, Vanicream, and Neutrogena typically fit, with links to deeper brand pages and the [quiz](/quiz).`,
     quickPicks: [
@@ -785,6 +791,11 @@ export const brandGuides: Guide[] = [
         slug: "best-gentle-cleanser-for-sensitive-skin",
         label: "Best gentle cleanser for sensitive skin",
       },
+      { slug: "best-drugstore-skincare-in-canada", label: "Best drugstore skincare in Canada" },
+      { slug: "best-sunscreens-you-can-buy-in-canada", label: "Best sunscreens you can buy in Canada" },
+      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
+      { slug: "pregnancy-safe-skincare-routine", label: "Pregnancy-safe skincare routine" },
+      { slug: "is-la-roche-posay-toleriane-worth-it", label: "Is Toleriane worth it?" },
     ],
     faqs: [
       {

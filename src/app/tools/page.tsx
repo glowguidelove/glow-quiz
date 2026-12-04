@@ -35,6 +35,25 @@ export default function ToolsHubPage() {
         </h1>
         <p className="mt-4 text-lg text-foreground/80 leading-relaxed">
           Quick utilities to build a calmer routine — no account, no paywall.
+          Prefer a written plan first? Try a{" "}
+          <Link
+            href="/guides/skincare-routine-under-50"
+            className="font-semibold text-primary-ink hover:underline"
+          >
+            budget under-$50 routine
+          </Link>
+          , browse{" "}
+          <Link href="/brands" className="font-semibold text-primary-ink hover:underline">
+            brand guides
+          </Link>
+          , or read{" "}
+          <Link
+            href="/guides/skincare-for-hard-water"
+            className="font-semibold text-primary-ink hover:underline"
+          >
+            skincare for hard water
+          </Link>
+          .
         </p>
 
         <ContentCardGrid
