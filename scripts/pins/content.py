@@ -1,6 +1,6 @@
 """Turn the glow-quiz repo data (extracted to content.json) into PinSpec records, one per pin.
 
-Sources (see tools/extract_content.mjs):  guides.ts  gift-guides.ts (merged into guides)  dupes.ts  products.ts (routineProfiles)  ingredient-conflicts.ts
+Sources (see tools/extract_content.mjs):  guides.ts  gift-guides.ts and newyear-guides.ts (merged into guides)  dupes.ts  dupes-batch2.ts (merged into dupes)  products.ts (routineProfiles)  ingredient-conflicts.ts
 Copy is mined from the live page text (never invented). Curated additions live in pin-overrides.json.
 The pore-clogging-checker tool page is a first-class PinSpec in build_all (not in the TS catalogs).
 """
@@ -207,7 +207,9 @@ def parse_picks(g: dict) -> list[tuple[str, str]]:
     out: list[tuple[str, str]] = []
     for s in g.get("sections", []):
         h = s["heading"]
-        if re.search(r"who each pick", h, re.I) or not re.search(r"\bpicks?\b|alternatives|options", h, re.I):
+        if re.search(r"who each pick|affiliate disclosure", h, re.I):
+            continue
+        if not re.search(r"\bpicks?\b|alternatives|options|(^|\b)gifts?\b", h, re.I):
             continue
         for p in s["paragraphs"]:
             p = clean(p)
@@ -248,7 +250,7 @@ def art_for(slug: str, title: str) -> str:
 
 
 _STOPWORDS = {"the", "and", "for", "your", "with", "how", "best", "what", "why", "can", "you", "use", "skin", "skincare", "routine", "guide", "vs", "to", "a", "an", "of", "in", "on", "do", "does", "is", "are", "my", "after", "need", "ideas"}
-HILITE_PRI = ["under $25", "under $50", "oily", "dry", "sensitive", "acne-prone", "combination", "rosacea-prone", "dark spots", "redness", "beginners", "double", "dupe", "toner", "retinol", "niacinamide", "azelaic acid", "vitamin C", "sunscreen", "moisturizer", "cleanser", "serum", "purging", "layer", "patch test", "winter", "korean", "barrier", "gifts", "gift"]
+HILITE_PRI = ["under $15", "under $25", "under $50", "oily", "dry", "sensitive", "acne-prone", "combination", "rosacea-prone", "dark spots", "redness", "beginners", "double", "dupe", "toner", "retinol", "niacinamide", "azelaic acid", "vitamin C", "sunscreen", "moisturizer", "cleanser", "serum", "purging", "layer", "patch test", "winter", "korean", "barrier", "gifts", "gift"]
 
 
 def pick_highlight(title: str, kind: str) -> str:
@@ -352,7 +354,7 @@ def derive_dupe(d: dict) -> PinSpec:
     slug = d["slug"]
     orig = d["originalName"]
     sec_orig = find_section(d, r"what the original")
-    sec_alt = find_section(d, r"cheaper alternatives")
+    sec_alt = find_section(d, r"cheaper.{0,40}alternatives|\balternatives\b")
     alts = []
     for p in (sec_alt or {"paragraphs": []})["paragraphs"]:
         c = clean(p)

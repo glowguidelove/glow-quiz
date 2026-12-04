@@ -102,5 +102,122 @@
   "skincare-gifts-for-him": {
     "layout": "soft",
     "theme": "mist"
+  },
+  "new-year-skincare-reset": {
+    "layout": "checklist",
+    "theme": "sage",
+    "art": "jar",
+    "list_label": "The reset routine",
+    "badge": "4 steps",
+    "groups": [
+      {
+        "label": "Morning",
+        "items": [
+          "Rinse or a gentle cleanser if you feel oily",
+          "Moisturizer on damp skin, then SPF 30+"
+        ]
+      },
+      {
+        "label": "Night",
+        "items": [
+          "Cleanse once, then moisturize",
+          "Skip retinoids, acids, strong vitamin C, and scrubs"
+        ]
+      }
+    ]
+  },
+  "post-holiday-skin-recovery": {
+    "layout": "stat",
+    "theme": "peach",
+    "stat": {
+      "value": "3–7",
+      "unit": "days to recover",
+      "context": "Gentle cleanser, barrier moisture, daytime SPF, and a slow return to actives"
+    }
+  },
+  "winter-skin-barrier-repair": {
+    "layout": "timeline",
+    "theme": "mist",
+    "timeline": [
+      [
+        "Pause actives",
+        "Stop retinoids, leave-on acids, strong vitamin C, and scrubs until moisturizer feels comfortable again.",
+        ""
+      ],
+      [
+        "Rebuild basics",
+        "Gentle cleanse, ceramide cream on damp skin, comfortable SPF. Optional ointment on cracks at night.",
+        ""
+      ],
+      [
+        "Add back slowly",
+        "Wait until cream alone feels soothing for several days, then add one familiar product.",
+        ""
+      ]
+    ]
+  },
+  "drunk-elephant-lala-retro-dupe": {
+    "layout": "versus",
+    "theme": "rose",
+    "art": "jar"
+  },
+  "sol-de-janeiro-bum-bum-cream-dupe": {
+    "layout": "mythfact",
+    "theme": "gold",
+    "myth": {
+      "myth": "There's a perfect Bum Bum scent dupe",
+      "fact": "If scent is the point, the original is the product. Drugstore creams can match a rich body-cream job, not that fragrance."
+    }
+  },
+  "laneige-lip-sleeping-mask-dupe": {
+    "layout": "soft",
+    "theme": "berry"
+  },
+  "tatcha-dewy-skin-cream-dupe": {
+    "layout": "bold",
+    "theme": "peach"
+  },
+  "summer-fridays-jet-lag-mask-dupe": {
+    "layout": "question",
+    "theme": "mist",
+    "art": "tube",
+    "title": "Can Jet Lag Mask replace moisturizer?",
+    "question": {
+      "answer": "Many people use it as a cream. If it feels too rich by day, use a lighter lotion AM and mask at night.",
+      "chip": "The short answer"
+    }
+  },
+  "glossier-futuredew-dupe": {
+    "layout": "mythfact",
+    "theme": "rose",
+    "myth": {
+      "myth": "Futuredew is a moisturizer",
+      "fact": "It is closer to a finishing oil-serum. Most people still need a separate moisturizer underneath if skin is dry."
+    }
+  },
+  "skinceuticals-phloretin-cf-dupe": {
+    "layout": "spotlight",
+    "theme": "sage",
+    "art": "dropper",
+    "spotlight": {
+      "name": "Phloretin CF",
+      "category": "Antioxidant",
+      "does": "A morning antioxidant serum with L-ascorbic acid, phloretin, and ferulic acid, used under sunscreen.",
+      "fine": [
+        "Daily SPF",
+        "Tolerated vitamin C"
+      ],
+      "care": [
+        "Stinging barriers",
+        "Skipping sunscreen"
+      ]
+    }
+  },
+  "kiehls-ultra-facial-cream-dupe": {
+    "layout": "versus",
+    "theme": "berry",
+    "versus_right": {
+      "label": "3 cheaper swaps"
+    }
   }
 }

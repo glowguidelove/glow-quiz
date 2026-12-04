@@ -1,4 +1,5 @@
 import { giftGuides } from "@/data/gift-guides";
+import { newYearGuides } from "@/data/newyear-guides";
 
 export interface GuideRoutineLink {
   id: string;
@@ -483,7 +484,7 @@ export const guides: Guide[] = [
       "The morning and night order for fine lines: vitamin C or a retinoid, a cream, and sunscreen. Not a ten-step shelf.",
     eyebrow: "Anti-aging",
     intro:
-      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Shoppers over 40 who want a true beginner bottle can start with the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic. Prestige-to-drugstore peptide and vitamin C context: [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe) and [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
+      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Shoppers over 40 who want a true beginner bottle can start with the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic. Prestige-to-drugstore peptide and vitamin C context: [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe), [Drunk Elephant Lala Retro dupe](/dupes/drunk-elephant-lala-retro-dupe), [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe), and [SkinCeuticals Phloretin CF dupe](/dupes/skinceuticals-phloretin-cf-dupe).",
     sections: [
       {
         heading: "Morning and night",
@@ -616,7 +617,7 @@ export const guides: Guide[] = [
       "How to fix a damaged skin barrier: the routine that rebuilds it, the ingredients that help, and how long it takes.",
     eyebrow: "Barrier repair",
     intro:
-      "A damaged barrier shows up as tight skin, stinging products, redness that does not fade, and sudden sensitivity to things that used to work. The fix is not a new serum. It is pulling back to basics: a gentle cleanser, a ceramide-rich moisturizer, and a few weeks of no strong actives. For an acute flare week, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin).ves. This guide walks through the routine that lets your skin rebuild itself. If you are starting from scratch, our quiz can match the rest of your steps. If retinol caused the flare, read [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
+      "A damaged barrier shows up as tight skin, stinging products, redness that does not fade, and sudden sensitivity to things that used to work. The fix is not a new serum. It is pulling back to basics: a gentle cleanser, a ceramide-rich moisturizer, and a few weeks of no strong actives. For an acute flare week, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin). In cold weather specifically, see [winter skin barrier repair](/guides/winter-skin-barrier-repair). This guide walks through the routine that lets your skin rebuild itself. If you are starting from scratch, our quiz can match the rest of your steps. If retinol caused the flare, read [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
     sections: [
       {
         heading: "What a damaged barrier looks like",
@@ -700,9 +701,10 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
+      { slug: "new-year-skincare-reset", label: "New year skincare reset" },
       { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
-      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
       { slug: "makeup-over-red-dry-skin", label: "Makeup over red, dry skin" },
@@ -2777,7 +2779,7 @@ export const guides: Guide[] = [
       "A simple cold-weather routine for dry, tight skin: richer cream, fewer foaming cleansers, and how to keep hyaluronic acid from backfiring in dry air.",
     eyebrow: "Winter dry skin",
     intro:
-      "A winter skincare routine for dry skin is mostly about water loss, not a new ten-step shelf. Cold air, indoor heat, and hot showers strip the barrier. This guide covers a short morning and night flow, what to thicken, what to pause, and product directions that fit dry winter skin without naming unapproved brands. It builds on the same ideas as a year-round dry-skin routine, with heavier textures and slower actives. It is general information, not a diagnosis. If you want a matched set, take the quiz. Rich prestige cream alternatives: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe).",
+      "A winter skincare routine for dry skin is mostly about water loss, not a new ten-step shelf. Cold air, indoor heat, and hot showers strip the barrier. This guide covers a short morning and night flow, what to thicken, what to pause, and product directions that fit dry winter skin without naming unapproved brands. It builds on the same ideas as a year-round dry-skin routine, with heavier textures and slower actives. If products already sting or your barrier feels wrecked, switch to [winter skin barrier repair](/guides/winter-skin-barrier-repair) instead of just buying a richer cream. It is general information, not a diagnosis. If you want a matched set, take the quiz. Rich prestige cream alternatives: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe) and [Kiehl's Ultra Facial Cream dupe](/dupes/kiehls-ultra-facial-cream-dupe).",
     sections: [
       {
         heading: "Why winter makes dry skin worse",
@@ -2905,12 +2907,12 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
+      { slug: "post-holiday-skin-recovery", label: "Post-holiday skin recovery" },
+      { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
       { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
-      { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
-      { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
-
     ],
   },
   {
@@ -2920,7 +2922,7 @@ export const guides: Guide[] = [
       "How to pick one moisturizer when your T-zone is oily and your cheeks are dry, plus gel-cream options that usually work.",
     eyebrow: "Combination moisturizer",
     intro:
-      "The best moisturizer for combination skin is usually one balanced gel-cream used in two amounts, not two unrelated jars. This guide covers what to look for, how to zone application, and honest product directions from brands we can link through Amazon, Glow Recipe, MISSHA, Supergoop, and Dermstore helpers. It complements the broader combination-skin routine guide with a moisturizer-first focus. It is not medical advice. For a full routine match, take the quiz. Water-cream prestige comparisons: [Tatcha Water Cream dupe](/dupes/tatcha-water-cream-dupe).",
+      "The best moisturizer for combination skin is usually one balanced gel-cream used in two amounts, not two unrelated jars. This guide covers what to look for, how to zone application, and honest product directions from brands we can link through Amazon, Glow Recipe, MISSHA, Supergoop, and Dermstore helpers. It complements the broader combination-skin routine guide with a moisturizer-first focus. It is not medical advice. For a full routine match, take the quiz. Water-cream prestige comparisons: [Tatcha Water Cream dupe](/dupes/tatcha-water-cream-dupe). For richer dew on dry cheeks, see [Tatcha Dewy Skin Cream dupe](/dupes/tatcha-dewy-skin-cream-dupe).",
     sections: [
       {
         heading: "What combination skin needs from a cream",
@@ -11556,6 +11558,7 @@ export const guides: Guide[] = [
   },
 
   ...giftGuides,
+  ...newYearGuides,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

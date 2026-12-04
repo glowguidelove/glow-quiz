@@ -1,3 +1,4 @@
+import { dupesBatch2 } from "@/data/dupes-batch2";
 import {
   amazonUrl,
   awinGlowRecipeUrl,
@@ -113,6 +114,7 @@ export const dupes: DupePage[] = [
     ],
     relatedDupes: [
       { slug: "tatcha-water-cream-dupe", label: "Tatcha Water Cream dupe" },
+      { slug: "glossier-futuredew-dupe", label: "Glossier Futuredew dupe" },
       { slug: "supergoop-unseen-sunscreen-dupe", label: "Supergoop Unseen dupe" },
     ],
     relatedGuides: [
@@ -305,6 +307,10 @@ export const dupes: DupePage[] = [
     ],
     relatedDupes: [
       {
+        slug: "drunk-elephant-lala-retro-dupe",
+        label: "Drunk Elephant Lala Retro dupe",
+      },
+      {
         slug: "la-mer-moisturizing-cream-dupe",
         label: "La Mer Moisturizing Cream dupe",
       },
@@ -407,7 +413,11 @@ export const dupes: DupePage[] = [
         slug: "drunk-elephant-protini-dupe",
         label: "Drunk Elephant Protini dupe",
       },
-      { slug: "tatcha-water-cream-dupe", label: "Tatcha Water Cream dupe" },
+      {
+        slug: "kiehls-ultra-facial-cream-dupe",
+        label: "Kiehl's Ultra Facial Cream dupe",
+      },
+      { slug: "tatcha-dewy-skin-cream-dupe", label: "Tatcha Dewy Skin Cream dupe" },
     ],
     relatedGuides: [
       {
@@ -502,6 +512,10 @@ export const dupes: DupePage[] = [
       },
     ],
     relatedDupes: [
+      {
+        slug: "skinceuticals-phloretin-cf-dupe",
+        label: "SkinCeuticals Phloretin CF dupe",
+      },
       {
         slug: "sunday-riley-good-genes-dupe",
         label: "Sunday Riley Good Genes dupe",
@@ -745,6 +759,7 @@ export const dupes: DupePage[] = [
       },
     ],
   },
+  ...dupesBatch2,
 ];
 
 export function getDupe(slug: string): DupePage | undefined {
