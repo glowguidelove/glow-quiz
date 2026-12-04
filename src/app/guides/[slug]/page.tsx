@@ -27,6 +27,7 @@ const ITEM_LIST_EYEBROWS = new Set([
   "Best of 2026",
   "Gift guide",
   "Valentine's Day",
+  "Brand guide",
 ]);
 
 function guideItemList(

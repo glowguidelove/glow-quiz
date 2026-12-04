@@ -537,5 +537,431 @@
         ]
       }
     ]
+  },
+  "brands": {
+    "layout": "soft",
+    "theme": "sage",
+    "eyebrow": "Brands",
+    "title": "Brand guides without the hype stack",
+    "subtitle": "Best-product lists by brand and concern — plus comparisons and honest worth-it pages.",
+    "list_label": "Browse by brand",
+    "cta": "Open Brands →",
+    "bullets": [
+      "The Ordinary shortlists for acne, beginners, dark marks",
+      "CeraVe for dry skin and oily acne-prone skin",
+      "La Roche-Posay, Paula's Choice, COSRX, Inkey",
+      "Drugstore sensitive map plus brand-vs and worth-it links"
+    ],
+    "beats": [
+      "Ordinary",
+      "CeraVe",
+      "Sensitive drugstore",
+      "Worth it?"
+    ]
+  },
+  "best-the-ordinary-products-for-acne": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Brand guide",
+    "title": "Best The Ordinary products for acne",
+    "subtitle": "Keep the stack short: one leave-on treatment, a simple moisturizer, and SPF.",
+    "list_label": "Acne shortlist",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Treat",
+        "items": [
+          "Salicylic Acid 2% Anhydrous Solution for clogged pores",
+          "Niacinamide 10% + Zinc 1% for oil look",
+          "Azelaic Acid Suspension 10% for texture and marks"
+        ]
+      },
+      {
+        "label": "Support",
+        "items": [
+          "Natural Moisturizing Factors + HA",
+          "Skip stacking multiple acids while skin is angry"
+        ]
+      }
+    ]
+  },
+  "best-the-ordinary-products-for-beginners": {
+    "layout": "soft",
+    "theme": "mist",
+    "eyebrow": "Brand guide",
+    "title": "Best The Ordinary products for beginners",
+    "subtitle": "A calm starter set — hydrate, moisturize, then add one active when skin is steady.",
+    "list_label": "Beginner stack",
+    "cta": "See the picks →",
+    "bullets": [
+      "Hyaluronic Acid 2% + B5 on damp skin",
+      "Natural Moisturizing Factors + HA as daily cream",
+      "Niacinamide once skin is comfortable",
+      "Add one active only after a steady base"
+    ],
+    "beats": [
+      "Hydrate",
+      "Moisturize",
+      "Optional niacinamide",
+      "One active later"
+    ]
+  },
+  "best-the-ordinary-products-for-hyperpigmentation": {
+    "layout": "timeline",
+    "theme": "gold",
+    "eyebrow": "Brand guide",
+    "title": "Best The Ordinary products for hyperpigmentation",
+    "subtitle": "Brightening is slow — SPF every morning, then one targeted serum.",
+    "cta": "See the picks →",
+    "timeline": [
+      [
+        "SPF daily",
+        "Morning sunscreen matters more than swapping serums weekly.",
+        ""
+      ],
+      [
+        "One brightener",
+        "Alpha Arbutin 2% + HA or Ascorbyl Glucoside — not both at once.",
+        ""
+      ],
+      [
+        "Night support",
+        "Moisturize; optional azelaic a few nights if skin stays calm.",
+        ""
+      ],
+      [
+        "Photograph monthly",
+        "Marks fade over months — compare in the same light.",
+        ""
+      ]
+    ]
+  },
+  "best-cerave-products-for-dry-skin": {
+    "layout": "checklist",
+    "theme": "sage",
+    "eyebrow": "Brand guide",
+    "title": "Best CeraVe products for dry skin",
+    "subtitle": "Ceramide cream, gentle cleanse, and a mineral SPF — drugstore barrier basics.",
+    "list_label": "Dry-skin kit",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Cleanse and seal",
+        "items": [
+          "Hydrating Cleanser",
+          "Moisturizing Cream on damp skin"
+        ]
+      },
+      {
+        "label": "Day and night",
+        "items": [
+          "PM Facial Moisturizing Lotion if you prefer lighter",
+          "Hydrating Mineral Sunscreen SPF 30 in the morning"
+        ]
+      }
+    ]
+  },
+  "best-cerave-products-for-oily-acne-prone-skin": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Brand guide",
+    "title": "Best CeraVe products for oily acne-prone skin",
+    "subtitle": "Foaming cleanse, SA where needed, light lotion — without stripping the barrier.",
+    "list_label": "Oily acne kit",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Wash",
+        "items": [
+          "Foaming Facial Cleanser",
+          "SA Smoothing Cleanser a few nights if texture needs help"
+        ]
+      },
+      {
+        "label": "Treat and seal",
+        "items": [
+          "Resurfacing Retinol Serum on a schedule you can keep",
+          "PM lotion — acne routines still need moisturizer"
+        ]
+      }
+    ]
+  },
+  "best-la-roche-posay-products-for-sensitive-skin": {
+    "layout": "soft",
+    "theme": "rose",
+    "eyebrow": "Brand guide",
+    "title": "Best La Roche-Posay products for sensitive skin",
+    "subtitle": "Toleriane cleanse, Cicaplast for flares, mineral SPF — calm first.",
+    "list_label": "Sensitive shortlist",
+    "cta": "See the picks →",
+    "bullets": [
+      "Toleriane Hydrating Gentle Cleanser",
+      "Cicaplast Baume B5 on irritated patches",
+      "Anthelios mineral SPF for exposed skin",
+      "Pause extra acids until stinging settles"
+    ],
+    "beats": [
+      "Gentle cleanse",
+      "Barrier balm",
+      "Mineral SPF",
+      "Fewer actives"
+    ]
+  },
+  "best-paulas-choice-products-for-beginners": {
+    "layout": "timeline",
+    "theme": "mist",
+    "eyebrow": "Brand guide",
+    "title": "Best Paula's Choice products for beginners",
+    "subtitle": "Start with cleanse and moisturizer — then add 2% BHA a few nights a week.",
+    "cta": "See the picks →",
+    "timeline": [
+      [
+        "Cleanse",
+        "Clear Pore Normalizing Cleanser or a gentle face wash you already like.",
+        ""
+      ],
+      [
+        "Moisturize",
+        "Oil-Free Moisturizer keeps the barrier happy while you learn BHA.",
+        ""
+      ],
+      [
+        "Add BHA",
+        "Skin Perfecting 2% BHA Liquid — start a few nights, not every night.",
+        ""
+      ],
+      [
+        "Optional booster",
+        "10% Azelaic Acid Booster only after BHA feels easy.",
+        ""
+      ]
+    ]
+  },
+  "best-cosrx-products-for-acne": {
+    "layout": "soft",
+    "theme": "sage",
+    "eyebrow": "Brand guide",
+    "title": "Best COSRX products for acne",
+    "subtitle": "Low-pH cleanse and snail mucin support — pair with a leave-on treatment you already trust.",
+    "list_label": "COSRX acne helpers",
+    "cta": "See the picks →",
+    "bullets": [
+      "Low pH Good Morning Gel Cleanser",
+      "Advanced Snail 96 Mucin Power Essence for hydration",
+      "Keep one leave-on acne treatment — do not stack everything",
+      "Body breakouts? See our bacne routine too"
+    ],
+    "beats": [
+      "Low-pH cleanse",
+      "Snail mucin",
+      "One leave-on",
+      "Moisturize"
+    ]
+  },
+  "best-inkey-list-products-for-beginners": {
+    "layout": "checklist",
+    "theme": "gold",
+    "eyebrow": "Brand guide",
+    "title": "Best Inkey List products for beginners",
+    "subtitle": "Clear labels, short ingredients — niacinamide, HA, vitamin C, then retinol eye cream later.",
+    "list_label": "Inkey starter",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Day basics",
+        "items": [
+          "Niacinamide",
+          "Hyaluronic Acid Serum",
+          "Vitamin C when you want brightening"
+        ]
+      },
+      {
+        "label": "Later",
+        "items": [
+          "Retinol Eye Cream only after the face routine feels calm"
+        ]
+      }
+    ]
+  },
+  "best-drugstore-brands-for-sensitive-skin": {
+    "layout": "checklist",
+    "theme": "rose",
+    "eyebrow": "Brand guide",
+    "title": "Best drugstore brands for sensitive skin",
+    "subtitle": "CeraVe, La Roche-Posay, Vanicream, and mineral SPF — fragrance-free first.",
+    "list_label": "Sensitive drugstore map",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Cleanse and cream",
+        "items": [
+          "CeraVe Hydrating Cleanser",
+          "Vanicream Moisturizing Cream for reactive patches"
+        ]
+      },
+      {
+        "label": "SPF and calm",
+        "items": [
+          "EltaMD or LRP mineral SPF",
+          "Skip fragrance and essential-oil heavy gels"
+        ]
+      }
+    ]
+  },
+  "keratosis-pilaris-routine": {
+    "layout": "timeline",
+    "theme": "sage",
+    "eyebrow": "Body care",
+    "title": "Keratosis pilaris routine",
+    "subtitle": "Gentle cleanse, leave-on lactic or SA moisturizer, then seal — not harsh scrubs.",
+    "cta": "Read the routine →",
+    "timeline": [
+      [
+        "Gentle wash",
+        "Skip grinding scrubs on active bumps.",
+        ""
+      ],
+      [
+        "Leave-on KP lotion",
+        "Lactic acid (AmLactin) or CeraVe SA cream on damp skin.",
+        ""
+      ],
+      [
+        "Seal if dry",
+        "Ceramide cream on very dry arms or thighs.",
+        ""
+      ],
+      [
+        "SPF outdoors",
+        "Treatment lotions can raise sun sensitivity on exposed arms.",
+        ""
+      ]
+    ]
+  },
+  "body-and-back-acne-routine": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Body care",
+    "title": "Body and back acne routine",
+    "subtitle": "Short-contact benzoyl peroxide wash, leave-on help, and fabric habits that matter.",
+    "list_label": "Bacne plan",
+    "cta": "Read the routine →",
+    "groups": [
+      {
+        "label": "Wash",
+        "items": [
+          "PanOxyl 4% or 10% short contact, then rinse",
+          "Do not scrub until raw"
+        ]
+      },
+      {
+        "label": "Habits",
+        "items": [
+          "Change sweaty shirts soon after workouts",
+          "See a dermatologist for cystic or scarring bacne"
+        ]
+      }
+    ]
+  },
+  "how-to-get-rid-of-milia": {
+    "layout": "soft",
+    "theme": "mist",
+    "eyebrow": "Body care",
+    "title": "How to get rid of milia",
+    "subtitle": "Do not dig them out at home — gentle routine changes and when to see a dermatologist.",
+    "list_label": "Milia basics",
+    "cta": "Read the guide →",
+    "bullets": [
+      "Tiny keratin cysts — not regular whiteheads to squeeze",
+      "Lighten heavy eye creams if they sit in the crease",
+      "Optional gentle retinoid only if skin stays calm",
+      "Dermatologist extraction is safer than DIY needles"
+    ],
+    "beats": [
+      "Do not dig",
+      "Simplify creams",
+      "Optional retinoid",
+      "Ask a derm"
+    ]
+  },
+  "perioral-dermatitis-routine": {
+    "layout": "checklist",
+    "theme": "rose",
+    "eyebrow": "Body care",
+    "title": "Perioral dermatitis routine",
+    "subtitle": "Simplify leave-ons around the mouth — this is not a DIY steroid situation.",
+    "list_label": "Calm the mouth zone",
+    "cta": "Read the guide →",
+    "groups": [
+      {
+        "label": "Pause",
+        "items": [
+          "Stop fluorinated toothpaste on lips if it stings",
+          "Pause heavy occlusives and strong actives on the ring"
+        ]
+      },
+      {
+        "label": "Support",
+        "items": [
+          "Fragrance-free cleanse and thin moisturizer",
+          "See a dermatologist for prescription plans"
+        ]
+      }
+    ]
+  },
+  "rough-elbows-and-knees": {
+    "layout": "timeline",
+    "theme": "gold",
+    "eyebrow": "Body care",
+    "title": "Rough elbows and knees",
+    "subtitle": "Soak, soft cloth, then urea or lactic cream — consistency beats pumice.",
+    "cta": "Read the guide →",
+    "timeline": [
+      [
+        "Soften",
+        "Warm water and a soft cloth — not aggressive scrapers every day.",
+        ""
+      ],
+      [
+        "Treat",
+        "Urea or lactic moisturizer on damp elbows and knees.",
+        ""
+      ],
+      [
+        "Seal",
+        "Ceramide cream if the area still feels chalky.",
+        ""
+      ],
+      [
+        "See a derm when",
+        "Cracks bleed, infection signs appear, or psoriasis is possible.",
+        ""
+      ]
+    ]
+  },
+  "ingrown-hairs-and-razor-bumps": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Body care",
+    "title": "Ingrown hairs and razor bumps",
+    "subtitle": "Shave with the grain, cool rinse, then gentle BHA — skip digging.",
+    "list_label": "After-shave calm",
+    "cta": "Read the guide →",
+    "groups": [
+      {
+        "label": "Shave smarter",
+        "items": [
+          "Sharp blade, with the grain",
+          "Cool rinse — no alcohol splash that burns"
+        ]
+      },
+      {
+        "label": "Treat bumps",
+        "items": [
+          "Leave-on BHA a few nights if skin is not open",
+          "See a dermatologist for recurrent cysts or dark marks"
+        ]
+      }
+    ]
   }
 }
