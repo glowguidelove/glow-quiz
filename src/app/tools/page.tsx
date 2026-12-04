@@ -99,6 +99,38 @@ export default function ToolsHubPage() {
           </Link>
         </section>
 
+        <section className="mt-14 p-6 rounded-2xl border border-border bg-card">
+          <h2 className="text-xl font-bold text-foreground">
+            Add a GlowGuide tool to your site
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Free iframe embeds for blogs and newsletters — with a visible credit
+            link under the tool.
+          </p>
+          <Link
+            href="/embed"
+            className="mt-4 inline-flex text-sm font-semibold text-primary hover:underline"
+          >
+            Get the embed code →
+          </Link>
+        </section>
+
+        <section className="mt-8 p-6 rounded-2xl border border-border bg-card">
+          <h2 className="text-xl font-bold text-foreground">
+            Ingredient glossary
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Plain-English pages for niacinamide, retinol, vitamin C, acids, and
+            more.
+          </p>
+          <Link
+            href="/ingredients"
+            className="mt-4 inline-flex text-sm font-semibold text-primary hover:underline"
+          >
+            Browse ingredients →
+          </Link>
+        </section>
+
         <section className="mt-12 p-6 rounded-2xl bg-primary-light/40 text-center">
           <h2 className="text-xl font-bold text-foreground">
             Want a full routine?

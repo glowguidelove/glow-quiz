@@ -2,11 +2,31 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
 /**
- * Protects /internal/* with HTTP Basic Auth when FUNNEL_INTERNAL_USER and
- * FUNNEL_INTERNAL_PASSWORD are set (Vercel env). Without them: dev allows
- * access; production returns 503 so the route is not accidentally public.
+ * - /internal/* : HTTP Basic Auth when FUNNEL_INTERNAL_* env is set
+ * - /embed/* tool iframes: allow framing from any origin
+ * - other matched routes: block cross-origin framing
  */
 export function middleware(request: NextRequest) {
+  const { pathname } = request.nextUrl;
+
+  if (pathname.startsWith("/embed/") && pathname !== "/embed") {
+    const response = NextResponse.next();
+    response.headers.set("Content-Security-Policy", "frame-ancestors *");
+    response.headers.delete("X-Frame-Options");
+    return response;
+  }
+
+  if (pathname.startsWith("/internal")) {
+    return protectInternal(request);
+  }
+
+  const response = NextResponse.next();
+  response.headers.set("X-Frame-Options", "SAMEORIGIN");
+  response.headers.set("Content-Security-Policy", "frame-ancestors 'self'");
+  return response;
+}
+
+function protectInternal(request: NextRequest) {
   const user = process.env.FUNNEL_INTERNAL_USER;
   const pass = process.env.FUNNEL_INTERNAL_PASSWORD;
 
@@ -54,5 +74,13 @@ function basicChallenge() {
 }
 
 export const config = {
-  matcher: "/internal/:path*",
+  matcher: [
+    "/internal/:path*",
+    "/embed/:path*",
+    /*
+     * Apply SAMEORIGIN framing policy to HTML document routes.
+     * Skip Next internals and static asset-looking paths.
+     */
+    "/((?!_next/static|_next/image|favicon.ico|icon\\.svg|pins/|.*\\..*).*)",
+  ],
 };
