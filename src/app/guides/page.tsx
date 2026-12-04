@@ -45,6 +45,38 @@ export default function GuidesPage() {
         </p>
 
         <div
+          id="best-of-2026"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+            Best of 2026
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            Best skincare products by skin type
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Editor&apos;s 2026 picks for dry, oily, combination, sensitive, and
+            acne-prone skin — products we already recommend, with honest reasons
+            and no fake awards.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "Best of 2026")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
+        <div
           id="gift-guides"
           className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
         >

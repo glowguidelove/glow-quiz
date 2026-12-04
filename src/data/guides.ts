@@ -1,3 +1,4 @@
+import { bestOf2026Guides } from "@/data/best-of-2026";
 import { giftGuides } from "@/data/gift-guides";
 import { newYearGuides } from "@/data/newyear-guides";
 
@@ -22,6 +23,15 @@ export interface GuideFaq {
   answer: string;
 }
 
+/** Compact product row for quick-pick tables and Shop this routine boxes. */
+export interface GuideShopProduct {
+  category: string;
+  name: string;
+  brand: string;
+  reason: string;
+  affiliateUrl: string;
+}
+
 export interface Guide {
   slug: string;
   title: string;
@@ -34,6 +44,8 @@ export interface Guide {
   relatedGuides?: GuideRelatedLink[];
   /** Structured FAQ for FAQPage JSON-LD (also shown in the FAQ section when present). */
   faqs?: GuideFaq[];
+  /** Editor quick picks — rendered as a summary table near the top when present. */
+  quickPicks?: GuideShopProduct[];
 }
 
 export const guides: Guide[] = [
@@ -142,12 +154,15 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      {
+        slug: "best-skincare-products-2026-acne-prone-skin",
+        label: "Best skincare products for acne-prone skin (2026)",
+      },
       { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
       { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
       { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
-      { slug: "pitted-acne-scars-vs-dark-marks", label: "Pitted acne scars vs dark marks" },
     ],
   },
   {
@@ -181,12 +196,15 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      {
+        slug: "best-skincare-products-2026-dry-skin",
+        label: "Best skincare products for dry skin (2026)",
+      },
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
       { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
-
     ],
   },
   {
@@ -215,6 +233,10 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      {
+        slug: "best-skincare-products-2026-sensitive-skin",
+        label: "Best skincare products for sensitive skin (2026)",
+      },
       { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
       { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
       { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
@@ -319,12 +341,15 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      {
+        slug: "best-skincare-products-2026-oily-skin",
+        label: "Best skincare products for oily skin (2026)",
+      },
       { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
       { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
       { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
       { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
-
     ],
   },
   {
@@ -353,12 +378,14 @@ export const guides: Guide[] = [
       },
     ],
     relatedGuides: [
+      {
+        slug: "best-skincare-products-2026-combination-skin",
+        label: "Best skincare products for combination skin (2026)",
+      },
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
-      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
       { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
-
+      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
     ],
   },
   {
@@ -11559,6 +11586,7 @@ export const guides: Guide[] = [
 
   ...giftGuides,
   ...newYearGuides,
+  ...bestOf2026Guides,
 ];
 
 export function getGuide(slug: string): Guide | undefined {
