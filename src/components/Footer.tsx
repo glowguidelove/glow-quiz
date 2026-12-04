@@ -5,6 +5,7 @@ import GlowResetSignup from "@/components/GlowResetSignup";
 const SITE_LINKS = [
   { href: "/quiz", label: "Skin Quiz" },
   { href: "/guides", label: "Guides" },
+  { href: "/brands", label: "Brands" },
   { href: "/dupes", label: "Dupes" },
   { href: "/ingredients", label: "Ingredients" },
   { href: "/routines", label: "Routines" },

@@ -173,11 +173,83 @@ export default function GuidesPage() {
           <p className="mt-2 text-sm text-muted leading-relaxed">
             Short verdicts on cult products — who they suit, plain-language
             ingredients, honest cons, and cheaper alternatives linked to our
-            dupes and best-of guides. No fake ratings.
+            dupes and best-of guides. No fake ratings. Browse all brand pages on{" "}
+            <Link href="/brands" className="font-semibold text-primary-ink hover:underline">
+              /brands
+            </Link>
+            .
           </p>
           <ul className="mt-4 flex flex-col gap-2">
             {guides
               .filter((guide) => guide.eyebrow === "Worth it?")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary-ink hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
+        <div
+          id="brand-guides"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
+            Brand guides
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            Best products by brand and concern
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            The Ordinary, CeraVe, La Roche-Posay, Paula&apos;s Choice, COSRX, The
+            Inkey List, and a drugstore sensitive map — with affiliate product
+            blocks and no invented ratings. Full hub:{" "}
+            <Link href="/brands" className="font-semibold text-primary-ink hover:underline">
+              Brands
+            </Link>
+            .
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "Brand guide")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary-ink hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
+        <div
+          id="body-care"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
+            Body care
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            KP, bacne, milia, and more
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Body-focused routines with a see-a-dermatologist section on every
+            page, plus links to the quiz, ingredient checker, and routine
+            builder.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "Body care")
               .sort((a, b) => a.title.localeCompare(b.title))
               .map((guide) => (
                 <li key={guide.slug}>

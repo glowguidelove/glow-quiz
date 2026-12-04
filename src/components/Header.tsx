@@ -7,6 +7,7 @@ import BrandMark from "@/components/BrandMark";
 const NAV = [
   { href: "/routines", label: "Routines" },
   { href: "/guides", label: "Guides" },
+  { href: "/brands", label: "Brands" },
   { href: "/dupes", label: "Dupes" },
   { href: "/ingredients", label: "Ingredients" },
   { href: "/tools", label: "Tools" },

@@ -733,6 +733,45 @@ def build_all(content_path: Path | None = None, overrides_path: Path | None = No
     hub.quality = "rich"
     hub.stat = dict(value=str(len(c["dupes"])), unit="prestige products, honestly compared", context="ingredients, textures, and where each swap falls short")
     specs.append(hub)
+    brand_names = [
+        clean(g["title"])
+        for g in c["guides"]
+        if (g.get("eyebrow") or "") == "Brand guide"
+    ]
+    brands_hub = PinSpec(
+        slug="brands",
+        source="guide",
+        kind="other",
+        path="/brands",
+        title="Brand guides without the hype stack",
+        subtitle="Best-of lists by brand and concern, plus comparisons and honest worth-it pages",
+        eyebrow="Brands",
+        art="jar",
+        cta="Browse brand guides →",
+        list_label="Inside Brands",
+        bullets=brand_names[:4] or [
+            "The Ordinary shortlists",
+            "CeraVe dry and oily picks",
+            "La Roche-Posay sensitive",
+            "Worth-it and brand-vs pages",
+        ],
+        beats=brand_names[:4] or [
+            "Ordinary",
+            "CeraVe",
+            "La Roche-Posay",
+            "Worth it?",
+        ],
+        badge=f"{len(brand_names)} brand guides" if brand_names else "Brand guides",
+        highlight="brands",
+        groups=[("Brand best-of", (brand_names[:6] or ["The Ordinary", "CeraVe", "La Roche-Posay"]))],
+        quality="rich",
+        stat=dict(
+            value=str(len(brand_names) or 10),
+            unit="brand best-product guides",
+            context="plus brand-vs-brand and is-it-worth-it pages",
+        ),
+    )
+    specs.append(brands_hub)
     for r in c["routines"]:
         specs.append(derive_routine(r))
     for entry in c.get("ingredientGlossary") or []:

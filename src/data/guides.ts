@@ -1,5 +1,7 @@
 import { audienceGuides } from "@/data/audience-guides";
 import { bestOf2026Guides } from "@/data/best-of-2026";
+import { bodyGuides } from "@/data/body-guides";
+import { brandGuides } from "@/data/brand-guides";
 import { giftGuides } from "@/data/gift-guides";
 import { newYearGuides } from "@/data/newyear-guides";
 import { salesGuides } from "@/data/sales-guides";
@@ -11709,6 +11711,8 @@ export const guides: Guide[] = [
   ...bestOf2026Guides,
   ...salesGuides,
   ...situationGuides,
+  ...brandGuides,
+  ...bodyGuides,
 ];
 
 export function getGuide(slug: string): Guide | undefined {
