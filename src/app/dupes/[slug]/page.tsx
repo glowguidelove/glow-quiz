@@ -2,8 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import GuideRichText from "@/components/GuideRichText";
+import JsonLd from "@/components/JsonLd";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
 import { dupes, getDupe } from "@/data/dupes";
+import {
+  articleSchema,
+  breadcrumbListSchema,
+  faqPageSchema,
+} from "@/lib/schema";
 import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
@@ -50,9 +56,27 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
   const dupe = getDupe(slug);
   if (!dupe) notFound();
 
+  const path = `/dupes/${dupe.slug}`;
+
   return (
     <article className="py-16 sm:py-20 px-4">
       <div className="max-w-3xl mx-auto">
+        <JsonLd
+          data={[
+            articleSchema({
+              headline: dupe.title,
+              description: dupe.description,
+              path,
+              imagePath: `/pins/${dupe.slug}.png`,
+            }),
+            breadcrumbListSchema([
+              { name: "Home", path: "/" },
+              { name: "Dupes", path: "/dupes" },
+              { name: dupe.title, path },
+            ]),
+            faqPageSchema(dupe.faqs),
+          ]}
+        />
         <Link
           href="/dupes"
           className="text-sm text-muted hover:text-primary transition-colors"
@@ -89,45 +113,6 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
         >
           Save this dupe on Pinterest
         </a>
-
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Article",
-              headline: dupe.title,
-              description: dupe.description,
-              image: `${SITE}/pins/${dupe.slug}.png`,
-              mainEntityOfPage: `${SITE}/dupes/${dupe.slug}`,
-              author: { "@type": "Person", name: "Maya Hart" },
-              publisher: {
-                "@type": "Organization",
-                name: "GlowGuide",
-                url: SITE,
-              },
-            }),
-          }}
-        />
-        {dupe.faqs.length > 0 && (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "FAQPage",
-                mainEntity: dupe.faqs.map((faq) => ({
-                  "@type": "Question",
-                  name: faq.question,
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: faq.answer,
-                  },
-                })),
-              }),
-            }}
-          />
-        )}
 
         <div className="mt-10 space-y-8">
           {dupe.sections.map((section) => (

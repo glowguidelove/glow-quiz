@@ -3,15 +3,59 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import GuideEmailSignup from "@/components/GuideEmailSignup";
 import GuideRichText from "@/components/GuideRichText";
+import JsonLd from "@/components/JsonLd";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
 import QuickPicksTable from "@/components/QuickPicksTable";
 import ShopThisRoutine from "@/components/ShopThisRoutine";
 import SolviCta from "@/components/SolviCta";
-import { getGuide, guides } from "@/data/guides";
+import { getGuide, guides, type Guide } from "@/data/guides";
 import { getShopBoxProducts } from "@/data/shop-boxes";
+import {
+  articleSchema,
+  breadcrumbListSchema,
+  faqPageSchema,
+  itemListSchema,
+} from "@/lib/schema";
 import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
+
+const ITEM_LIST_EYEBROWS = new Set([
+  "Best of 2026",
+  "Gift guide",
+  "Valentine's Day",
+]);
+
+function guideItemList(
+  guide: Guide,
+  shopProducts: ReturnType<typeof getShopBoxProducts>,
+) {
+  if (!ITEM_LIST_EYEBROWS.has(guide.eyebrow)) return null;
+  const picks = guide.quickPicks?.length
+    ? guide.quickPicks
+    : (shopProducts ?? []);
+  const productItems = picks.map((pick) => ({
+    name: `${pick.brand} ${pick.name}`,
+    url: `/guides/${guide.slug}`,
+  }));
+  if (productItems.length > 0) {
+    return itemListSchema({
+      name: guide.title,
+      description: guide.description,
+      items: productItems,
+    });
+  }
+  const linked =
+    guide.relatedGuides?.map((related) => ({
+      name: related.label,
+      url: `/guides/${related.slug}`,
+    })) ?? [];
+  return itemListSchema({
+    name: guide.title,
+    description: guide.description,
+    items: linked,
+  });
+}
 
 /** Guides where a Solvi second-opinion CTA is relevant — keep this short. */
 const SOLVI_GUIDE_SLUGS = new Set([
@@ -70,10 +114,28 @@ export default async function GuidePage({ params }: GuidePageProps) {
   if (!guide) notFound();
 
   const shopProducts = getShopBoxProducts(guide.slug, guide.quickPicks);
+  const path = `/guides/${guide.slug}`;
 
   return (
     <article className="py-16 sm:py-20 px-4">
       <div className="max-w-3xl mx-auto">
+        <JsonLd
+          data={[
+            articleSchema({
+              headline: guide.title,
+              description: guide.description,
+              path,
+              imagePath: `/pins/${guide.slug}.png`,
+            }),
+            breadcrumbListSchema([
+              { name: "Home", path: "/" },
+              { name: "Guides", path: "/guides" },
+              { name: guide.title, path },
+            ]),
+            faqPageSchema(guide.faqs ?? []),
+            guideItemList(guide, shopProducts),
+          ]}
+        />
         <Link
           href="/guides"
           className="text-sm text-muted hover:text-primary transition-colors"
@@ -123,40 +185,6 @@ export default async function GuidePage({ params }: GuidePageProps) {
             </Link>
             .
           </p>
-        )}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Article",
-              headline: guide.title,
-              description: guide.description,
-              image: `${SITE}/pins/${guide.slug}.png`,
-              mainEntityOfPage: `${SITE}/guides/${guide.slug}`,
-              author: { "@type": "Person", name: "Maya Hart" },
-              publisher: { "@type": "Organization", name: "GlowGuide", url: SITE },
-            }),
-          }}
-        />
-        {guide.faqs && guide.faqs.length > 0 && (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "FAQPage",
-                mainEntity: guide.faqs.map((faq) => ({
-                  "@type": "Question",
-                  name: faq.question,
-                  acceptedAnswer: {
-                    "@type": "Answer",
-                    text: faq.answer,
-                  },
-                })),
-              }),
-            }}
-          />
         )}
 
         <div className="mt-10 space-y-8">

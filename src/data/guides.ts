@@ -1,6 +1,7 @@
 import { bestOf2026Guides } from "@/data/best-of-2026";
 import { giftGuides } from "@/data/gift-guides";
 import { newYearGuides } from "@/data/newyear-guides";
+import { valentinesGuides } from "@/data/valentines-guides";
 
 export interface GuideRoutineLink {
   id: string;
@@ -164,6 +165,28 @@ export const guides: Guide[] = [
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
     ],
+    faqs: [
+      {
+        question: "Do I need a ten-step routine for acne?",
+        answer:
+          "No. A cleanser, one leave-on treatment, a light moisturizer, and daily sunscreen cover most people. Extra bottles rarely clear skin faster.",
+      },
+      {
+        question: "Should I skip moisturizer if my skin is oily?",
+        answer:
+          "Usually no. Skipping moisturizer can leave skin tight, which often leads to more midday blotting and heavier makeup. Use a light, oil-free cream instead.",
+      },
+      {
+        question: "How often should I use a BHA leave-on?",
+        answer:
+          "Start a few nights a week. If your face stings or flakes, drop back and keep moisturizer. Consistency beats stacking several acids on the same night.",
+      },
+      {
+        question: "When should I see a dermatologist instead?",
+        answer:
+          "Painful cysts, scarring, or acne that has not moved after a couple of months of a consistent routine are reasons to see a clinician. A quiz cannot diagnose your skin.",
+      },
+    ],
   },
   {
     slug: "dry-skin-routine",
@@ -206,6 +229,28 @@ export const guides: Guide[] = [
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
       { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
     ],
+    faqs: [
+      {
+        question: "Should I cleanse twice a day if my skin is dry?",
+        answer:
+          "Many dry faces only need a full cleanse at night. In the morning, a water rinse is often enough. Pat dry — do not rub until the face feels squeaky.",
+      },
+      {
+        question: "Does hyaluronic acid work on dry skin?",
+        answer:
+          "It works best on damp skin under a cream that seals water in. Used alone on a bone-dry face, it can feel tight.",
+      },
+      {
+        question: "What should I change first if my cheeks flake?",
+        answer:
+          "Swap the cleanser before adding another acid. A milky wash plus a richer cream usually helps more than a new exfoliant.",
+      },
+      {
+        question: "Is this a treatment plan for eczema?",
+        answer:
+          "No. Cracking, persistent rash, or eczema flares need a clinician. This guide is general routine order, not medical care.",
+      },
+    ],
   },
   {
     slug: "sensitive-skin-routine",
@@ -241,6 +286,28 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
       { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
       { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free skincare routine for sensitive skin" },
+    ],
+    faqs: [
+      {
+        question: "How many new products should I add at once?",
+        answer:
+          "One at a time, with about a week in between. If you add three things on Monday, you will not know which one caused a flush on Thursday.",
+      },
+      {
+        question: "Are mineral sunscreens better for reactive skin?",
+        answer:
+          "Zinc oxide and titanium dioxide are the safer default if chemical filters sting. A white cast is annoying; a broken barrier is worse.",
+      },
+      {
+        question: "Should I start with a strong retinoid?",
+        answer:
+          "Usually not. Strong retinoids, high-percentage vitamin C, and physical scrubs can wait until a short, calm routine feels comfortable.",
+      },
+      {
+        question: "Is this medical advice for rosacea?",
+        answer:
+          "No. Persistent facial redness, burning, or flares that do not settle need a clinician. This is a short general routine outline.",
+      },
     ],
   },
   {
@@ -351,6 +418,28 @@ export const guides: Guide[] = [
       { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
       { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
     ],
+    faqs: [
+      {
+        question: "Will washing harder make me less oily?",
+        answer:
+          "Usually the opposite. Stripping cleansers often leave skin tight by noon and shinier by afternoon. Use a wash that does not squeak, then a light moisturizer.",
+      },
+      {
+        question: "Do I still need moisturizer if I am shiny?",
+        answer:
+          "Yes for most people. Skipping moisturizer does not make you less oily. A gel cream plus blotting papers beats apricot scrub.",
+      },
+      {
+        question: "When should I add a BHA?",
+        answer:
+          "If you also get clogged pores, use a salicylic acid leave-on a few nights a week. If you only get shine with almost no breakouts, niacinamide may be enough.",
+      },
+      {
+        question: "Is this medical advice?",
+        answer:
+          "No. Sudden oil changes with other symptoms, cystic acne, or rashes that will not settle need a clinician.",
+      },
+    ],
   },
   {
     slug: "combination-skin-routine",
@@ -386,6 +475,28 @@ export const guides: Guide[] = [
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
       { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+    ],
+    faqs: [
+      {
+        question: "Do I need two full routines for combination skin?",
+        answer:
+          "No. Use one cleanser and one treatment, then zone the moisturizer — lighter on the T-zone, a bit more on dry cheeks.",
+      },
+      {
+        question: "Can I use the same sunscreen everywhere?",
+        answer:
+          "Yes. Pick a lightweight facial SPF for the whole face. A matte sunscreen on dry cheeks can look chalky; a dewy one on an oily nose can look greasy by noon.",
+      },
+      {
+        question: "Should I put acids only on my T-zone?",
+        answer:
+          "If cheeks sting, keep leave-on acids on the oily center only. Otherwise a thin layer everywhere is fine when the formula is mild.",
+      },
+      {
+        question: "Is this medical advice?",
+        answer:
+          "No. Persistent redness, painful breakouts, or sudden texture changes need a clinician, not just zone moisturizing.",
+      },
     ],
   },
   {
@@ -11585,6 +11696,7 @@ export const guides: Guide[] = [
   },
 
   ...giftGuides,
+  ...valentinesGuides,
   ...newYearGuides,
   ...bestOf2026Guides,
 ];
