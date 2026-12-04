@@ -109,6 +109,11 @@ export const audienceGuides: Guide[] = [
       { slug: "skincare-gifts-for-him", label: "Skincare gifts for him" },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3-step routine" },
+      { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "ingrown-hairs-and-razor-bumps", label: "Ingrown hairs and razor bumps" },
+      { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
+      { slug: "is-neutrogena-hydro-boost-worth-it", label: "Is Hydro Boost worth it?" },
     ],
     faqs: [
       {
@@ -194,6 +199,9 @@ export const audienceGuides: Guide[] = [
       { slug: "drugstore-skincare-routine", label: "Skincare routine under $50" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
+      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
+      { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
+      { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
     ],
     faqs: [
       {
@@ -280,6 +288,10 @@ export const audienceGuides: Guide[] = [
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne-prone skin" },
       { slug: "drugstore-skincare-routine", label: "Drugstore routine under $50" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test" },
+      { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary for acne" },
+      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
+      { slug: "body-and-back-acne-routine", label: "Body and back acne routine" },
+      { slug: "best-cosrx-products-for-acne", label: "Best COSRX for acne" },
     ],
     faqs: [
       {
@@ -368,6 +380,11 @@ export const audienceGuides: Guide[] = [
       { slug: "anti-aging-skincare-routine", label: "Anti-aging skincare routine" },
       { slug: "retinol-routine-for-beginners", label: "How to start a retinol routine" },
       { slug: "skincare-routine-in-your-50s", label: "Skincare routine in your 50s" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
+      { slug: "best-the-ordinary-products-for-hyperpigmentation", label: "Best The Ordinary for hyperpigmentation" },
+      { slug: "how-to-get-rid-of-milia", label: "How to get rid of milia" },
+      { slug: "skincare-for-dry-heated-apartments", label: "Skincare for dry heated apartments" },
+      { slug: "is-supergoop-unseen-sunscreen-worth-it", label: "Is Supergoop Unseen worth it?" },
     ],
     faqs: [
       {
@@ -454,6 +471,10 @@ export const audienceGuides: Guide[] = [
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare for dry skin" },
       { slug: "best-retinol-for-beginners-over-40", label: "Best retinol for beginners over 40" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
+      { slug: "best-la-roche-posay-products-for-sensitive-skin", label: "Best La Roche-Posay for sensitive skin" },
+      { slug: "rough-elbows-and-knees", label: "Rough elbows and knees" },
+      { slug: "is-cerave-moisturizing-cream-worth-it", label: "Is CeraVe cream worth it?" },
     ],
     faqs: [
       {
@@ -543,6 +564,10 @@ export const audienceGuides: Guide[] = [
       },
       { slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin", label: "Mineral vs chemical sunscreen" },
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
+      { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
+      { slug: "best-la-roche-posay-products-for-sensitive-skin", label: "Best La Roche-Posay for sensitive skin" },
+      { slug: "perioral-dermatitis-routine", label: "Perioral dermatitis routine" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
     faqs: [
       {

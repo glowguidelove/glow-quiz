@@ -963,5 +963,127 @@
         ]
       }
     ]
+  },
+  "best-sunscreens-you-can-buy-in-canada": {
+    "layout": "soft",
+    "theme": "mist",
+    "eyebrow": "Canada",
+    "title": "Best sunscreens you can buy in Canada",
+    "subtitle": "DIN or NPN on the label — Health Canada limits which filters reach Canadian shelves.",
+    "list_label": "Shop SPF in Canada",
+    "cta": "See the picks →",
+    "bullets": [
+      "Look for a DIN or NPN — not every US SPF is sold here",
+      "Mineral zinc/titanium or monograph chemical filters only",
+      "Drugstore picks: CeraVe mineral, Anthelios, EltaMD",
+      "Prefer Canadian pharmacies and Amazon.ca listings"
+    ],
+    "beats": [
+      "Check DIN/NPN",
+      "Know the filter rules",
+      "Drugstore mineral options",
+      "Buy from CA retailers"
+    ]
+  },
+  "best-drugstore-skincare-in-canada": {
+    "layout": "checklist",
+    "theme": "sage",
+    "eyebrow": "Canada",
+    "title": "Best drugstore skincare in Canada",
+    "subtitle": "Pharmacy staples with Amazon.ca links — no invented prices.",
+    "list_label": "Canadian drugstore shelf",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Cleanse and cream",
+        "items": [
+          "CeraVe Hydrating Cleanser",
+          "CeraVe Moisturizing Cream"
+        ]
+      },
+      {
+        "label": "Treat",
+        "items": [
+          "The Ordinary Niacinamide",
+          "CeraVe Resurfacing Retinol on Amazon.ca"
+        ]
+      }
+    ]
+  },
+  "canadian-skincare-brands": {
+    "layout": "soft",
+    "theme": "gold",
+    "eyebrow": "Canada",
+    "title": "Canadian skincare brands",
+    "subtitle": "The Ordinary/DECIEM, Province Apothecary, Consonant — made-in-Canada vs ownership, clearly.",
+    "list_label": "Brands to know",
+    "cta": "Read the guide →",
+    "bullets": [
+      "The Ordinary — Toronto-made, Estée Lauder–owned",
+      "Province Apothecary — Toronto organic, Canadian-owned",
+      "Consonant — Toronto clean skincare, Canadian-owned",
+      "Decide if manufacturing or ownership matters more to you"
+    ],
+    "beats": [
+      "The Ordinary / DECIEM",
+      "Province Apothecary",
+      "Consonant",
+      "Made vs owned"
+    ]
+  },
+  "skincare-routine-under-25": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Budget",
+    "title": "Skincare routine under $25",
+    "subtitle": "Cleanser plus one hero first — acne, dry, oily, and sensitive starts.",
+    "list_label": "First $25",
+    "cta": "See the plan →",
+    "groups": [
+      {
+        "label": "Core buys",
+        "items": [
+          "CeraVe cleanser or Vanicream",
+          "The Ordinary niacinamide (~$6–$7)"
+        ]
+      },
+      {
+        "label": "Next paycheck",
+        "items": [
+          "Moisturizer and SPF",
+          "Then stretch to the under-$50 stack"
+        ]
+      }
+    ]
+  },
+  "skincare-routine-under-50": {
+    "layout": "timeline",
+    "theme": "rose",
+    "eyebrow": "Budget",
+    "title": "Skincare routine under $50",
+    "subtitle": "Four steps with acne, dry, oily, and sensitive variants at drugstore prices.",
+    "cta": "See the plan →",
+    "timeline": [
+      [
+        "Cleanse",
+        "CeraVe Hydrating or Foaming — match your oil level.",
+        ""
+      ],
+      [
+        "Treat",
+        "Niacinamide, BHA, or azelaic — one active, not three.",
+        ""
+      ],
+      [
+        "Moisturize",
+        "CeraVe PM or cream so the barrier stays calm.",
+        ""
+      ],
+      [
+        "SPF",
+        "Drugstore mineral SPF finishes the under-$50 set.",
+        ""
+      ]
+    ]
   }
 }

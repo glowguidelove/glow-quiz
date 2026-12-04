@@ -327,6 +327,8 @@ export const bodyGuides: Guide[] = [
         slug: "skin-barrier-repair-routine",
         label: "Skin barrier repair routine",
       },
+      { slug: "pregnancy-safe-skincare-routine", label: "Pregnancy-safe skincare routine" },
+      { slug: "is-la-roche-posay-toleriane-worth-it", label: "Is Toleriane worth it?" },
     ],
     faqs: [
       {

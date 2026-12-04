@@ -5,6 +5,7 @@ import ContentCardGrid from "@/components/ContentCardGrid";
 import JsonLd from "@/components/JsonLd";
 import { bodyGuides } from "@/data/body-guides";
 import { brandGuides } from "@/data/brand-guides";
+import { canadaGuides } from "@/data/canada-guides";
 import { guides } from "@/data/guides";
 import { itemListSchema } from "@/lib/schema";
 import { siteOrigin } from "@/lib/site";
@@ -57,6 +58,7 @@ export default function BrandsHubPage() {
     .slice()
     .sort((a, b) => a.title.localeCompare(b.title));
   const body = bodyGuides.slice().sort((a, b) => a.title.localeCompare(b.title));
+  const canada = canadaGuides.slice().sort((a, b) => a.title.localeCompare(b.title));
 
   return (
     <section className="py-16 sm:py-20 px-4">
@@ -174,6 +176,22 @@ export default function BrandsHubPage() {
         </p>
         <ContentCardGrid
           items={body.map((guide) => ({
+            href: `/guides/${guide.slug}`,
+            title: guide.title,
+            description: guide.description,
+            eyebrow: guide.eyebrow,
+            imageSrc: `/pins/${guide.slug}.png`,
+          }))}
+        />
+
+        <h2 className="mt-14 text-2xl font-bold text-foreground tracking-tight">
+          Shopping in Canada
+        </h2>
+        <p className="mt-2 text-muted leading-relaxed">
+          Drugstore maps, Health Canada sunscreen context, and Canadian brands.
+        </p>
+        <ContentCardGrid
+          items={canada.map((guide) => ({
             href: `/guides/${guide.slug}`,
             title: guide.title,
             description: guide.description,

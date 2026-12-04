@@ -380,6 +380,9 @@ export const bestOf2026Guides: Guide[] = [
         slug: "best-skincare-products-2026-sensitive-skin",
         label: "Best skincare products for sensitive skin (2026)",
       },
+      { slug: "is-tatcha-dewy-skin-cream-worth-it", label: "Is Tatcha Dewy Skin Cream worth it?" },
+      { slug: "skincare-routine-in-your-50s", label: "Skincare routine in your 50s" },
+      { slug: "is-neutrogena-hydro-boost-worth-it", label: "Is Hydro Boost worth it?" },
     ],
     faqs: [
       {
@@ -457,6 +460,9 @@ export const bestOf2026Guides: Guide[] = [
         slug: "best-skincare-products-2026-acne-prone-skin",
         label: "Best skincare products for acne-prone skin (2026)",
       },
+      { slug: "pregnancy-safe-skincare-routine", label: "Pregnancy-safe skincare routine" },
+      { slug: "is-la-roche-posay-toleriane-worth-it", label: "Is La Roche-Posay Toleriane worth it?" },
+      { slug: "is-skin1004-centella-ampoule-worth-it", label: "Is SKIN1004 centella worth it?" },
     ],
     faqs: [
       {

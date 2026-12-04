@@ -130,6 +130,9 @@ export const worthItGuides: Guide[] = [
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "cerave-vs-la-roche-posay-moisturizer", label: "CeraVe vs La Roche-Posay moisturizer" },
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe products for dry skin" },
+      { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
     routines: [
       {
@@ -187,6 +190,9 @@ export const worthItGuides: Guide[] = [
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "is-the-ordinary-niacinamide-worth-it", label: "Is The Ordinary Niacinamide worth it?" },
+      { slug: "best-cosrx-products-for-acne", label: "Best COSRX products for acne" },
+      { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary for acne" },
+      { slug: "skin-after-a-flight", label: "Skin after a flight" },
     ],
     routines: [
       {
@@ -245,6 +251,10 @@ export const worthItGuides: Guide[] = [
       { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
       { slug: "glow-recipe-dew-drops-vs-ordinary-niacinamide", label: "Dew Drops vs Ordinary niacinamide" },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
+      { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
+      { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary for acne" },
+      { slug: "canadian-skincare-brands", label: "Canadian skincare brands" },
+      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
     ],
     routines: [
       {
@@ -307,6 +317,9 @@ export const worthItGuides: Guide[] = [
       { slug: "acne-skincare-routine", label: "Acne skincare routine" },
       { slug: "how-to-get-rid-of-closed-comedones", label: "How to get rid of closed comedones" },
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
+      { slug: "best-paulas-choice-products-for-beginners", label: "Best Paula's Choice for beginners" },
+      { slug: "body-and-back-acne-routine", label: "Body and back acne routine" },
+      { slug: "ingrown-hairs-and-razor-bumps", label: "Ingrown hairs and razor bumps" },
     ],
     routines: [
       {
@@ -364,6 +377,9 @@ export const worthItGuides: Guide[] = [
       { slug: "anti-aging-skincare-routine", label: "Anti-aging skincare routine" },
       { slug: "best-skincare-products-2026-dry-skin", label: "Best skincare products for dry skin (2026)" },
       { slug: "is-cerave-moisturizing-cream-worth-it", label: "Is CeraVe Moisturizing Cream worth it?" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe products for dry skin" },
+      { slug: "after-christmas-skincare-sales-2026", label: "After-Christmas skincare sales 2026" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
     routines: [
       {
@@ -421,6 +437,9 @@ export const worthItGuides: Guide[] = [
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
       { slug: "combination-skin-routine", label: "Combination skin routine" },
       { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
+      { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
+      { slug: "is-the-ordinary-niacinamide-worth-it", label: "Is The Ordinary niacinamide worth it?" },
+      { slug: "skincare-routine-for-humid-weather", label: "Skincare for humid weather" },
     ],
     routines: [
       {
@@ -478,6 +497,9 @@ export const worthItGuides: Guide[] = [
       { slug: "post-holiday-skin-recovery", label: "Post-holiday skin recovery" },
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
       { slug: "is-cerave-moisturizing-cream-worth-it", label: "Is CeraVe Moisturizing Cream worth it?" },
+      { slug: "skincare-routine-for-travel", label: "Skincare routine for travel" },
+      { slug: "skin-after-a-flight", label: "Skin after a flight" },
+      { slug: "boxing-day-skincare-sales-2026", label: "Boxing Day skincare sales 2026" },
     ],
     routines: [
       {
@@ -535,6 +557,8 @@ export const worthItGuides: Guide[] = [
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
       { slug: "is-drunk-elephant-protini-worth-it", label: "Is Drunk Elephant Protini worth it?" },
       { slug: "is-cerave-moisturizing-cream-worth-it", label: "Is CeraVe Moisturizing Cream worth it?" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe products for dry skin" },
+      { slug: "after-christmas-skincare-sales-2026", label: "After-Christmas skincare sales 2026" },
     ],
     routines: [
       {
@@ -593,6 +617,8 @@ export const worthItGuides: Guide[] = [
       { slug: "sensitive-skin-routine", label: "Sensitive skin routine" },
       { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
       { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free sensitive routine" },
+      { slug: "best-la-roche-posay-products-for-sensitive-skin", label: "Best La Roche-Posay for sensitive skin" },
+      { slug: "scarf-and-mask-irritation", label: "Scarf and mask irritation" },
     ],
     routines: [
       {
@@ -650,6 +676,9 @@ export const worthItGuides: Guide[] = [
       { slug: "cerave-vs-la-roche-posay-moisturizer", label: "CeraVe vs La Roche-Posay moisturizer" },
       { slug: "best-ceramide-moisturizer-for-sensitive-skin", label: "Best ceramide moisturizer for sensitive skin" },
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
+      { slug: "best-la-roche-posay-products-for-sensitive-skin", label: "Best La Roche-Posay for sensitive skin" },
+      { slug: "best-drugstore-skincare-in-canada", label: "Best drugstore skincare in Canada" },
+      { slug: "perioral-dermatitis-routine", label: "Perioral dermatitis routine" },
     ],
     routines: [
       {
@@ -707,6 +736,9 @@ export const worthItGuides: Guide[] = [
       { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
       { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
       { slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin", label: "Mineral vs chemical sunscreen" },
+      { slug: "best-sunscreens-you-can-buy-in-canada", label: "Best sunscreens you can buy in Canada" },
+      { slug: "skincare-routine-for-travel", label: "Skincare routine for travel" },
+      { slug: "skin-after-a-flight", label: "Skin after a flight" },
     ],
     routines: [
       {
@@ -766,6 +798,9 @@ export const worthItGuides: Guide[] = [
       { slug: "oily-skin-routine", label: "Oily skin routine" },
       { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
       { slug: "drugstore-skincare-routine", label: "Drugstore skincare routine under $50" },
+      { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
+      { slug: "best-drugstore-skincare-in-canada", label: "Best drugstore skincare in Canada" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
     routines: [
       {

@@ -154,6 +154,10 @@ export const giftGuides: Guide[] = [
         slug: "drugstore-skincare-routine",
         label: "A skincare routine under $50",
       },
+      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
+      { slug: "is-laneige-lip-sleeping-mask-worth-it", label: "Is Laneige lip sleeping mask worth it?" },
+      { slug: "is-the-ordinary-niacinamide-worth-it", label: "Is The Ordinary niacinamide worth it?" },
+      { slug: "teen-skincare-routine", label: "Teen skincare routine" },
     ],
     faqs: [
       {
@@ -247,6 +251,10 @@ export const giftGuides: Guide[] = [
         slug: "supergoop-unseen-sunscreen-for-oily-skin",
         label: "Supergoop Unseen for oily skin",
       },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "is-tatcha-dewy-skin-cream-worth-it", label: "Is Tatcha Dewy Skin Cream worth it?" },
+      { slug: "is-drunk-elephant-protini-worth-it", label: "Is Drunk Elephant Protini worth it?" },
+      { slug: "skincare-routine-for-men", label: "Skincare routine for men" },
     ],
     faqs: [
       {

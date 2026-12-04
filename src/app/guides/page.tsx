@@ -265,6 +265,68 @@ export default function GuidesPage() {
         </div>
 
         <div
+          id="canada"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
+            Canada
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            Shopping skincare in Canada
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Health Canada sunscreen context, drugstore staples with Amazon.ca
+            links, and Canadian brands — without invented prices.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "Canada")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary-ink hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
+        <div
+          id="budget"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
+            Budget
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            Under $25 and under $50 routines
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Skin-type variants for acne-prone, dry, oily, and sensitive skin —
+            with links to the quiz and routine builder.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "Budget")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary-ink hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
+        <div
           id="audience-routines"
           className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
         >

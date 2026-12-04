@@ -13,6 +13,8 @@ const CATEGORIES = [
   "Worth it?",
   "Brand guide",
   "Body care",
+  "Canada",
+  "Budget",
   "By situation",
   "Sales",
   "Routine",
@@ -37,6 +39,8 @@ function bucket(eyebrow: string): Category {
   if (eyebrow === "Worth it?") return "Worth it?";
   if (eyebrow === "Brand guide") return "Brand guide";
   if (eyebrow === "Body care") return "Body care";
+  if (eyebrow === "Canada") return "Canada";
+  if (eyebrow === "Budget") return "Budget";
   if (eyebrow === "By situation") return "By situation";
   if (eyebrow === "Sales guide") return "Sales";
   const lower = eyebrow.toLowerCase();

@@ -123,6 +123,18 @@ export const salesGuides: Guide[] = [
         slug: "new-year-skincare-reset",
         label: "New year skincare reset",
       },
+      {
+        slug: "best-drugstore-skincare-in-canada",
+        label: "Best drugstore skincare in Canada",
+      },
+      {
+        slug: "best-sunscreens-you-can-buy-in-canada",
+        label: "Best sunscreens you can buy in Canada",
+      },
+      {
+        slug: "skincare-routine-under-50",
+        label: "Skincare routine under $50",
+      },
     ],
     faqs: [
       {
@@ -234,6 +246,10 @@ export const salesGuides: Guide[] = [
         slug: "post-holiday-skin-recovery",
         label: "Post-holiday skin recovery",
       },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
+      { slug: "canadian-skincare-brands", label: "Canadian skincare brands" },
     ],
     faqs: [
       {

@@ -2,6 +2,8 @@ import { audienceGuides } from "@/data/audience-guides";
 import { bestOf2026Guides } from "@/data/best-of-2026";
 import { bodyGuides } from "@/data/body-guides";
 import { brandGuides } from "@/data/brand-guides";
+import { budgetGuides } from "@/data/budget-guides";
+import { canadaGuides } from "@/data/canada-guides";
 import { giftGuides } from "@/data/gift-guides";
 import { newYearGuides } from "@/data/newyear-guides";
 import { salesGuides } from "@/data/sales-guides";
@@ -37,6 +39,8 @@ export interface GuideShopProduct {
   brand: string;
   reason: string;
   affiliateUrl: string;
+  /** Optional Canada shopping URL when the primary link is US Amazon-only. */
+  canadaAffiliateUrl?: string;
 }
 
 export interface Guide {
@@ -63,7 +67,7 @@ export const guides: Guide[] = [
       "The morning and night order for cleanser, serum, moisturizer, and sunscreen, and where a retinoid fits if you are just starting.",
     eyebrow: "Routine order",
     intro:
-      "Skincare works when the thin, watery steps go on first and the creams go on last. Sunscreen is the last step in the morning. Most irritation comes from using two strong treatments on the same night, not from getting the order slightly wrong. Toner is optional — see [do you need toner](/guides/do-you-need-toner). For serum stacking, see [how to layer serums](/guides/how-to-layer-serums). Prefer an interactive checklist? Use the free [routine builder](/tools/routine-builder) to sort AM/PM from the product types you already own.",
+      "Skincare works when the thin, watery steps go on first and the creams go on last. Sunscreen is the last step in the morning. Most irritation comes from using two strong treatments on the same night, not from getting the order slightly wrong. Toner is optional — see [do you need toner](/guides/do-you-need-toner). For serum stacking, see [how to layer serums](/guides/how-to-layer-serums). Prefer an interactive checklist? Use the free [routine builder](/tools/routine-builder) to sort AM/PM from the product types you already own. Building on a budget? See [under $25](/guides/skincare-routine-under-25) or [under $50](/guides/skincare-routine-under-50). Browse [brand guides](/brands) when you already know the label you like.",
     sections: [
       {
         heading: "Morning order",
@@ -121,6 +125,10 @@ export const guides: Guide[] = [
       { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
       { slug: "how-to-double-cleanse", label: "How to double cleanse" },
       { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
+      { slug: "best-paulas-choice-products-for-beginners", label: "Best Paula's Choice for beginners" },
+      { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
 
     ],
   },
@@ -170,6 +178,21 @@ export const guides: Guide[] = [
       { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
+      { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary products for acne" },
+      { slug: "best-cerave-products-for-oily-acne-prone-skin", label: "Best CeraVe for oily acne-prone skin" },
+      { slug: "best-cosrx-products-for-acne", label: "Best COSRX products for acne" },
+      { slug: "body-and-back-acne-routine", label: "Body and back acne routine" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
+      { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
+      { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
+      { slug: "skincare-routine-for-travel", label: "Skincare routine for travel" },
+      { slug: "is-skin1004-centella-ampoule-worth-it", label: "Is SKIN1004 centella ampoule worth it?" },
+      { slug: "is-glow-recipe-dew-drops-worth-it", label: "Is Glow Recipe Dew Drops worth it?" },
+      { slug: "simple-skincare-routine-for-men-beginners", label: "Simple skincare routine for men beginners" },
+      { slug: "is-laneige-lip-sleeping-mask-worth-it", label: "Is Laneige lip sleeping mask worth it?" },
+      { slug: "teen-skincare-routine", label: "Teen skincare routine" },
+      { slug: "is-cosrx-snail-mucin-worth-it", label: "Is COSRX snail mucin worth it?" },
     ],
     faqs: [
       {
@@ -234,6 +257,15 @@ export const guides: Guide[] = [
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
       { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe products for dry skin" },
+      { slug: "keratosis-pilaris-routine", label: "Keratosis pilaris routine" },
+      { slug: "rough-elbows-and-knees", label: "Rough elbows and knees" },
+      { slug: "skincare-for-dry-heated-apartments", label: "Skincare for dry heated apartments" },
+      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
+      { slug: "best-paulas-choice-products-for-beginners", label: "Best Paula's Choice for beginners" },
+      { slug: "is-paulas-choice-2-bha-worth-it", label: "Is Paula's Choice 2% BHA worth it?" },
+      { slug: "ingrown-hairs-and-razor-bumps", label: "Ingrown hairs and razor bumps" },
+      { slug: "body-and-back-acne-routine", label: "Body and back acne routine" },
     ],
     faqs: [
       {
@@ -292,6 +324,19 @@ export const guides: Guide[] = [
       { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
       { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
       { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free skincare routine for sensitive skin" },
+      { slug: "best-la-roche-posay-products-for-sensitive-skin", label: "Best La Roche-Posay for sensitive skin" },
+      { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
+      { slug: "perioral-dermatitis-routine", label: "Perioral dermatitis routine" },
+      { slug: "scarf-and-mask-irritation", label: "Scarf and mask irritation" },
+      { slug: "how-to-get-rid-of-milia", label: "How to get rid of milia" },
+      { slug: "skincare-for-dry-heated-apartments", label: "Skincare for dry heated apartments" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
+      { slug: "boxing-day-skincare-sales-2026", label: "Boxing Day skincare sales 2026" },
+      { slug: "rough-elbows-and-knees", label: "Rough elbows and knees" },
+      { slug: "is-tatcha-dewy-skin-cream-worth-it", label: "Is Tatcha Dewy Skin Cream worth it?" },
+      { slug: "is-cerave-moisturizing-cream-worth-it", label: "Is CeraVe Moisturizing Cream worth it?" },
+      { slug: "pregnancy-safe-skincare-routine", label: "Pregnancy-safe skincare routine" },
+      { slug: "is-la-roche-posay-toleriane-worth-it", label: "Is La Roche-Posay Toleriane worth it?" },
     ],
     faqs: [
       {
@@ -349,6 +394,16 @@ export const guides: Guide[] = [
       { slug: "pitted-acne-scars-vs-dark-marks", label: "Pitted acne scars vs dark marks" },
       { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
       { slug: "best-serum-for-dark-spots", label: "Best serum for dark spots" },
+      { slug: "best-the-ordinary-products-for-hyperpigmentation", label: "Best The Ordinary for hyperpigmentation" },
+      { slug: "how-to-get-rid-of-milia", label: "How to get rid of milia" },
+      { slug: "is-the-ordinary-niacinamide-worth-it", label: "Is The Ordinary niacinamide worth it?" },
+      { slug: "perioral-dermatitis-routine", label: "Perioral dermatitis routine" },
+      { slug: "scarf-and-mask-irritation", label: "Scarf and mask irritation" },
+      { slug: "best-la-roche-posay-products-for-sensitive-skin", label: "Best La Roche-Posay for sensitive skin" },
+      { slug: "ingrown-hairs-and-razor-bumps", label: "Ingrown hairs and razor bumps" },
+      { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
+      { slug: "is-la-roche-posay-toleriane-worth-it", label: "Is La Roche-Posay Toleriane worth it?" },
+      { slug: "skincare-routine-in-your-40s", label: "Skincare routine in your 40s" },
 
     ],
   },
@@ -381,6 +436,10 @@ export const guides: Guide[] = [
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50 (by skin type)" },
+      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
+      { slug: "best-the-ordinary-products-for-hyperpigmentation", label: "Best The Ordinary for hyperpigmentation" },
+      { slug: "is-cosrx-snail-mucin-worth-it", label: "Is COSRX snail mucin worth it?" },
     ],
   },
   {
@@ -423,6 +482,12 @@ export const guides: Guide[] = [
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
       { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
       { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
+      { slug: "best-cerave-products-for-oily-acne-prone-skin", label: "Best CeraVe for oily acne-prone skin" },
+      { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary products for acne" },
+      { slug: "skincare-routine-for-humid-weather", label: "Skincare for humid weather" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "is-neutrogena-hydro-boost-worth-it", label: "Is Neutrogena Hydro Boost worth it?" },
+      { slug: "is-supergoop-unseen-sunscreen-worth-it", label: "Is Supergoop Unseen worth it?" },
     ],
     faqs: [
       {
@@ -481,6 +546,15 @@ export const guides: Guide[] = [
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
       { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "is-neutrogena-hydro-boost-worth-it", label: "Is Neutrogena Hydro Boost worth it?" },
+      { slug: "is-glow-recipe-dew-drops-worth-it", label: "Is Glow Recipe Dew Drops worth it?" },
+      { slug: "teen-skincare-routine", label: "Teen skincare routine" },
+      { slug: "is-supergoop-unseen-sunscreen-worth-it", label: "Is Supergoop Unseen worth it?" },
+      { slug: "best-sunscreens-you-can-buy-in-canada", label: "Best sunscreens you can buy in Canada" },
+      { slug: "skincare-routine-for-men", label: "Skincare routine for men" },
+      { slug: "simple-skincare-routine-for-men-beginners", label: "Simple skincare for men beginners" },
+      { slug: "best-the-ordinary-products-for-hyperpigmentation", label: "Best The Ordinary for hyperpigmentation" },
+      { slug: "skincare-routine-for-humid-weather", label: "Skincare for humid weather" },
     ],
     faqs: [
       {
@@ -582,6 +656,13 @@ export const guides: Guide[] = [
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
       { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
       { slug: "how-to-layer-serums", label: "How to layer serums" },
+      { slug: "best-paulas-choice-products-for-beginners", label: "Best Paula's Choice for beginners" },
+      { slug: "best-cerave-products-for-oily-acne-prone-skin", label: "Best CeraVe for oily acne-prone skin" },
+      { slug: "is-paulas-choice-2-bha-worth-it", label: "Is Paula's Choice 2% BHA worth it?" },
+      { slug: "is-the-ordinary-niacinamide-worth-it", label: "Is The Ordinary niacinamide worth it?" },
+      { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
+      { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
+      { slug: "is-glow-recipe-dew-drops-worth-it", label: "Is Glow Recipe Dew Drops worth it?" },
     ],
   },
   {
@@ -852,6 +933,10 @@ export const guides: Guide[] = [
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
       { slug: "makeup-over-red-dry-skin", label: "Makeup over red, dry skin" },
+      { slug: "keratosis-pilaris-routine", label: "Keratosis pilaris routine" },
+      { slug: "skincare-for-hard-water", label: "Skincare for hard water" },
+      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe products for dry skin" },
+      { slug: "is-cerave-moisturizing-cream-worth-it", label: "Is CeraVe Moisturizing Cream worth it?" },
     ],
   },
   {
@@ -3531,7 +3616,10 @@ export const guides: Guide[] = [
       { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
       { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
-      { slug: "best-benzoyl-peroxide-cleanser-for-beginners", label: "Best benzoyl peroxide cleanser for beginners" }
+      { slug: "best-benzoyl-peroxide-cleanser-for-beginners", label: "Best benzoyl peroxide cleanser for beginners" },
+      { slug: "how-to-get-rid-of-milia", label: "How to get rid of milia" },
+      { slug: "skincare-routine-in-your-40s", label: "Skincare routine in your 40s" },
+      { slug: "skincare-routine-in-your-50s", label: "Skincare routine in your 50s" },
     ],
   },
   {
@@ -11713,6 +11801,8 @@ export const guides: Guide[] = [
   ...situationGuides,
   ...brandGuides,
   ...bodyGuides,
+  ...canadaGuides,
+  ...budgetGuides,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

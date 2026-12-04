@@ -100,15 +100,40 @@ export default function RoutineBuilderPage() {
             className="font-semibold text-primary-ink hover:underline"
           >
             what order to apply skincare
-          </Link>{" "}
-          and{" "}
+          </Link>
+          ,{" "}
           <Link
             href="/guides/how-to-layer-serums"
             className="font-semibold text-primary-ink hover:underline"
           >
             how to layer serums
           </Link>
-          .
+          , a{" "}
+          <Link
+            href="/guides/skincare-routine-under-50"
+            className="font-semibold text-primary-ink hover:underline"
+          >
+            budget under-$50 routine
+          </Link>
+          , or{" "}
+          <Link href="/brands" className="font-semibold text-primary-ink hover:underline">
+            brand best-of guides
+          </Link>
+          . Situation tips like{" "}
+          <Link
+            href="/guides/skincare-routine-for-travel"
+            className="font-semibold text-primary-ink hover:underline"
+          >
+            travel
+          </Link>{" "}
+          and{" "}
+          <Link
+            href="/guides/body-and-back-acne-routine"
+            className="font-semibold text-primary-ink hover:underline"
+          >
+            body acne
+          </Link>{" "}
+          pair well after you lock AM/PM order.
         </p>
         <p className="mt-2 text-sm text-foreground/80">
           <Link
