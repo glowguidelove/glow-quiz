@@ -165,7 +165,14 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <QuickPicksTable picks={guide.quickPicks} />
         )}
         {shopProducts && shopProducts.length > 0 && (
-          <ShopThisRoutine products={shopProducts} />
+          <ShopThisRoutine
+            products={shopProducts}
+            title={
+              guide.eyebrow === "Worth it?"
+                ? "Shop this product"
+                : "Shop this routine"
+            }
+          />
         )}
         <a
           href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/guides/${guide.slug}`)}&media=${encodeURIComponent(`${SITE}/pins/${guide.slug}.png`)}&description=${encodeURIComponent(`${guide.title}. Take the free GlowGuide quiz.`)}`}
