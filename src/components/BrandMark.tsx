@@ -1,9 +1,10 @@
 /**
  * Watercolor avatar mark (script G + face) for header/footer chrome.
+ * Small 96/192 assets are contrast-boosted (tighter crop, berry strokes) for ~48px UI.
  * Favicons stay on the plain script-G glyph — fine detail does not survive 16px.
  */
 export default function BrandMark({
-  className = "h-11 w-11",
+  className = "h-12 w-12",
   title = "GlowGuide",
   priority = false,
 }: {
