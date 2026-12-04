@@ -291,5 +291,251 @@
   "pregnancy-safe-skincare-routine": {
     "layout": "checklist",
     "theme": "berry"
+  },
+  "routine-builder": {
+    "layout": "checklist",
+    "theme": "mist",
+    "eyebrow": "Free tool",
+    "title": "Skincare routine builder",
+    "subtitle": "Pick cleanser, serums, retinoid, moisturizer, and SPF for a calm AM/PM order with conflict flags.",
+    "list_label": "Sample AM / PM order",
+    "badge": "Free tool",
+    "highlight": "builder",
+    "cta": "Build your order →",
+    "groups": [
+      {
+        "label": "Morning",
+        "items": [
+          "Cleanser or rinse, then thin serums",
+          "Moisturizer, then sunscreen last"
+        ]
+      },
+      {
+        "label": "Night",
+        "items": [
+          "Cleanse, then one treatment lane",
+          "Moisturizer last — oil after cream if needed"
+        ]
+      }
+    ]
+  },
+  "boxing-day-skincare-sales-2026": {
+    "layout": "checklist",
+    "theme": "sage",
+    "eyebrow": "Sales guide",
+    "title": "Boxing Day skincare sales",
+    "subtitle": "Canada focus: what usually goes on sale, and what is worth stocking by skin type — no invented prices.",
+    "list_label": "Stock up by skin type",
+    "badge": "Canada",
+    "highlight": "Boxing Day",
+    "cta": "Read the planner →",
+    "groups": [
+      {
+        "label": "Dry / barrier",
+        "items": [
+          "Gentle cleanser and a ceramide cream you already tolerate"
+        ]
+      },
+      {
+        "label": "Oily / congested",
+        "items": [
+          "A cleanser you finish fast and one leave-on BHA you know"
+        ]
+      },
+      {
+        "label": "Sensitive",
+        "items": [
+          "Fragrance-free moisturizer and a calm SPF you already wear"
+        ]
+      },
+      {
+        "label": "Everyone outdoors",
+        "items": [
+          "SPF is the January stock-up that still matters"
+        ]
+      }
+    ]
+  },
+  "after-christmas-skincare-sales-2026": {
+    "layout": "soft",
+    "theme": "peach",
+    "eyebrow": "Sales guide",
+    "title": "After-Christmas skincare sales",
+    "subtitle": "US planner: what usually discounts, what to restock by skin type, and how to spot a real deal — no invented prices.",
+    "list_label": "Worth stocking",
+    "badge": "US",
+    "highlight": "After-Christmas",
+    "cta": "Read the planner →",
+    "beats": [
+      "Dry: cleanser + cream you already like",
+      "Oily: gentle wash + one known treatment",
+      "Sensitive: fragrance-free moisture + SPF",
+      "Everyone: restock sunscreen before extras"
+    ],
+    "bullets": [
+      "Dry: cleanser + cream you already like",
+      "Oily: gentle wash + one known treatment",
+      "Sensitive: fragrance-free moisture + SPF",
+      "Everyone: restock sunscreen before extras"
+    ]
+  },
+  "skincare-for-hard-water": {
+    "layout": "timeline",
+    "theme": "berry",
+    "eyebrow": "By situation",
+    "title": "Skincare for hard water",
+    "subtitle": "Mineral film makes cleansers feel squeaky — soften the wash, rinse smarter, reseal the barrier.",
+    "cta": "Read the guide →",
+    "timeline": [
+      [
+        "Softer cleanse",
+        "Swap foaming washes for a gentle cream cleanser that rinses clean on mineral-heavy water.",
+        ""
+      ],
+      [
+        "Shorter hot water",
+        "Keep face rinses lukewarm and short — heat plus hard water strips faster.",
+        ""
+      ],
+      [
+        "Seal on damp skin",
+        "Moisturize within a minute. Pause strong acids and retinoids until tightness settles.",
+        ""
+      ]
+    ]
+  },
+  "skincare-routine-for-humid-weather": {
+    "layout": "checklist",
+    "theme": "rose",
+    "eyebrow": "By situation",
+    "title": "Skincare for humid weather",
+    "subtitle": "Lighter textures, the same order — gel cleanse, thin serum, lotion, non-greasy SPF.",
+    "list_label": "Humid-climate order",
+    "cta": "Read the guide →",
+    "groups": [
+      {
+        "label": "Morning",
+        "items": [
+          "Gel or foaming cleanse if you wake oily",
+          "Thin serum, light lotion, then non-greasy SPF"
+        ]
+      },
+      {
+        "label": "Night",
+        "items": [
+          "One cleanse unless makeup remains",
+          "Optional BHA a few nights — keep moisturizer"
+        ]
+      }
+    ]
+  },
+  "skincare-for-dry-heated-apartments": {
+    "layout": "timeline",
+    "theme": "gold",
+    "eyebrow": "By situation",
+    "title": "Skincare for dry heated apartments",
+    "subtitle": "Radiators pull water overnight — fix the air, then the last cream step.",
+    "cta": "Read the guide →",
+    "timeline": [
+      [
+        "Humidify the room",
+        "A clean cool-mist humidifier by the bed beats buying a fifth serum.",
+        ""
+      ],
+      [
+        "Richer night seal",
+        "Gentle cleanse, hydrating serum on damp skin, then a ceramide cream.",
+        ""
+      ],
+      [
+        "SPF still counts",
+        "Morning lotion under SPF even at a desk by a window.",
+        ""
+      ]
+    ]
+  },
+  "skincare-routine-for-travel": {
+    "layout": "checklist",
+    "theme": "sage",
+    "eyebrow": "By situation",
+    "title": "Skincare routine for travel",
+    "subtitle": "A carry-on core that survives TSA: cleanse, moisturize, SPF, plus one active max.",
+    "list_label": "Pack these",
+    "cta": "Read the guide →",
+    "groups": [
+      {
+        "label": "Carry-on core",
+        "items": [
+          "Cleanser mini, moisturizer you finish, SPF every morning",
+          "One active max — not retinoid and acid together"
+        ]
+      },
+      {
+        "label": "Leave at home",
+        "items": [
+          "Multi-acid kits and brand-new retinoids",
+          "Sheet-mask hauls you will not finish"
+        ]
+      }
+    ]
+  },
+  "skin-after-a-flight": {
+    "layout": "soft",
+    "theme": "mist",
+    "eyebrow": "By situation",
+    "title": "Skin after a flight",
+    "subtitle": "Cabin air is dry — rehydrate and seal before you restart actives.",
+    "list_label": "Landing checklist",
+    "cta": "Read the guide →",
+    "bullets": [
+      "Lukewarm cleanse — skip peels the night you land if you feel tight",
+      "Hydrating serum on damp skin, then moisturizer",
+      "SPF the next morning even if you feel puffy indoors",
+      "Wait a day or two before retinoid or leave-on acids if skin stings"
+    ],
+    "beats": [
+      "Gentle cleanse",
+      "Hydrate and seal",
+      "SPF next morning",
+      "Delay strong actives"
+    ]
+  },
+  "scarf-and-mask-irritation": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "By situation",
+    "title": "Scarf and mask irritation",
+    "subtitle": "Winter friction on the chin and cheeks is often irritant dermatitis — soften fabric and simplify leave-ons.",
+    "list_label": "Calm the rub zone",
+    "cta": "Read the guide →",
+    "highlight": "friction",
+    "beats": [
+      "Soft layer under wool scarves",
+      "Fragrance-free cleanse and cream",
+      "Pause acids and retinoids on raw skin",
+      "SPF on exposed skin outdoors"
+    ],
+    "bullets": [
+      "Soft layer under wool scarves",
+      "Fragrance-free cleanse and cream",
+      "Pause acids and retinoids on raw skin",
+      "SPF on exposed skin outdoors"
+    ],
+    "groups": [
+      {
+        "label": "Fabric",
+        "items": [
+          "Soft layer under wool scarves"
+        ]
+      },
+      {
+        "label": "Skin care",
+        "items": [
+          "Fragrance-free cleanse and cream",
+          "Pause acids and retinoids on raw skin",
+          "SPF on exposed skin outdoors"
+        ]
+      }
+    ]
   }
 }

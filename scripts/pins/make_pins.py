@@ -41,7 +41,33 @@ from chooser import LAYOUTS, choose_all  # noqa: E402
 from content import PinSpec, build_all  # noqa: E402
 from layouts import RENDERERS  # noqa: E402
 
-CHROME = "google-chrome"
+def resolve_chrome() -> str:
+    """Prefer a real Chrome binary; skip /usr/local/bin wrappers that inject CDP."""
+    import shutil
+    candidates = [
+        "/opt/google/chrome/chrome",
+        "/usr/bin/google-chrome-stable",
+        "google-chrome-stable",
+        "chromium-browser",
+        "chromium",
+        "google-chrome",
+    ]
+    for c in candidates:
+        path = Path(c) if c.startswith("/") else Path(shutil.which(c) or "")
+        if not path.is_file():
+            continue
+        # Skip shell wrappers that force a shared CDP profile (hangs concurrent jobs).
+        try:
+            head = path.read_bytes()[:2]
+        except OSError:
+            continue
+        if head == b"#!":
+            continue
+        return str(path)
+    return "google-chrome"
+
+
+CHROME = resolve_chrome()
 MANIFEST_JSON = ROOT / "pins-manifest.json"
 MANIFEST_CSV = ROOT / "pins-manifest.csv"
 SITE = "https://www.glowguide.love"
@@ -60,7 +86,7 @@ def render_html(spec: PinSpec) -> str:
     return RENDERERS[spec.layout](spec)
 
 
-def _chrome(args: list[str], timeout: int = 90) -> subprocess.CompletedProcess:
+def _chrome(args: list[str], timeout: int = 180) -> subprocess.CompletedProcess:
     # Unique profile dir avoids ProcessSingleton clashes when jobs overlap or a prior
     # headless Chrome left a lock on the default profile.
     import tempfile

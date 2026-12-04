@@ -42,11 +42,11 @@ export default function EmbedRoutineBuilderPage() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/brand/glowguide-mark-64.webp"
+              src="/brand/glowguide-avatar-circle-96.webp"
               alt=""
-              width={16}
-              height={16}
-              className="h-4 w-4"
+              width={20}
+              height={20}
+              className="h-5 w-5 rounded-full object-cover"
             />
             Powered by GlowGuide
           </a>

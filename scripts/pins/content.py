@@ -518,6 +518,48 @@ def derive_pore_tool() -> PinSpec:
     return spec
 
 
+def derive_routine_builder() -> PinSpec:
+    """Pin for /tools/routine-builder. Sample AM/PM order paraphrased from the tool's slot reasons."""
+    spec = PinSpec(
+        slug="routine-builder",
+        source="tool",
+        kind="tool",
+        path="/tools/routine-builder",
+        title="Skincare routine builder",
+        subtitle="Pick the product types on your shelf and get a calm morning and night order with conflict flags.",
+        eyebrow="Free tool",
+        art="pump",
+        cta="Build your order →",
+    )
+    spec.list_label = "Sample AM / PM order"
+    spec.highlight = "routine"
+    spec.badge = "Free tool"
+    spec.bullets = [
+        "Morning: cleanse, thin serums, moisturizer, SPF last",
+        "Night: cleanse, treatment, moisturizer — oil last if you use one",
+        "Conflict flags reuse the ingredient checker rules",
+        "Alternate acid and retinoid nights when your barrier is new",
+    ]
+    spec.beats = [
+        "Cleanse → serums → moisturizer → SPF",
+        "Night treatments before cream",
+        "Flag conflicts automatically",
+        "Copy or print your order",
+    ]
+    spec.groups = [
+        ("Morning", [
+            "Cleanser or rinse, then thin serums",
+            "Moisturizer, then sunscreen last",
+        ]),
+        ("Night", [
+            "Cleanse, then one treatment lane",
+            "Moisturizer last — face oil after cream if needed",
+        ]),
+    ]
+    spec.quality = "rich"
+    return spec
+
+
 def derive_spotlight(ing_id: str, ing: dict, rules: list, g: dict) -> dict | None:
     if ing_id not in ing:
         return None
@@ -696,6 +738,7 @@ def build_all(content_path: Path | None = None, overrides_path: Path | None = No
     for entry in c.get("ingredientGlossary") or []:
         specs.append(derive_glossary(entry, ing, c["conflictRules"]))
     specs.append(derive_pore_tool())
+    specs.append(derive_routine_builder())
     if include_tools:
         for p in c["seoPairPages"]:
             s = derive_pair(p, ing, c["conflictRules"], c["verdictLabels"])
@@ -704,8 +747,9 @@ def build_all(content_path: Path | None = None, overrides_path: Path | None = No
     CTAS = {"dupe": "See the swaps →", "dupe-hub": "Browse all dupes →", "comparison": "See who wins →", "pair": "Check your mix →",
             "question": "Get the full answer →", "best-list": "See our picks →", "gift": "See the gifts →", "ingredient": "Learn how to use it →",
             "routine": "Get this routine →", "routine-guide": "Read the guide →", "howto": "Read the guide →",
-            "tool": "Check a label →", "other": "Read the guide →"}
+            "tool": "Try the tool →", "other": "Read the guide →"}
     for s in specs:
+        # Keep per-tool CTAs already set on derive_* helpers.
         s.cta = s.cta or CTAS.get(s.kind, "Find your routine →")
     apply_overrides(specs, overrides_path or ROOT / "pin-overrides.json")
     return specs
