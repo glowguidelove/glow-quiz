@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import HeroIllustration from "@/components/HeroIllustration";
 import HolidayGiftBanner from "@/components/HolidayGiftBanner";
 import JsonLd from "@/components/JsonLd";
 import { guides } from "@/data/guides";
@@ -127,15 +127,15 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       <HolidayGiftBanner />
-      {/* Hero */}
-      <section className="relative overflow-hidden py-16 sm:py-24 px-4">
+      {/* Hero — copy + CTA first on mobile so the quiz button stays above the fold */}
+      <section className="relative overflow-hidden py-12 sm:py-20 lg:py-24 px-4">
         <div
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(242,209,220,0.65),_transparent_55%),radial-gradient(ellipse_at_bottom_left,_rgba(232,217,184,0.45),_transparent_50%)]"
           aria-hidden
         />
-        <div className="relative max-w-5xl mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-10 lg:gap-14 items-center">
-          <div className="text-center lg:text-left">
-            <p className="text-sm font-semibold text-primary-ink mb-4">
+        <div className="relative max-w-5xl mx-auto grid lg:grid-cols-[1.05fr_0.95fr] gap-8 lg:gap-14 items-center">
+          <div className="text-center lg:text-left order-1">
+            <p className="text-sm font-semibold text-primary-ink mb-3 sm:mb-4">
               Personalized skincare in 60 seconds
             </p>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight tracking-tight">
@@ -144,12 +144,12 @@ export default function Home() {
               </span>
               Find Your Perfect Skincare Routine
             </h1>
-            <p className="mt-6 text-lg sm:text-xl text-muted max-w-xl mx-auto lg:mx-0 leading-relaxed">
+            <p className="mt-4 sm:mt-6 text-lg sm:text-xl text-muted max-w-xl mx-auto lg:mx-0 leading-relaxed">
               Stop guessing which products to buy. Take our quick skin quiz and
               get a personalized routine matched to your skin type, concerns, and
               budget.
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-4">
+            <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-4">
               <Link
                 href="/quiz"
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-primary text-white text-lg font-semibold hover:bg-primary-dark transition-all shadow-lg hover:shadow-xl hover:scale-[1.02]"
@@ -174,8 +174,20 @@ export default function Home() {
               </span>
             </div>
           </div>
-          <div className="mx-auto w-full max-w-md lg:max-w-none">
-            <HeroIllustration className="w-full h-auto drop-shadow-sm" />
+
+          <div className="order-2 mx-auto w-full max-w-sm sm:max-w-md lg:max-w-none">
+            <div className="relative aspect-square overflow-hidden rounded-[2rem] bg-[#FFF9F5] shadow-[0_18px_40px_-24px_rgba(154,63,88,0.45)] ring-1 ring-primary/15">
+              <Image
+                src="/images/hero/woman-serum-1280.webp"
+                alt="Illustration of a woman with glowing skin holding a serum bottle"
+                width={1280}
+                height={1280}
+                priority
+                fetchPriority="high"
+                sizes="(max-width: 640px) 88vw, (max-width: 1024px) 420px, 480px"
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
           </div>
         </div>
       </section>
