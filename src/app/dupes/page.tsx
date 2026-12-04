@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import ContentCardGrid from "@/components/ContentCardGrid";
 import JsonLd from "@/components/JsonLd";
 import { dupes } from "@/data/dupes";
 import { itemListSchema } from "@/lib/schema";
@@ -53,7 +55,7 @@ export default function DupesHubPage() {
             }),
           ]}
         />
-        <p className="text-sm font-semibold text-primary">Dupes</p>
+        <p className="text-sm font-semibold text-primary-ink">Dupes</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight">
           Prestige products, honest cheaper comparisons
         </h1>
@@ -62,44 +64,34 @@ export default function DupesHubPage() {
           2–4 alternatives by ingredients, texture, and finish. Nothing here is
           claimed identical. Written by the GlowGuide team.
         </p>
-        <img
-          src="/pins/dupes.png"
-          alt="Skincare Dupes Worth Trying"
-          width={1000}
-          height={1500}
-          className="mt-8 w-full max-w-sm rounded-2xl"
-        />
+        <div className="relative mt-8 w-full max-w-sm aspect-[2/3]">
+          <Image
+            src="/pins/dupes.png"
+            alt="Skincare Dupes Worth Trying"
+            fill
+            sizes="(max-width: 640px) 90vw, 384px"
+            className="rounded-2xl object-cover"
+            priority={false}
+          />
+        </div>
         <a
           href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/dupes`)}&media=${encodeURIComponent(`${SITE}/pins/dupes.png`)}&description=${encodeURIComponent("Skincare Dupes Worth Trying. Take the free GlowGuide quiz.")}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-6 inline-flex text-sm font-semibold text-primary hover:underline"
+          className="mt-6 inline-flex text-sm font-semibold text-primary-ink underline underline-offset-2"
         >
           Save this on Pinterest
         </a>
 
-        <div className="mt-10 flex flex-col gap-4">
-          {dupes
-            .slice()
-            .sort((a, b) => a.title.localeCompare(b.title))
-            .map((dupe) => (
-              <Link
-                key={dupe.slug}
-                href={`/dupes/${dupe.slug}`}
-                className="block p-6 rounded-2xl bg-card border border-border hover:border-primary/40 hover:shadow-sm transition-all"
-              >
-                <p className="text-xs font-semibold uppercase tracking-wider text-primary">
-                  {dupe.eyebrow}
-                </p>
-                <h2 className="mt-2 text-xl font-bold text-foreground">
-                  {dupe.title}
-                </h2>
-                <p className="mt-2 text-sm text-muted leading-relaxed">
-                  {dupe.description}
-                </p>
-              </Link>
-            ))}
-        </div>
+        <ContentCardGrid
+          items={sortedDupes.map((dupe) => ({
+            href: `/dupes/${dupe.slug}`,
+            title: dupe.title,
+            description: dupe.description,
+            eyebrow: dupe.eyebrow,
+            imageSrc: `/pins/${dupe.slug}.png`,
+          }))}
+        />
 
         <div className="mt-12 text-center">
           <Link

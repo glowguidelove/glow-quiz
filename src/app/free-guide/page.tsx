@@ -25,7 +25,7 @@ export default function FreeGuidePage() {
   return (
     <section className="py-16 sm:py-20 px-4">
       <div className="max-w-2xl mx-auto">
-        <p className="text-sm font-semibold text-primary">Free printable</p>
+        <p className="text-sm font-semibold text-primary-ink">Free printable</p>
         <h1 className="mt-3 text-3xl sm:text-4xl font-bold text-foreground tracking-tight">
           Your 7-Day Glow Reset
         </h1>
@@ -70,7 +70,7 @@ export default function FreeGuidePage() {
 
         <p className="mt-8 text-sm text-muted">
           Already finished the quiz? Open your{" "}
-          <Link href="/quiz/results" className="text-primary hover:underline">
+          <Link href="/quiz/results" className="text-primary-ink hover:underline">
             results page
           </Link>{" "}
           and email the routine to yourself to unlock the download link.

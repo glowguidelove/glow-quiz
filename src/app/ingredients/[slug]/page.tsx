@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
 import QuickPicksTable from "@/components/QuickPicksTable";
 import ShopThisRoutine from "@/components/ShopThisRoutine";
+import UpdatedDate from "@/components/UpdatedDate";
 import {
   INGREDIENT_GLOSSARY_DISCLOSURE,
 } from "@/data/ingredient-glossary";
@@ -19,6 +21,7 @@ import {
   glossaryPath,
   glossarySlugForCheckerId,
 } from "@/lib/ingredient-glossary";
+import { SITE_CONTENT_UPDATED } from "@/lib/content-dates";
 import {
   articleSchema,
   breadcrumbListSchema,
@@ -58,12 +61,17 @@ export async function generateMetadata({
       siteName: "GlowGuide",
       images: [
         {
-          url: `${SITE}/pins/${entry.slug}.png`,
-          width: 1000,
-          height: 1500,
+          url: `${SITE}/ingredients/${entry.slug}/opengraph-image`,
+          width: 1200,
+          height: 630,
           alt: entry.name,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
     },
   };
 }
@@ -89,7 +97,9 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
               headline,
               description: entry.summary,
               path,
-              imagePath: `/pins/${entry.slug}.png`,
+              imagePath: `/ingredients/${entry.slug}/opengraph-image`,
+              datePublished: SITE_CONTENT_UPDATED,
+              dateModified: SITE_CONTENT_UPDATED,
             }),
             breadcrumbListSchema([
               { name: "Home", path: "/" },
@@ -102,12 +112,12 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
 
         <Link
           href="/ingredients"
-          className="text-sm text-muted hover:text-primary transition-colors"
+          className="text-sm text-muted hover:text-primary-ink underline-offset-2 hover:underline transition-colors"
         >
           &larr; All ingredients
         </Link>
 
-        <p className="mt-6 text-sm font-semibold text-primary">
+        <p className="mt-6 text-sm font-semibold text-primary-ink">
           Ingredient glossary
         </p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
@@ -117,19 +127,12 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
           By the{" "}
           <span className="font-semibold text-foreground">GlowGuide</span> team
         </p>
+        <UpdatedDate />
         {entry.alsoKnownAs.length > 0 && (
           <p className="mt-2 text-sm text-muted">
             Also known as: {entry.alsoKnownAs.join(", ")}
           </p>
         )}
-
-        <img
-          src={`/pins/${entry.slug}.png`}
-          alt={entry.name}
-          width={1000}
-          height={1500}
-          className="mt-8 w-full max-w-sm rounded-2xl"
-        />
 
         <p className="mt-5 text-lg text-foreground/80 leading-relaxed">
           {entry.summary}
@@ -145,11 +148,22 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
           />
         )}
 
+        <div className="relative mt-10 w-full max-w-sm aspect-[2/3]">
+          <Image
+            src={`/pins/${entry.slug}.png`}
+            alt={entry.name}
+            fill
+            sizes="(max-width: 640px) 90vw, 384px"
+            className="rounded-2xl object-cover"
+            loading="lazy"
+          />
+        </div>
+
         <a
           href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}${path}`)}&media=${encodeURIComponent(`${SITE}/pins/${entry.slug}.png`)}&description=${encodeURIComponent(`${entry.name} explained. Take the free GlowGuide quiz.`)}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-6 inline-flex text-sm font-semibold text-primary hover:underline"
+          className="mt-4 inline-flex text-sm font-semibold text-primary-ink underline underline-offset-2"
         >
           Save this guide on Pinterest
         </a>
@@ -203,7 +217,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
               Rules below come from the{" "}
               <Link
                 href="/tools/ingredient-checker"
-                className="font-semibold text-primary hover:underline"
+                className="font-semibold text-primary-ink hover:underline"
               >
                 GlowGuide ingredient checker
               </Link>
@@ -232,7 +246,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
                           {otherGlossary ? (
                             <Link
                               href={glossaryPath(otherGlossary)}
-                              className="text-primary hover:underline"
+                              className="text-primary-ink hover:underline"
                             >
                               {other.shortName}
                             </Link>
@@ -264,7 +278,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
                   <li key={pair.slug}>
                     <Link
                       href={pair.href}
-                      className="text-sm font-semibold text-primary hover:underline"
+                      className="text-sm font-semibold text-primary-ink hover:underline"
                     >
                       Pair guide: {pair.slug.replace(/-/g, " ")} →
                     </Link>
@@ -318,7 +332,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
                   <li key={guide.slug}>
                     <Link
                       href={`/guides/${guide.slug}`}
-                      className="font-medium text-primary hover:underline"
+                      className="font-medium text-primary-ink hover:underline"
                     >
                       {guide.label}
                     </Link>
@@ -328,7 +342,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
                   <li key={dupe.slug}>
                     <Link
                       href={`/dupes/${dupe.slug}`}
-                      className="font-medium text-primary hover:underline"
+                      className="font-medium text-primary-ink hover:underline"
                     >
                       {dupe.label}
                     </Link>
@@ -337,7 +351,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
                 <li>
                   <Link
                     href="/tools/ingredient-checker"
-                    className="font-medium text-primary hover:underline"
+                    className="font-medium text-primary-ink hover:underline"
                   >
                     Ingredient conflict checker
                   </Link>
@@ -345,7 +359,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
                 <li>
                   <Link
                     href="/quiz"
-                    className="font-medium text-primary hover:underline"
+                    className="font-medium text-primary-ink hover:underline"
                   >
                     Take the GlowGuide quiz
                   </Link>
@@ -373,7 +387,14 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
         <LeadMagnetCta href="/quiz" compact />
 
         <p className="mt-8 text-xs text-muted leading-relaxed">
-          {INGREDIENT_GLOSSARY_DISCLOSURE}
+          {INGREDIENT_GLOSSARY_DISCLOSURE}{" "}
+          <Link
+            href="/affiliate-disclosure"
+            className="underline underline-offset-2 hover:text-primary-ink"
+          >
+            Full affiliate disclosure
+          </Link>
+          .
         </p>
         <p className="mt-3 text-xs text-muted leading-relaxed">{DISCLAIMER}</p>
       </div>

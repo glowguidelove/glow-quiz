@@ -77,7 +77,7 @@ export default async function SharedResultPage({ params }: ResultPageProps) {
   return (
     <section className="py-14 sm:py-20 px-4">
       <div className="max-w-lg mx-auto text-center">
-        <p className="text-sm font-semibold uppercase tracking-wide text-primary">
+        <p className="text-sm font-semibold uppercase tracking-wide text-primary-ink">
           Shared GlowGuide result
         </p>
         <h1 className="mt-4 text-3xl sm:text-4xl font-bold text-foreground tracking-tight leading-tight">
@@ -117,11 +117,11 @@ export default async function SharedResultPage({ params }: ResultPageProps) {
 
         <p className="mt-10 text-xs text-muted">
           General information, not a diagnosis.{" "}
-          <Link href="/routines" className="text-primary hover:underline">
+          <Link href="/routines" className="text-primary-ink hover:underline">
             Browse routines
           </Link>{" "}
           or{" "}
-          <Link href="/guides" className="text-primary hover:underline">
+          <Link href="/guides" className="text-primary-ink hover:underline">
             read guides
           </Link>
           .

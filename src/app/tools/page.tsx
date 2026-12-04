@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentCardGrid from "@/components/ContentCardGrid";
 import { siteOrigin } from "@/lib/site";
 import { getAllSeoPairs, pairDisplayNames } from "@/lib/ingredient-checker";
 
@@ -22,28 +23,13 @@ export const metadata: Metadata = {
   },
 };
 
-const tools = [
-  {
-    href: "/tools/ingredient-checker",
-    title: "Ingredient conflict checker",
-    description:
-      "Pick two or more common actives — retinol, vitamin C, niacinamide, AHAs, BHA, and more — and see whether to combine, alternate, or avoid layering.",
-  },
-  {
-    href: "/tools/pore-clogging-checker",
-    title: "Pore-clogging ingredient checker",
-    description:
-      "Paste a full ingredient list to flag commonly cited pore-clogging ingredients, fragrance, and possible irritants — browser-only, with a clear disclaimer.",
-  },
-];
-
 export default function ToolsHubPage() {
   const popularPairs = getAllSeoPairs().slice(0, 8);
 
   return (
     <section className="py-16 sm:py-20 px-4">
       <div className="max-w-3xl mx-auto">
-        <p className="text-sm font-semibold text-primary">Tools</p>
+        <p className="text-sm font-semibold text-primary-ink">Tools</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight">
           Free skincare tools
         </h1>
@@ -51,23 +37,26 @@ export default function ToolsHubPage() {
           Quick utilities to build a calmer routine — no account, no paywall.
         </p>
 
-        <div className="mt-10 flex flex-col gap-4">
-          {tools.map((tool) => (
-            <Link
-              key={tool.href}
-              href={tool.href}
-              className="block p-6 rounded-2xl bg-card border border-border hover:border-primary/40 transition-colors"
-            >
-              <h2 className="text-xl font-bold text-foreground">{tool.title}</h2>
-              <p className="mt-2 text-sm text-muted leading-relaxed">
-                {tool.description}
-              </p>
-              <p className="mt-4 text-sm font-semibold text-primary">
-                Open tool →
-              </p>
-            </Link>
-          ))}
-        </div>
+        <ContentCardGrid
+          items={[
+            {
+              href: "/tools/ingredient-checker",
+              title: "Ingredient conflict checker",
+              description:
+                "Pick two or more common actives — retinol, vitamin C, niacinamide, AHAs, BHA, and more — and see whether to combine, alternate, or avoid layering.",
+              eyebrow: "Free tool",
+              imageSrc: "/pins/niacinamide.png",
+            },
+            {
+              href: "/tools/pore-clogging-checker",
+              title: "Pore-clogging ingredient checker",
+              description:
+                "Paste a full ingredient list to flag commonly cited pore-clogging ingredients, fragrance, and possible irritants — browser-only, with a clear disclaimer.",
+              eyebrow: "Free tool",
+              imageSrc: "/pins/pore-clogging-checker.png",
+            },
+          ]}
+        />
 
         <section className="mt-14">
           <h2 className="text-2xl font-bold text-foreground">
@@ -93,7 +82,7 @@ export default function ToolsHubPage() {
           </ul>
           <Link
             href="/tools/ingredient-checker"
-            className="mt-5 inline-flex text-sm font-semibold text-primary hover:underline"
+            className="mt-5 inline-flex text-sm font-semibold text-primary-ink hover:underline"
           >
             Check any combination →
           </Link>
@@ -109,7 +98,7 @@ export default function ToolsHubPage() {
           </p>
           <Link
             href="/embed"
-            className="mt-4 inline-flex text-sm font-semibold text-primary hover:underline"
+            className="mt-4 inline-flex text-sm font-semibold text-primary-ink hover:underline"
           >
             Get the embed code →
           </Link>
@@ -125,7 +114,7 @@ export default function ToolsHubPage() {
           </p>
           <Link
             href="/ingredients"
-            className="mt-4 inline-flex text-sm font-semibold text-primary hover:underline"
+            className="mt-4 inline-flex text-sm font-semibold text-primary-ink hover:underline"
           >
             Browse ingredients →
           </Link>

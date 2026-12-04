@@ -52,7 +52,7 @@ export default function SolviCta({
       }
       aria-label="Solvi AI skin analysis"
     >
-      <p className="text-xs font-semibold uppercase tracking-wide text-primary">
+      <p className="text-xs font-semibold uppercase tracking-wide text-primary-ink">
         iPhone only
       </p>
       <h2

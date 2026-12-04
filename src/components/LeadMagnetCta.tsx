@@ -19,7 +19,7 @@ export default function LeadMagnetCta({
           : "mt-12 p-6 sm:p-8 rounded-2xl border border-border bg-card text-center"
       }
     >
-      <p className="text-xs font-semibold uppercase tracking-wide text-primary">
+      <p className="text-xs font-semibold uppercase tracking-wide text-primary-ink">
         Free printable
       </p>
       <h2

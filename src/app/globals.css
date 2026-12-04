@@ -3,14 +3,17 @@
 @theme inline {
   --color-background: #FFF9F5;
   --color-foreground: #2D2D2D;
+  /* Solid button / fill pink — keep for CTAs */
   --color-primary: #D4849A;
   --color-primary-dark: #B8647E;
   --color-primary-light: #F2D1DC;
+  /* AA text/links on cream (≥4.5:1) */
+  --color-primary-ink: #9A3F58;
   --color-accent: #C9A96E;
   --color-accent-light: #E8D9B8;
   --color-sage: #A8C5A0;
   --color-sage-light: #D4E5D0;
-  --color-muted: #8A8A8A;
+  --color-muted: #6B6560;
   --color-border: #E8E0D8;
   --color-card: #FFFFFF;
   --color-card-hover: #FFF5EF;
@@ -22,6 +25,16 @@ body {
   background: var(--color-background);
   color: var(--color-foreground);
   font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Distinguish body links by underline, not color alone */
+.prose-link,
+article a:not([class*="bg-"]):not([class*="rounded-xl"]):not([class*="rounded-2xl"]),
+.guide-body a {
+  color: var(--color-primary-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  text-decoration-thickness: from-font;
 }
 
 ::selection {

@@ -158,7 +158,7 @@ export default function RoutineChartGate({ slug }: { slug: string }) {
   if (!unlocked) {
     return (
       <div className="max-w-lg mx-auto py-16 px-4">
-        <p className="text-sm font-semibold text-primary">Unlock your chart</p>
+        <p className="text-sm font-semibold text-primary-ink">Unlock your chart</p>
         <h1 className="mt-2 text-3xl font-bold text-foreground tracking-tight">
           {chart.skinLabel} · {chart.concernLabel} routine chart
         </h1>
@@ -203,13 +203,13 @@ export default function RoutineChartGate({ slug }: { slug: string }) {
         </form>
         <p className="mt-4 text-xs text-muted text-center">
           We&apos;ll email your routine and occasional tips. Unsubscribe anytime.{" "}
-          <Link href="/privacy" className="text-primary hover:underline">
+          <Link href="/privacy" className="text-primary-ink hover:underline">
             Privacy Policy
           </Link>
         </p>
         <p className="mt-6 text-sm text-center text-muted">
           No quiz yet?{" "}
-          <Link href="/quiz" className="text-primary hover:underline">
+          <Link href="/quiz" className="text-primary-ink hover:underline">
             Take the 60-second quiz
           </Link>
         </p>
@@ -223,7 +223,7 @@ export default function RoutineChartGate({ slug }: { slug: string }) {
         <div className="print:hidden flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
           <Link
             href={`/routines/${chart.routine.id}`}
-            className="text-sm text-muted hover:text-primary transition-colors"
+            className="text-sm text-muted hover:text-primary-ink transition-colors"
           >
             &larr; Back to full routine
           </Link>

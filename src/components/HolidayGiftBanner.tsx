@@ -11,13 +11,13 @@ export default function HolidayGiftBanner() {
     <div className="w-full border-b border-primary/20 bg-primary-light/50">
       <div className="max-w-5xl mx-auto px-4 py-2.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-sm">
         <p className="text-foreground/85">
-          <span className="font-semibold text-primary">Holiday gifts:</span>{" "}
+          <span className="font-semibold text-primary-ink">Holiday gifts:</span>{" "}
           Stocking stuffers, luxury picks, and simple routines people will
           actually use.
         </p>
         <Link
           href={HOLIDAY_GIFT_GUIDES_HREF}
-          className="font-semibold text-primary hover:underline whitespace-nowrap"
+          className="font-semibold text-primary-ink underline underline-offset-2 whitespace-nowrap"
         >
           Browse gift guides →
         </Link>

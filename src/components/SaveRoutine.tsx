@@ -116,7 +116,7 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
         Optional — your product list stays on this page either way. We&apos;ll
         also unlock your personalized printable routine chart and the free{" "}
         <span className="text-foreground/80">7-Day Glow Reset</span> PDF.{" "}
-        <Link href="/privacy" className="text-primary hover:underline">
+        <Link href="/privacy" className="text-primary-ink hover:underline">
           Privacy Policy
         </Link>
       </p>
@@ -155,7 +155,7 @@ export default function SaveRoutine({ routineId }: { routineId: string }) {
           type="button"
           onClick={() => setStatus("skipped")}
           disabled={status === "loading"}
-          className="w-full text-sm text-muted hover:text-primary transition-colors disabled:opacity-40"
+          className="w-full text-sm text-muted hover:text-primary-ink transition-colors disabled:opacity-40"
         >
           Skip — keep browsing
         </button>

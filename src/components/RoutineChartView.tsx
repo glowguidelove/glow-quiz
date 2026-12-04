@@ -64,7 +64,7 @@ function StepTable({
                       onClick={() =>
                         trackAffiliateClick({ url: href, page })
                       }
-                      className="font-semibold text-primary hover:underline"
+                      className="font-semibold text-primary-ink hover:underline"
                     >
                       Shop
                     </a>
@@ -89,7 +89,7 @@ export default function RoutineChartView({
   return (
     <div className="routine-chart-print">
       <header className="text-center">
-        <p className="text-sm font-semibold text-primary">
+        <p className="text-sm font-semibold text-primary-ink">
           Personalized routine chart
         </p>
         <h1 className="mt-2 text-3xl sm:text-4xl font-bold text-foreground tracking-tight">
@@ -116,7 +116,7 @@ export default function RoutineChartView({
         <ul className="mt-3 space-y-2 text-sm text-foreground/80 leading-relaxed">
           {chart.activeTips.map((tip) => (
             <li key={tip} className="flex gap-2">
-              <span className="text-primary font-bold">·</span>
+              <span className="text-primary-ink font-bold">·</span>
               <span>{tip}</span>
             </li>
           ))}
@@ -161,7 +161,7 @@ export default function RoutineChartView({
             patch-test. Browse the{" "}
             <Link
               href="/tools/ingredient-checker"
-              className="font-semibold text-primary hover:underline print:text-foreground print:no-underline"
+              className="font-semibold text-primary-ink hover:underline print:text-foreground print:no-underline"
             >
               ingredient checker
             </Link>{" "}

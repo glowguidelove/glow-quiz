@@ -92,7 +92,7 @@ export default function EmbedSnippet({
           <button
             type="button"
             onClick={copy}
-            className="text-sm font-semibold text-primary hover:underline"
+            className="text-sm font-semibold text-primary-ink hover:underline"
           >
             {copied ? "Copied" : "Copy"}
           </button>
@@ -122,7 +122,7 @@ export default function EmbedSnippet({
               href={creditHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-semibold text-primary hover:underline"
+              className="font-semibold text-primary-ink hover:underline"
             >
               {creditLabel}
             </a>

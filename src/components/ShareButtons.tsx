@@ -193,7 +193,7 @@ export default function ShareButtons({
       </a>
 
       {copied && (
-        <p className="text-center text-xs text-primary" role="status">
+        <p className="text-center text-xs text-primary-ink" role="status">
           Link copied
         </p>
       )}

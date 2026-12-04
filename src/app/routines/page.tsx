@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentCardGrid from "@/components/ContentCardGrid";
 import { routineProfiles } from "@/data/products";
 import { siteOrigin } from "@/lib/site";
 
@@ -20,13 +21,19 @@ export const metadata: Metadata = {
     url: `${SITE}/routines`,
     siteName: "GlowGuide",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Browse Skincare Routines — GlowGuide",
+    description:
+      "Complete skincare routines for every skin type and concern.",
+  },
 };
 
 export default function RoutinesPage() {
   return (
     <section className="py-16 sm:py-20 px-4">
       <div className="max-w-3xl mx-auto">
-        <p className="text-sm font-semibold text-primary">Routines</p>
+        <p className="text-sm font-semibold text-primary-ink">Routines</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight">
           Shop a routine, or take the quiz
         </h1>
@@ -34,18 +41,17 @@ export default function RoutinesPage() {
           These are the same lists the quiz gives out. Open one if you already
           know your skin. Take the quiz if you do not.
         </p>
-        <div className="mt-10 flex flex-col gap-4">
-          {routineProfiles.map((routine) => (
-            <Link
-              key={routine.id}
-              href={`/routines/${routine.id}`}
-              className="block p-6 rounded-2xl bg-card border border-border hover:border-primary/40 transition-colors"
-            >
-              <h2 className="text-xl font-bold text-foreground">{routine.title}</h2>
-              <p className="mt-1 text-sm text-muted">{routine.subtitle}</p>
-            </Link>
-          ))}
-        </div>
+
+        <ContentCardGrid
+          items={routineProfiles.map((routine) => ({
+            href: `/routines/${routine.id}`,
+            title: routine.title,
+            description: routine.subtitle,
+            eyebrow: "Routine",
+            imageSrc: `/pins/${routine.id}.png`,
+          }))}
+        />
+
         <div className="mt-12 text-center">
           <Link
             href="/quiz"
@@ -54,7 +60,7 @@ export default function RoutinesPage() {
             Take the quiz
           </Link>
         </div>
-        
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -62,7 +68,8 @@ export default function RoutinesPage() {
               "@context": "https://schema.org",
               "@type": "ItemList",
               name: "Skincare Routines",
-              description: "Complete skincare routines for every skin type and concern",
+              description:
+                "Complete skincare routines for every skin type and concern",
               itemListElement: routineProfiles.map((routine, index) => ({
                 "@type": "ListItem",
                 position: index + 1,

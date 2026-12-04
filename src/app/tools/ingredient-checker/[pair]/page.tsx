@@ -90,11 +90,11 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
       <div className="max-w-3xl mx-auto">
         <Link
           href="/tools/ingredient-checker"
-          className="text-sm text-muted hover:text-primary transition-colors"
+          className="text-sm text-muted hover:text-primary-ink transition-colors"
         >
           &larr; Ingredient checker
         </Link>
-        <p className="mt-6 text-sm font-semibold text-primary">
+        <p className="mt-6 text-sm font-semibold text-primary-ink">
           Ingredient pair guide
         </p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
@@ -222,7 +222,7 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
           </ul>
           <Link
             href="/tools/ingredient-checker"
-            className="mt-5 inline-flex text-sm font-semibold text-primary hover:underline"
+            className="mt-5 inline-flex text-sm font-semibold text-primary-ink hover:underline"
           >
             Open the interactive checker →
           </Link>

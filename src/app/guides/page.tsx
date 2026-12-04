@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import GuidesIndex from "@/components/GuidesIndex";
 import HolidayGiftBanner from "@/components/HolidayGiftBanner";
 import JsonLd from "@/components/JsonLd";
 import { guides } from "@/data/guides";
@@ -48,7 +49,7 @@ export default function GuidesPage() {
             }),
           ]}
         />
-        <p className="text-sm font-semibold text-primary">Guides</p>
+        <p className="text-sm font-semibold text-primary-ink">Guides</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight">
           Build a routine before you buy another serum
         </h1>
@@ -57,7 +58,7 @@ export default function GuidesPage() {
           with a product list you can shop, or you can take the quiz and get
           matched. Written by the GlowGuide team. Looking for prestige-to-drugstore
           comparisons? Browse{" "}
-          <Link href="/dupes" className="font-semibold text-primary hover:underline">
+          <Link href="/dupes" className="font-semibold text-primary-ink hover:underline">
             skincare dupes
           </Link>
           .
@@ -67,7 +68,7 @@ export default function GuidesPage() {
           id="best-of-2026"
           className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
         >
-          <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
             Best of 2026
           </p>
           <h2 className="mt-2 text-xl font-bold text-foreground">
@@ -86,7 +87,7 @@ export default function GuidesPage() {
                 <li key={guide.slug}>
                   <Link
                     href={`/guides/${guide.slug}`}
-                    className="font-semibold text-primary hover:underline"
+                    className="font-semibold text-primary-ink hover:underline"
                   >
                     {guide.title}
                   </Link>
@@ -99,7 +100,7 @@ export default function GuidesPage() {
           id="gift-guides"
           className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
         >
-          <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
             Gift guides
           </p>
           <h2 className="mt-2 text-xl font-bold text-foreground">
@@ -118,7 +119,7 @@ export default function GuidesPage() {
                 <li key={guide.slug}>
                   <Link
                     href={`/guides/${guide.slug}`}
-                    className="font-semibold text-primary hover:underline"
+                    className="font-semibold text-primary-ink hover:underline"
                   >
                     {guide.title}
                   </Link>
@@ -131,7 +132,7 @@ export default function GuidesPage() {
           id="valentines-gifts"
           className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
         >
-          <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
             Valentine&apos;s Day gifts
           </p>
           <h2 className="mt-2 text-xl font-bold text-foreground">
@@ -150,7 +151,7 @@ export default function GuidesPage() {
                 <li key={guide.slug}>
                   <Link
                     href={`/guides/${guide.slug}`}
-                    className="font-semibold text-primary hover:underline"
+                    className="font-semibold text-primary-ink hover:underline"
                   >
                     {guide.title}
                   </Link>
@@ -163,7 +164,7 @@ export default function GuidesPage() {
           id="worth-it"
           className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
         >
-          <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
             Is it worth it?
           </p>
           <h2 className="mt-2 text-xl font-bold text-foreground">
@@ -182,7 +183,7 @@ export default function GuidesPage() {
                 <li key={guide.slug}>
                   <Link
                     href={`/guides/${guide.slug}`}
-                    className="font-semibold text-primary hover:underline"
+                    className="font-semibold text-primary-ink hover:underline"
                   >
                     {guide.title}
                   </Link>
@@ -195,7 +196,7 @@ export default function GuidesPage() {
           id="audience-routines"
           className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
         >
-          <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
             Audience routines
           </p>
           <h2 className="mt-2 text-xl font-bold text-foreground">
@@ -214,7 +215,7 @@ export default function GuidesPage() {
                 <li key={guide.slug}>
                   <Link
                     href={`/guides/${guide.slug}`}
-                    className="font-semibold text-primary hover:underline"
+                    className="font-semibold text-primary-ink hover:underline"
                   >
                     {guide.title}
                   </Link>
@@ -223,33 +224,14 @@ export default function GuidesPage() {
           </ul>
         </div>
 
-        <div className="mt-10 flex flex-col gap-4">
-          {guides
-            .slice()
-            .sort((a, b) => {
-              const aBest = a.slug.startsWith("best-") ? 0 : 1;
-              const bBest = b.slug.startsWith("best-") ? 0 : 1;
-              if (aBest !== bBest) return aBest - bBest;
-              return a.title.localeCompare(b.title);
-            })
-            .map((guide) => (
-              <Link
-                key={guide.slug}
-                href={`/guides/${guide.slug}`}
-                className="block p-6 rounded-2xl bg-card border border-border hover:border-primary/40 hover:shadow-sm transition-all"
-              >
-                <p className="text-xs font-semibold uppercase tracking-wider text-primary">
-                  {guide.eyebrow}
-                </p>
-                <h2 className="mt-2 text-xl font-bold text-foreground">
-                  {guide.title}
-                </h2>
-                <p className="mt-2 text-sm text-muted leading-relaxed">
-                  {guide.description}
-                </p>
-              </Link>
-            ))}
-        </div>
+        <GuidesIndex
+          guides={sortedGuides.map((guide) => ({
+            slug: guide.slug,
+            title: guide.title,
+            description: guide.description,
+            eyebrow: guide.eyebrow,
+          }))}
+        />
 
         <div className="mt-12 text-center">
           <Link

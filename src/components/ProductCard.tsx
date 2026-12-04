@@ -91,7 +91,7 @@ export default function ProductCard({
             </h3>
             <p className="text-sm text-muted mt-0.5">{product.brand}</p>
           </div>
-          <span className="text-lg font-bold text-primary flex-shrink-0">
+          <span className="text-lg font-bold text-primary-ink flex-shrink-0">
             {product.price}
           </span>
         </div>
@@ -141,7 +141,7 @@ export default function ProductCard({
               target="_blank"
               rel={AFFILIATE_REL}
               onClick={() => trackClick(product.dermstoreUrl!)}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-primary border-2 border-primary text-sm font-semibold hover:bg-primary/5 transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-primary-ink border-2 border-primary text-sm font-semibold hover:bg-primary/5 transition-colors"
             >
               Shop at Dermstore
             </a>

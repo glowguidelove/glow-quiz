@@ -4,6 +4,11 @@ const nextConfig: NextConfig = {
   // Keep URLs slash-free so sitemap locs and canonicals match the 200 URL
   // (trailing-slash requests 308 to the non-slash form).
   trailingSlash: false,
+  images: {
+    formats: ["image/avif", "image/webp"],
+    deviceSizes: [640, 750, 828, 1080, 1200, 1280, 1920],
+    imageSizes: [256, 384, 480, 640],
+  },
   // Pin generator lives under scripts/pins — never bundle or trace it into the app.
   outputFileTracingExcludes: {
     "*": ["./scripts/pins/**/*", "./scripts/**/*"],

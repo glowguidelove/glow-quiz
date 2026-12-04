@@ -143,7 +143,7 @@ export default function GlowResetSignup({
         <p className="font-semibold text-foreground">You&apos;re in.</p>
         <p className="mt-2 text-sm text-muted">
           Check your inbox for the 7-Day Glow Reset and occasional tips.{" "}
-          <Link href="/quiz" className="text-primary hover:underline">
+          <Link href="/quiz" className="text-primary-ink hover:underline">
             Take the quiz
           </Link>{" "}
           anytime for a matched routine.
@@ -166,13 +166,13 @@ export default function GlowResetSignup({
           Email delivery is temporarily unavailable. You can still{" "}
           <a
             href="/downloads/glowguide-7-day-glow-reset.pdf"
-            className="text-primary hover:underline"
+            className="text-primary-ink hover:underline"
             download
           >
             download the 7-Day Glow Reset PDF
           </a>{" "}
           or{" "}
-          <Link href="/quiz" className="text-primary hover:underline">
+          <Link href="/quiz" className="text-primary-ink hover:underline">
             take the quiz
           </Link>
           .
@@ -238,7 +238,7 @@ export default function GlowResetSignup({
         </p>
       )}
       <p className="mt-3 text-xs text-muted text-center">
-        <Link href="/privacy" className="hover:text-primary transition-colors">
+        <Link href="/privacy" className="hover:text-primary-ink transition-colors">
           Privacy Policy
         </Link>
         . Not medical advice.
