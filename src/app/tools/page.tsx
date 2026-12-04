@@ -9,7 +9,7 @@ const SITE = siteOrigin();
 export const metadata: Metadata = {
   title: "Free Skincare Tools — GlowGuide",
   description:
-    "Free GlowGuide tools for smarter routines — ingredient conflict checks and a pore-clogging ingredient list checker.",
+    "Free GlowGuide tools for smarter routines — AM/PM routine builder, ingredient conflict checks, and a pore-clogging list checker.",
   alternates: {
     canonical: `${SITE}/tools`,
   },
@@ -39,6 +39,14 @@ export default function ToolsHubPage() {
 
         <ContentCardGrid
           items={[
+            {
+              href: "/tools/routine-builder",
+              title: "Skincare routine builder",
+              description:
+                "Pick cleanser, serums, retinoid, moisturizer, and SPF to get a correct morning and night order with conflict flags, alternating-night tips, and copy or print.",
+              eyebrow: "Free tool",
+              imageSrc: "/pins/routine-builder.png",
+            },
             {
               href: "/tools/ingredient-checker",
               title: "Ingredient conflict checker",

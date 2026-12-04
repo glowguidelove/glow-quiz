@@ -11,6 +11,8 @@ const CATEGORIES = [
   "Gift guide",
   "Valentine's Day",
   "Worth it?",
+  "By situation",
+  "Sales",
   "Routine",
   "Ingredient",
   "Comparison",
@@ -31,6 +33,8 @@ function bucket(eyebrow: string): Category {
   if (eyebrow === "Gift guide") return "Gift guide";
   if (eyebrow === "Valentine's Day") return "Valentine's Day";
   if (eyebrow === "Worth it?") return "Worth it?";
+  if (eyebrow === "By situation") return "By situation";
+  if (eyebrow === "Sales guide") return "Sales";
   const lower = eyebrow.toLowerCase();
   if (lower.includes("routine") || lower.includes("skin type")) return "Routine";
   if (

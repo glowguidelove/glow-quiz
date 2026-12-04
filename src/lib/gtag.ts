@@ -79,3 +79,12 @@ export function trackShareResult(params: {
     concern: params.concern,
   });
 }
+
+/** Fire once when a visitor builds a routine in the routine builder */
+export function trackRoutineBuild(slotCount: number): void {
+  trackGaEvent("routine_build", {
+    event_category: "engagement",
+    event_label: "routine_builder",
+    slot_count: slotCount,
+  });
+}

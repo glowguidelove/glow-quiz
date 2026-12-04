@@ -224,6 +224,70 @@ export default function GuidesPage() {
           </ul>
         </div>
 
+        <div
+          id="by-situation"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
+            By situation
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            Skincare for real-life conditions
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Hard water, humidity, heated apartments, travel, flights, and scarf
+            or mask friction — short routines that cross-link with our winter
+            and barrier guides.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "By situation")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary-ink hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
+        <div
+          id="sales-guides"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
+            Sales guides
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            Boxing Day and after-Christmas skincare sales
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Planning guides for Canada and the US — what usually goes on sale,
+            what is worth stocking by skin type, and how to spot a real deal. We
+            never invent live prices or dates; pages update as sales go live.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "Sales guide")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary-ink hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
         <GuidesIndex
           guides={sortedGuides.map((guide) => ({
             slug: guide.slug,
