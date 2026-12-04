@@ -52,6 +52,26 @@ export default function IngredientCheckerPage() {
 
         <IngredientChecker />
 
+        <p className="mt-6 text-sm text-foreground/80">
+          <Link
+            href="/embed"
+            className="font-semibold text-primary hover:underline"
+          >
+            Add this to your site
+          </Link>{" "}
+          — free iframe embed for blogs.
+        </p>
+        <p className="mt-2 text-sm text-foreground/80">
+          Prefer a deeper read? Browse the{" "}
+          <Link
+            href="/ingredients"
+            className="font-semibold text-primary hover:underline"
+          >
+            ingredient glossary
+          </Link>
+          .
+        </p>
+
         <section className="mt-14">
           <h2 className="text-2xl font-bold text-foreground">
             Popular pair guides

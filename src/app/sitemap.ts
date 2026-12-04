@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { dupes } from "@/data/dupes";
 import { guides } from "@/data/guides";
 import { routineProfiles } from "@/data/products";
+import { getAllIngredientGlossary } from "@/lib/ingredient-glossary";
 import { getAllSeoPairs } from "@/lib/ingredient-checker";
 import { allResultSlugs } from "@/lib/share-result";
 import { siteOrigin } from "@/lib/site";
@@ -64,6 +65,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${BASE_URL}/ingredients`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/embed`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
       url: `${BASE_URL}/about`,
       lastModified,
       changeFrequency: "monthly",
@@ -89,6 +102,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
+
+  const ingredientPages: MetadataRoute.Sitemap = getAllIngredientGlossary().map(
+    (entry) => ({
+      url: `${BASE_URL}/ingredients/${entry.slug}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    }),
+  );
 
   const guidePages: MetadataRoute.Sitemap = guides.map((guide) => ({
     url: `${BASE_URL}/guides/${guide.slug}`,
@@ -129,6 +151,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticPages,
     ...toolPairPages,
+    ...ingredientPages,
     ...guidePages,
     ...dupePages,
     ...routinePages,

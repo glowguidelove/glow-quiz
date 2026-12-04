@@ -47,6 +47,16 @@ export default function PoreCloggingCheckerPage() {
 
         <PoreClogChecker />
 
+        <p className="mt-6 text-sm text-foreground/80">
+          <Link
+            href="/embed"
+            className="font-semibold text-primary hover:underline"
+          >
+            Add this to your site
+          </Link>{" "}
+          — free iframe embed for blogs.
+        </p>
+
         <section className="mt-14 space-y-4">
           <h2 className="text-2xl font-bold text-foreground">
             What “pore-clogging” usually means

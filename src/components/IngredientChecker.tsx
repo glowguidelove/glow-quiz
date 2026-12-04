@@ -10,6 +10,10 @@ import {
   type ConflictVerdict,
   type Ingredient,
 } from "@/lib/ingredient-checker";
+import {
+  glossaryPath,
+  glossarySlugForCheckerId,
+} from "@/lib/ingredient-glossary";
 
 const verdictStyles: Record<
   ConflictVerdict,
@@ -32,41 +36,101 @@ const verdictStyles: Record<
   },
 };
 
+function IngredientName({
+  ingredient,
+  glossaryHref,
+  className,
+  openInNewTab,
+}: {
+  ingredient: Ingredient;
+  glossaryHref?: string;
+  className?: string;
+  openInNewTab?: boolean;
+}) {
+  const label = (
+    <>
+      {ingredient.shortName}
+      {ingredient.id === "tretinoin" && (
+        <span className="ml-1 text-[10px] uppercase tracking-wide opacity-80">
+          Rx
+        </span>
+      )}
+    </>
+  );
+
+  if (!glossaryHref) {
+    return <span className={className}>{label}</span>;
+  }
+
+  return (
+    <Link
+      href={glossaryHref}
+      className={className}
+      title={`${ingredient.shortName} glossary`}
+      {...(openInNewTab
+        ? { target: "_blank", rel: "noopener noreferrer" }
+        : {})}
+    >
+      {label}
+    </Link>
+  );
+}
+
 function Chip({
   ingredient,
   selected,
   onToggle,
+  glossaryHref,
+  openInNewTab,
 }: {
   ingredient: Ingredient;
   selected: boolean;
   onToggle: () => void;
+  glossaryHref?: string;
+  openInNewTab?: boolean;
 }) {
   return (
-    <button
-      type="button"
-      onClick={onToggle}
-      aria-pressed={selected}
-      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-sm font-medium border transition-colors ${
+    <span
+      className={`inline-flex items-stretch overflow-hidden rounded-xl text-sm font-medium border transition-colors ${
         selected
           ? "bg-primary text-white border-primary"
           : "bg-card text-foreground border-border hover:border-primary/50"
       }`}
     >
-      {ingredient.shortName}
-      {ingredient.id === "tretinoin" && (
-        <span
-          className={`text-[10px] uppercase tracking-wide ${
-            selected ? "text-white/80" : "text-muted"
-          }`}
-        >
-          Rx
-        </span>
-      )}
-    </button>
+      <IngredientName
+        ingredient={ingredient}
+        glossaryHref={glossaryHref}
+        openInNewTab={openInNewTab}
+        className={`inline-flex items-center px-3 py-1.5 ${
+          glossaryHref
+            ? selected
+              ? "hover:underline"
+              : "hover:text-primary"
+            : ""
+        }`}
+      />
+      <button
+        type="button"
+        onClick={onToggle}
+        aria-pressed={selected}
+        aria-label={`${selected ? "Deselect" : "Select"} ${ingredient.shortName}`}
+        className={`px-2.5 border-l ${
+          selected
+            ? "border-white/30 hover:bg-primary-dark"
+            : "border-border hover:bg-primary-light/40"
+        }`}
+      >
+        {selected ? "×" : "+"}
+      </button>
+    </span>
   );
 }
 
-export default function IngredientChecker() {
+export default function IngredientChecker({
+  compact = false,
+}: {
+  compact?: boolean;
+}) {
   const all = useMemo(() => getAllIngredients(), []);
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<string[]>([]);
@@ -94,7 +158,7 @@ export default function IngredientChecker() {
     .filter((ing): ing is Ingredient => Boolean(ing));
 
   return (
-    <div className="mt-8 space-y-8">
+    <div className={`${compact ? "mt-4" : "mt-8"} space-y-6 sm:space-y-8`}>
       <div>
         <label htmlFor="ingredient-search" className="sr-only">
           Search ingredients
@@ -110,6 +174,19 @@ export default function IngredientChecker() {
         />
         <p className="mt-2 text-sm text-muted">
           Pick at least two ingredients. Results compare every pair.
+          {!compact && (
+            <>
+              {" "}
+              Linked names open the{" "}
+              <Link
+                href="/ingredients"
+                className="font-semibold text-primary hover:underline"
+              >
+                ingredient glossary
+              </Link>
+              .
+            </>
+          )}
         </p>
       </div>
 
@@ -118,19 +195,21 @@ export default function IngredientChecker() {
           <span className="text-xs font-semibold uppercase tracking-wide text-muted">
             Selected
           </span>
-          {selectedIngredients.map((ing) => (
-            <button
-              key={ing.id}
-              type="button"
-              onClick={() => toggle(ing.id)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-sm font-medium bg-primary text-white"
-            >
-              {ing.shortName}
-              <span aria-hidden="true" className="opacity-80">
-                ×
-              </span>
-            </button>
-          ))}
+          {selectedIngredients.map((ing) => {
+            const glossarySlug = glossarySlugForCheckerId(ing.id);
+            return (
+              <Chip
+                key={ing.id}
+                ingredient={ing}
+                selected
+                onToggle={() => toggle(ing.id)}
+                openInNewTab={compact}
+                glossaryHref={
+                  glossarySlug ? glossaryPath(glossarySlug) : undefined
+                }
+              />
+            );
+          })}
           <button
             type="button"
             onClick={clear}
@@ -142,14 +221,21 @@ export default function IngredientChecker() {
       )}
 
       <div className="flex flex-wrap gap-2">
-        {filtered.map((ing) => (
-          <Chip
-            key={ing.id}
-            ingredient={ing}
-            selected={selected.includes(ing.id)}
-            onToggle={() => toggle(ing.id)}
-          />
-        ))}
+        {filtered.map((ing) => {
+          const glossarySlug = glossarySlugForCheckerId(ing.id);
+          return (
+            <Chip
+              key={ing.id}
+              ingredient={ing}
+              selected={selected.includes(ing.id)}
+              onToggle={() => toggle(ing.id)}
+              openInNewTab={compact}
+              glossaryHref={
+                glossarySlug ? glossaryPath(glossarySlug) : undefined
+              }
+            />
+          );
+        })}
         {filtered.length === 0 && (
           <p className="text-sm text-muted">No ingredients match that search.</p>
         )}
@@ -176,7 +262,31 @@ export default function IngredientChecker() {
               >
                 <div className="flex flex-wrap items-center gap-2 justify-between">
                   <h3 className="font-bold text-foreground">
-                    {result.a.shortName} + {result.b.shortName}
+                    <IngredientName
+                      ingredient={result.a}
+                      openInNewTab={compact}
+                      glossaryHref={
+                        glossarySlugForCheckerId(result.a.id)
+                          ? glossaryPath(
+                              glossarySlugForCheckerId(result.a.id)!,
+                            )
+                          : undefined
+                      }
+                      className="hover:text-primary hover:underline"
+                    />
+                    {" + "}
+                    <IngredientName
+                      ingredient={result.b}
+                      openInNewTab={compact}
+                      glossaryHref={
+                        glossarySlugForCheckerId(result.b.id)
+                          ? glossaryPath(
+                              glossarySlugForCheckerId(result.b.id)!,
+                            )
+                          : undefined
+                      }
+                      className="hover:text-primary hover:underline"
+                    />
                   </h3>
                   <span
                     className={`text-xs font-semibold px-2.5 py-1 rounded-full ${styles.badge}`}
@@ -197,6 +307,9 @@ export default function IngredientChecker() {
                   <Link
                     href={`/tools/ingredient-checker/${seoSlug}`}
                     className="mt-3 inline-flex text-sm font-semibold text-primary hover:underline"
+                    {...(compact
+                      ? { target: "_blank", rel: "noopener noreferrer" }
+                      : {})}
                   >
                     Full guide for this pair →
                   </Link>

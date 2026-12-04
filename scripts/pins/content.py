@@ -431,6 +431,57 @@ def derive_pair(p: dict, ing: dict, rules: list, verdict_labels: dict) -> PinSpe
     return spec
 
 
+def derive_glossary(entry: dict, ing: dict, rules: list) -> PinSpec:
+    """Pin for /ingredients/{slug} glossary pages."""
+    slug = entry["slug"]
+    name = clean(entry["name"])
+    benefits = [shorten(b, 90) for b in (entry.get("benefits") or []) if clean(b)][:3]
+    how = entry.get("howToUse") or {}
+    timing = shorten(how.get("timing", ""), 100)
+    strength = shorten(how.get("strength", ""), 90)
+    title = f"What is {name.lower()} in skincare?"
+    title = title[:1].upper() + title[1:]
+    spec = PinSpec(
+        slug=slug,
+        source="glossary",
+        kind="ingredient",
+        path=f"/ingredients/{slug}",
+        title=title,
+        subtitle=shorten(entry.get("summary", ""), 96),
+        eyebrow="Ingredient glossary",
+        art="dropper",
+        cta="Learn how to use it →",
+    )
+    spec.highlight = name
+    spec.badge = "Glossary"
+    spec.list_label = "What to know"
+    spec.bullets = benefits or [shorten(entry.get("summary", ""), 90)]
+    if timing:
+        spec.bullets = (spec.bullets + [timing])[:3]
+    spec.beats = benefits[:4] or spec.bullets
+    groups = []
+    if benefits:
+        groups.append(("Benefits", benefits[:4]))
+    use_bits = [x for x in [timing, strength] if x]
+    if use_bits:
+        groups.append(("How to use", use_bits))
+    if groups:
+        spec.groups = groups
+        spec.quality = "rich"
+    checker_ids = entry.get("checkerIds") or []
+    if checker_ids:
+        spec.ingredient = checker_ids[0]
+        fake_guide = {"description": entry.get("summary", ""), "sections": [], "intro": entry.get("summary", "")}
+        spot = derive_spotlight(checker_ids[0], ing, rules, fake_guide)
+        if spot:
+            spot["does"] = shorten(entry.get("summary", ""), 96)
+            if not spot.get("fine") and not spot.get("care"):
+                # Still useful as a spotlight card for supportive ingredients.
+                pass
+            spec.spotlight = spot
+    return spec
+
+
 def derive_pore_tool() -> PinSpec:
     """Pin for /tools/pore-clogging-checker. Copy is quoted or closely paraphrased from the page."""
     spec = PinSpec(
@@ -642,6 +693,8 @@ def build_all(content_path: Path | None = None, overrides_path: Path | None = No
     specs.append(hub)
     for r in c["routines"]:
         specs.append(derive_routine(r))
+    for entry in c.get("ingredientGlossary") or []:
+        specs.append(derive_glossary(entry, ing, c["conflictRules"]))
     specs.append(derive_pore_tool())
     if include_tools:
         for p in c["seoPairPages"]:

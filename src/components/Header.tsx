@@ -36,6 +36,12 @@ export default function Header() {
             Dupes
           </Link>
           <Link
+            href="/ingredients"
+            className="text-sm font-medium text-muted hover:text-primary transition-colors"
+          >
+            Ingredients
+          </Link>
+          <Link
             href="/tools"
             className="text-sm font-medium text-muted hover:text-primary transition-colors"
           >
