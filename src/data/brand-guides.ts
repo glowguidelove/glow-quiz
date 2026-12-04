@@ -58,7 +58,7 @@ const ELTAMD = amazonUrl("B002MSN3QQ");
 const PANOXYL = amazonUrl("B081KL2QYJ");
 
 const DISCLOSURE =
-  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked), Paula's Choice (CJ), and Dermstore (Rakuten). The price you pay stays the same. We do not invent live prices, star ratings, review counts, or clinical test claims.";
+  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked), Paula's Choice (CJ), and Dermstore (Rakuten). The price you pay stays the same. Check the retailer for live prices and availability.";
 
 function pick(
   category: string,
@@ -309,7 +309,7 @@ export const brandGuides: Guide[] = [
     slug: "best-cerave-products-for-dry-skin",
     title: "Best CeraVe products for dry skin",
     description:
-      "CeraVe picks for dry, tight skin: hydrating cleanser, cream seal, optional PM lotion, and mineral SPF — without invented prices or awards.",
+      "CeraVe picks for dry, tight skin: hydrating cleanser, cream seal, optional PM lotion, and mineral SPF.",
     eyebrow: "Brand guide",
     intro: `CeraVe works for dry skin when you prioritize ceramides and a real cream seal. Keep actives secondary until tightness settles. Cross-link with [skin barrier repair](/guides/skin-barrier-repair-routine) and the [quiz](/quiz).`,
     quickPicks: [
@@ -737,7 +737,7 @@ export const brandGuides: Guide[] = [
     slug: "best-drugstore-brands-for-sensitive-skin",
     title: "Best drugstore brands for sensitive skin",
     description:
-      "A practical drugstore map for sensitive skin: CeraVe, La Roche-Posay, Vanicream, and Neutrogena — what each brand is for, with product examples and no fake ratings.",
+      "A practical drugstore map for sensitive skin: CeraVe, La Roche-Posay, Vanicream, and Neutrogena — what each brand is for, with product examples.",
     eyebrow: "Brand guide",
     intro: `Sensitive skin usually needs fragrance-free basics from a few reliable drugstore brands — not twelve new serums. Here is how CeraVe, La Roche-Posay, Vanicream, and Neutrogena typically fit, with links to deeper brand pages and the [quiz](/quiz).`,
     quickPicks: [

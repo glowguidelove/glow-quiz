@@ -30,7 +30,7 @@ const PC_BHA = cjPaulasChoiceUrl(
 );
 
 const DISCLOSURE =
-  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked) and Paula's Choice (CJ). The price you pay stays the same. Any dollar figures below are approximate at time of writing (checked Dec 2026) — we never invent live prices.";
+  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked) and Paula's Choice (CJ). The price you pay stays the same. Any dollar figures below are approximate as of Dec 2026 — always check the retailer before you buy.";
 
 function pick(
   category: string,
@@ -87,7 +87,7 @@ export const budgetGuides: Guide[] = [
         heading: "What “under $25” can realistically buy",
         paragraphs: [
           "A full cleanser + serum + cream + SPF kit usually exceeds $25 at US drugstore shelves. Treat this page as a first purchase plan: pick a cleanser and one treatment or cream, then add SPF next paycheck.",
-          "The Ordinary Niacinamide 10% + Zinc 1% is often about $6–$7 for 30 ml on Amazon (US list pricing in our quiz catalog; Amazon.ca was about CAD $6.60 at time of writing, checked Dec 2026).",
+          "The Ordinary Niacinamide 10% + Zinc 1% is often about $6–$7 for 30 ml on Amazon.com; Amazon.ca was about CAD $6.60 as of Dec 2026.",
           "Cross-shop Canada-friendly staples in [best drugstore skincare in Canada](/guides/best-drugstore-skincare-in-canada).",
         ],
       },
@@ -172,7 +172,7 @@ export const budgetGuides: Guide[] = [
       {
         question: "Are the dollar amounts guarantees?",
         answer:
-          "No. Figures are approximate at time of writing (checked Dec 2026) and vary by retailer and size.",
+          "No. Figures are approximate as of Dec 2026 and vary by retailer and size.",
       },
       {
         question: "Is this medical advice?",
@@ -242,7 +242,7 @@ export const budgetGuides: Guide[] = [
         heading: "Dry skin variant",
         paragraphs: [
           `${shopLine("CeraVe Hydrating Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)} → optional ${shopLine("Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)} → ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} → mineral SPF.`,
-          `If you have room for one night treatment, ${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} a few nights a week (Amazon.ca listing confirmed; about CAD $25–$26 at time of writing, checked Dec 2026).`,
+          `If you have room for one night treatment, ${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} a few nights a week (about CAD $25–$26 on Amazon.ca as of Dec 2026).`,
           "See [dry skin routine](/guides/dry-skin-routine) and [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin).",
         ],
       },
@@ -312,7 +312,7 @@ export const budgetGuides: Guide[] = [
       {
         question: "Will my cart really stay under $50?",
         answer:
-          "Only if you stick to drugstore sizes and skip prestige SPF. Check live prices — we do not invent totals.",
+          "Only if you stick to drugstore sizes and skip prestige SPF. Add up your cart at checkout — shelf prices move.",
       },
       {
         question: "Should I buy retinol on a tight budget?",

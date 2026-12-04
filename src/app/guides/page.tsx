@@ -77,7 +77,7 @@ export default function GuidesPage() {
           <p className="mt-2 text-sm text-muted leading-relaxed">
             Editor&apos;s 2026 picks for dry, oily, combination, sensitive, and
             acne-prone skin — products we already recommend, with honest reasons
-            and no fake awards.
+            — honest reasons, not trophy language.
           </p>
           <ul className="mt-4 flex flex-col gap-2">
             {guides
@@ -141,7 +141,7 @@ export default function GuidesPage() {
           <p className="mt-2 text-sm text-muted leading-relaxed">
             Thoughtful skincare for her, for him, couples who share a bathroom
             shelf, and sweet picks that usually land under $30 — same product
-            catalog as our holiday guides, no invented claims.
+            catalog as our holiday guides.
           </p>
           <ul className="mt-4 flex flex-col gap-2">
             {guides
@@ -173,7 +173,7 @@ export default function GuidesPage() {
           <p className="mt-2 text-sm text-muted leading-relaxed">
             Short verdicts on cult products — who they suit, plain-language
             ingredients, honest cons, and cheaper alternatives linked to our
-            dupes and best-of guides. No fake ratings. Browse all brand pages on{" "}
+            dupes and best-of guides. Browse all brand pages on{" "}
             <Link href="/brands" className="font-semibold text-primary-ink hover:underline">
               /brands
             </Link>
@@ -209,7 +209,7 @@ export default function GuidesPage() {
           <p className="mt-2 text-sm text-muted leading-relaxed">
             The Ordinary, CeraVe, La Roche-Posay, Paula&apos;s Choice, COSRX, The
             Inkey List, and a drugstore sensitive map — with affiliate product
-            blocks and no invented ratings. Full hub:{" "}
+            blocks. Full hub:{" "}
             <Link href="/brands" className="font-semibold text-primary-ink hover:underline">
               Brands
             </Link>
@@ -276,7 +276,7 @@ export default function GuidesPage() {
           </h2>
           <p className="mt-2 text-sm text-muted leading-relaxed">
             Health Canada sunscreen context, drugstore staples with Amazon.ca
-            links, and Canadian brands — without invented prices.
+            links, and Canadian brands.
           </p>
           <ul className="mt-4 flex flex-col gap-2">
             {guides
@@ -402,8 +402,8 @@ export default function GuidesPage() {
           </h2>
           <p className="mt-2 text-sm text-muted leading-relaxed">
             Planning guides for Canada and the US — what usually goes on sale,
-            what is worth stocking by skin type, and how to spot a real deal. We
-            never invent live prices or dates; pages update as sales go live.
+            what is worth stocking by skin type, and how to spot a real deal.
+            Pages update as sales go live.
           </p>
           <ul className="mt-4 flex flex-col gap-2">
             {guides

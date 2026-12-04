@@ -32,7 +32,7 @@ const LANEIGE_DERM = dermstoreSearchLink("Laneige Lip Sleeping Mask");
 const TATCHA_DEWY_DERM = dermstoreSearchLink("Tatcha The Dewy Skin Cream");
 
 const DISCLOSURE =
-  "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same. We do not invent ratings, clinical awards, or guaranteed results.";
+  "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same. Check the retailer for live prices and availability.";
 
 function pick(
   category: string,

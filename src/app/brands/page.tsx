@@ -93,7 +93,7 @@ export default function BrandsHubPage() {
         <p className="mt-4 text-lg text-muted leading-relaxed">
           Short best-product lists by brand and concern, plus our brand-vs-brand
           comparisons and honest is-it-worth-it pages. Written by the GlowGuide
-          team — no invented star ratings or clinical awards. Prefer a matched
+          team. Prefer a matched
           routine?{" "}
           <Link href="/quiz" className="font-semibold text-primary-ink hover:underline">
             Take the quiz

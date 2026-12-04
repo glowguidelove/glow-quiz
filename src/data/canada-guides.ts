@@ -34,7 +34,7 @@ const PROVINCE = "https://provinceapothecary.com/";
 const CONSONANT = "https://www.consonant.com/";
 
 const DISCLOSURE =
-  "Affiliate disclosure: product links may earn us a commission through Amazon.ca Associates (tag glowguidelo0a-20), Amazon.com (glowguidelove-20), Paula's Choice (CJ), and other approved partners. The price you pay stays the same. We do not invent live prices, star ratings, or regulatory claims.";
+  "Affiliate disclosure: product links may earn us a commission through Amazon.ca Associates (tag glowguidelo0a-20), Amazon.com (glowguidelove-20), Paula's Choice (CJ), and other approved partners. The price you pay stays the same. Retail prices change — always check the seller before you buy.";
 
 function pick(
   category: string,
@@ -165,7 +165,7 @@ export const canadaGuides: Guide[] = [
     slug: "best-drugstore-skincare-in-canada",
     title: "Best drugstore skincare in Canada",
     description:
-      "Cleansers, moisturizers, and treatments commonly sold at Canadian pharmacies and drugstores — with Amazon.ca links and no invented prices.",
+      "Cleansers, moisturizers, and treatments commonly sold at Canadian pharmacies and drugstores — with Amazon.ca shopping links where they help.",
     eyebrow: "Canada",
     intro: `Shoppers, Rexall, London Drugs, and Amazon.ca carry many of the same barrier-friendly staples GlowGuide already recommends. This page maps a short Canadian drugstore shelf — not a price tracker. Build order with the [routine builder](/tools/routine-builder) or take the [quiz](/quiz).`,
     quickPicks: [
@@ -197,7 +197,7 @@ export const canadaGuides: Guide[] = [
         "Treatment",
         "CeraVe",
         "Resurfacing Retinol Serum",
-        "Beginner retinol with a confirmed Amazon.ca listing.",
+        "Beginner retinol you can also find on Amazon.ca.",
         CERAVE_RET,
         CERAVE_RET_CA,
       ),
@@ -206,7 +206,7 @@ export const canadaGuides: Guide[] = [
       {
         heading: "Cleansers",
         paragraphs: [
-          `${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)} — common at Canadian pharmacies; about CAD $18–$21 for larger bottles at time of writing on Amazon.ca (checked Dec 2026).`,
+          `${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)} — common at Canadian pharmacies; about CAD $18–$21 for larger bottles on Amazon.ca as of Dec 2026.`,
           `${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)} — oil-aware wash when Hydrating feels too creamy.`,
           `${shopLine("Vanicream Gentle Facial Cleanser", VANICREAM)} — minimalist option for reactive skin when fragrance-free is non-negotiable.`,
         ],
@@ -222,9 +222,9 @@ export const canadaGuides: Guide[] = [
       {
         heading: "Treatments and serums",
         paragraphs: [
-          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} — about CAD $6.60 for 30 ml on Amazon.ca at time of writing (checked Dec 2026). Also stocked at Sephora Canada and Shoppers.`,
+          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} — about CAD $6.60 for 30 ml on Amazon.ca as of Dec 2026. Also stocked at Sephora Canada and Shoppers.`,
           `${shopLine("The Ordinary Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)} — damp-skin hydrator before cream.`,
-          `${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} — beginner retinol with Amazon.ca availability (about CAD $25–$26 at time of writing, checked Dec 2026).`,
+          `${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} — beginner retinol on Amazon.ca (about CAD $25–$26 as of Dec 2026).`,
           `Paula's Choice 2% BHA Liquid ([Paula's Choice](${PC_BHA})) ships to many Canadian addresses from the brand site when Amazon.ca does not stock a SKU.`,
         ],
       },
@@ -280,7 +280,7 @@ export const canadaGuides: Guide[] = [
       {
         question: "Are these prices guaranteed?",
         answer:
-          "No. Any CAD figures here are approximate shelf/Amazon.ca prices at time of writing (checked Dec 2026) and change often.",
+          "No. Any CAD figures here are approximate shelf or Amazon.ca prices as of Dec 2026 and change often.",
       },
       {
         question: "Can I buy Paula’s Choice at Shoppers?",
@@ -300,7 +300,7 @@ export const canadaGuides: Guide[] = [
     description:
       "The Ordinary/DECIEM, Province Apothecary, Consonant, and how “Canadian” differs for made-in-Canada vs ownership — with brand-site and Amazon.ca shopping notes.",
     eyebrow: "Canada",
-    intro: `“Canadian skincare” can mean made in Canada, Canadian-owned, or Canadian-founded. This page covers brands you can verify and buy — without inflating ownership claims. Shop staples on [Amazon.ca](https://www.amazon.ca/?tag=glowguidelo0a-20) or brand sites, then match a routine with the [quiz](/quiz).`,
+    intro: `“Canadian skincare” can mean made in Canada, Canadian-owned, or Canadian-founded. This page covers brands you can research and shop — and keeps ownership claims precise. Shop staples on [Amazon.ca](https://www.amazon.ca/?tag=glowguidelo0a-20) or brand sites, then match a routine with the [quiz](/quiz).`,
     quickPicks: [
       pick(
         "Serum",
@@ -332,7 +332,7 @@ export const canadaGuides: Guide[] = [
         heading: "Province Apothecary (Toronto)",
         paragraphs: [
           "Province Apothecary is a Toronto-based, Canadian-owned organic skincare brand known for reactive and sensitive-skin formulas, with a spa practice alongside the product line.",
-          `Shop directly at [provinceapothecary.com](${PROVINCE}). We do not invent prices or clinical awards — check the live site for stock.`,
+          `Shop directly at [provinceapothecary.com](${PROVINCE}). Check the live site for current prices and stock.`,
           "If you need fragrance-free drugstore backups while you explore plant-forward lines, see [best drugstore brands for sensitive skin](/guides/best-drugstore-brands-for-sensitive-skin).",
         ],
       },

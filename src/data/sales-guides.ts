@@ -28,12 +28,12 @@ const TO_HA = amazonUrl("B01MYEZPC8");
 const LRP_TOLERIANE = amazonUrl("B01N9SPQHQ");
 
 const DISCLOSURE_CA =
-  "Affiliate disclosure: product links may earn us a commission through Amazon.ca Associates (tag glowguidelo0a-20), Amazon.com (glowguidelove-20), Paula's Choice (CJ), Supergoop or Dermstore (Rakuten), and other approved partners. The price you pay stays the same. We never invent live sale prices or dates on this page.";
+  "Affiliate disclosure: product links may earn us a commission through Amazon.ca Associates (tag glowguidelo0a-20), Amazon.com (glowguidelove-20), Paula's Choice (CJ), Supergoop or Dermstore (Rakuten), and other approved partners. The price you pay stays the same. Sale prices and dates change — check the retailer before you buy.";
 
 const DISCLOSURE_US =
-  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same. We never invent live sale prices or dates on this page.";
+  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), Glow Recipe (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same. Sale prices and dates change — check the retailer before you buy.";
 
-/** Seasonal sales planning guides — no invented discounts or dates. */
+/** Seasonal sales planning guides. */
 export const salesGuides: Guide[] = [
   {
     slug: "boxing-day-skincare-sales-2026",
@@ -42,7 +42,7 @@ export const salesGuides: Guide[] = [
       "How to shop Boxing Day and late-December skincare sales in Canada — what usually goes on sale at Sephora CA, Shoppers, Amazon.ca, and Dermstore, what is worth stocking up on by skin type, and how to spot a real deal. Updated as sales go live.",
     eyebrow: "Sales guide",
     intro:
-      "Boxing Day skincare sales in Canada are useful when you already know what you will finish — not when you chase every red tag. This page covers what **usually** goes on sale after Christmas at Sephora Canada, Shoppers Drug Mart, Amazon.ca, and retailers like Dermstore that ship to Canada, which GlowGuide picks are worth watching by skin type, and how to tell a real deal from a fake markdown. **We do not invent discounts, prices, or end dates.** When a sale is confirmed, we update this guide. Pair with the [quiz](/quiz) if you still need a routine, and our [holiday gift guides](/guides#gift-guides) if you are shopping for someone else.",
+      "Boxing Day skincare sales in Canada are useful when you already know what you will finish — not when you chase every red tag. This page covers what **usually** goes on sale after Christmas at Sephora Canada, Shoppers Drug Mart, Amazon.ca, and retailers like Dermstore that ship to Canada, which GlowGuide picks are worth watching by skin type, and how to tell a real deal from a fake markdown. When a sale is live, we update this guide. Pair with the [quiz](/quiz) if you still need a routine, and our [holiday gift guides](/guides#gift-guides) if you are shopping for someone else.",
     sections: [
       {
         heading: "What usually goes on sale",
@@ -62,7 +62,7 @@ export const salesGuides: Guide[] = [
         ],
       },
       {
-        heading: "GlowGuide picks to watch (not invented prices)",
+        heading: "GlowGuide picks to watch",
         paragraphs: [
           `Niacinamide if it is already in your routine: The Ordinary Niacinamide 10% + Zinc 1% ([Amazon.ca](${TO_NIACINAMIDE_CA}); [Amazon.com](${TO_NIACINAMIDE})).`,
           `Hydrating serum for dry heat indoors: The Ordinary Hyaluronic Acid 2% + B5 on damp skin ([Amazon](${TO_HA})).`,
@@ -140,7 +140,7 @@ export const salesGuides: Guide[] = [
       {
         question: "When do Boxing Day skincare sales start in Canada?",
         answer:
-          "Dates vary by retailer and year. This page does not invent start or end dates — check Sephora CA, Shoppers, Amazon.ca, and Dermstore when they publish terms, and watch our updated date.",
+          "Dates vary by retailer and year. Check Sephora CA, Shoppers, Amazon.ca, and Dermstore when they publish terms, and watch our updated date.",
       },
       {
         question: "Should I buy a retinoid just because it is on sale?",
@@ -150,7 +150,7 @@ export const salesGuides: Guide[] = [
       {
         question: "Do you list live prices here?",
         answer:
-          "No. We describe what usually discounts and which staples are worth watching, then update when sales are confirmed — we never invent percentages.",
+          "No. We describe what usually discounts and which staples are worth watching, then update when sales are live.",
       },
       {
         question: "Is Dermstore available in Canada?",
@@ -166,7 +166,7 @@ export const salesGuides: Guide[] = [
       "How to shop after-Christmas and late-December skincare sales in the US — what usually goes on sale, what is worth stocking by skin type, which GlowGuide picks to watch, and how to spot a real deal. Updated as sales go live.",
     eyebrow: "Sales guide",
     intro:
-      "After-Christmas skincare sales in the US are for restocking what you finish — not for rebuilding a ten-step shelf in one cart. This guide covers what **usually** discounts after the holidays, what is worth buying by skin type, which GlowGuide staples to watch, and how to read a real deal. **We do not invent sale percentages, cart prices, or end dates.** When major US promotions are announced, we update this page. Cross-shop Canada? See [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026). Still need a routine? Take the [quiz](/quiz).",
+      "After-Christmas skincare sales in the US are for restocking what you finish — not for rebuilding a ten-step shelf in one cart. This guide covers what **usually** discounts after the holidays, what is worth buying by skin type, which GlowGuide staples to watch, and how to read a real deal. When major US promotions are announced, we update this page. Cross-shop Canada? See [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026). Still need a routine? Take the [quiz](/quiz).",
     sections: [
       {
         heading: "What usually goes on sale after Christmas",
@@ -205,7 +205,7 @@ export const salesGuides: Guide[] = [
       {
         heading: "We update this page as sales go live",
         paragraphs: [
-          "Until retailers publish terms, treat this as a strategy guide. We will revise the updated date and watch-list notes when major after-Christmas windows are public — without inventing numbers.",
+          "Until retailers publish terms, treat this as a strategy guide. We will revise the updated date and watch-list notes when major after-Christmas windows are public.",
         ],
       },
       {
@@ -255,7 +255,7 @@ export const salesGuides: Guide[] = [
       {
         question: "When do after-Christmas skincare sales happen in the US?",
         answer:
-          "Timing varies by retailer. This page does not invent calendars — check brand sites and major retailers when they announce terms, and watch our updated date.",
+          "Timing varies by retailer. Check brand sites and major retailers when they announce terms, and watch our updated date.",
       },
       {
         question: "Are gift sets always cheaper?",
@@ -265,7 +265,7 @@ export const salesGuides: Guide[] = [
       {
         question: "Do you post live coupon codes here?",
         answer:
-          "No. We explain what usually goes on sale and what is worth watching, then update when promotions are confirmed — we never invent codes or percentages.",
+          "No. We explain what usually goes on sale and what is worth watching, then update when promotions are live.",
       },
       {
         question: "Should I buy SPF on sale in winter?",
