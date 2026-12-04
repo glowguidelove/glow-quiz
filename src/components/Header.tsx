@@ -73,7 +73,7 @@ export default function Header() {
     <header className="w-full border-b border-border bg-white/80 backdrop-blur-sm sticky top-0 z-50">
       <div className="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
         <Link href="/" className="flex items-center gap-2 group shrink-0">
-          <BrandMark className="h-12 w-12" priority />
+          <BrandMark className="h-11 w-11" priority />
           <span className="text-xl font-semibold tracking-tight text-foreground group-hover:text-primary-ink transition-colors">
             GlowGuide
           </span>
