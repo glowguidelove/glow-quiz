@@ -60,7 +60,7 @@ export default function DupesHubPage() {
         <p className="mt-4 text-lg text-muted leading-relaxed">
           Each dupe page explains what the original is known for, then compares
           2–4 alternatives by ingredients, texture, and finish. Nothing here is
-          claimed identical. Written by Maya Hart for GlowGuide.
+          claimed identical. Written by the GlowGuide team.
         </p>
         <img
           src="/pins/dupes.png"
