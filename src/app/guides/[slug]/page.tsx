@@ -147,7 +147,8 @@ export default async function GuidePage({ params }: GuidePageProps) {
           {guide.title}
         </h1>
         <p className="mt-3 text-sm text-muted">
-          By <span className="font-semibold text-foreground">Maya Hart</span>
+          By the{" "}
+          <span className="font-semibold text-foreground">GlowGuide</span> team
         </p>
         <img
           src={`/pins/${guide.slug}.png`}
@@ -164,7 +165,14 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <QuickPicksTable picks={guide.quickPicks} />
         )}
         {shopProducts && shopProducts.length > 0 && (
-          <ShopThisRoutine products={shopProducts} />
+          <ShopThisRoutine
+            products={shopProducts}
+            title={
+              guide.eyebrow === "Worth it?"
+                ? "Shop this product"
+                : "Shop this routine"
+            }
+          />
         )}
         <a
           href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/guides/${guide.slug}`)}&media=${encodeURIComponent(`${SITE}/pins/${guide.slug}.png`)}&description=${encodeURIComponent(`${guide.title}. Take the free GlowGuide quiz.`)}`}

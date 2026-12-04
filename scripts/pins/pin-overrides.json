@@ -219,5 +219,77 @@
     "versus_right": {
       "label": "3 cheaper swaps"
     }
+  },
+  "is-cerave-moisturizing-cream-worth-it": {
+    "layout": "question",
+    "theme": "sage"
+  },
+  "is-cosrx-snail-mucin-worth-it": {
+    "layout": "question",
+    "theme": "mist"
+  },
+  "is-the-ordinary-niacinamide-worth-it": {
+    "layout": "question",
+    "theme": "berry"
+  },
+  "is-paulas-choice-2-bha-worth-it": {
+    "layout": "question",
+    "theme": "gold"
+  },
+  "is-drunk-elephant-protini-worth-it": {
+    "layout": "question",
+    "theme": "rose"
+  },
+  "is-glow-recipe-dew-drops-worth-it": {
+    "layout": "question",
+    "theme": "peach"
+  },
+  "is-laneige-lip-sleeping-mask-worth-it": {
+    "layout": "soft",
+    "theme": "berry"
+  },
+  "is-tatcha-dewy-skin-cream-worth-it": {
+    "layout": "soft",
+    "theme": "gold"
+  },
+  "is-skin1004-centella-ampoule-worth-it": {
+    "layout": "checklist",
+    "theme": "sage"
+  },
+  "is-la-roche-posay-toleriane-worth-it": {
+    "layout": "checklist",
+    "theme": "mist"
+  },
+  "is-supergoop-unseen-sunscreen-worth-it": {
+    "layout": "bold",
+    "theme": "peach"
+  },
+  "is-neutrogena-hydro-boost-worth-it": {
+    "layout": "bold",
+    "theme": "rose"
+  },
+  "skincare-routine-for-men": {
+    "layout": "checklist",
+    "theme": "mist"
+  },
+  "simple-skincare-routine-for-men-beginners": {
+    "layout": "timeline",
+    "theme": "sage"
+  },
+  "teen-skincare-routine": {
+    "layout": "checklist",
+    "theme": "peach"
+  },
+  "skincare-routine-in-your-40s": {
+    "layout": "timeline",
+    "theme": "gold"
+  },
+  "skincare-routine-in-your-50s": {
+    "layout": "soft",
+    "theme": "rose"
+  },
+  "pregnancy-safe-skincare-routine": {
+    "layout": "checklist",
+    "theme": "berry"
   }
 }

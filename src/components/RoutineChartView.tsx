@@ -97,8 +97,8 @@ export default function RoutineChartView({
         </h1>
         <p className="mt-2 text-lg text-muted">{chart.routine.title}</p>
         <p className="mt-1 text-sm text-muted">
-          By <span className="font-semibold text-foreground">Maya Hart</span>{" "}
-          for GlowGuide
+          By the{" "}
+          <span className="font-semibold text-foreground">GlowGuide</span> team
         </p>
         <p className="mt-4 text-sm text-foreground/75 leading-relaxed max-w-2xl mx-auto">
           {chart.routine.subtitle}. Step order follows your matched quiz

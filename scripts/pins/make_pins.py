@@ -60,10 +60,30 @@ def render_html(spec: PinSpec) -> str:
     return RENDERERS[spec.layout](spec)
 
 
-def _chrome(args: list[str], timeout: int = 40) -> subprocess.CompletedProcess:
-    base = [CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
-            f"--window-size={W},{H}", "--virtual-time-budget=6000"]
-    return subprocess.run(base + args, capture_output=True, text=True, timeout=timeout)
+def _chrome(args: list[str], timeout: int = 90) -> subprocess.CompletedProcess:
+    # Unique profile dir avoids ProcessSingleton clashes when jobs overlap or a prior
+    # headless Chrome left a lock on the default profile.
+    import tempfile
+    profile = tempfile.mkdtemp(prefix="gg-pin-chrome-")
+    base = [
+        CHROME,
+        "--headless",
+        "--no-sandbox",
+        "--disable-gpu",
+        "--hide-scrollbars",
+        "--force-device-scale-factor=1",
+        f"--window-size={W},{H}",
+        "--virtual-time-budget=8000",
+        f"--user-data-dir={profile}",
+        "--no-first-run",
+        "--no-default-browser-check",
+        "--disable-dev-shm-usage",
+    ]
+    try:
+        return subprocess.run(base + args, capture_output=True, text=True, timeout=timeout)
+    finally:
+        import shutil
+        shutil.rmtree(profile, ignore_errors=True)
 
 
 def render_pin(spec: PinSpec, out_path: Path, qa: bool = True) -> list[str]:

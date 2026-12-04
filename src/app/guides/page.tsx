@@ -55,7 +55,7 @@ export default function GuidesPage() {
         <p className="mt-4 text-lg text-muted leading-relaxed">
           Short guides for the searches people actually have. Each one ends
           with a product list you can shop, or you can take the quiz and get
-          matched. Written by Maya Hart. Looking for prestige-to-drugstore
+          matched. Written by the GlowGuide team. Looking for prestige-to-drugstore
           comparisons? Browse{" "}
           <Link href="/dupes" className="font-semibold text-primary hover:underline">
             skincare dupes
@@ -145,6 +145,70 @@ export default function GuidesPage() {
           <ul className="mt-4 flex flex-col gap-2">
             {guides
               .filter((guide) => guide.eyebrow === "Valentine's Day")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
+        <div
+          id="worth-it"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+            Is it worth it?
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            Honest takes on viral skincare products
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Short verdicts on cult products — who they suit, plain-language
+            ingredients, honest cons, and cheaper alternatives linked to our
+            dupes and best-of guides. No fake ratings.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "Worth it?")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
+        <div
+          id="audience-routines"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+            Audience routines
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            Routines by life stage
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Men, teens, 40s, 50s, and a cautious pregnancy outline — short
+            AM/PM steps with products we already link. Pregnancy copy is
+            general information only; check with your doctor or midwife.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "Audience")
               .sort((a, b) => a.title.localeCompare(b.title))
               .map((guide) => (
                 <li key={guide.slug}>

@@ -1,7 +1,9 @@
+import { audienceGuides } from "@/data/audience-guides";
 import { bestOf2026Guides } from "@/data/best-of-2026";
 import { giftGuides } from "@/data/gift-guides";
 import { newYearGuides } from "@/data/newyear-guides";
 import { valentinesGuides } from "@/data/valentines-guides";
+import { worthItGuides } from "@/data/worth-it-guides";
 
 export interface GuideRoutineLink {
   id: string;
@@ -11697,6 +11699,8 @@ export const guides: Guide[] = [
 
   ...giftGuides,
   ...valentinesGuides,
+  ...worthItGuides,
+  ...audienceGuides,
   ...newYearGuides,
   ...bestOf2026Guides,
 ];
