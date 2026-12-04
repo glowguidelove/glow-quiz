@@ -2,6 +2,8 @@ import { audienceGuides } from "@/data/audience-guides";
 import { bestOf2026Guides } from "@/data/best-of-2026";
 import { giftGuides } from "@/data/gift-guides";
 import { newYearGuides } from "@/data/newyear-guides";
+import { salesGuides } from "@/data/sales-guides";
+import { situationGuides } from "@/data/situation-guides";
 import { valentinesGuides } from "@/data/valentines-guides";
 import { worthItGuides } from "@/data/worth-it-guides";
 
@@ -59,7 +61,7 @@ export const guides: Guide[] = [
       "The morning and night order for cleanser, serum, moisturizer, and sunscreen, and where a retinoid fits if you are just starting.",
     eyebrow: "Routine order",
     intro:
-      "Skincare works when the thin, watery steps go on first and the creams go on last. Sunscreen is the last step in the morning. Most irritation comes from using two strong treatments on the same night, not from getting the order slightly wrong. Toner is optional — see [do you need toner](/guides/do-you-need-toner). For serum stacking, see [how to layer serums](/guides/how-to-layer-serums).",
+      "Skincare works when the thin, watery steps go on first and the creams go on last. Sunscreen is the last step in the morning. Most irritation comes from using two strong treatments on the same night, not from getting the order slightly wrong. Toner is optional — see [do you need toner](/guides/do-you-need-toner). For serum stacking, see [how to layer serums](/guides/how-to-layer-serums). Prefer an interactive checklist? Use the free [routine builder](/tools/routine-builder) to sort AM/PM from the product types you already own.",
     sections: [
       {
         heading: "Morning order",
@@ -3048,6 +3050,8 @@ export const guides: Guide[] = [
     ],
     relatedGuides: [
       { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
+      { slug: "skincare-for-dry-heated-apartments", label: "Skincare for dry heated apartments" },
+      { slug: "skincare-for-hard-water", label: "Skincare for hard water" },
       { slug: "post-holiday-skin-recovery", label: "Post-holiday skin recovery" },
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
       { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
@@ -10786,7 +10790,7 @@ export const guides: Guide[] = [
       "How to layer serums in the right order: thin to thick, water before oil, how many serums to use, and common stacking mistakes.",
     eyebrow: "Routine order",
     intro:
-      "Layer serums thin to thick after cleansing: watery treatments first, richer creams last, sunscreen last in the morning. You rarely need more than one or two serums at a time. This guide covers order, AM/PM splits, and mistakes that cause pilling and irritation. It pairs with [skincare routine order](/guides/skincare-routine-order) and [how to layer niacinamide and vitamin C](/guides/how-to-layer-niacinamide-and-vitamin-c). It is not medical advice. Take the quiz for a full match.",
+      "Layer serums thin to thick after cleansing: watery treatments first, richer creams last, sunscreen last in the morning. You rarely need more than one or two serums at a time. This guide covers order, AM/PM splits, and mistakes that cause pilling and irritation. It pairs with [skincare routine order](/guides/skincare-routine-order) and [how to layer niacinamide and vitamin C](/guides/how-to-layer-niacinamide-and-vitamin-c). Prefer checkboxes over reading? Sort your shelf in the [routine builder](/tools/routine-builder). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "Short answer",
@@ -11703,6 +11707,8 @@ export const guides: Guide[] = [
   ...audienceGuides,
   ...newYearGuides,
   ...bestOf2026Guides,
+  ...salesGuides,
+  ...situationGuides,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

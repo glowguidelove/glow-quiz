@@ -317,6 +317,14 @@ export const newYearGuides: Guide[] = [
     ],
     relatedGuides: [
       {
+        slug: "skincare-for-dry-heated-apartments",
+        label: "Skincare for dry heated apartments",
+      },
+      {
+        slug: "scarf-and-mask-irritation",
+        label: "Scarf and mask irritation",
+      },
+      {
         slug: "winter-skincare-routine-for-dry-skin",
         label: "Winter skincare routine for dry skin",
       },

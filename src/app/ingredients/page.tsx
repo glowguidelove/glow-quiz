@@ -72,6 +72,13 @@ export default function IngredientsHubPage() {
           >
             ingredient checker
           </Link>
+          . Building a full AM/PM stack? Try the{" "}
+          <Link
+            href="/tools/routine-builder"
+            className="font-semibold text-primary-ink underline underline-offset-2"
+          >
+            routine builder
+          </Link>
           . Conservative copy only — not medical advice.
         </p>
         <p className="mt-3 text-sm text-muted">

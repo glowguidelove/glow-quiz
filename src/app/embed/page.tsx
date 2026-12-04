@@ -10,12 +10,12 @@ const SITE = siteOrigin();
 export const metadata: Metadata = {
   title: "Free Skincare Tool Embed for Your Blog — GlowGuide",
   description:
-    "Embed the GlowGuide ingredient conflict checker on your blog or site. Free iframe snippet with a visible credit link.",
+    "Embed GlowGuide free skincare tools on your blog — routine builder, ingredient checker, and pore-clogging checker. Free iframe snippets with a visible credit link.",
   alternates: { canonical: `${SITE}/embed` },
   openGraph: {
     title: "Free Skincare Tool Embed for Your Blog — GlowGuide",
     description:
-      "Add a compact ingredient checker to your blog with a copy-paste iframe and credit link.",
+      "Add a GlowGuide tool to your blog with a copy-paste iframe and credit link.",
     type: "website",
     url: `${SITE}/embed`,
     siteName: "GlowGuide",
@@ -47,9 +47,9 @@ export default function EmbedMarketingPage() {
           Free skincare tool for your blog
         </h1>
         <p className="mt-4 text-lg text-foreground/80 leading-relaxed">
-          Drop the GlowGuide ingredient conflict checker onto any post or page.
-          Readers pick actives, see Fine / Caution / Avoid guidance, and you
-          keep a visible credit link underneath the iframe.
+          Drop a GlowGuide tool onto any post or page. Readers get calm,
+          educational guidance — and you keep a visible credit link under the
+          iframe.
         </p>
         <p className="mt-3 text-sm text-muted">
           By the <span className="font-semibold text-foreground">GlowGuide</span>{" "}
@@ -57,15 +57,30 @@ export default function EmbedMarketingPage() {
         </p>
 
         <EmbedSnippet
-          toolPath="/embed/ingredient-checker"
-          toolTitle="GlowGuide ingredient conflict checker"
-          creditHref="https://www.glowguide.love/tools/ingredient-checker"
-          creditLabel="Ingredient checker by GlowGuide"
+          toolPath="/embed/routine-builder"
+          toolTitle="GlowGuide skincare routine builder"
+          creditHref="https://www.glowguide.love/tools/routine-builder"
+          creditLabel="Routine builder by GlowGuide"
         />
 
         <section className="mt-14 space-y-4">
           <h2 className="text-2xl font-bold text-foreground">
-            Also available: pore-clogging checker
+            Ingredient conflict checker
+          </h2>
+          <p className="text-foreground/80 leading-relaxed">
+            Readers pick actives and see Fine / Caution / Avoid guidance.
+          </p>
+          <EmbedSnippet
+            toolPath="/embed/ingredient-checker"
+            toolTitle="GlowGuide ingredient conflict checker"
+            creditHref="https://www.glowguide.love/tools/ingredient-checker"
+            creditLabel="Ingredient checker by GlowGuide"
+          />
+        </section>
+
+        <section className="mt-14 space-y-4">
+          <h2 className="text-2xl font-bold text-foreground">
+            Pore-clogging checker
           </h2>
           <p className="text-foreground/80 leading-relaxed">
             Prefer a label scanner? Embed the pore-clogging ingredient checker

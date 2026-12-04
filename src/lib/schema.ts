@@ -150,6 +150,34 @@ export function itemListSchema(params: {
   };
 }
 
+/** WebApplication schema for free browser tools. */
+export function webApplicationSchema(params: {
+  name: string;
+  description: string;
+  path: string;
+  applicationCategory?: string;
+}): JsonLd {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: params.name,
+    description: params.description,
+    url: absoluteUrl(params.path),
+    applicationCategory: params.applicationCategory ?? "HealthApplication",
+    operatingSystem: "Any",
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "USD",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "GlowGuide",
+      url: SITE(),
+    },
+  };
+}
+
 /** Serialize one or more JSON-LD graphs for a <script type="application/ld+json"> tag. */
 export function stringifyJsonLd(nodes: Array<JsonLd | null | undefined>): string {
   const valid = nodes.filter((n): n is JsonLd => Boolean(n));

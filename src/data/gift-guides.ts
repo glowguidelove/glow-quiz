@@ -135,6 +135,14 @@ export const giftGuides: Guide[] = [
         label: "Best skincare gifts under $50",
       },
       {
+        slug: "after-christmas-skincare-sales-2026",
+        label: "After-Christmas skincare sales 2026 (US)",
+      },
+      {
+        slug: "boxing-day-skincare-sales-2026",
+        label: "Boxing Day skincare sales 2026 (Canada)",
+      },
+      {
         slug: "skincare-gift-ideas-for-sensitive-skin",
         label: "Skincare gift ideas for sensitive skin",
       },
