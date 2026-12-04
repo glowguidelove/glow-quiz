@@ -147,7 +147,8 @@ export default async function GuidePage({ params }: GuidePageProps) {
           {guide.title}
         </h1>
         <p className="mt-3 text-sm text-muted">
-          By <span className="font-semibold text-foreground">Maya Hart</span>
+          By the{" "}
+          <span className="font-semibold text-foreground">GlowGuide</span> team
         </p>
         <img
           src={`/pins/${guide.slug}.png`}
