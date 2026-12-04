@@ -54,12 +54,14 @@ export function affiliateNetworkFromUrl(url: string): string | undefined {
 /**
  * Fire affiliate_click to Vercel Analytics and GA4 (gtag).
  * Safe when gtag is undefined (no consent / not loaded).
+ * Optional `placement` (e.g. `shop_box`) tags where on the page the click happened.
  */
 export function trackAffiliateClick(params: {
   url: string;
   page: string;
+  placement?: string;
 }): void {
-  const { url, page } = params;
+  const { url, page, placement } = params;
   const asin = asinFromAmazonUrl(url);
   const store = amazonStoreFromUrl(url);
   const network = affiliateNetworkFromUrl(url);
@@ -68,6 +70,7 @@ export function trackAffiliateClick(params: {
   if (asin) vercelProps.asin = asin;
   if (store) vercelProps.store = store;
   if (network) vercelProps.network = network;
+  if (placement) vercelProps.placement = placement;
   track("affiliate_click", vercelProps);
 
   if (typeof window === "undefined") return;
@@ -82,6 +85,7 @@ export function trackAffiliateClick(params: {
   if (asin) gaParams.asin = asin;
   if (store) gaParams.store = store;
   if (network) gaParams.network = network;
+  if (placement) gaParams.placement = placement;
 
   gtag("event", "affiliate_click", gaParams);
 }
