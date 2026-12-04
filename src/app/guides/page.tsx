@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import HolidayGiftBanner from "@/components/HolidayGiftBanner";
+import JsonLd from "@/components/JsonLd";
 import { guides } from "@/data/guides";
+import { itemListSchema } from "@/lib/schema";
 import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
@@ -24,11 +26,28 @@ export const metadata: Metadata = {
 };
 
 export default function GuidesPage() {
+  const sortedGuides = guides
+    .slice()
+    .sort((a, b) => a.title.localeCompare(b.title));
+
   return (
     <>
       <HolidayGiftBanner />
       <section className="py-16 sm:py-20 px-4">
       <div className="max-w-3xl mx-auto">
+        <JsonLd
+          data={[
+            itemListSchema({
+              name: "GlowGuide skincare guides",
+              description:
+                "Skincare routine guides, gift guides, and Best of 2026 editor's picks.",
+              items: sortedGuides.map((guide) => ({
+                name: guide.title,
+                url: `/guides/${guide.slug}`,
+              })),
+            }),
+          ]}
+        />
         <p className="text-sm font-semibold text-primary">Guides</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight">
           Build a routine before you buy another serum
@@ -94,6 +113,38 @@ export default function GuidesPage() {
           <ul className="mt-4 flex flex-col gap-2">
             {guides
               .filter((guide) => guide.eyebrow === "Gift guide")
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((guide) => (
+                <li key={guide.slug}>
+                  <Link
+                    href={`/guides/${guide.slug}`}
+                    className="font-semibold text-primary hover:underline"
+                  >
+                    {guide.title}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+
+        <div
+          id="valentines-gifts"
+          className="mt-10 scroll-mt-24 rounded-2xl border border-border bg-card p-6"
+        >
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+            Valentine&apos;s Day gifts
+          </p>
+          <h2 className="mt-2 text-xl font-bold text-foreground">
+            Valentine&apos;s Day skincare gift ideas
+          </h2>
+          <p className="mt-2 text-sm text-muted leading-relaxed">
+            Thoughtful skincare for her, for him, couples who share a bathroom
+            shelf, and sweet picks that usually land under $30 — same product
+            catalog as our holiday guides, no invented claims.
+          </p>
+          <ul className="mt-4 flex flex-col gap-2">
+            {guides
+              .filter((guide) => guide.eyebrow === "Valentine's Day")
               .sort((a, b) => a.title.localeCompare(b.title))
               .map((guide) => (
                 <li key={guide.slug}>

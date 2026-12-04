@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import HolidayGiftBanner from "@/components/HolidayGiftBanner";
+import JsonLd from "@/components/JsonLd";
 import { guides } from "@/data/guides";
+import {
+  faqPageSchema,
+  organizationSchema,
+  websiteSchema,
+} from "@/lib/schema";
 import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
@@ -335,38 +341,14 @@ export default function Home() {
           </div>
         </div>
 
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              mainEntity: faqs.map((faq) => ({
-                "@type": "Question",
-                name: faq.q,
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: faq.a,
-                },
-              })),
-            }),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              name: "GlowGuide",
-              url: SITE,
-              logo: `${SITE}/logo.png`,
-              description: "Free personalized skincare routine recommendations matched to your skin type, concerns, and budget.",
-              sameAs: [
-                "https://www.pinterest.com/glowguidelove/"
-              ],
-            }),
-          }}
+        <JsonLd
+          data={[
+            websiteSchema(),
+            organizationSchema(),
+            faqPageSchema(
+              faqs.map((faq) => ({ question: faq.q, answer: faq.a })),
+            ),
+          ]}
         />
       </section>
 

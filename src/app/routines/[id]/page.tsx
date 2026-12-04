@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import JsonLd from "@/components/JsonLd";
 import ResultsDisplay from "@/components/ResultsDisplay";
 import { routineProfiles } from "@/data/products";
 import { routineRelatedGuides } from "@/data/routine-related-guides";
+import { breadcrumbListSchema } from "@/lib/schema";
 import { getRoutineById } from "@/lib/scoring";
 import { siteOrigin } from "@/lib/site";
 
@@ -55,9 +57,20 @@ export default async function RoutinePage({ params }: RoutinePageProps) {
   if (!routine) notFound();
 
   const relatedGuides = routineRelatedGuides[routine.id] ?? [];
+  const path = `/routines/${routine.id}`;
+  const crumbName = `${routine.title}: ${routine.subtitle}`;
 
   return (
     <section className="py-12 sm:py-16">
+      <JsonLd
+        data={[
+          breadcrumbListSchema([
+            { name: "Home", path: "/" },
+            { name: "Routines", path: "/routines" },
+            { name: crumbName, path },
+          ]),
+        ]}
+      />
       <div className="max-w-3xl mx-auto px-4 pb-2">
         <Link
           href="/routines"

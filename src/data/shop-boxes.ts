@@ -138,6 +138,31 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
     p("Moisturizer", "Paula's Choice", "CLEAR Oil-Free Moisturizer", "Moisture without heavy cream.", PC_CLEAR_MOIST),
     p("SPF", "EltaMD", "UV Clear SPF 46", "Oil-aware daytime SPF.", ELTAMD),
   ],
+  "valentines-day-skincare-gifts-for-her": [
+    p("Cleanser", "Fresh", "Soy Makeup Removing Face Wash", "Soft makeup melt-away treat.", FRESH_SOY),
+    p("Serum", "Glow Recipe", "Niacinamide Dew Drops", "Dewy Valentine gift texture.", DEW),
+    p("Moisturizer", "Drunk Elephant", "Protini Polypeptide Cream", "Peptide cream jar energy.", PROTINI),
+    p("SPF", "Supergoop!", "Unseen Sunscreen SPF 50", "Clear SPF she might not buy herself.", UNSEEN),
+  ],
+  "valentines-day-skincare-gifts-for-him": [
+    p("Cleanser", "CeraVe", "Foaming Facial Cleanser", "No-story wash for short routines.", CERAVE_FOAMING),
+    p("Moisturizer", "CeraVe", "PM Facial Moisturizing Lotion", "Light cream so he does not skip moisture.", CERAVE_PM),
+    p("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "One serum for oil and pores.", TO_NIACINAMIDE),
+    p("SPF", "EltaMD", "UV Clear SPF 46", "Facial SPF that does not feel like beach lotion.", ELTAMD),
+  ],
+  "couples-skincare-gift-ideas": [
+    p("Shared cleanser", "CeraVe", "Hydrating Facial Cleanser", "Gentle enough for mixed bathrooms.", CERAVE_HYDRATING),
+    p("Shared cream", "CeraVe", "Moisturizing Cream", "Tub both of you can finish.", CERAVE_CREAM),
+    p("Shared SPF", "EltaMD", "UV Clear SPF 46", "One facial SPF for the counter.", ELTAMD),
+    p("Calm option", "La Roche-Posay", "Toleriane Double Repair", "Barrier lotion when one of you is reactive.", LRP_TOLERIANE),
+  ],
+  "valentines-skincare-gifts-under-30": [
+    p("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Usually well under $30.", TO_NIACINAMIDE),
+    p("Hydration", "The Ordinary", "Hyaluronic Acid 2% + B5", "Damp-skin hydrator gift.", TO_HA),
+    p("Cream", "The Ordinary", "Natural Moisturizing Factors + HA", "No-drama daily cream.", TO_NMF),
+    p("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Safe surprise wash.", CERAVE_HYDRATING),
+    p("Gel cream", "Neutrogena", "Hydro Boost Water Gel", "Gel moisturizer gift energy.", HYDRO_BOOST),
+  ],
   "skin-barrier-repair-routine": [
     p("Cleanser", "Vanicream", "Gentle Facial Cleanser", "Stop the strip while repairing.", VANICREAM),
     p("Moisturizer", "CeraVe", "Moisturizing Cream", "Ceramide cream for rebuild weeks.", CERAVE_CREAM),

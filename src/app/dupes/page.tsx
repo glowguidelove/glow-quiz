@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
 import { dupes } from "@/data/dupes";
+import { itemListSchema } from "@/lib/schema";
 import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
@@ -31,9 +33,26 @@ export const metadata: Metadata = {
 };
 
 export default function DupesHubPage() {
+  const sortedDupes = dupes
+    .slice()
+    .sort((a, b) => a.title.localeCompare(b.title));
+
   return (
     <section className="py-16 sm:py-20 px-4">
       <div className="max-w-3xl mx-auto">
+        <JsonLd
+          data={[
+            itemListSchema({
+              name: "GlowGuide skincare dupes",
+              description:
+                "Honest prestige-to-drugstore skincare dupe comparisons.",
+              items: sortedDupes.map((dupe) => ({
+                name: dupe.title,
+                url: `/dupes/${dupe.slug}`,
+              })),
+            }),
+          ]}
+        />
         <p className="text-sm font-semibold text-primary">Dupes</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight">
           Prestige products, honest cheaper comparisons
