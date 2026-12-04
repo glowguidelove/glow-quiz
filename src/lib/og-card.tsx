@@ -4,7 +4,7 @@ import { join } from "path";
 const markDataUrl = (() => {
   try {
     const buf = readFileSync(
-      join(process.cwd(), "public/brand/glowguide-mark-128.png"),
+      join(process.cwd(), "public/brand/glowguide-logo-tight.png"),
     );
     return `data:image/png;base64,${buf.toString("base64")}`;
   } catch {

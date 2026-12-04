@@ -1,8 +1,8 @@
 import Image from "next/image";
 
-/** Full GlowGuide mark — script G with face + watercolor (header/footer). */
+/** Clean script-G glyph mark (Italianno path) for header/footer chrome. */
 export default function BrandMark({
-  className = "h-8 w-8",
+  className = "h-9 w-9",
   title = "GlowGuide",
   priority = false,
 }: {
@@ -12,10 +12,10 @@ export default function BrandMark({
 }) {
   return (
     <Image
-      src="/brand/glowguide-mark-64.webp"
+      src="/brand/glowguide-mark-72.webp"
       alt={title}
-      width={64}
-      height={64}
+      width={72}
+      height={72}
       className={className}
       priority={priority}
     />

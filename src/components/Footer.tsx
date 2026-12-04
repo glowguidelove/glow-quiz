@@ -57,7 +57,7 @@ export default function Footer() {
         <GlowResetSignup source="footer" compact />
         <div className="mt-8 flex flex-col gap-6">
           <div className="flex items-center gap-2">
-            <BrandMark className="h-7 w-7" />
+            <BrandMark className="h-8 w-8" />
             <span className="text-sm font-medium text-foreground">GlowGuide</span>
           </div>
 
