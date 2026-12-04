@@ -1,5 +1,20 @@
+import { readFileSync } from "fs";
+import { join } from "path";
+
+const markDataUrl = (() => {
+  try {
+    const buf = readFileSync(
+      join(process.cwd(), "public/brand/glowguide-mark-128.png"),
+    );
+    return `data:image/png;base64,${buf.toString("base64")}`;
+  } catch {
+    return null;
+  }
+})();
+
 /**
  * Shared JSX for next/og ImageResponse (Satori — flexbox only).
+ * Uses the full logo mark (script G + face) instead of the old pink tile.
  */
 export function BrandOgCard({
   title,
@@ -30,22 +45,25 @@ export function BrandOgCard({
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-        <div
-          style={{
-            width: 56,
-            height: 56,
-            borderRadius: 14,
-            background: "#C9918A",
-            color: "white",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontSize: 30,
-            fontWeight: 700,
-          }}
-        >
-          G
-        </div>
+        {markDataUrl ? (
+          // eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text
+          <img
+            src={markDataUrl}
+            width={56}
+            height={56}
+            style={{ width: 56, height: 56, borderRadius: 12 }}
+          />
+        ) : (
+          <div
+            style={{
+              width: 56,
+              height: 56,
+              borderRadius: 12,
+              background: "#F2D1DC",
+              display: "flex",
+            }}
+          />
+        )}
         <div
           style={{
             display: "flex",

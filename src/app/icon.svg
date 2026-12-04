@@ -1,6 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="8" fill="#C9918A"/>
-  <text x="16" y="22" text-anchor="middle" font-size="18" font-family="system-ui, sans-serif" font-weight="700" fill="white">G</text>
-  <circle cx="24" cy="8" r="3" fill="#F5C542" opacity="0.9"/>
-  <circle cx="23" cy="7" r="1" fill="#FFE082"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GlowGuide">
+  <rect width="64" height="64" fill="#FFF9F5"/>
+  <ellipse cx="27" cy="35" rx="16" ry="21" fill="#F2D1DC" opacity="0.5"/>
+  <ellipse cx="40" cy="48" rx="11" ry="9" fill="#F7C9D4" opacity="0.32"/>
+  <path d="M46 20
+           C40 11 28 9 20 15
+           C11 22 11 36 16 46
+           C21 55 33 59 44 54
+           C49 51 51 45 47 41
+           M18 42
+           C24 53 42 55 52 41"
+        fill="none" stroke="#9A3F58" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

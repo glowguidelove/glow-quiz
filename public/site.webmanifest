@@ -1,0 +1,35 @@
+{
+  "name": "GlowGuide",
+  "short_name": "GlowGuide",
+  "description": "Find your perfect skincare routine with a free personalized quiz.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9F5",
+  "theme_color": "#9A3F58",
+  "icons": [
+    {
+      "src": "/brand/glowguide-mark.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "type": "image/png",
+      "sizes": "180x180",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/glowguide-avatar-circle-safe-1024.png",
+      "type": "image/png",
+      "sizes": "1024x1024",
+      "purpose": "maskable"
+    }
+  ]
+}

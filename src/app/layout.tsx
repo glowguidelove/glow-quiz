@@ -28,11 +28,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   icons: {
     icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
       { url: "/icon.svg", type: "image/svg+xml" },
       { url: "/icon.png", sizes: "512x512", type: "image/png" },
+      { url: "/brand/glowguide-mark.svg", type: "image/svg+xml" },
     ],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
+  manifest: "/site.webmanifest",
   openGraph: {
     title: "GlowGuide — Find Your Perfect Skincare Routine",
     description:

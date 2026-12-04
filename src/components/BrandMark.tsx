@@ -1,34 +1,23 @@
-/** Shared GlowGuide mark — dusty rose tile with G + spark accent. */
+import Image from "next/image";
+
+/** Full GlowGuide mark — script G with face + watercolor (header/footer). */
 export default function BrandMark({
   className = "h-8 w-8",
   title = "GlowGuide",
+  priority = false,
 }: {
   className?: string;
   title?: string;
+  priority?: boolean;
 }) {
   return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 32 32"
-      fill="none"
+    <Image
+      src="/brand/glowguide-mark-64.webp"
+      alt={title}
+      width={64}
+      height={64}
       className={className}
-      role="img"
-      aria-label={title}
-    >
-      <rect width="32" height="32" rx="8" fill="#C9918A" />
-      <text
-        x="16"
-        y="22"
-        textAnchor="middle"
-        fontSize="18"
-        fontFamily="system-ui, sans-serif"
-        fontWeight="700"
-        fill="white"
-      >
-        G
-      </text>
-      <circle cx="24" cy="8" r="3" fill="#F5C542" opacity="0.9" />
-      <circle cx="23" cy="7" r="1" fill="#FFE082" />
-    </svg>
+      priority={priority}
+    />
   );
 }

@@ -40,8 +40,16 @@ export default function EmbedIngredientCheckerPage() {
             href="https://www.glowguide.love/tools/ingredient-checker"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-semibold text-primary-ink hover:underline"
+            className="inline-flex items-center gap-1.5 font-semibold text-primary-ink hover:underline"
           >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/brand/glowguide-mark-64.webp"
+              alt=""
+              width={16}
+              height={16}
+              className="h-4 w-4"
+            />
             Powered by GlowGuide
           </a>
         </p>

@@ -24,7 +24,7 @@ export function organizationSchema(): JsonLd {
     "@type": "Organization",
     name: "GlowGuide",
     url: site,
-    logo: absoluteUrl("/icon.svg"),
+    logo: absoluteUrl("/brand/glowguide-avatar-1024.png"),
     description:
       "Free personalized skincare routine recommendations matched to your skin type, concerns, and budget.",
     sameAs: [
@@ -50,7 +50,7 @@ export function websiteSchema(): JsonLd {
       "@type": "Organization",
       name: "GlowGuide",
       url: site,
-      logo: absoluteUrl("/icon.svg"),
+      logo: absoluteUrl("/brand/glowguide-avatar-1024.png"),
     },
     potentialAction: {
       "@type": "SearchAction",
@@ -75,7 +75,7 @@ export function articleSchema(params: {
     "@type": "Organization",
     name: "GlowGuide",
     url: site,
-    logo: absoluteUrl("/icon.svg"),
+    logo: absoluteUrl("/brand/glowguide-avatar-1024.png"),
   };
 
   return {
