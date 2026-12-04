@@ -105,7 +105,7 @@ function Chip({
           glossaryHref
             ? selected
               ? "hover:underline"
-              : "hover:text-primary"
+              : "hover:text-primary-ink"
             : ""
         }`}
       />
@@ -180,7 +180,7 @@ export default function IngredientChecker({
               Linked names open the{" "}
               <Link
                 href="/ingredients"
-                className="font-semibold text-primary hover:underline"
+                className="font-semibold text-primary-ink hover:underline"
               >
                 ingredient glossary
               </Link>
@@ -213,7 +213,7 @@ export default function IngredientChecker({
           <button
             type="button"
             onClick={clear}
-            className="text-sm text-muted hover:text-primary transition-colors"
+            className="text-sm text-muted hover:text-primary-ink transition-colors"
           >
             Clear all
           </button>
@@ -272,7 +272,7 @@ export default function IngredientChecker({
                             )
                           : undefined
                       }
-                      className="hover:text-primary hover:underline"
+                      className="hover:text-primary-ink hover:underline"
                     />
                     {" + "}
                     <IngredientName
@@ -285,7 +285,7 @@ export default function IngredientChecker({
                             )
                           : undefined
                       }
-                      className="hover:text-primary hover:underline"
+                      className="hover:text-primary-ink hover:underline"
                     />
                   </h3>
                   <span
@@ -306,7 +306,7 @@ export default function IngredientChecker({
                 {seoSlug && (
                   <Link
                     href={`/tools/ingredient-checker/${seoSlug}`}
-                    className="mt-3 inline-flex text-sm font-semibold text-primary hover:underline"
+                    className="mt-3 inline-flex text-sm font-semibold text-primary-ink hover:underline"
                     {...(compact
                       ? { target: "_blank", rel: "noopener noreferrer" }
                       : {})}

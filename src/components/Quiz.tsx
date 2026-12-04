@@ -218,7 +218,7 @@ export default function Quiz() {
         <button
           onClick={handleBack}
           disabled={animating}
-          className="mt-6 mx-auto block text-sm text-muted hover:text-primary transition-colors disabled:opacity-40"
+          className="mt-6 mx-auto block text-sm text-muted hover:text-primary-ink transition-colors disabled:opacity-40"
         >
           &larr; Back
         </button>

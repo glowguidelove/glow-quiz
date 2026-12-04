@@ -19,7 +19,7 @@ export default function EmbedIngredientCheckerPage() {
   return (
     <div className="px-3 py-4 sm:px-4 sm:py-5">
       <div className="max-w-xl mx-auto">
-        <p className="text-xs font-semibold uppercase tracking-wide text-primary">
+        <p className="text-xs font-semibold uppercase tracking-wide text-primary-ink">
           Free tool
         </p>
         <h1 className="mt-1 text-xl sm:text-2xl font-bold text-foreground tracking-tight">
@@ -40,7 +40,7 @@ export default function EmbedIngredientCheckerPage() {
             href="https://www.glowguide.love/tools/ingredient-checker"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-semibold text-primary hover:underline"
+            className="font-semibold text-primary-ink hover:underline"
           >
             Powered by GlowGuide
           </a>

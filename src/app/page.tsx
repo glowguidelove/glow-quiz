@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import HeroIllustration from "@/components/HeroIllustration";
 import HolidayGiftBanner from "@/components/HolidayGiftBanner";
 import JsonLd from "@/components/JsonLd";
 import { guides } from "@/data/guides";
@@ -12,17 +13,19 @@ import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
 
+const HOME_TITLE = "GlowGuide — Find Your Perfect Skincare Routine";
+const HOME_DESCRIPTION =
+  "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget. Free, science-backed recommendations.";
+
 export const metadata: Metadata = {
-  title: "GlowGuide — Find Your Perfect Skincare Routine",
-  description:
-    "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget. Free, science-backed recommendations.",
+  title: HOME_TITLE,
+  description: HOME_DESCRIPTION,
   alternates: {
     canonical: SITE,
   },
   openGraph: {
-    title: "GlowGuide — Find Your Perfect Skincare Routine",
-    description:
-      "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget.",
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
     type: "website",
     url: SITE,
     siteName: "GlowGuide",
@@ -34,6 +37,12 @@ export const metadata: Metadata = {
         alt: "GlowGuide - Find Your Perfect Skincare Routine",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+    images: [`${SITE}/og-image.png`],
   },
 };
 
@@ -119,43 +128,54 @@ export default function Home() {
     <div className="flex flex-col">
       <HolidayGiftBanner />
       {/* Hero */}
-      <section className="relative py-20 sm:py-28 px-4">
-        <div className="max-w-3xl mx-auto text-center">
-          <span className="inline-block text-sm font-semibold text-primary bg-primary-light/60 px-4 py-1.5 rounded-full mb-6">
-            Personalized skincare in 60 seconds
-          </span>
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight tracking-tight">
-            Find Your Perfect{" "}
-            <span className="text-primary">Skincare Routine</span>
-          </h1>
-          <p className="mt-6 text-lg sm:text-xl text-muted max-w-2xl mx-auto leading-relaxed">
-            Stop guessing which products to buy. Take our quick skin quiz and get
-            a personalized routine matched to your skin type, concerns,
-            and budget.
-          </p>
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link
-              href="/quiz"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-primary text-white text-lg font-semibold hover:bg-primary-dark transition-all shadow-lg hover:shadow-xl hover:scale-[1.02]"
-            >
-              Take the Free Quiz
-              <svg
-                className="w-5 h-5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={2}
+      <section className="relative overflow-hidden py-16 sm:py-24 px-4">
+        <div
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(242,209,220,0.65),_transparent_55%),radial-gradient(ellipse_at_bottom_left,_rgba(232,217,184,0.45),_transparent_50%)]"
+          aria-hidden
+        />
+        <div className="relative max-w-5xl mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-10 lg:gap-14 items-center">
+          <div className="text-center lg:text-left">
+            <p className="text-sm font-semibold text-primary-ink mb-4">
+              Personalized skincare in 60 seconds
+            </p>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight tracking-tight">
+              <span className="block text-primary-ink mb-2 text-3xl sm:text-4xl lg:text-5xl tracking-tight">
+                GlowGuide
+              </span>
+              Find Your Perfect Skincare Routine
+            </h1>
+            <p className="mt-6 text-lg sm:text-xl text-muted max-w-xl mx-auto lg:mx-0 leading-relaxed">
+              Stop guessing which products to buy. Take our quick skin quiz and
+              get a personalized routine matched to your skin type, concerns, and
+              budget.
+            </p>
+            <div className="mt-10 flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-4">
+              <Link
+                href="/quiz"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-primary text-white text-lg font-semibold hover:bg-primary-dark transition-all shadow-lg hover:shadow-xl hover:scale-[1.02]"
               >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
-                />
-              </svg>
-            </Link>
-            <span className="text-sm text-muted">
-              No signup required to start
-            </span>
+                Take the Free Quiz
+                <svg
+                  className="w-5 h-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth={2}
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
+                  />
+                </svg>
+              </Link>
+              <span className="text-sm text-muted self-center">
+                No signup required to start
+              </span>
+            </div>
+          </div>
+          <div className="mx-auto w-full max-w-md lg:max-w-none">
+            <HeroIllustration className="w-full h-auto drop-shadow-sm" />
           </div>
         </div>
       </section>
@@ -183,7 +203,7 @@ export default function Home() {
           {brands.map((brand) => (
             <span
               key={brand}
-              className="text-sm font-semibold text-foreground/30 whitespace-nowrap"
+              className="text-sm font-semibold text-muted whitespace-nowrap"
             >
               {brand}
             </span>
@@ -207,7 +227,7 @@ export default function Home() {
                 key={step.number}
                 className="relative p-6 rounded-2xl bg-card border border-border hover:shadow-md transition-shadow"
               >
-                <span className="text-4xl font-black text-primary/20">
+                <span className="text-4xl font-black text-muted">
                   {step.number}
                 </span>
                 <h3 className="mt-3 text-lg font-bold text-foreground">
@@ -284,7 +304,7 @@ export default function Home() {
                   href={`/guides/${guide.slug}`}
                   className="p-5 rounded-2xl bg-card border border-border hover:border-primary/40 transition-colors"
                 >
-                  <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
                     {guide.eyebrow}
                   </p>
                   <h3 className="mt-2 font-bold text-foreground">
@@ -296,7 +316,7 @@ export default function Home() {
           <div className="mt-8 text-center">
             <Link
               href="/guides"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-primary-ink hover:underline"
             >
               Browse all guides
               <span aria-hidden>→</span>

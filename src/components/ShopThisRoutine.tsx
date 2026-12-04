@@ -58,7 +58,7 @@ export default function ShopThisRoutine({
             className="py-3 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2"
           >
             <div className="min-w-0">
-              <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+              <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
                 {product.category}
               </p>
               <p className="font-semibold text-foreground truncate">

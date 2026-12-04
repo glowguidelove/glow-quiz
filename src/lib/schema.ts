@@ -27,7 +27,15 @@ export function organizationSchema(): JsonLd {
     logo: absoluteUrl("/icon.svg"),
     description:
       "Free personalized skincare routine recommendations matched to your skin type, concerns, and budget.",
-    sameAs: ["https://www.pinterest.com/glowguidelove/"],
+    sameAs: [
+      "https://www.pinterest.com/glowguidelove/",
+      "https://www.youtube.com/@GlowGuideLove",
+      "https://x.com/GlowGuideLove",
+      "https://bsky.app/profile/glowguide.bsky.social",
+      "https://medium.com/@glowguide",
+      "https://www.tumblr.com/glowguidelove",
+      "https://www.instagram.com/glowguidelove/",
+    ],
   };
 }
 

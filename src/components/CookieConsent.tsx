@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   COOKIE_CONSENT_ACCEPT_EVENT,
@@ -27,7 +27,6 @@ export default function CookieConsent() {
   const decline = () => {
     localStorage.setItem(COOKIE_CONSENT_STORAGE_KEY, "declined");
     setVisible(false);
-    // Disable Pixel tracking if user declines
     if (typeof window !== "undefined" && window.fbq) {
       window.fbq("consent", "revoke");
     }
@@ -36,27 +35,33 @@ export default function CookieConsent() {
   if (!visible) return null;
 
   return (
-    <div className="fixed bottom-0 inset-x-0 z-50 p-4 animate-slide-up">
-      <div className="max-w-2xl mx-auto bg-card border border-border rounded-2xl shadow-xl p-5 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-        <div className="flex-1 text-sm text-foreground/80">
-          <p>
-            We use cookies, Google Analytics, and the Meta Pixel to understand
-            how you use GlowGuide and to improve our content and ads.{" "}
-            <Link href="/privacy" className="text-primary hover:underline">
-              Privacy Policy
-            </Link>
-          </p>
-        </div>
+    <div
+      className="fixed bottom-0 inset-x-0 z-50 border-t border-border bg-card/95 backdrop-blur-sm shadow-[0_-4px_24px_rgba(45,45,45,0.08)] animate-slide-up"
+      role="dialog"
+      aria-label="Cookie consent"
+    >
+      <div className="max-w-5xl mx-auto px-3 sm:px-4 py-2.5 sm:py-3 flex flex-row items-center gap-3">
+        <p className="flex-1 min-w-0 text-xs sm:text-sm text-foreground/80 leading-snug">
+          We use cookies and analytics to improve GlowGuide.{" "}
+          <Link
+            href="/privacy"
+            className="text-primary-ink font-medium underline underline-offset-2"
+          >
+            Privacy
+          </Link>
+        </p>
         <div className="flex gap-2 flex-shrink-0">
           <button
+            type="button"
             onClick={decline}
-            className="px-4 py-2 text-sm font-medium text-muted border border-border rounded-xl hover:bg-background transition-colors"
+            className="px-3 py-1.5 text-xs sm:text-sm font-medium text-muted border border-border rounded-lg hover:bg-background transition-colors"
           >
             Decline
           </button>
           <button
+            type="button"
             onClick={accept}
-            className="px-4 py-2 text-sm font-medium text-white bg-primary rounded-xl hover:bg-primary-dark transition-colors"
+            className="px-3 py-1.5 text-xs sm:text-sm font-medium text-white bg-primary rounded-lg hover:bg-primary-dark transition-colors"
           >
             Accept
           </button>

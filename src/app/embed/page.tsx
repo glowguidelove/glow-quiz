@@ -37,12 +37,12 @@ export default function EmbedMarketingPage() {
 
         <Link
           href="/tools"
-          className="text-sm text-muted hover:text-primary transition-colors"
+          className="text-sm text-muted hover:text-primary-ink transition-colors"
         >
           &larr; All tools
         </Link>
 
-        <p className="mt-6 text-sm font-semibold text-primary">Free embed</p>
+        <p className="mt-6 text-sm font-semibold text-primary-ink">Free embed</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
           Free skincare tool for your blog
         </h1>

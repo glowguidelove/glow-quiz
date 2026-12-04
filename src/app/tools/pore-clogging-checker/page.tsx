@@ -30,11 +30,11 @@ export default function PoreCloggingCheckerPage() {
       <div className="max-w-3xl mx-auto">
         <Link
           href="/tools"
-          className="text-sm text-muted hover:text-primary transition-colors"
+          className="text-sm text-muted hover:text-primary-ink transition-colors"
         >
           &larr; All tools
         </Link>
-        <p className="mt-6 text-sm font-semibold text-primary">Free tool</p>
+        <p className="mt-6 text-sm font-semibold text-primary-ink">Free tool</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
           Pore-Clogging Ingredient Checker
         </h1>
@@ -50,7 +50,7 @@ export default function PoreCloggingCheckerPage() {
         <p className="mt-6 text-sm text-foreground/80">
           <Link
             href="/embed"
-            className="font-semibold text-primary hover:underline"
+            className="font-semibold text-primary-ink hover:underline"
           >
             Add this to your site
           </Link>{" "}
@@ -91,7 +91,7 @@ export default function PoreCloggingCheckerPage() {
             retinoids — use the{" "}
             <Link
               href="/tools/ingredient-checker"
-              className="font-semibold text-primary hover:underline"
+              className="font-semibold text-primary-ink hover:underline"
             >
               ingredient conflict checker
             </Link>
@@ -107,7 +107,7 @@ export default function PoreCloggingCheckerPage() {
             <li>
               <Link
                 href="/guides/acne-skincare-routine"
-                className="font-semibold text-primary hover:underline"
+                className="font-semibold text-primary-ink hover:underline"
               >
                 A simple skincare routine for acne-prone skin
               </Link>
@@ -115,7 +115,7 @@ export default function PoreCloggingCheckerPage() {
             <li>
               <Link
                 href="/guides/best-moisturizer-for-acne-prone-skin"
-                className="font-semibold text-primary hover:underline"
+                className="font-semibold text-primary-ink hover:underline"
               >
                 Best moisturizer for acne-prone skin
               </Link>
@@ -123,7 +123,7 @@ export default function PoreCloggingCheckerPage() {
             <li>
               <Link
                 href="/guides/oily-skin-routine"
-                className="font-semibold text-primary hover:underline"
+                className="font-semibold text-primary-ink hover:underline"
               >
                 A skincare routine for oily skin
               </Link>
@@ -131,7 +131,7 @@ export default function PoreCloggingCheckerPage() {
             <li>
               <Link
                 href="/guides/fungal-acne-safe-routine"
-                className="font-semibold text-primary hover:underline"
+                className="font-semibold text-primary-ink hover:underline"
               >
                 Fungal acne safe routine
               </Link>
@@ -139,7 +139,7 @@ export default function PoreCloggingCheckerPage() {
             <li>
               <Link
                 href="/guides/niacinamide-for-oily-skin-and-pores"
-                className="font-semibold text-primary hover:underline"
+                className="font-semibold text-primary-ink hover:underline"
               >
                 Niacinamide for oily skin and pores
               </Link>

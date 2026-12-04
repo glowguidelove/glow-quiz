@@ -74,7 +74,7 @@ export default async function RoutinePage({ params }: RoutinePageProps) {
       <div className="max-w-3xl mx-auto px-4 pb-2">
         <Link
           href="/routines"
-          className="text-sm text-muted hover:text-primary transition-colors"
+          className="text-sm text-muted hover:text-primary-ink transition-colors"
         >
           &larr; All routines
         </Link>
@@ -98,7 +98,7 @@ export default async function RoutinePage({ params }: RoutinePageProps) {
               <li key={guide.slug}>
                 <Link
                   href={`/guides/${guide.slug}`}
-                  className="font-semibold text-primary hover:underline"
+                  className="font-semibold text-primary-ink hover:underline"
                 >
                   {guide.label}
                 </Link>

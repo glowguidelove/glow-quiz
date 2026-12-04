@@ -36,11 +36,11 @@ export default function IngredientCheckerPage() {
       <div className="max-w-3xl mx-auto">
         <Link
           href="/tools"
-          className="text-sm text-muted hover:text-primary transition-colors"
+          className="text-sm text-muted hover:text-primary-ink transition-colors"
         >
           &larr; All tools
         </Link>
-        <p className="mt-6 text-sm font-semibold text-primary">Free tool</p>
+        <p className="mt-6 text-sm font-semibold text-primary-ink">Free tool</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
           Skincare ingredient conflict checker
         </h1>
@@ -55,7 +55,7 @@ export default function IngredientCheckerPage() {
         <p className="mt-6 text-sm text-foreground/80">
           <Link
             href="/embed"
-            className="font-semibold text-primary hover:underline"
+            className="font-semibold text-primary-ink hover:underline"
           >
             Add this to your site
           </Link>{" "}
@@ -65,7 +65,7 @@ export default function IngredientCheckerPage() {
           Prefer a deeper read? Browse the{" "}
           <Link
             href="/ingredients"
-            className="font-semibold text-primary hover:underline"
+            className="font-semibold text-primary-ink hover:underline"
           >
             ingredient glossary
           </Link>

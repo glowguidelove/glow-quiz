@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import GuideEmailSignup from "@/components/GuideEmailSignup";
@@ -8,8 +9,10 @@ import LeadMagnetCta from "@/components/LeadMagnetCta";
 import QuickPicksTable from "@/components/QuickPicksTable";
 import ShopThisRoutine from "@/components/ShopThisRoutine";
 import SolviCta from "@/components/SolviCta";
+import UpdatedDate from "@/components/UpdatedDate";
 import { getGuide, guides, type Guide } from "@/data/guides";
 import { getShopBoxProducts } from "@/data/shop-boxes";
+import { SITE_CONTENT_UPDATED } from "@/lib/content-dates";
 import {
   articleSchema,
   breadcrumbListSchema,
@@ -86,8 +89,9 @@ export async function generateMetadata({
   const guide = getGuide(slug);
   if (!guide) return { title: "Guide — GlowGuide" };
 
+  const title = `${guide.title} — GlowGuide`;
   return {
-    title: `${guide.title} — GlowGuide`,
+    title,
     description: guide.description,
     alternates: { canonical: `${SITE}/guides/${guide.slug}` },
     openGraph: {
@@ -98,12 +102,17 @@ export async function generateMetadata({
       siteName: "GlowGuide",
       images: [
         {
-          url: `${SITE}/pins/${guide.slug}.png`,
-          width: 1000,
-          height: 1500,
+          url: `${SITE}/guides/${guide.slug}/opengraph-image`,
+          width: 1200,
+          height: 630,
           alt: guide.title,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: guide.title,
+      description: guide.description,
     },
   };
 }
@@ -125,7 +134,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
               headline: guide.title,
               description: guide.description,
               path,
-              imagePath: `/pins/${guide.slug}.png`,
+              imagePath: `/guides/${guide.slug}/opengraph-image`,
+              datePublished: SITE_CONTENT_UPDATED,
+              dateModified: SITE_CONTENT_UPDATED,
             }),
             breadcrumbListSchema([
               { name: "Home", path: "/" },
@@ -138,11 +149,11 @@ export default async function GuidePage({ params }: GuidePageProps) {
         />
         <Link
           href="/guides"
-          className="text-sm text-muted hover:text-primary transition-colors"
+          className="text-sm text-muted hover:text-primary-ink underline-offset-2 hover:underline transition-colors"
         >
           &larr; All guides
         </Link>
-        <p className="mt-6 text-sm font-semibold text-primary">{guide.eyebrow}</p>
+        <p className="mt-6 text-sm font-semibold text-primary-ink">{guide.eyebrow}</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
           {guide.title}
         </h1>
@@ -150,13 +161,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           By the{" "}
           <span className="font-semibold text-foreground">GlowGuide</span> team
         </p>
-        <img
-          src={`/pins/${guide.slug}.png`}
-          alt={guide.title}
-          width={1000}
-          height={1500}
-          className="mt-8 w-full max-w-sm rounded-2xl"
-        />
+        <UpdatedDate />
         <GuideRichText
           text={guide.intro}
           className="mt-5 text-lg text-foreground/80 leading-relaxed"
@@ -174,11 +179,21 @@ export default async function GuidePage({ params }: GuidePageProps) {
             }
           />
         )}
+        <div className="relative mt-10 w-full max-w-sm aspect-[2/3]">
+          <Image
+            src={`/pins/${guide.slug}.png`}
+            alt={guide.title}
+            fill
+            sizes="(max-width: 640px) 90vw, 384px"
+            className="rounded-2xl object-cover"
+            loading="lazy"
+          />
+        </div>
         <a
           href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/guides/${guide.slug}`)}&media=${encodeURIComponent(`${SITE}/pins/${guide.slug}.png`)}&description=${encodeURIComponent(`${guide.title}. Take the free GlowGuide quiz.`)}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-6 inline-flex text-sm font-semibold text-primary hover:underline"
+          className="mt-4 inline-flex text-sm font-semibold text-primary-ink underline underline-offset-2"
         >
           Save this guide on Pinterest
         </a>
@@ -187,7 +202,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
             The steps only work in the right order.{" "}
             <Link
               href="/guides/skincare-routine-order"
-              className="font-semibold text-primary hover:underline"
+              className="font-semibold text-primary-ink hover:underline"
             >
               See what to apply first
             </Link>
@@ -227,7 +242,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
                 <li key={related.slug}>
                   <Link
                     href={`/guides/${related.slug}`}
-                    className="font-semibold text-primary hover:underline"
+                    className="font-semibold text-primary-ink hover:underline"
                   >
                     {related.label}
                   </Link>
@@ -274,7 +289,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               >
                 <h3 className="font-bold text-foreground">{routine.title}</h3>
                 <p className="mt-1 text-sm text-muted">{routine.blurb}</p>
-                <p className="mt-3 text-sm font-semibold text-primary">
+                <p className="mt-3 text-sm font-semibold text-primary-ink">
                   See the products →
                 </p>
               </Link>
@@ -308,9 +323,16 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <SolviCta page={`/guides/${guide.slug}`} compact />
         )}
 
-        <p className="mt-8 text-xs text-muted">
+        <p className="mt-8 text-xs text-muted leading-relaxed">
           General information, not a diagnosis or a personal treatment plan.
-          See a dermatologist for anything painful, spreading, or not improving.
+          See a dermatologist for anything painful, spreading, or not improving.{" "}
+          <Link
+            href="/affiliate-disclosure"
+            className="underline underline-offset-2 hover:text-primary-ink"
+          >
+            Affiliate disclosure
+          </Link>
+          .
         </p>
       </div>
     </article>

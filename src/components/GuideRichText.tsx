@@ -42,7 +42,7 @@ export default function GuideRichText({
           href={href}
           target="_blank"
           rel={AFFILIATE_REL}
-          className="font-semibold text-primary hover:underline"
+          className="font-semibold text-primary-ink underline underline-offset-2"
           onClick={() => trackAffiliateClick({ url: href, page: pathname })}
         >
           {label}
@@ -53,7 +53,7 @@ export default function GuideRichText({
         <Link
           key={`l-${key++}`}
           href={href}
-          className="font-semibold text-primary hover:underline"
+          className="font-semibold text-primary-ink underline underline-offset-2"
         >
           {label}
         </Link>,

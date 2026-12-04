@@ -43,7 +43,7 @@ export default function EmailCapture({
         Enter your email to see your personalized skincare routine. We save your
         quiz to your profile in our system so you can revisit your results, and we
         may use your email for marketing and retargeting as described in our{" "}
-        <Link href="/privacy" className="text-primary hover:underline">
+        <Link href="/privacy" className="text-primary-ink hover:underline">
           Privacy Policy
         </Link>
         .
@@ -97,7 +97,7 @@ export default function EmailCapture({
       <button
         onClick={onSkip}
         disabled={isLoading}
-        className="mt-4 text-sm text-muted hover:text-primary transition-colors disabled:opacity-40"
+        className="mt-4 text-sm text-muted hover:text-primary-ink transition-colors disabled:opacity-40"
       >
         Skip for now
       </button>

@@ -33,7 +33,7 @@ export default function NotFound() {
         </Link>
         <p className="mt-6 text-sm text-muted">
           Or go back to the{" "}
-          <Link href="/" className="text-primary hover:underline">
+          <Link href="/" className="text-primary-ink hover:underline">
             homepage
           </Link>
         </p>

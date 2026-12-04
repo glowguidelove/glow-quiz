@@ -79,11 +79,11 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
         />
         <Link
           href="/dupes"
-          className="text-sm text-muted hover:text-primary transition-colors"
+          className="text-sm text-muted hover:text-primary-ink transition-colors"
         >
           &larr; All dupes
         </Link>
-        <p className="mt-6 text-sm font-semibold text-primary">{dupe.eyebrow}</p>
+        <p className="mt-6 text-sm font-semibold text-primary-ink">{dupe.eyebrow}</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
           {dupe.title}
         </h1>
@@ -110,7 +110,7 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
           href={`https://pinterest.com/pin/create/button/?url=${encodeURIComponent(`${SITE}/dupes/${dupe.slug}`)}&media=${encodeURIComponent(`${SITE}/pins/${dupe.slug}.png`)}&description=${encodeURIComponent(`${dupe.title}. Take the free GlowGuide quiz.`)}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-6 inline-flex text-sm font-semibold text-primary hover:underline"
+          className="mt-6 inline-flex text-sm font-semibold text-primary-ink hover:underline"
         >
           Save this dupe on Pinterest
         </a>
@@ -160,7 +160,7 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
                 <li key={related.slug}>
                   <Link
                     href={`/dupes/${related.slug}`}
-                    className="font-semibold text-primary hover:underline"
+                    className="font-semibold text-primary-ink hover:underline"
                   >
                     {related.label}
                   </Link>
@@ -180,7 +180,7 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
                 <li key={related.slug}>
                   <Link
                     href={`/guides/${related.slug}`}
-                    className="font-semibold text-primary hover:underline"
+                    className="font-semibold text-primary-ink hover:underline"
                   >
                     {related.label}
                   </Link>

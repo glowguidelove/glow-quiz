@@ -19,23 +19,41 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const SITE = siteOrigin();
+
 export const metadata: Metadata = {
   title: "GlowGuide — Find Your Perfect Skincare Routine",
   description:
     "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget. Free, science-backed recommendations.",
-  metadataBase: new URL(siteOrigin()),
+  metadataBase: new URL(SITE),
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
   openGraph: {
     title: "GlowGuide — Find Your Perfect Skincare Routine",
     description:
       "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget.",
     type: "website",
     siteName: "GlowGuide",
+    images: [
+      {
+        url: `${SITE}/og-image.png`,
+        width: 1200,
+        height: 630,
+        alt: "GlowGuide — Find Your Perfect Skincare Routine",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "GlowGuide — Find Your Perfect Skincare Routine",
     description:
       "Take our 60-second skin quiz and get a personalized skincare routine matched to your skin type, concerns, and budget.",
+    images: [`${SITE}/og-image.png`],
   },
   robots: {
     index: true,

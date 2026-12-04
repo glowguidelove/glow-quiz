@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ContentCardGrid from "@/components/ContentCardGrid";
 import JsonLd from "@/components/JsonLd";
 import {
   getAllIngredientGlossary,
@@ -25,6 +26,12 @@ export const metadata: Metadata = {
     type: "website",
     url: `${SITE}/ingredients`,
     siteName: "GlowGuide",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Skincare Ingredient Glossary — GlowGuide",
+    description:
+      "Browse high-search skincare ingredients with conservative how-to tips, mix rules, and product picks.",
   },
 };
 
@@ -52,7 +59,7 @@ export default function IngredientsHubPage() {
           ]}
         />
 
-        <p className="text-sm font-semibold text-primary">Ingredient glossary</p>
+        <p className="text-sm font-semibold text-primary-ink">Ingredient glossary</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
           Skincare ingredients, explained simply
         </h1>
@@ -61,7 +68,7 @@ export default function IngredientsHubPage() {
           not to layer — pulled from the same rules as our{" "}
           <Link
             href="/tools/ingredient-checker"
-            className="font-semibold text-primary hover:underline"
+            className="font-semibold text-primary-ink underline underline-offset-2"
           >
             ingredient checker
           </Link>
@@ -72,23 +79,15 @@ export default function IngredientsHubPage() {
           team
         </p>
 
-        <ul className="mt-10 grid gap-3 sm:grid-cols-2">
-          {entries.map((entry) => (
-            <li key={entry.slug}>
-              <Link
-                href={glossaryPath(entry.slug)}
-                className="block h-full p-5 rounded-2xl border border-border bg-card hover:border-primary/40 transition-colors"
-              >
-                <span className="font-semibold text-foreground">
-                  {entry.name}
-                </span>
-                <span className="mt-2 block text-sm text-muted leading-relaxed line-clamp-2">
-                  {entry.summary}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <ContentCardGrid
+          items={entries.map((entry) => ({
+            href: glossaryPath(entry.slug),
+            title: entry.name,
+            description: entry.summary,
+            eyebrow: "Ingredient",
+            imageSrc: `/pins/${entry.slug}.png`,
+          }))}
+        />
 
         <section className="mt-14 p-6 rounded-2xl bg-primary-light/40 text-center">
           <h2 className="text-xl font-bold text-foreground">

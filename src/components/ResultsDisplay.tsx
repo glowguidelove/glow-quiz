@@ -76,7 +76,7 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
       <div className="w-full max-w-3xl mx-auto px-4 pb-24 sm:pb-8">
         {/* Header */}
         <div className="text-center mb-8 animate-fade-in">
-          <span className="inline-block text-sm font-semibold text-primary bg-primary-light px-4 py-1.5 rounded-full mb-4">
+          <span className="inline-block text-sm font-semibold text-primary-ink bg-primary-light px-4 py-1.5 rounded-full mb-4">
             Your Personalized Routine
           </span>
           <h1 className="text-3xl sm:text-4xl font-bold text-foreground">
@@ -135,7 +135,7 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
         <SaveRoutine routineId={routine.id} />
 
         <div className="mt-8 p-5 rounded-2xl border border-dashed border-primary/40 bg-primary-light/20 text-center">
-          <p className="text-xs font-semibold uppercase tracking-wide text-primary">
+          <p className="text-xs font-semibold uppercase tracking-wide text-primary-ink">
             Free printables
           </p>
           <h2 className="mt-2 text-lg font-bold text-foreground">
@@ -161,7 +161,7 @@ export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
         <div className="mt-8 text-center">
           <a
             href="/quiz"
-            className="text-sm text-muted hover:text-primary transition-colors"
+            className="text-sm text-muted hover:text-primary-ink transition-colors"
           >
             &larr; Retake the quiz
           </a>

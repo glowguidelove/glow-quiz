@@ -124,7 +124,7 @@ export default function PoreClogChecker() {
           <button
             type="button"
             onClick={clear}
-            className="inline-flex items-center px-5 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-primary transition-colors"
+            className="inline-flex items-center px-5 py-2.5 rounded-xl text-sm font-medium text-muted hover:text-primary-ink transition-colors"
           >
             Clear
           </button>

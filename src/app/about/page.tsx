@@ -70,6 +70,29 @@ export default function AboutPage() {
             <li>Free quiz, forever</li>
             <li>Your data stays private</li>
           </ul>
+
+          <h2 className="text-xl font-bold text-foreground pt-4">
+            How we choose products
+          </h2>
+          <p>
+            We research ingredients, formulas, reviews, and price — and we are
+            clear that recommendations are not medically reviewed and not medical
+            advice. Read the full method on{" "}
+            <Link
+              href="/how-we-pick"
+              className="font-semibold text-primary-ink underline underline-offset-2"
+            >
+              How we pick
+            </Link>
+            , or{" "}
+            <Link
+              href="/contact"
+              className="font-semibold text-primary-ink underline underline-offset-2"
+            >
+              contact us
+            </Link>{" "}
+            with questions.
+          </p>
         </div>
 
         <div className="mt-12">

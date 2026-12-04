@@ -11,7 +11,7 @@ export default function TermsPage() {
     <section className="py-16 sm:py-20 px-4">
       <article className="max-w-2xl mx-auto">
         <h1 className="text-3xl font-bold text-foreground">Terms of Use</h1>
-        <p className="text-sm text-muted mt-1">Last updated: April 2026</p>
+        <p className="text-sm text-muted mt-1">Last updated: December 2026</p>
 
         <div className="mt-8 space-y-6 text-foreground/80 leading-relaxed text-[15px]">
           <p>
@@ -86,14 +86,14 @@ export default function TermsPage() {
           <h2 className="text-xl font-bold text-foreground pt-2">Contact</h2>
           <p>
             Questions? Email us at{" "}
-            <a href="mailto:hello@glowguide.love" className="text-primary hover:underline">
+            <a href="mailto:hello@glowguide.love" className="text-primary-ink hover:underline">
               hello@glowguide.love
             </a>.
           </p>
         </div>
 
         <div className="mt-12">
-          <Link href="/" className="text-sm text-muted hover:text-primary transition-colors">
+          <Link href="/" className="text-sm text-muted hover:text-primary-ink transition-colors">
             &larr; Back to home
           </Link>
         </div>
