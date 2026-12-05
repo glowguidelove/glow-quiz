@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { AFFILIATE_REL } from "@/lib/affiliate";
 import { DISCLAIMER } from "@/lib/ingredient-checker";
-import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import type { RoutineChartModel } from "@/lib/routine-chart";
 import { chartAffiliateUrl } from "@/lib/routine-chart";
 import type { ChartStep } from "@/lib/routine-chart";
@@ -11,11 +10,9 @@ import type { ChartStep } from "@/lib/routine-chart";
 function StepTable({
   title,
   steps,
-  page,
 }: {
   title: string;
   steps: ChartStep[];
-  page: string;
 }) {
   return (
     <section className="mt-8 break-inside-avoid">
@@ -61,9 +58,8 @@ function StepTable({
                       href={href}
                       target="_blank"
                       rel={AFFILIATE_REL}
-                      onClick={() =>
-                        trackAffiliateClick({ url: href, page })
-                      }
+                      data-placement="routine_chart"
+                      data-product-name={`${step.product.brand} ${step.product.name}`}
                       className="font-semibold text-primary-ink hover:underline"
                     >
                       Shop
@@ -84,8 +80,6 @@ export default function RoutineChartView({
 }: {
   chart: RoutineChartModel;
 }) {
-  const page = `/chart/${chart.slug}`;
-
   return (
     <div className="routine-chart-print">
       <header className="text-center">
@@ -106,8 +100,8 @@ export default function RoutineChartView({
         </p>
       </header>
 
-      <StepTable title="Morning (AM)" steps={chart.amSteps} page={page} />
-      <StepTable title="Evening (PM)" steps={chart.pmSteps} page={page} />
+      <StepTable title="Morning (AM)" steps={chart.amSteps} />
+      <StepTable title="Evening (PM)" steps={chart.pmSteps} />
 
       <section className="mt-10 break-inside-avoid">
         <h2 className="text-xl font-bold text-foreground">
