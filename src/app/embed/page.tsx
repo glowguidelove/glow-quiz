@@ -10,7 +10,7 @@ const SITE = siteOrigin();
 export const metadata: Metadata = {
   title: "Free Skincare Tool Embed for Your Blog — GlowGuide",
   description:
-    "Embed GlowGuide free skincare tools on your blog — routine builder, ingredient checker, and pore-clogging checker. Free iframe snippets with a visible credit link.",
+    "Embed GlowGuide free skincare tools on your blog — routine builder, ingredient checker, pore-clogging checker, expiry checker, sunscreen finder, and cost calculator.",
   alternates: { canonical: `${SITE}/embed` },
   openGraph: {
     title: "Free Skincare Tool Embed for Your Blog — GlowGuide",
@@ -91,6 +91,52 @@ export default function EmbedMarketingPage() {
             toolTitle="GlowGuide pore-clogging ingredient checker"
             creditHref="https://www.glowguide.love/tools/pore-clogging-checker"
             creditLabel="Pore-clogging checker by GlowGuide"
+          />
+        </section>
+
+        <section className="mt-14 space-y-4">
+          <h2 className="text-2xl font-bold text-foreground">Expiry checker</h2>
+          <p className="text-foreground/80 leading-relaxed">
+            Help readers estimate when to replace opened sunscreen, serums, and
+            other leave-ons.
+          </p>
+          <EmbedSnippet
+            toolPath="/embed/expiry-checker"
+            toolTitle="GlowGuide skincare expiry checker"
+            creditHref="https://www.glowguide.love/tools/expiry-checker"
+            creditLabel="Expiry checker by GlowGuide"
+          />
+        </section>
+
+        <section className="mt-14 space-y-4">
+          <h2 className="text-2xl font-bold text-foreground">
+            Sunscreen finder
+          </h2>
+          <p className="text-foreground/80 leading-relaxed">
+            Let readers filter facial SPF picks by skin type, finish, and filter
+            family.
+          </p>
+          <EmbedSnippet
+            toolPath="/embed/sunscreen-finder"
+            toolTitle="GlowGuide sunscreen finder"
+            creditHref="https://www.glowguide.love/tools/sunscreen-finder"
+            creditLabel="Sunscreen finder by GlowGuide"
+          />
+        </section>
+
+        <section className="mt-14 space-y-4">
+          <h2 className="text-2xl font-bold text-foreground">
+            Routine cost calculator
+          </h2>
+          <p className="text-foreground/80 leading-relaxed">
+            Readers enter their own prices and usage to estimate cost per day,
+            month, and year.
+          </p>
+          <EmbedSnippet
+            toolPath="/embed/routine-cost-calculator"
+            toolTitle="GlowGuide routine cost calculator"
+            creditHref="https://www.glowguide.love/tools/routine-cost-calculator"
+            creditLabel="Routine cost calculator by GlowGuide"
           />
         </section>
 
