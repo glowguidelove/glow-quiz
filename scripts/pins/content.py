@@ -2,7 +2,8 @@
 
 Sources (see tools/extract_content.mjs):  guides.ts  gift-guides.ts and newyear-guides.ts (merged into guides)  dupes.ts  dupes-batch2.ts (merged into dupes)  products.ts (routineProfiles)  ingredient-conflicts.ts
 Copy is mined from the live page text (never invented). Curated additions live in pin-overrides.json.
-The pore-clogging-checker tool page is a first-class PinSpec in build_all (not in the TS catalogs).
+Tool pages (pore-clogging-checker, routine-builder, expiry-checker, sunscreen-finder,
+routine-cost-calculator) are first-class PinSpecs in build_all (not in the TS catalogs).
 """
 from __future__ import annotations
 
@@ -560,6 +561,117 @@ def derive_routine_builder() -> PinSpec:
     return spec
 
 
+def derive_expiry_checker() -> PinSpec:
+    """Pin for /tools/expiry-checker."""
+    spec = PinSpec(
+        slug="expiry-checker",
+        source="tool",
+        kind="tool",
+        path="/tools/expiry-checker",
+        title="Skincare expiry checker",
+        subtitle="Pick a product type, add the opened date, and get a toss-by window with signs it has gone off.",
+        eyebrow="Free tool",
+        art="jar",
+        cta="Check a bottle →",
+    )
+    spec.list_label = "What you get"
+    spec.highlight = "expiry"
+    spec.badge = "Free tool"
+    spec.bullets = [
+        "Toss-by date from PAO or printed expiry",
+        "Days left and a clear replace-soon cue",
+        "Smell, color, and separation warning signs",
+        "Sunscreen guidance prefers the printed date",
+    ]
+    spec.beats = [
+        "Choose product type and opened date",
+        "Optional PAO 6M / 12M / 24M",
+        "See toss-by date and days left",
+        "Read signs the formula has gone off",
+    ]
+    spec.groups = [("What you get", [
+        "Toss-by date from PAO or printed expiry",
+        "Days left and a clear replace-soon cue",
+        "Smell, color, and separation warning signs",
+    ])]
+    spec.quality = "rich"
+    return spec
+
+
+def derive_sunscreen_finder() -> PinSpec:
+    """Pin for /tools/sunscreen-finder."""
+    spec = PinSpec(
+        slug="sunscreen-finder",
+        source="tool",
+        kind="tool",
+        path="/tools/sunscreen-finder",
+        title="Sunscreen finder",
+        subtitle="Filter GlowGuide SPF picks by skin type, finish, white cast, mineral or chemical, tint, and US or Canada shopping.",
+        eyebrow="Free tool",
+        art="sun",
+        cta="Find your SPF →",
+    )
+    spec.list_label = "Filter by"
+    spec.highlight = "SPF"
+    spec.badge = "Free tool"
+    spec.bullets = [
+        "Skin type and finish (matte, dewy, natural)",
+        "White cast risk and mineral or chemical filters",
+        "Tinted or not, plus US or Canada buy links",
+        "Cards link to guides and affiliate checkouts",
+    ]
+    spec.beats = [
+        "Skin type and finish",
+        "White cast and filter type",
+        "Tinted or clear",
+        "US or Canada shopping links",
+    ]
+    spec.groups = [("Filter by", [
+        "Skin type and finish",
+        "White cast risk and filter type",
+        "Tinted or not — US or Canada links",
+    ])]
+    spec.quality = "rich"
+    return spec
+
+
+def derive_routine_cost_calculator() -> PinSpec:
+    """Pin for /tools/routine-cost-calculator."""
+    spec = PinSpec(
+        slug="routine-cost-calculator",
+        source="tool",
+        kind="tool",
+        path="/tools/routine-cost-calculator",
+        title="Routine cost calculator",
+        subtitle="Add the prices you paid, sizes, and how often you use each step to see cost per day, month, and year.",
+        eyebrow="Free tool",
+        art="bottle",
+        cta="Calculate cost →",
+    )
+    spec.list_label = "What it shows"
+    spec.highlight = "cost"
+    spec.badge = "Free tool"
+    spec.bullets = [
+        "Cost per day, month, and year from your prices",
+        "Which step costs the most",
+        "Editable amount-per-use defaults",
+        "Links to dupes and under-$25 / under-$50 guides",
+    ]
+    spec.beats = [
+        "Enter price, size, and use frequency",
+        "Edit amount per use defaults",
+        "See cost per day, month, and year",
+        "Find cheaper swaps via dupes and budget guides",
+    ]
+    spec.groups = [("What it shows", [
+        "Cost per day, month, and year from your prices",
+        "Which step costs the most",
+        "Links to dupes and budget routine guides",
+    ])]
+    spec.quality = "rich"
+    return spec
+
+
 def derive_spotlight(ing_id: str, ing: dict, rules: list, g: dict) -> dict | None:
     if ing_id not in ing:
         return None
@@ -778,6 +890,9 @@ def build_all(content_path: Path | None = None, overrides_path: Path | None = No
         specs.append(derive_glossary(entry, ing, c["conflictRules"]))
     specs.append(derive_pore_tool())
     specs.append(derive_routine_builder())
+    specs.append(derive_expiry_checker())
+    specs.append(derive_sunscreen_finder())
+    specs.append(derive_routine_cost_calculator())
     if include_tools:
         for p in c["seoPairPages"]:
             s = derive_pair(p, ing, c["conflictRules"], c["verdictLabels"])

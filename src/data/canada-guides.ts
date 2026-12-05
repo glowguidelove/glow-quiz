@@ -60,7 +60,7 @@ export const canadaGuides: Guide[] = [
     description:
       "How Health Canada sunscreen filters work in plain language, plus drugstore and pharmacy SPF picks commonly sold in Canada — with Amazon.ca links where they exist.",
     eyebrow: "Canada",
-    intro: `Sunscreen sold in Canada must be authorized by Health Canada — look for a DIN (drug) or NPN (natural health product) on the label. Filters and claims are limited to what the Primary Sunscreen Monograph allows; that is why some viral US-only formulas never appear on Canadian shelves. This guide sticks to products you can actually buy here. Pair with the [quiz](/quiz) or [routine builder](/tools/routine-builder) if you still need a full routine.`,
+    intro: `Sunscreen sold in Canada must be authorized by Health Canada — look for a DIN (drug) or NPN (natural health product) on the label. Filters and claims are limited to what the Primary Sunscreen Monograph allows; that is why some viral US-only formulas never appear on Canadian shelves. This guide sticks to products you can actually buy here. Match finish with the [sunscreen finder](/tools/sunscreen-finder), check bottle age in [how long does sunscreen last](/guides/how-long-does-sunscreen-last), and pair with the [quiz](/quiz) or [routine builder](/tools/routine-builder) if you still need a full routine.`,
     quickPicks: [
       pick(
         "Mineral SPF",
@@ -137,6 +137,10 @@ export const canadaGuides: Guide[] = [
       {
         slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin",
         label: "Mineral vs chemical sunscreen for sensitive skin",
+      },
+      {
+        slug: "how-long-does-sunscreen-last",
+        label: "How long does sunscreen last?",
       },
       {
         slug: "boxing-day-skincare-sales-2026",

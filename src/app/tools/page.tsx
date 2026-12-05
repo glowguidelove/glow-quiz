@@ -9,14 +9,14 @@ const SITE = siteOrigin();
 export const metadata: Metadata = {
   title: "Free Skincare Tools — GlowGuide",
   description:
-    "Free GlowGuide tools for smarter routines — AM/PM routine builder, ingredient conflict checks, and a pore-clogging list checker.",
+    "Free GlowGuide tools for smarter routines — routine builder, ingredient checks, pore-clog checker, expiry checker, sunscreen finder, and routine cost calculator.",
   alternates: {
     canonical: `${SITE}/tools`,
   },
   openGraph: {
     title: "Free Skincare Tools — GlowGuide",
     description:
-      "Check active conflicts or paste an ingredient list for pore-clog and fragrance flags, then take the quiz for a full routine.",
+      "Build a routine, check ingredients, estimate expiry, find SPF, and calculate cost — then take the quiz for a full match.",
     type: "website",
     url: `${SITE}/tools`,
     siteName: "GlowGuide",
@@ -81,6 +81,30 @@ export default function ToolsHubPage() {
                 "Paste a full ingredient list to flag commonly cited pore-clogging ingredients, fragrance, and possible irritants — browser-only, with a clear disclaimer.",
               eyebrow: "Free tool",
               imageSrc: "/pins/pore-clogging-checker.png",
+            },
+            {
+              href: "/tools/expiry-checker",
+              title: "Skincare expiry checker",
+              description:
+                "Estimate when to replace opened or unopened products with PAO and printed-expiry support — plus storage tips by product type.",
+              eyebrow: "Free tool",
+              imageSrc: "/pins/expiry-checker.png",
+            },
+            {
+              href: "/tools/sunscreen-finder",
+              title: "Sunscreen finder",
+              description:
+                "Filter facial SPF picks by skin type, finish, white cast, mineral or chemical filters, and tint — with US and Canada links.",
+              eyebrow: "Free tool",
+              imageSrc: "/pins/sunscreen-finder.png",
+            },
+            {
+              href: "/tools/routine-cost-calculator",
+              title: "Routine cost calculator",
+              description:
+                "Enter what you paid and how much you use to see cost per day, month, and year — then browse dupes and budget routines.",
+              eyebrow: "Free tool",
+              imageSrc: "/pins/routine-cost-calculator.png",
             },
           ]}
         />

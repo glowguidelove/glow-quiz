@@ -56,7 +56,7 @@ export const budgetGuides: Guide[] = [
     description:
       "A realistic under-$25 starter stack with acne-prone, dry, oily, and sensitive variants — cleanser plus one treatment or cream, using real drugstore products.",
     eyebrow: "Budget",
-    intro: `Under $25 usually means cleanser + one hero product first — not a full luxury four-step. Add moisturizer and SPF as the next purchases. Check the [routine builder](/tools/routine-builder) for order, and take the [quiz](/quiz) when you are ready for a matched set. For a fuller budget map see [skincare routine under $50](/guides/skincare-routine-under-50).`,
+    intro: `Under $25 usually means cleanser + one hero product first — not a full luxury four-step. Add moisturizer and SPF as the next purchases. Check the [routine builder](/tools/routine-builder) for order, rough out spend in the [routine cost calculator](/tools/routine-cost-calculator), and take the [quiz](/quiz) when you are ready for a matched set. For a fuller budget map see [skincare routine under $50](/guides/skincare-routine-under-50).`,
     quickPicks: [
       pick(
         "Cleanser",
@@ -187,7 +187,7 @@ export const budgetGuides: Guide[] = [
     description:
       "A four-step under-$50 routine with acne-prone, dry, oily, and sensitive variants — real drugstore products, honest budget math, links to the quiz and routine builder.",
     eyebrow: "Budget",
-    intro: `Around $50 you can usually cover cleanser, one treatment, moisturizer, and a basic SPF if you stay at The Ordinary / CeraVe price tier. Use the [routine builder](/tools/routine-builder) for AM/PM order and the [quiz](/quiz) for a matched profile. Tighter budget? Start with [skincare routine under $25](/guides/skincare-routine-under-25).`,
+    intro: `Around $50 you can usually cover cleanser, one treatment, moisturizer, and a basic SPF if you stay at The Ordinary / CeraVe price tier. Use the [routine builder](/tools/routine-builder) for AM/PM order, the [routine cost calculator](/tools/routine-cost-calculator) to sanity-check the cart, and the [quiz](/quiz) for a matched profile. Tighter budget? Start with [skincare routine under $25](/guides/skincare-routine-under-25).`,
     quickPicks: [
       pick(
         "Cleanser",

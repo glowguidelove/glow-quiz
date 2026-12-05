@@ -7,6 +7,7 @@ import { canadaGuides } from "@/data/canada-guides";
 import { giftGuides } from "@/data/gift-guides";
 import { newYearGuides } from "@/data/newyear-guides";
 import { salesGuides } from "@/data/sales-guides";
+import { shelfLifeGuides } from "@/data/shelf-life-guides";
 import { situationGuides } from "@/data/situation-guides";
 import { valentinesGuides } from "@/data/valentines-guides";
 import { worthItGuides } from "@/data/worth-it-guides";
@@ -67,7 +68,7 @@ export const guides: Guide[] = [
       "The morning and night order for cleanser, serum, moisturizer, and sunscreen, and where a retinoid fits if you are just starting.",
     eyebrow: "Routine order",
     intro:
-      "Skincare works when the thin, watery steps go on first and the creams go on last. Sunscreen is the last step in the morning. Most irritation comes from using two strong treatments on the same night, not from getting the order slightly wrong. Toner is optional — see [do you need toner](/guides/do-you-need-toner). For serum stacking, see [how to layer serums](/guides/how-to-layer-serums). Prefer an interactive checklist? Use the free [routine builder](/tools/routine-builder) to sort AM/PM from the product types you already own. Building on a budget? See [under $25](/guides/skincare-routine-under-25) or [under $50](/guides/skincare-routine-under-50). Browse [brand guides](/brands) when you already know the label you like.",
+      "Skincare works when the thin, watery steps go on first and the creams go on last. Sunscreen is the last step in the morning. Most irritation comes from using two strong treatments on the same night, not from getting the order slightly wrong. Toner is optional — see [do you need toner](/guides/do-you-need-toner). For serum stacking, see [how to layer serums](/guides/how-to-layer-serums). Prefer an interactive checklist? Use the free [routine builder](/tools/routine-builder) to sort AM/PM from the product types you already own. Log open dates in the [expiry checker](/tools/expiry-checker) so cleanser, cream, and SPF stay current — see [how long does moisturizer last](/guides/how-long-does-moisturizer-last) and [how long does sunscreen last](/guides/how-long-does-sunscreen-last). Building on a budget? See [under $25](/guides/skincare-routine-under-25) or [under $50](/guides/skincare-routine-under-50), or rough out spend in the [routine cost calculator](/tools/routine-cost-calculator). Browse [brand guides](/brands) when you already know the label you like.",
     sections: [
       {
         heading: "Morning order",
@@ -129,6 +130,10 @@ export const guides: Guide[] = [
       { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
       { slug: "best-paulas-choice-products-for-beginners", label: "Best Paula's Choice for beginners" },
       { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
+      { slug: "how-long-does-moisturizer-last", label: "How long does moisturizer last?" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
+      { slug: "how-long-does-cleanser-last", label: "How long does cleanser last?" },
+      { slug: "how-long-does-retinol-last", label: "How long does retinol last?" },
 
     ],
   },
@@ -139,7 +144,7 @@ export const guides: Guide[] = [
       "How to order a cleanser, treatment, moisturizer, and sunscreen when you get breakouts — plus two ready-made routines.",
     eyebrow: "Acne",
     intro:
-      "Breakouts get worse when a routine strips the skin and then piles on heavy cream to compensate. The useful version is short: one cleanser, one leave-on exfoliant, a light moisturizer, and sunscreen every morning. For leave-on acid shopping, see [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners). If a new active brings bumps, read [purging vs breakout](/guides/purging-vs-breakout). For leftover dents versus flat marks, see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks).",
+      "Breakouts get worse when a routine strips the skin and then piles on heavy cream to compensate. The useful version is short: one cleanser, one leave-on exfoliant, a light moisturizer, and sunscreen every morning. For leave-on acid shopping, see [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners), and check bottle age in [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last). If a new active brings bumps, read [purging vs breakout](/guides/purging-vs-breakout). For leftover dents versus flat marks, see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks).",
     sections: [
       {
         heading: "What to use, in order",
@@ -179,6 +184,8 @@ export const guides: Guide[] = [
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
       { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary products for acne" },
+      { slug: "how-long-does-exfoliating-acids-last", label: "How long do exfoliating acids last?" },
+      { slug: "how-long-does-retinol-last", label: "How long does retinol last?" },
       { slug: "best-cerave-products-for-oily-acne-prone-skin", label: "Best CeraVe for oily acne-prone skin" },
       { slug: "best-cosrx-products-for-acne", label: "Best COSRX products for acne" },
       { slug: "body-and-back-acne-routine", label: "Body and back acne routine" },
@@ -224,7 +231,7 @@ export const guides: Guide[] = [
       "How to stop the tight feeling after washing, and which steps actually hold water in dry skin.",
     eyebrow: "Dry skin",
     intro:
-      "Dry skin is usually a barrier problem. Foaming cleansers and skipping moisturizer make it worse. The routine that helps is boring: a milky cleanser, a hydrating serum, a cream that seals water in, and sunscreen that is not a matte alcohol spray. If your cream shortlist is CeraVe versus La Roche-Posay, use the CeraVe vs La Roche-Posay moisturizer comparison before you buy both. For a wider cream shortlist, see [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin).",
+      "Dry skin is usually a barrier problem. Foaming cleansers and skipping moisturizer make it worse. The routine that helps is boring: a milky cleanser, a hydrating serum, a cream that seals water in, and sunscreen that is not a matte alcohol spray. If your cream shortlist is CeraVe versus La Roche-Posay, use the CeraVe vs La Roche-Posay moisturizer comparison before you buy both. For a wider cream shortlist, see [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin). Track open jars in the [expiry checker](/tools/expiry-checker) — creams and oils age; see [how long does moisturizer last](/guides/how-long-does-moisturizer-last) and [how long does face oil last](/guides/how-long-does-face-oil-last).",
     sections: [
       {
         heading: "Morning and night",
@@ -253,6 +260,10 @@ export const guides: Guide[] = [
         label: "Best skincare products for dry skin (2026)",
       },
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
+      { slug: "how-long-does-moisturizer-last", label: "How long does moisturizer last?" },
+      { slug: "how-long-does-face-oil-last", label: "How long does face oil last?" },
+      { slug: "how-long-does-hyaluronic-acid-serum-last", label: "How long does hyaluronic acid serum last?" },
+      { slug: "how-long-does-eye-cream-last", label: "How long does eye cream last?" },
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
@@ -414,7 +425,7 @@ export const guides: Guide[] = [
       "A four-step routine that stays around fifty dollars, using straightforward formulas instead of a luxury jar.",
     eyebrow: "Budget",
     intro:
-      "A useful routine does not need a $150 serum. Cleanser, one treatment, moisturizer, and sunscreen cover almost everyone. The Ordinary and a basic facial sunscreen can land the whole set near $50 if you are not chasing a specific luxury texture.",
+      "A useful routine does not need a $150 serum. Cleanser, one treatment, moisturizer, and sunscreen cover almost everyone. The Ordinary and a basic facial sunscreen can land the whole set near $50 if you are not chasing a specific luxury texture. Rough out the cart in the [routine cost calculator](/tools/routine-cost-calculator), and log open dates in the [expiry checker](/tools/expiry-checker) so bargain bottles do not linger past their window — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
     sections: [
       {
         heading: "Where to spend and where to save",
@@ -438,6 +449,9 @@ export const guides: Guide[] = [
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
       { slug: "skincare-routine-under-50", label: "Skincare routine under $50 (by skin type)" },
       { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
+      { slug: "how-long-does-unopened-skincare-last", label: "How long does unopened skincare last?" },
+      { slug: "how-long-does-cleanser-last", label: "How long does cleanser last?" },
+      { slug: "how-long-does-moisturizer-last", label: "How long does moisturizer last?" },
       { slug: "best-the-ordinary-products-for-hyperpigmentation", label: "Best The Ordinary for hyperpigmentation" },
       { slug: "is-cosrx-snail-mucin-worth-it", label: "Is COSRX snail mucin worth it?" },
     ],
@@ -449,7 +463,7 @@ export const guides: Guide[] = [
       "How to cut midday shine without stripping your face, using a cleanser, niacinamide, a light moisturizer, and sunscreen.",
     eyebrow: "Oily skin",
     intro:
-      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. For moisturizer shopping alone, see the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin). For zone habits, see [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). For serum focus, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). Congestion shoppers can also read [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).",
+      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. Match finish with the [sunscreen finder](/tools/sunscreen-finder), and keep leave-on acids current via [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last). For moisturizer shopping alone, see the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin). For zone habits, see [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). For serum focus, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). Congestion shoppers can also read [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).",
     sections: [
       {
         heading: "Morning and night",
@@ -482,6 +496,8 @@ export const guides: Guide[] = [
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
       { slug: "niacinamide-for-oily-skin-and-pores", label: "Niacinamide for oily skin and pores" },
       { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
+      { slug: "how-long-does-exfoliating-acids-last", label: "How long do exfoliating acids last?" },
       { slug: "best-cerave-products-for-oily-acne-prone-skin", label: "Best CeraVe for oily acne-prone skin" },
       { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary products for acne" },
       { slug: "skincare-routine-for-humid-weather", label: "Skincare for humid weather" },
@@ -672,7 +688,7 @@ export const guides: Guide[] = [
       "How to pick a face sunscreen that will not clog pores, and where it sits in a breakout routine.",
     eyebrow: "Sunscreen",
     intro:
-      "A breakout routine without sunscreen is half a routine. Several of the treatments that help acne also make the sun do more damage, and sun exposure makes dark marks from old spots last longer. The sunscreen has to be one you will actually wear on your face. For a buyer shortlist, see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin).",
+      "A breakout routine without sunscreen is half a routine. Several of the treatments that help acne also make the sun do more damage, and sun exposure makes dark marks from old spots last longer. The sunscreen has to be one you will actually wear on your face. Match finish in the [sunscreen finder](/tools/sunscreen-finder), check age in [how long does sunscreen last](/guides/how-long-does-sunscreen-last), and for a buyer shortlist see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin).",
     sections: [
       {
         heading: "What to look for",
@@ -700,6 +716,7 @@ export const guides: Guide[] = [
       { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
       { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
       { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
     ],
   },
   {
@@ -1907,7 +1924,7 @@ export const guides: Guide[] = [
       "The simplest effective routine: cleanser, moisturizer, sunscreen. What you need, what you can skip, and when to add more.",
     eyebrow: "Minimalist",
     intro:
-      "A minimalist skincare routine is three steps: cleanser, moisturizer, sunscreen. That is enough for most people most of the time. Everything else is optional. This guide covers what each step does, how to pick products that work, and when to add a fourth step if you need one. If you want help matching products to your skin, our quiz can do that.",
+      "A minimalist skincare routine is three steps: cleanser, moisturizer, sunscreen. That is enough for most people most of the time. Everything else is optional. This guide covers what each step does, how to pick products that work, and when to add a fourth step if you need one. Track open dates in the [expiry checker](/tools/expiry-checker), estimate spend in the [routine cost calculator](/tools/routine-cost-calculator), and see [how long does cleanser last](/guides/how-long-does-cleanser-last) when the wash bottle is half forgotten. If you want help matching products to your skin, our quiz can do that.",
     sections: [
       {
         heading: "The three steps",
@@ -1995,6 +2012,10 @@ export const guides: Guide[] = [
       { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
       { slug: "how-to-double-cleanse", label: "How to double cleanse" },
+      { slug: "how-long-does-cleanser-last", label: "How long does cleanser last?" },
+      { slug: "how-long-does-moisturizer-last", label: "How long does moisturizer last?" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
+      { slug: "how-long-does-eye-cream-last", label: "How long does eye cream last?" },
 
     ],
   },
@@ -2005,7 +2026,7 @@ export const guides: Guide[] = [
       "The right way to apply hyaluronic acid so it hydrates instead of dries: damp skin, the right climate, and what to layer it with.",
     eyebrow: "Hyaluronic acid",
     intro:
-      "Hyaluronic acid is a humectant that pulls water into your skin. It can hold up to 1,000 times its weight in water, which makes it one of the most effective hydrating ingredients. But if you use it wrong, it can make dry skin worse. This guide covers how to use hyaluronic acid on dry skin so it actually hydrates. If you are building a full routine, our quiz can match the rest of your steps.",
+      "Hyaluronic acid is a humectant that pulls water into your skin. It can hold up to 1,000 times its weight in water, which makes it one of the most effective hydrating ingredients. But if you use it wrong, it can make dry skin worse. This guide covers how to use hyaluronic acid on dry skin so it actually hydrates. Keep bottles current with the [expiry checker](/tools/expiry-checker) and [how long does hyaluronic acid serum last](/guides/how-long-does-hyaluronic-acid-serum-last). If you are building a full routine, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What hyaluronic acid does",
@@ -3008,7 +3029,7 @@ export const guides: Guide[] = [
       "A simple cold-weather routine for dry, tight skin: richer cream, fewer foaming cleansers, and how to keep hyaluronic acid from backfiring in dry air.",
     eyebrow: "Winter dry skin",
     intro:
-      "A winter skincare routine for dry skin is mostly about water loss, not a new ten-step shelf. Cold air, indoor heat, and hot showers strip the barrier. This guide covers a short morning and night flow, what to thicken, what to pause, and product directions that fit dry winter skin without naming unapproved brands. It builds on the same ideas as a year-round dry-skin routine, with heavier textures and slower actives. If products already sting or your barrier feels wrecked, switch to [winter skin barrier repair](/guides/winter-skin-barrier-repair) instead of just buying a richer cream. It is general information, not a diagnosis. If you want a matched set, take the quiz. Rich prestige cream alternatives: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe) and [Kiehl's Ultra Facial Cream dupe](/dupes/kiehls-ultra-facial-cream-dupe).",
+      "A winter skincare routine for dry skin is mostly about water loss, not a new ten-step shelf. Cold air, indoor heat, and hot showers strip the barrier. This guide covers a short morning and night flow, what to thicken, what to pause, and product directions that fit dry winter skin without naming unapproved brands. Track richer creams and oils in the [expiry checker](/tools/expiry-checker) — see [how long does moisturizer last](/guides/how-long-does-moisturizer-last) and [how long does face oil last](/guides/how-long-does-face-oil-last). It builds on the same ideas as a year-round dry-skin routine, with heavier textures and slower actives. If products already sting or your barrier feels wrecked, switch to [winter skin barrier repair](/guides/winter-skin-barrier-repair) instead of just buying a richer cream. It is general information, not a diagnosis. If you want a matched set, take the quiz. Rich prestige cream alternatives: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe) and [Kiehl's Ultra Facial Cream dupe](/dupes/kiehls-ultra-facial-cream-dupe).",
     sections: [
       {
         heading: "Why winter makes dry skin worse",
@@ -3144,6 +3165,9 @@ export const guides: Guide[] = [
       { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
+      { slug: "how-long-does-moisturizer-last", label: "How long does moisturizer last?" },
+      { slug: "how-long-does-face-oil-last", label: "How long does face oil last?" },
+      { slug: "how-long-does-hyaluronic-acid-serum-last", label: "How long does hyaluronic acid serum last?" },
     ],
   },
   {
@@ -4299,7 +4323,7 @@ export const guides: Guide[] = [
       "How to choose a first vitamin C serum: gentler strengths, stable packaging, morning use with SPF, and honest beginner product directions.",
     eyebrow: "Vitamin C",
     intro:
-      "The best vitamin C serum for beginners is usually a stable, moderate-strength formula you will actually finish — not the highest percentage on the shelf. This guide covers who should start, what to look for, and how to place vitamin C in a short morning routine with moisturizer and sunscreen. It complements the drugstore vitamin C guide with a beginner-first angle. It is not medical advice. For a full routine match, take the quiz. Layering with azelaic acid is covered in [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c). Prestige CE Ferulic comparisons: [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
+      "The best vitamin C serum for beginners is usually a stable, moderate-strength formula you will actually finish — not the highest percentage on the shelf. This guide covers who should start, what to look for, and how to place vitamin C in a short morning routine with moisturizer and sunscreen. Track open bottles in the [expiry checker](/tools/expiry-checker) and read [how long does vitamin C serum last](/guides/how-long-does-vitamin-c-serum-last) when the liquid darkens. It complements the drugstore vitamin C guide with a beginner-first angle. It is not medical advice. For a full routine match, take the quiz. Layering with azelaic acid is covered in [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c). Prestige CE Ferulic comparisons: [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
     sections: [
       {
         heading: "Who this guide is for",
@@ -4313,7 +4337,7 @@ export const guides: Guide[] = [
         heading: "What beginners should look for",
         paragraphs: [
           "Strength: start around a moderate percentage or a stabilized derivative rather than jumping straight to an unstable high-percentage formula if your skin is reactive.",
-          "Packaging: opaque or air-limiting bottles beat clear jars. Oxidized, brown serum is a sign to replace it.",
+          "Packaging: opaque or air-limiting bottles beat clear jars. Oxidized, brown serum is a sign to replace it — see [how long does vitamin C serum last](/guides/how-long-does-vitamin-c-serum-last).",
           "Texture: watery or light serums layer under moisturizer. Thick, sticky formulas discourage daily use.",
           "Fragrance: fragrance-free is the safer beginner default. Patch test scented options.",
         ],
@@ -4458,6 +4482,7 @@ export const guides: Guide[] = [
       { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
       { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
       { slug: "best-serum-for-dark-spots", label: "Best serum for dark spots" },
+      { slug: "how-long-does-vitamin-c-serum-last", label: "How long does vitamin C serum last?" },
 
     ],
   },
@@ -5329,7 +5354,7 @@ export const guides: Guide[] = [
       "How to pick a daily sunscreen when dark spots and uneven tone are the goal: finish, filters, reapplication, and shoppable options.",
     eyebrow: "Dark spots",
     intro:
-      "The best sunscreen for dark spots is the broad-spectrum SPF you will wear every morning — not a specialty jar that sits unopened. UV is the trigger that keeps pigment looking darker. This guide covers finishes that work under makeup, options from Supergoop, MISSHA, and drugstore Anthelios on Amazon, and how SPF fits with brightening serums. It complements the dark spots routine guide and how to fade acne dark spots guides. It is not medical advice. Take the quiz for a full match.",
+      "The best sunscreen for dark spots is the broad-spectrum SPF you will wear every morning — not a specialty jar that sits unopened. UV is the trigger that keeps pigment looking darker. This guide covers finishes that work under makeup, options from Supergoop, MISSHA, and drugstore Anthelios on Amazon, and how SPF fits with brightening serums. Use the [sunscreen finder](/tools/sunscreen-finder) when cast or oil is the blocker, and replace aged SPF with help from [how long does sunscreen last](/guides/how-long-does-sunscreen-last). It complements the dark spots routine guide and how to fade acne dark spots guides. It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "Why SPF outranks every brightening serum",
@@ -5490,6 +5515,7 @@ export const guides: Guide[] = [
       { slug: "how-to-get-rid-of-melasma-at-home", label: "How to approach melasma at home" },
       { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
       { slug: "best-serum-for-dark-spots", label: "Best serum for dark spots" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
 
     ],
   },
@@ -6686,7 +6712,7 @@ export const guides: Guide[] = [
       "Mineral vs chemical sunscreen for reactive faces: filters, finish, sting risk, and shoppable options including EltaMD mineral and lighter chemical finishes.",
     eyebrow: "Sensitive skin",
     intro:
-      "Mineral vs chemical sunscreen for sensitive skin is less about which filter is morally better and more about which formula your face will wear every morning without burning. This page compares 100% mineral options such as EltaMD UV Physical SPF 41 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)) with chemical-filter finishes such as Supergoop Unseen SPF 50 via Rakuten ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426)) and La Roche-Posay Anthelios UV Hydra SPF 50 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)). It complements best mineral sunscreen for sensitive skin. It is not medical advice. Take the quiz for a full routine.",
+      "Mineral vs chemical sunscreen for sensitive skin is less about which filter is morally better and more about which formula your face will wear every morning without burning. Prefer a guided match? Use the [sunscreen finder](/tools/sunscreen-finder), and check opened tubes in [how long does sunscreen last](/guides/how-long-does-sunscreen-last). This page compares 100% mineral options such as EltaMD UV Physical SPF 41 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)) with chemical-filter finishes such as Supergoop Unseen SPF 50 via Rakuten ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426)) and La Roche-Posay Anthelios UV Hydra SPF 50 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)). It complements best mineral sunscreen for sensitive skin. It is not medical advice. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -6834,6 +6860,7 @@ export const guides: Guide[] = [
       { slug: "best-mineral-sunscreen-for-sensitive-skin", label: "Best mineral sunscreen for sensitive skin" },
       { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free sensitive-skin routine" },
       { slug: "sensitive-skin-routine", label: "Sensitive skin routine" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
     ],
   },
   {
@@ -8363,7 +8390,7 @@ export const guides: Guide[] = [
       "How to choose a first leave-on salicylic acid (BHA): strength, frequency, who should wait, and shoppable beginner options.",
     eyebrow: "Exfoliation",
     intro:
-      "The best BHA exfoliant for beginners is usually a leave-on 2% salicylic acid you can use a few nights a week — not a scrub and not an every-night blast. This guide covers how to choose, five beginner-friendly directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It complements the [Paula's Choice BHA vs Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid) comparison and the [acne skincare routine](/guides/acne-skincare-routine). It is not medical advice. Take the quiz for a full match.",
+      "The best BHA exfoliant for beginners is usually a leave-on 2% salicylic acid you can use a few nights a week — not a scrub and not an every-night blast. This guide covers how to choose, five beginner-friendly directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. Log first use in the [expiry checker](/tools/expiry-checker) and see [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last). It complements the [Paula's Choice BHA vs Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid) comparison and the [acne skincare routine](/guides/acne-skincare-routine). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose a first BHA",
@@ -8462,6 +8489,7 @@ export const guides: Guide[] = [
       { slug: "paulas-choice-bha-vs-ordinary-salicylic-acid", label: "Paula's Choice BHA vs Ordinary salicylic acid" },
       { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
       { slug: "acne-skincare-routine", label: "Acne skincare routine" },
+      { slug: "how-long-does-exfoliating-acids-last", label: "How long do exfoliating acids last?" },
     ],
   },
   {
@@ -8471,7 +8499,7 @@ export const guides: Guide[] = [
       "How to choose a face SPF for breakout-prone skin: finish, filters, non-comedogenic labels, and shoppable options you will actually wear.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It builds on the shorter [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin) habit guide. It is not medical advice. Take the quiz for a full match. For Unseen-style primer SPF comparisons, see [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
+      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. Narrow finishes in the [sunscreen finder](/tools/sunscreen-finder), and replace heat-damaged tubes using [how long does sunscreen last](/guides/how-long-does-sunscreen-last). It builds on the shorter [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin) habit guide. It is not medical advice. Take the quiz for a full match. For Unseen-style primer SPF comparisons, see [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
     sections: [
       {
         heading: "How to choose SPF for breakout-prone skin",
@@ -8563,6 +8591,7 @@ export const guides: Guide[] = [
       { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
       { slug: "best-moisturizer-for-acne-prone-skin", label: "Best moisturizer for acne-prone skin" },
       { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
 
     ],
   },
@@ -8672,7 +8701,7 @@ export const guides: Guide[] = [
       "How to choose a face cream for dry skin: ceramides, textures, what to avoid, and shoppable drugstore options.",
     eyebrow: "Dry skin",
     intro:
-      "The best moisturizer for dry skin is a cream you will use morning and night — rich enough to stop tightness without a long ingredient circus. This guide covers how to choose, five shoppable picks with verified Amazon links, who each suits, and a quick comparison. It complements the [dry skin routine](/guides/dry-skin-routine) and [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer). It is not medical advice. Take the quiz for a full match. Prestige cream comparisons: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe) and [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe).",
+      "The best moisturizer for dry skin is a cream you will use morning and night — rich enough to stop tightness without a long ingredient circus. This guide covers how to choose, five shoppable picks with verified Amazon links, who each suits, and a quick comparison. Track open jars in the [expiry checker](/tools/expiry-checker) and see [how long does moisturizer last](/guides/how-long-does-moisturizer-last); if you seal with oil, also read [how long does face oil last](/guides/how-long-does-face-oil-last). It complements the [dry skin routine](/guides/dry-skin-routine) and [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer). It is not medical advice. Take the quiz for a full match. Prestige cream comparisons: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe) and [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe).",
     sections: [
       {
         heading: "How to choose a dry-skin moisturizer",
@@ -8765,6 +8794,8 @@ export const guides: Guide[] = [
       { slug: "cerave-vs-la-roche-posay-moisturizer", label: "CeraVe vs La Roche-Posay moisturizer" },
       { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
       { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
+      { slug: "how-long-does-moisturizer-last", label: "How long does moisturizer last?" },
+      { slug: "how-long-does-face-oil-last", label: "How long does face oil last?" },
 
     ],
   },
@@ -8874,7 +8905,7 @@ export const guides: Guide[] = [
       "How to choose a first retinol: low-and-slow schedules, gentle formulas, moisturizer and SPF pairing, and shoppable starter options.",
     eyebrow: "Retinol",
     intro:
-      "The best retinol for beginners is usually a gentle, low-strength or encapsulated formula on two to three nights a week — not the strongest CLINICAL bottle on night one. This guide covers how to choose, five directions with Amazon and CJ links, who each suits, and a quick comparison. For an over-40 focus see [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). Habit details live in the [retinol routine for beginners](/guides/retinol-routine-for-beginners). It is not medical advice. Flaking? See [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol). New bumps? See [purging vs breakout](/guides/purging-vs-breakout). Take the quiz for a full match.",
+      "The best retinol for beginners is usually a gentle, low-strength or encapsulated formula on two to three nights a week — not the strongest CLINICAL bottle on night one. This guide covers how to choose, five directions with Amazon and CJ links, who each suits, and a quick comparison. Log the first open in the [expiry checker](/tools/expiry-checker) and see [how long does retinol last](/guides/how-long-does-retinol-last) so the tube does not sit open for years. For an over-40 focus see [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). Habit details live in the [retinol routine for beginners](/guides/retinol-routine-for-beginners). It is not medical advice. Flaking? See [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol). New bumps? See [purging vs breakout](/guides/purging-vs-breakout). Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose a beginner retinol",
@@ -8978,6 +9009,7 @@ export const guides: Guide[] = [
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
       { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
       { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
+      { slug: "how-long-does-retinol-last", label: "How long does retinol last?" },
 
     ],
   },
@@ -9497,7 +9529,7 @@ export const guides: Guide[] = [
       "How to choose an eye cream for the look of dark circles: caffeine, peptides, retinol, and nearby tone-support options with shoppable picks.",
     eyebrow: "Eye care",
     intro:
-      "The best eye cream for dark circles is usually a gentle caffeine, peptide, or beginner-retinol formula you can patch test — not a miracle eraser for every shadow. Genetics, thin under-eye skin, and lack of sleep all change what a cream can do. This guide covers how to choose, five shoppable directions with verified Amazon links (including one nearby tone serum that is not an eye cream), who each pick suits, and a quick comparison. It pairs with [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice. Take the quiz for a full match.",
+      "The best eye cream for dark circles is usually a gentle caffeine, peptide, or beginner-retinol formula you can patch test — not a miracle eraser for every shadow. Genetics, thin under-eye skin, and lack of sleep all change what a cream can do. This guide covers how to choose, five shoppable directions with verified Amazon links (including one nearby tone serum that is not an eye cream), who each pick suits, and a quick comparison. Track open tubes in the [expiry checker](/tools/expiry-checker) and see [how long does eye cream last](/guides/how-long-does-eye-cream-last). It pairs with [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose an eye cream for dark circles",
@@ -9589,6 +9621,7 @@ export const guides: Guide[] = [
       { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
       { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
       { slug: "best-hyaluronic-acid-serum", label: "Best hyaluronic acid serum" },
+      { slug: "how-long-does-eye-cream-last", label: "How long does eye cream last?" },
     ],
   },
   {
@@ -9598,7 +9631,7 @@ export const guides: Guide[] = [
       "How to choose a hyaluronic acid serum: damp-skin layering, sealing cream, and shoppable HA and companion picks for dry or dehydrated skin.",
     eyebrow: "Hydration",
     intro:
-      "The best hyaluronic acid serum is usually a simple humectant layer you apply on damp skin and seal with moisturizer — not a standalone bottle left to dry in winter air. This guide covers how to choose, five shoppable directions with verified Amazon links (including cream seals that finish the HA step), who each pick suits, and a quick comparison. It pairs with [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin) and [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin). It is not medical advice. Take the quiz for a full match.",
+      "The best hyaluronic acid serum is usually a simple humectant layer you apply on damp skin and seal with moisturizer — not a standalone bottle left to dry in winter air. This guide covers how to choose, five shoppable directions with verified Amazon links (including cream seals that finish the HA step), who each pick suits, and a quick comparison. Log the open date in the [expiry checker](/tools/expiry-checker) and see [how long does hyaluronic acid serum last](/guides/how-long-does-hyaluronic-acid-serum-last). It pairs with [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin) and [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose a hyaluronic acid serum",
@@ -9691,6 +9724,7 @@ export const guides: Guide[] = [
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
       { slug: "dry-skin-routine", label: "Dry skin routine" },
+      { slug: "how-long-does-hyaluronic-acid-serum-last", label: "How long does hyaluronic acid serum last?" },
     ],
   },
   {
@@ -10539,7 +10573,7 @@ export const guides: Guide[] = [
       "Realistic timelines for moisturizer comfort, acne treatments, retinoids, dark marks, and sunscreen — plus when to change course.",
     eyebrow: "Expectations",
     intro:
-      "How long skincare takes to work depends on the goal. Moisturizer comfort can show up in days. Retinoids and dark-mark fading often need weeks to months of boring consistency — not a new bottle every weekend. This guide gives plain timelines, a simple tracking plan, and when to see a dermatologist. It pairs with [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [retinol routine for beginners](/guides/retinol-routine-for-beginners). It is not medical advice. Take the quiz for a full match.",
+      "How long skincare takes to work depends on the goal. Moisturizer comfort can show up in days. Retinoids and dark-mark fading often need weeks to months of boring consistency — not a new bottle every weekend. This guide gives plain timelines, a simple tracking plan, and when to see a dermatologist. Log open dates in the [expiry checker](/tools/expiry-checker) so you are not waiting on oxidized vitamin C or expired SPF — see [how long does vitamin C serum last](/guides/how-long-does-vitamin-c-serum-last), [how long does retinol last](/guides/how-long-does-retinol-last), and [how long does sunscreen last](/guides/how-long-does-sunscreen-last). It pairs with [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [retinol routine for beginners](/guides/retinol-routine-for-beginners). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "Short answer",
@@ -10620,6 +10654,9 @@ export const guides: Guide[] = [
       { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
+      { slug: "how-long-does-retinol-last", label: "How long does retinol last?" },
+      { slug: "how-long-does-vitamin-c-serum-last", label: "How long does vitamin C serum last?" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
     ],
     faqs: [
       {
@@ -10880,7 +10917,7 @@ export const guides: Guide[] = [
       "How to layer serums in the right order: thin to thick, water before oil, how many serums to use, and common stacking mistakes.",
     eyebrow: "Routine order",
     intro:
-      "Layer serums thin to thick after cleansing: watery treatments first, richer creams last, sunscreen last in the morning. You rarely need more than one or two serums at a time. This guide covers order, AM/PM splits, and mistakes that cause pilling and irritation. It pairs with [skincare routine order](/guides/skincare-routine-order) and [how to layer niacinamide and vitamin C](/guides/how-to-layer-niacinamide-and-vitamin-c). Prefer checkboxes over reading? Sort your shelf in the [routine builder](/tools/routine-builder). It is not medical advice. Take the quiz for a full match.",
+      "Layer serums thin to thick after cleansing: watery treatments first, richer creams last, sunscreen last in the morning. You rarely need more than one or two serums at a time. This guide covers order, AM/PM splits, and mistakes that cause pilling and irritation. It pairs with [skincare routine order](/guides/skincare-routine-order) and [how to layer niacinamide and vitamin C](/guides/how-to-layer-niacinamide-and-vitamin-c). Prefer checkboxes over reading? Sort your shelf in the [routine builder](/tools/routine-builder). Keep actives fresh with the [expiry checker](/tools/expiry-checker) — see [how long does vitamin C serum last](/guides/how-long-does-vitamin-c-serum-last) and [how long does hyaluronic acid serum last](/guides/how-long-does-hyaluronic-acid-serum-last). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "Short answer",
@@ -10968,6 +11005,9 @@ export const guides: Guide[] = [
       { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
       { slug: "do-you-need-toner", label: "Do you need toner" },
       { slug: "azelaic-acid-and-vitamin-c", label: "Azelaic acid and vitamin C" },
+      { slug: "how-long-does-vitamin-c-serum-last", label: "How long does vitamin C serum last?" },
+      { slug: "how-long-does-hyaluronic-acid-serum-last", label: "How long does hyaluronic acid serum last?" },
+      { slug: "how-long-does-retinol-last", label: "How long does retinol last?" },
     ],
     faqs: [
       {
@@ -11000,7 +11040,7 @@ export const guides: Guide[] = [
       "How to choose a lightweight face SPF for oily and shiny skin: finish, filters, and shoppable options that do not feel greasy.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for oily skin is usually a clear gel, fluid lotion, or soft-blur priming SPF you will wear every morning — not a thick body sunscreen. This guide is about shine and wearability on oily and combination faces, not a medical acne protocol. For breakout-focused picks, see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin). For a deep dive on one clear gel, see [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin). It is not medical advice. Take the quiz for a full match. Prestige Unseen comparisons live on [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
+      "The best sunscreen for oily skin is usually a clear gel, fluid lotion, or soft-blur priming SPF you will wear every morning — not a thick body sunscreen. This guide is about shine and wearability on oily and combination faces, not a medical acne protocol. Prefer filters by feel? Use the [sunscreen finder](/tools/sunscreen-finder), and check bottle age in [how long does sunscreen last](/guides/how-long-does-sunscreen-last). For breakout-focused picks, see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin). For a deep dive on one clear gel, see [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin). It is not medical advice. Take the quiz for a full match. Prestige Unseen comparisons live on [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
     sections: [
       {
         heading: "How to choose SPF when your face runs oily",
@@ -11098,6 +11138,7 @@ export const guides: Guide[] = [
     relatedGuides: [
       { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
       { slug: "supergoop-unseen-sunscreen-for-oily-skin", label: "Supergoop Unseen for oily skin" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
       { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
@@ -11132,7 +11173,7 @@ export const guides: Guide[] = [
       "How to choose a hydrating face SPF for dry and tight skin: cream finishes, mineral options, and shoppable bottles you will actually reapply.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for dry skin is usually a moisturizing lotion, essence-like SPF, or cushioned mineral formula you will wear — not a matte gel that leaves cheeks chalky. This guide covers how to choose, five shoppable directions, and how SPF fits a dry-skin morning. It pairs with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). It is not medical advice. Take the quiz for a full match.",
+      "The best sunscreen for dry skin is usually a moisturizing lotion, essence-like SPF, or cushioned mineral formula you will wear — not a matte gel that leaves cheeks chalky. This guide covers how to choose, five shoppable directions, and how SPF fits a dry-skin morning. Match finish in the [sunscreen finder](/tools/sunscreen-finder), and see [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before you keep a half-used tube through another summer. It pairs with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose SPF when your skin is dry",
@@ -11234,6 +11275,7 @@ export const guides: Guide[] = [
       { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
       { slug: "best-korean-sunscreen-for-daily-wear", label: "Best Korean sunscreen for daily wear" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
     ],
     faqs: [
       {
@@ -11533,7 +11575,7 @@ export const guides: Guide[] = [
       "How to double cleanse the right way: oil or balm first, water-based cleanser second, who needs it, and how to avoid over-stripping.",
     eyebrow: "Cleansing",
     intro:
-      "Double cleansing means an oil-based first cleanse to dissolve sunscreen and makeup, then a water-based second cleanse to finish. You do not need it every morning — and you do not need it if a single gentle wash already removes your day. This guide covers when it helps, how to do it, and product directions. It pairs with [skincare routine order](/guides/skincare-routine-order) and cleanser roundups for oily and dry skin. It is not medical advice. Take the quiz for a full match.",
+      "Double cleansing means an oil-based first cleanse to dissolve sunscreen and makeup, then a water-based second cleanse to finish. You do not need it every morning — and you do not need it if a single gentle wash already removes your day. This guide covers when it helps, how to do it, and product directions. Keep wash bottles current with the [expiry checker](/tools/expiry-checker) and [how long does cleanser last](/guides/how-long-does-cleanser-last). It pairs with [skincare routine order](/guides/skincare-routine-order) and cleanser roundups for oily and dry skin. It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "Short answer",
@@ -11633,6 +11675,7 @@ export const guides: Guide[] = [
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne-prone skin" },
       { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
       { slug: "korean-skincare-routine-for-beginners", label: "Korean skincare routine for beginners" },
+      { slug: "how-long-does-cleanser-last", label: "How long does cleanser last?" },
     ],
     faqs: [
       {
@@ -11803,6 +11846,7 @@ export const guides: Guide[] = [
   ...bodyGuides,
   ...canadaGuides,
   ...budgetGuides,
+  ...shelfLifeGuides,
 ];
 
 export function getGuide(slug: string): Guide | undefined {
