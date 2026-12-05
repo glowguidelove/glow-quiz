@@ -301,7 +301,7 @@ export const situationGuides: Guide[] = [
       "A mini travel skincare routine that survives TSA and hotel water — cleanser, moisturizer, SPF, and one active max.",
     eyebrow: "By situation",
     intro:
-      "Travel routines fail when you pack your whole shelf. Take a cleanse, moisturize, SPF core, plus at most one active you already tolerate. Decant for cabin dryness with [skin after a flight](/guides/skin-after-a-flight), and rebuild order anytime in the [routine builder](/tools/routine-builder).",
+      "Travel routines fail when you pack your whole shelf. Take a cleanse, moisturize, SPF core, plus at most one active you already tolerate. Decant for cabin dryness with [skin after a flight](/guides/skin-after-a-flight), rebuild order anytime in the [routine builder](/tools/routine-builder), and log open minis in the [expiry checker](/tools/expiry-checker) — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last) for sealed travel backups.",
     sections: [
       {
         heading: "The carry-on core",
@@ -341,6 +341,14 @@ export const situationGuides: Guide[] = [
       {
         slug: "minimalist-3-step-skincare-routine",
         label: "Minimalist 3-step routine",
+      },
+      {
+        slug: "how-long-does-unopened-skincare-last",
+        label: "How long does unopened skincare last?",
+      },
+      {
+        slug: "how-long-does-sunscreen-last",
+        label: "How long does sunscreen last?",
       },
       {
         slug: "skincare-routine-for-humid-weather",

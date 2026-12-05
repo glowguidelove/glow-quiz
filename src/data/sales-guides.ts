@@ -42,7 +42,7 @@ export const salesGuides: Guide[] = [
       "How to shop Boxing Day and late-December skincare sales in Canada — what usually goes on sale at Sephora CA, Shoppers, Amazon.ca, and Dermstore, what is worth stocking up on by skin type, and how to spot a real deal. Updated as sales go live.",
     eyebrow: "Sales guide",
     intro:
-      "Boxing Day skincare sales in Canada are useful when you already know what you will finish — not when you chase every red tag. This page covers what **usually** goes on sale after Christmas at Sephora Canada, Shoppers Drug Mart, Amazon.ca, and retailers like Dermstore that ship to Canada, which GlowGuide picks are worth watching by skin type, and how to tell a real deal from a fake markdown. When a sale is live, we update this guide. Pair with the [quiz](/quiz) if you still need a routine, and our [holiday gift guides](/guides#gift-guides) if you are shopping for someone else.",
+      "Boxing Day skincare sales in Canada are useful when you already know what you will finish — not when you chase every red tag. This page covers what **usually** goes on sale after Christmas at Sephora Canada, Shoppers Drug Mart, Amazon.ca, and retailers like Dermstore that ship to Canada, which GlowGuide picks are worth watching by skin type, and how to tell a real deal from a fake markdown. When a sale is live, we update this guide. Log open dates in the [expiry checker](/tools/expiry-checker), check sealed backups in [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last), and verify SPF age via [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before you stock up. Pair with the [quiz](/quiz) if you still need a routine, and our [holiday gift guides](/guides#gift-guides) if you are shopping for someone else.",
     sections: [
       {
         heading: "What usually goes on sale",
@@ -132,6 +132,14 @@ export const salesGuides: Guide[] = [
         label: "Best sunscreens you can buy in Canada",
       },
       {
+        slug: "how-long-does-unopened-skincare-last",
+        label: "How long does unopened skincare last?",
+      },
+      {
+        slug: "how-long-does-sunscreen-last",
+        label: "How long does sunscreen last?",
+      },
+      {
         slug: "skincare-routine-under-50",
         label: "Skincare routine under $50",
       },
@@ -197,7 +205,7 @@ export const salesGuides: Guide[] = [
         heading: "How to tell a real deal",
         paragraphs: [
           "Screenshot or note your last paid price. A inflated “compare at” is not a discount.",
-          "Check expiry on SPF and actives — a deep discount on nearly expired sunscreen is not a win.",
+          "Check expiry on SPF and actives — a deep discount on nearly expired sunscreen is not a win. Use the [expiry checker](/tools/expiry-checker), see [how long does sunscreen last](/guides/how-long-does-sunscreen-last), and read [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last) before you stockpile sealed backups.",
           "Avoid stacking a sale retinoid, strong vitamin C, and an acid peel kit in the same order if your barrier is quiet only because your routine was simple.",
           "Use the [pore-clogging checker](/tools/pore-clogging-checker) on unfamiliar gift-set formulas before you commit.",
         ],
@@ -247,6 +255,8 @@ export const salesGuides: Guide[] = [
         label: "Post-holiday skin recovery",
       },
       { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "how-long-does-unopened-skincare-last", label: "How long does unopened skincare last?" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
       { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
       { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
       { slug: "canadian-skincare-brands", label: "Canadian skincare brands" },

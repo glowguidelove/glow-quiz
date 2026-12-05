@@ -718,7 +718,7 @@ export const worthItGuides: Guide[] = [
       "Honest take on Supergoop Unseen Sunscreen SPF 50: clear primer-feel SPF, who should choose mineral instead, cons, and drugstore SPF swaps.",
     verdict:
       "Worth it if you will wear facial SPF more often because of the clear, primer-like finish — skip if you need mineral-only filters or a cheaper lotion SPF.",
-    introExtra: `Shop Supergoop ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Deep dive: [Supergoop Unseen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).`,
+    introExtra: `Shop Supergoop ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Deep dive: [Supergoop Unseen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin). Compare finishes in the [sunscreen finder](/tools/sunscreen-finder), and see [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before restocking a half-used tube.`,
     suits:
       "Suits oily or combination makeup days, people who hate white cast, and anyone who skips cream SPFs.",
     skip: "Skip if you prefer mineral zinc formulas only, or EltaMD / drugstore lotion SPFs already stick in your routine for less money.",
@@ -726,7 +726,7 @@ export const worthItGuides: Guide[] = [
       "Chemical (organic) UV filters for broad-spectrum protection in a clear gel-cream vehicle. Silicone-leaning finish is why it feels like primer — check the label if silicones bother you.",
     cons:
       "Price is mid-prestige. Not mineral. Some faces still get congestion — watch and switch if pores protest. No SPF replaces shade or reapplication outdoors.",
-    cheaper: `EltaMD UV Clear SPF 46 ([shop on Amazon](${ELTAMD})) or compare finishes in [Supergoop Unseen vs Anthelios](/guides/supergoop-unseen-vs-la-roche-posay-anthelios). Dupes: [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).`,
+    cheaper: `EltaMD UV Clear SPF 46 ([shop on Amazon](${ELTAMD})) or compare finishes in [Supergoop Unseen vs Anthelios](/guides/supergoop-unseen-vs-la-roche-posay-anthelios). Dupes: [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe). Rough out a full stack in the [routine cost calculator](/tools/routine-cost-calculator).`,
     shop: [
       pick("Hero", "Supergoop!", "Unseen Sunscreen SPF 50", "Clear primer-feel facial SPF.", UNSEEN),
       pick("Alt SPF", "EltaMD", "UV Clear SPF 46", "Oil-aware fluid SPF many faces refill.", ELTAMD),
@@ -737,6 +737,7 @@ export const worthItGuides: Guide[] = [
       { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
       { slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin", label: "Mineral vs chemical sunscreen" },
       { slug: "best-sunscreens-you-can-buy-in-canada", label: "Best sunscreens you can buy in Canada" },
+      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
       { slug: "skincare-routine-for-travel", label: "Skincare routine for travel" },
       { slug: "skin-after-a-flight", label: "Skin after a flight" },
     ],
