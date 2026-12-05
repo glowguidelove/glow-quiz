@@ -7,6 +7,7 @@ import { canadaGuides } from "@/data/canada-guides";
 import { giftGuides } from "@/data/gift-guides";
 import { newYearGuides } from "@/data/newyear-guides";
 import { salesGuides } from "@/data/sales-guides";
+import { shelfLifeGuides } from "@/data/shelf-life-guides";
 import { situationGuides } from "@/data/situation-guides";
 import { valentinesGuides } from "@/data/valentines-guides";
 import { worthItGuides } from "@/data/worth-it-guides";
@@ -11803,6 +11804,7 @@ export const guides: Guide[] = [
   ...bodyGuides,
   ...canadaGuides,
   ...budgetGuides,
+  ...shelfLifeGuides,
 ];
 
 export function getGuide(slug: string): Guide | undefined {
