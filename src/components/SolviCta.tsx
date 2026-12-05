@@ -2,7 +2,6 @@
 
 import { useSyncExternalStore } from "react";
 import { AFFILIATE_REL, awinSolviUrl } from "@/lib/affiliate";
-import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 
 type SolviCtaProps = {
   /** Path used in affiliate_click analytics (e.g. /quiz/results or /guides/…) */
@@ -28,18 +27,15 @@ function getServerSnapshot(): boolean {
 }
 
 export default function SolviCta({
-  page,
+  page: _page,
   compact = false,
 }: SolviCtaProps) {
+  void _page;
   const visible = useSyncExternalStore(
     subscribeNoop,
     getIPhoneSnapshot,
     getServerSnapshot,
   );
-
-  const handleClick = () => {
-    trackAffiliateClick({ url: SOLVI_URL, page });
-  };
 
   if (!visible) return null;
 
@@ -72,7 +68,8 @@ export default function SolviCta({
         href={SOLVI_URL}
         target="_blank"
         rel={AFFILIATE_REL}
-        onClick={handleClick}
+        data-placement="solvi_cta"
+        data-product-name="Solvi AI skin analysis"
         className="mt-5 inline-flex items-center px-6 py-3 rounded-xl bg-primary text-white font-semibold hover:bg-primary-dark transition-colors"
       >
         Open Solvi on iPhone

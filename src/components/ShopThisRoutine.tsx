@@ -4,9 +4,7 @@ import {
   AFFILIATE_REL,
   canadaOptionForAmazonUrl,
 } from "@/lib/affiliate";
-import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import type { GuideShopProduct } from "@/data/guides";
-import { usePathname } from "next/navigation";
 
 function retailerLabel(url: string): string {
   if (url.includes("amazon.ca")) return "Shop on Amazon.ca";
@@ -40,7 +38,6 @@ export default function ShopThisRoutine({
   products,
   title = "Shop this routine",
 }: ShopThisRoutineProps) {
-  const pathname = usePathname() ?? "";
   if (!products.length) return null;
 
   const shown = products.slice(0, 5);
@@ -83,14 +80,9 @@ export default function ShopThisRoutine({
                 href={product.affiliateUrl}
                 target="_blank"
                 rel={AFFILIATE_REL}
+                data-placement="shop_box"
+                data-product-name={`${product.brand} ${product.name}`}
                 className="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-foreground text-white text-sm font-semibold hover:opacity-90 transition-opacity"
-                onClick={() =>
-                  trackAffiliateClick({
-                    url: product.affiliateUrl,
-                    page: pathname,
-                    placement: "shop_box",
-                  })
-                }
               >
                 {retailerLabel(product.affiliateUrl)}
               </a>
@@ -99,14 +91,9 @@ export default function ShopThisRoutine({
                   href={canadaOption.url}
                   target="_blank"
                   rel={AFFILIATE_REL}
+                  data-placement="shop_box_canada"
+                  data-product-name={`${product.brand} ${product.name}`}
                   className="inline-flex items-center justify-center px-4 py-2 rounded-xl border border-border text-sm font-semibold text-primary-ink hover:border-primary/40 transition-colors"
-                  onClick={() =>
-                    trackAffiliateClick({
-                      url: canadaOption.url,
-                      page: pathname,
-                      placement: "shop_box_canada",
-                    })
-                  }
                 >
                   {canadaOption.label.startsWith("Shop")
                     ? canadaOption.label

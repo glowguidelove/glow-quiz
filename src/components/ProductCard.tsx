@@ -5,7 +5,6 @@ import {
   canadaOptionForAmazonUrl,
 } from "@/lib/affiliate";
 import { trackCustomEvent } from "@/lib/pixel";
-import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import type { Product } from "@/types";
 
 interface ProductCardProps {
@@ -39,9 +38,7 @@ export default function ProductCard({
   stepNumber,
   routineId,
 }: ProductCardProps) {
-  const page = `/routines/${routineId}`;
-
-  const trackClick = (url: string) => {
+  const trackMetaClick = (url: string) => {
     trackCustomEvent("ProductClick", {
       product_name: product.name,
       product_brand: product.brand,
@@ -50,8 +47,6 @@ export default function ProductCard({
       product_price: product.price,
       retailer: retailerFromUrl(url),
     });
-
-    trackAffiliateClick({ url, page });
   };
 
   const stepColors: Record<string, string> = {
@@ -113,7 +108,9 @@ export default function ProductCard({
             href={product.affiliateUrl}
             target="_blank"
             rel={AFFILIATE_REL}
-            onClick={() => trackClick(product.affiliateUrl)}
+            data-placement="product_card"
+            data-product-name={product.name}
+            onClick={() => trackMetaClick(product.affiliateUrl)}
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white text-sm font-semibold hover:bg-primary-dark transition-colors shadow-sm hover:shadow-md"
           >
             Shop Now
@@ -137,7 +134,9 @@ export default function ProductCard({
               href={product.amazonUrl}
               target="_blank"
               rel={AFFILIATE_REL}
-              onClick={() => trackClick(product.amazonUrl!)}
+              data-placement="product_card_amazon"
+              data-product-name={product.name}
+              onClick={() => trackMetaClick(product.amazonUrl!)}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-foreground border-2 border-border text-sm font-semibold hover:border-primary/40 transition-colors"
             >
               Also on Amazon
@@ -148,7 +147,9 @@ export default function ProductCard({
               href={canadaOption.url}
               target="_blank"
               rel={AFFILIATE_REL}
-              onClick={() => trackClick(canadaOption.url)}
+              data-placement="product_card_canada"
+              data-product-name={product.name}
+              onClick={() => trackMetaClick(canadaOption.url)}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-foreground border-2 border-border text-sm font-semibold hover:border-primary/40 transition-colors"
             >
               {canadaOption.label === "Amazon.ca"
@@ -161,7 +162,9 @@ export default function ProductCard({
               href={product.dermstoreUrl}
               target="_blank"
               rel={AFFILIATE_REL}
-              onClick={() => trackClick(product.dermstoreUrl!)}
+              data-placement="product_card_dermstore"
+              data-product-name={product.name}
+              onClick={() => trackMetaClick(product.dermstoreUrl!)}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-primary-ink border-2 border-primary text-sm font-semibold hover:bg-primary/5 transition-colors"
             >
               Shop at Dermstore

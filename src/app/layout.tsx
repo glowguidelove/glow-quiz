@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
+import AffiliateClickTracker from "@/components/AffiliateClickTracker";
 import MetaPixel from "@/components/MetaPixel";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import SiteChrome from "@/components/SiteChrome";
@@ -89,6 +90,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <MetaPixel />
         <GoogleAnalytics />
+        <AffiliateClickTracker />
         <UtmCapture />
         <SiteChrome>{children}</SiteChrome>
         <Analytics />

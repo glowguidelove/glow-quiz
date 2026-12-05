@@ -1,9 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { AFFILIATE_REL } from "@/lib/affiliate";
-import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
 import type { ProductRecommendation } from "@/lib/ingredient-checker";
 
 interface IngredientPairProductsProps {
@@ -13,8 +11,6 @@ interface IngredientPairProductsProps {
 export default function IngredientPairProducts({
   recommendations,
 }: IngredientPairProductsProps) {
-  const pathname = usePathname() ?? "";
-
   if (recommendations.length === 0) return null;
 
   return (
@@ -47,12 +43,8 @@ export default function IngredientPairProducts({
                 href={product.affiliateUrl}
                 target="_blank"
                 rel={AFFILIATE_REL}
-                onClick={() =>
-                  trackAffiliateClick({
-                    url: product.affiliateUrl,
-                    page: pathname,
-                  })
-                }
+                data-placement="ingredient_pair"
+                data-product-name={product.name}
                 className="inline-flex items-center px-5 py-2.5 rounded-xl bg-primary text-white text-sm font-semibold hover:bg-primary-dark transition-colors"
               >
                 Shop now
@@ -64,12 +56,8 @@ export default function IngredientPairProducts({
                     href={product.amazonUrl}
                     target="_blank"
                     rel={AFFILIATE_REL}
-                    onClick={() =>
-                      trackAffiliateClick({
-                        url: product.amazonUrl!,
-                        page: pathname,
-                      })
-                    }
+                    data-placement="ingredient_pair_amazon"
+                    data-product-name={product.name}
                     className="inline-flex items-center px-5 py-2.5 rounded-xl border border-border text-sm font-semibold text-foreground hover:border-primary/40 transition-colors"
                   >
                     Also on Amazon

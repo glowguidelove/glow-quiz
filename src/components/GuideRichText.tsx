@@ -3,8 +3,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { AFFILIATE_REL } from "@/lib/affiliate";
-import { trackAffiliateClick } from "@/lib/trackAffiliateClick";
-import { usePathname } from "next/navigation";
 
 /** Internal paths or absolute http(s) affiliate/PDP links. */
 const LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[a-z0-9\-\/]*)\)/gi;
@@ -13,6 +11,7 @@ const LINK_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[a-z0-9\-\/]*)\)/gi;
  * Renders guide prose with markdown-style links:
  * - Internal: `[anchor](/guides/slug)`
  * - External affiliate: `[shop on Amazon](https://www.amazon.com/dp/...)`
+ * Affiliate clicks are tracked site-wide by AffiliateClickTracker.
  */
 export default function GuideRichText({
   text,
@@ -21,7 +20,6 @@ export default function GuideRichText({
   text: string;
   className?: string;
 }) {
-  const pathname = usePathname() ?? "";
   const nodes: ReactNode[] = [];
   let lastIndex = 0;
   let match: RegExpExecArray | null;
@@ -43,7 +41,7 @@ export default function GuideRichText({
           target="_blank"
           rel={AFFILIATE_REL}
           className="font-semibold text-primary-ink underline underline-offset-2"
-          onClick={() => trackAffiliateClick({ url: href, page: pathname })}
+          data-placement="guide_rich_text"
         >
           {label}
         </a>,

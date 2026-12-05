@@ -298,6 +298,8 @@ export default function SunscreenFinder() {
                       href={primaryHref}
                       target="_blank"
                       rel={AFFILIATE_REL}
+                      data-placement="sunscreen_finder"
+                      data-product-name={pick.name}
                       className="inline-flex items-center px-4 py-2 rounded-xl bg-primary text-white text-sm font-semibold hover:bg-primary-dark transition-colors"
                     >
                       {primaryLabel}
@@ -307,6 +309,8 @@ export default function SunscreenFinder() {
                         href={pick.affiliateUrl}
                         target="_blank"
                         rel={AFFILIATE_REL}
+                        data-placement="sunscreen_finder_us"
+                        data-product-name={pick.name}
                         className="inline-flex items-center px-4 py-2 rounded-xl border border-border bg-card text-sm font-semibold text-foreground hover:border-primary/40 transition-colors"
                       >
                         Shop US listing
@@ -319,6 +323,8 @@ export default function SunscreenFinder() {
                           href={pick.amazonUrl}
                           target="_blank"
                           rel={AFFILIATE_REL}
+                          data-placement="sunscreen_finder_amazon"
+                          data-product-name={pick.name}
                           className="inline-flex items-center px-4 py-2 rounded-xl border border-border bg-card text-sm font-semibold text-foreground hover:border-primary/40 transition-colors"
                         >
                           Also on Amazon
@@ -329,6 +335,8 @@ export default function SunscreenFinder() {
                         href={pick.dermstoreUrl}
                         target="_blank"
                         rel={AFFILIATE_REL}
+                        data-placement="sunscreen_finder_dermstore"
+                        data-product-name={pick.name}
                         className="inline-flex items-center px-4 py-2 rounded-xl border border-border bg-card text-sm font-semibold text-foreground hover:border-primary/40 transition-colors"
                       >
                         Dermstore search
