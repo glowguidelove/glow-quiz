@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import { trackCustomEvent } from "@/lib/pixel";
 import { answersFromRoutine, loadQuizAnswers } from "@/lib/quiz-session";
@@ -29,27 +29,26 @@ function useShareProfile(routine: RoutineProfile): {
   skinType: SkinType;
   concern: SkinConcern;
 } {
-  return useSyncExternalStore(
+  const key = useSyncExternalStore(
     subscribeNoop,
     () => {
       const saved = loadQuizAnswers();
       if (saved?.skinType && saved?.concern) {
-        return { skinType: saved.skinType, concern: saved.concern };
+        return `${saved.skinType}|${saved.concern}`;
       }
       const fromRoutine = answersFromRoutine(routine);
-      return {
-        skinType: fromRoutine.skinType,
-        concern: fromRoutine.concern,
-      };
+      return `${fromRoutine.skinType}|${fromRoutine.concern}`;
     },
     () => {
       const fromRoutine = answersFromRoutine(routine);
-      return {
-        skinType: fromRoutine.skinType,
-        concern: fromRoutine.concern,
-      };
+      return `${fromRoutine.skinType}|${fromRoutine.concern}`;
     },
   );
+
+  return useMemo(() => {
+    const [skinType, concern] = key.split("|");
+    return { skinType: skinType as SkinType, concern: concern as SkinConcern };
+  }, [key]);
 }
 
 export default function ResultsDisplay({ routine }: ResultsDisplayProps) {
