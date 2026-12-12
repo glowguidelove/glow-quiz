@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import GuideVideoEmbed from "@/components/GuideVideoEmbed";
 import Quiz from "@/components/Quiz";
+import { getPageVideo } from "@/data/guide-videos";
 import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
@@ -22,6 +24,8 @@ export const metadata: Metadata = {
 };
 
 export default function QuizPage() {
+  const skinTypeVideo = getPageVideo("quiz");
+
   return (
     <section className="py-12 sm:py-16">
       <div className="max-w-2xl mx-auto px-4 text-center mb-8">
@@ -34,6 +38,14 @@ export default function QuizPage() {
           routine in 60 seconds.
         </p>
       </div>
+      {skinTypeVideo && (
+        <div className="max-w-2xl mx-auto px-4 mb-10 text-left">
+          <GuideVideoEmbed
+            video={skinTypeVideo}
+            heading="Not sure of your skin type?"
+          />
+        </div>
+      )}
       <Quiz />
     </section>
   );
