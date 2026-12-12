@@ -661,6 +661,31 @@
       }
     ]
   },
+  "best-supergoop-sunscreens-by-skin-type": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Brand guide",
+    "title": "Best Supergoop sunscreens by skin type",
+    "subtitle": "Unseen, Glowscreen, Mineral Mattescreen, and Protec(tint) matched to finish \u2014 not hype.",
+    "list_label": "By skin type",
+    "cta": "See the picks \u2192",
+    "groups": [
+      {
+        "label": "Oily, combo, deeper tones",
+        "items": [
+          "Unseen SPF 50 for clear no-cast days",
+          "Protec(tint) SPF 50 for sheer tint"
+        ]
+      },
+      {
+        "label": "Dry and sensitive",
+        "items": [
+          "Glowscreen SPF 40 for dewy dry cheeks",
+          "Mineral Mattescreen SPF 40 when filters sting"
+        ]
+      }
+    ]
+  },
   "best-cerave-products-for-oily-acne-prone-skin": {
     "layout": "checklist",
     "theme": "berry",

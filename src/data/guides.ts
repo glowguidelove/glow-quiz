@@ -149,7 +149,7 @@ export const guides: Guide[] = [
       {
         heading: "What to use, in order",
         paragraphs: [
-          "Morning: rinse or use a gentle cleanser, apply a niacinamide serum if oil and pores are the main issue, then an oil-free moisturizer and a sunscreen that does not clog pores. Sunscreen matters because many acne treatments make skin more sensitive to the sun. If you are building from scratch, see which cleansers work for oily acne-prone skin.",
+          "Morning: rinse or use a gentle cleanser, apply a niacinamide serum if oil and pores are the main issue, then an oil-free moisturizer and a sunscreen that does not clog pores. Clear gel finishes such as Supergoop Unseen Sunscreen SPF 50 are a common oily-acne pick when chemical filters are fine — see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). Sunscreen matters because many acne treatments make skin more sensitive to the sun. If you are building from scratch, see which cleansers work for oily acne-prone skin.",
           "Night: cleanse, then a leave-on salicylic acid (BHA) treatment a few nights a week. Salicylic acid dissolves oil inside the pore. If your face stings or flakes, drop back to every other night and keep the moisturizer. If inflamed pimples dominate instead of clogs, compare salicylic acid vs benzoyl peroxide before you stack both. If your question is which leave-on BHA bottle to buy, see Paula's Choice BHA vs Ordinary salicylic acid.",
           "Skip physical scrubs and stacking several strong acids on the same night. One active, used consistently, beats a 10-step shelf.",
         ],
@@ -566,6 +566,10 @@ export const guides: Guide[] = [
       { slug: "is-glow-recipe-dew-drops-worth-it", label: "Is Glow Recipe Dew Drops worth it?" },
       { slug: "teen-skincare-routine", label: "Teen skincare routine" },
       { slug: "is-supergoop-unseen-sunscreen-worth-it", label: "Is Supergoop Unseen worth it?" },
+      {
+        slug: "best-supergoop-sunscreens-by-skin-type",
+        label: "Best Supergoop sunscreens by skin type",
+      },
       { slug: "best-sunscreens-you-can-buy-in-canada", label: "Best sunscreens you can buy in Canada" },
       { slug: "skincare-routine-for-men", label: "Skincare routine for men" },
       { slug: "simple-skincare-routine-for-men-beginners", label: "Simple skincare for men beginners" },
@@ -688,7 +692,7 @@ export const guides: Guide[] = [
       "How to pick a face sunscreen that will not clog pores, and where it sits in a breakout routine.",
     eyebrow: "Sunscreen",
     intro:
-      "A breakout routine without sunscreen is half a routine. Several of the treatments that help acne also make the sun do more damage, and sun exposure makes dark marks from old spots last longer. The sunscreen has to be one you will actually wear on your face. Match finish in the [sunscreen finder](/tools/sunscreen-finder), check age in [how long does sunscreen last](/guides/how-long-does-sunscreen-last), and for a buyer shortlist see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin).",
+      "A breakout routine without sunscreen is half a routine. Several of the treatments that help acne also make the sun do more damage, and sun exposure makes dark marks from old spots last longer. The sunscreen has to be one you will actually wear on your face. Match finish in the [sunscreen finder](/tools/sunscreen-finder), check age in [how long does sunscreen last](/guides/how-long-does-sunscreen-last), for a buyer shortlist see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin), and for Supergoop by skin type see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type).",
     sections: [
       {
         heading: "What to look for",
@@ -716,6 +720,10 @@ export const guides: Guide[] = [
       { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
       { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
       { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
+      {
+        slug: "best-supergoop-sunscreens-by-skin-type",
+        label: "Best Supergoop sunscreens by skin type",
+      },
       { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
     ],
   },
@@ -1742,6 +1750,7 @@ export const guides: Guide[] = [
       {
         heading: "Best mineral sunscreens for sensitive skin",
         paragraphs: [
+          "Supergoop Mineral Mattescreen SPF 40 is a mineral matte primer-SPF for faces that want physical filters without a greasy cream finish. Patch test on the jaw if you are redness-prone, and see the [Supergoop-by-skin-type hub](/guides/best-supergoop-sunscreens-by-skin-type) for when Unseen is the wrong lane ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Fsmooth-and-poreless-mattescreen)).",
           "EltaMD UV Clear Broad-Spectrum SPF 46 is a top pick for sensitive, acne-prone skin. It has 9% zinc oxide, niacinamide, and hyaluronic acid. It is oil-free, fragrance-free, and dries down to a smooth, non-greasy finish. The niacinamide calms redness, which makes it good for rosacea-prone skin. It does leave a slight white cast on very dark skin, but it is minimal compared to most mineral sunscreens ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)).",
           "CeraVe Hydrating Mineral Sunscreen SPF 30 has zinc oxide and titanium dioxide, plus ceramides and hyaluronic acid. It is fragrance-free, paraben-free, and formulated for sensitive skin. The texture is thicker than EltaMD, so it works better for dry or normal skin than oily skin. It leaves a mild white cast that fades within a few minutes ([shop on Amazon](https://www.amazon.com/dp/B07KL5K96X?tag=glowguidelove-20)).",
           "La Roche-Posay Anthelios Mineral Sunscreen SPF 50 is a lightweight, tinted mineral sunscreen with zinc oxide and titanium dioxide. The tint helps reduce the white cast, which makes it a good option if you have medium or dark skin. It is fragrance-free, paraben-free, and water-resistant for up to 40 minutes. The finish is slightly dewy, so it works for dry or normal skin ([shop on Amazon](https://www.amazon.com/dp/B007U54P36?tag=glowguidelove-20)).",
@@ -1817,6 +1826,10 @@ export const guides: Guide[] = [
       { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
       { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
       { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+      {
+        slug: "best-supergoop-sunscreens-by-skin-type",
+        label: "Best Supergoop sunscreens by skin type",
+      },
     ],
   },
   {
@@ -3016,6 +3029,10 @@ export const guides: Guide[] = [
       { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
       { slug: "supergoop-unseen-vs-la-roche-posay-anthelios", label: "Supergoop Unseen vs Anthelios" },
       { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
+      {
+        slug: "best-supergoop-sunscreens-by-skin-type",
+        label: "Best Supergoop sunscreens by skin type",
+      },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
       { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
 
@@ -5354,7 +5371,7 @@ export const guides: Guide[] = [
       "How to pick a daily sunscreen when dark spots and uneven tone are the goal: finish, filters, reapplication, and shoppable options.",
     eyebrow: "Dark spots",
     intro:
-      "The best sunscreen for dark spots is the broad-spectrum SPF you will wear every morning — not a specialty jar that sits unopened. UV is the trigger that keeps pigment looking darker. This guide covers finishes that work under makeup, options from Supergoop, MISSHA, and drugstore Anthelios on Amazon, and how SPF fits with brightening serums. Use the [sunscreen finder](/tools/sunscreen-finder) when cast or oil is the blocker, and replace aged SPF with help from [how long does sunscreen last](/guides/how-long-does-sunscreen-last). It complements the dark spots routine guide and how to fade acne dark spots guides. It is not medical advice. Take the quiz for a full match.",
+      "The best sunscreen for dark spots is the broad-spectrum SPF you will wear every morning — not a specialty jar that sits unopened. UV is the trigger that keeps pigment looking darker. This guide covers finishes that work under makeup, options from Supergoop, MISSHA, and drugstore Anthelios on Amazon, and how SPF fits with brightening serums. Use the [sunscreen finder](/tools/sunscreen-finder) when cast or oil is the blocker, replace aged SPF with help from [how long does sunscreen last](/guides/how-long-does-sunscreen-last), and map Supergoop finishes in [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It complements the dark spots routine guide and how to fade acne dark spots guides. It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "Why SPF outranks every brightening serum",
@@ -5515,6 +5532,10 @@ export const guides: Guide[] = [
       { slug: "how-to-get-rid-of-melasma-at-home", label: "How to approach melasma at home" },
       { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
       { slug: "best-serum-for-dark-spots", label: "Best serum for dark spots" },
+      {
+        slug: "best-supergoop-sunscreens-by-skin-type",
+        label: "Best Supergoop sunscreens by skin type",
+      },
       { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
 
     ],
@@ -8499,7 +8520,7 @@ export const guides: Guide[] = [
       "How to choose a face SPF for breakout-prone skin: finish, filters, non-comedogenic labels, and shoppable options you will actually wear.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. Narrow finishes in the [sunscreen finder](/tools/sunscreen-finder), and replace heat-damaged tubes using [how long does sunscreen last](/guides/how-long-does-sunscreen-last). It builds on the shorter [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin) habit guide. It is not medical advice. Take the quiz for a full match. For Unseen-style primer SPF comparisons, see [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
+      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. Narrow finishes in the [sunscreen finder](/tools/sunscreen-finder), and replace heat-damaged tubes using [how long does sunscreen last](/guides/how-long-does-sunscreen-last). It builds on the shorter [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin) habit guide. For a Supergoop-only map by skin type, see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It is not medical advice. Take the quiz for a full match. For Unseen-style primer SPF comparisons, see [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
     sections: [
       {
         heading: "How to choose SPF for breakout-prone skin",
@@ -8591,6 +8612,10 @@ export const guides: Guide[] = [
       { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
       { slug: "best-moisturizer-for-acne-prone-skin", label: "Best moisturizer for acne-prone skin" },
       { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },
+      {
+        slug: "best-supergoop-sunscreens-by-skin-type",
+        label: "Best Supergoop sunscreens by skin type",
+      },
       { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
 
     ],
@@ -9229,7 +9254,7 @@ export const guides: Guide[] = [
       "How to choose a sheer tinted face SPF: mineral vs hybrid filters, undertone fit, and shoppable options you will actually wear.",
     eyebrow: "Sunscreen",
     intro:
-      "The best tinted sunscreen is the one that disappears on your undertone and still gets worn every morning. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It pairs with [best mineral sunscreen for sensitive skin](/guides/best-mineral-sunscreen-for-sensitive-skin) and [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin). It is not medical advice. For makeup over flaky redness, see [makeup over red, dry skin](/guides/makeup-over-red-dry-skin). Take the quiz for a full match.",
+      "The best tinted sunscreen is the one that disappears on your undertone and still gets worn every morning. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It pairs with [best mineral sunscreen for sensitive skin](/guides/best-mineral-sunscreen-for-sensitive-skin) and [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin). For Supergoop tinted and clear options by skin type, see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It is not medical advice. For makeup over flaky redness, see [makeup over red, dry skin](/guides/makeup-over-red-dry-skin). Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose a tinted SPF",
@@ -9244,30 +9269,30 @@ export const guides: Guide[] = [
       {
         heading: "Our tinted sunscreen picks",
         paragraphs: [
+          "Supergoop Protec(tint) Daily Skin Tint SPF 50 — best sheer tinted SPF with a real shade range when chalky cast is why you skip ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Fprotectint-skin-tint-spf-50)).",
+          "Supergoop Glowscreen SPF 40 — best tinted glow-primer SPF for dewy mornings ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Fglowscreen-spf-40)). Match shade in daylight.",
           "EltaMD UV Physical SPF 41 — best 100% mineral tinted option for reactive skin on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)). Dermstore search can locate EltaMD too.",
-          "EltaMD UV Clear Broad-Spectrum SPF 46 — best when you want a lighter, often untinted-or-light-tint daily oil-free finish for acne-prone skin ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)). Confirm tint vs untinted on the listing.",
           "Supergoop Unseen Sunscreen SPF 50 — best clear, primer-like non-tint finish if you will add your own sheer tint later. Shop Supergoop via Rakuten, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)).",
-          "La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 — best lightweight drugstore lotion when you want slip without prestige pricing ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)). Not strongly tinted — use under a sheer tinted moisturizer if needed.",
           "MISSHA Glow Weightless Priming Sunscreen SPF50+ — best soft-blur K-beauty priming finish ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)), with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0GZSP8VR3?tag=glowguidelove-20)).",
         ],
       },
       {
         heading: "Who each pick suits",
         paragraphs: [
+          "Choose Protec(tint) if you want sheer coverage plus SPF and a shade match matters.",
+          "Choose Glowscreen if you want a dewy tinted primer-SPF finish.",
           "Choose EltaMD UV Physical if mineral-only and a built-in tint are non-negotiable.",
-          "Choose UV Clear if acne-prone skin needs oil-free SPF and you will pick the right tint variant.",
           "Choose Unseen if chemical filters are fine and you hate white cast — add makeup tint separately.",
-          "Choose Anthelios UV Hydra for drugstore lotion slip under makeup.",
           "Choose MISSHA Glow Weightless if you like primer-sunscreen hybrids.",
         ],
       },
       {
         heading: "Quick comparison",
         paragraphs: [
+          "Supergoop Protec(tint) SPF 50 — sheer skin tint — shade-matched daily — Rakuten.",
+          "Supergoop Glowscreen SPF 40 — tinted glow primer — dry / dewy — Rakuten.",
           "EltaMD UV Physical SPF 41 — mineral tinted — sensitive / reactive — Amazon + Dermstore.",
-          "EltaMD UV Clear SPF 46 — hybrid oil-free — acne-prone — Amazon + Dermstore.",
           "Supergoop Unseen SPF 50 — clear gel — oily / makeup — Rakuten + Amazon.",
-          "LRP Anthelios UV Hydra SPF 50 — lotion — everyday drugstore — Amazon.",
           "MISSHA Glow Weightless SPF50+ — priming blur — K-beauty finish — Awin + Amazon.",
         ],
       },
@@ -9319,6 +9344,10 @@ export const guides: Guide[] = [
       { slug: "best-mineral-sunscreen-for-sensitive-skin", label: "Best mineral sunscreen for sensitive skin" },
       { slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin", label: "Mineral vs chemical sunscreen" },
       { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
+      {
+        slug: "best-supergoop-sunscreens-by-skin-type",
+        label: "Best Supergoop sunscreens by skin type",
+      },
       { slug: "makeup-over-red-dry-skin", label: "Makeup over red, dry skin" },
     ],
   },
@@ -11040,7 +11069,7 @@ export const guides: Guide[] = [
       "How to choose a lightweight face SPF for oily and shiny skin: finish, filters, and shoppable options that do not feel greasy.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for oily skin is usually a clear gel, fluid lotion, or soft-blur priming SPF you will wear every morning — not a thick body sunscreen. This guide is about shine and wearability on oily and combination faces, not a medical acne protocol. Prefer filters by feel? Use the [sunscreen finder](/tools/sunscreen-finder), and check bottle age in [how long does sunscreen last](/guides/how-long-does-sunscreen-last). For breakout-focused picks, see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin). For a deep dive on one clear gel, see [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin). It is not medical advice. Take the quiz for a full match. Prestige Unseen comparisons live on [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
+      "The best sunscreen for oily skin is usually a clear gel, fluid lotion, or soft-blur priming SPF you will wear every morning — not a thick body sunscreen. This guide is about shine and wearability on oily and combination faces, not a medical acne protocol. Prefer filters by feel? Use the [sunscreen finder](/tools/sunscreen-finder), and check bottle age in [how long does sunscreen last](/guides/how-long-does-sunscreen-last). For breakout-focused picks, see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin). For a deep dive on one clear gel, see [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin). For the full Supergoop map across skin types, see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It is not medical advice. Take the quiz for a full match. Prestige Unseen comparisons live on [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
     sections: [
       {
         heading: "How to choose SPF when your face runs oily",
@@ -11138,6 +11167,10 @@ export const guides: Guide[] = [
     relatedGuides: [
       { slug: "best-sunscreen-for-acne-prone-skin", label: "Best sunscreen for acne-prone skin" },
       { slug: "supergoop-unseen-sunscreen-for-oily-skin", label: "Supergoop Unseen for oily skin" },
+      {
+        slug: "best-supergoop-sunscreens-by-skin-type",
+        label: "Best Supergoop sunscreens by skin type",
+      },
       { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
       { slug: "how-to-control-an-oily-t-zone", label: "How to control an oily T-zone" },
       { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
@@ -11173,7 +11206,7 @@ export const guides: Guide[] = [
       "How to choose a hydrating face SPF for dry and tight skin: cream finishes, mineral options, and shoppable bottles you will actually reapply.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for dry skin is usually a moisturizing lotion, essence-like SPF, or cushioned mineral formula you will wear — not a matte gel that leaves cheeks chalky. This guide covers how to choose, five shoppable directions, and how SPF fits a dry-skin morning. Match finish in the [sunscreen finder](/tools/sunscreen-finder), and see [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before you keep a half-used tube through another summer. It pairs with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). It is not medical advice. Take the quiz for a full match.",
+      "The best sunscreen for dry skin is usually a moisturizing lotion, essence-like SPF, or cushioned mineral formula you will wear — not a matte gel that leaves cheeks chalky. This guide covers how to choose, five shoppable directions, and how SPF fits a dry-skin morning. Match finish in the [sunscreen finder](/tools/sunscreen-finder), and see [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before you keep a half-used tube through another summer. Prefer Supergoop’s dewy Glowscreen lane? See [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It pairs with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose SPF when your skin is dry",
@@ -11188,9 +11221,9 @@ export const guides: Guide[] = [
       {
         heading: "Our SPF picks for dry skin",
         paragraphs: [
+          "Supergoop Glowscreen SPF 40 — best dewy, hydrating tinted primer-SPF when matte gels leave dry cheeks chalky ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Fglowscreen-spf-40)). Moisturizer first, then Glowscreen.",
           "MISSHA Glow Dewy Hydrating Sunscreen SPF40+ — best essence-like K-beauty finish for dry or tight mornings ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-dewy-hydrating-sunscreen-spf40-50ml-otc-hydrating-essence-sunscreen-no-white-cast-makeup-friendly)).",
           "CeraVe Hydrating Mineral Sunscreen SPF 30 — best drugstore mineral option with ceramides for dry or sensitive faces ([shop on Amazon](https://www.amazon.com/dp/B07KL5K96X?tag=glowguidelove-20)).",
-          "La Roche-Posay Anthelios Mineral Sunscreen SPF 50 — best lightly tinted mineral fluid when you want less chalk ([shop on Amazon](https://www.amazon.com/dp/B007U54P36?tag=glowguidelove-20)).",
           "EltaMD UV Clear Broad-Spectrum SPF 46 — best when dry cheeks still want a lighter facial SPF that many people already tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)).",
           "CeraVe Moisturizing Cream under SPF — not a sunscreen, but the seal many dry faces need before SPF ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
         ],
@@ -11198,9 +11231,9 @@ export const guides: Guide[] = [
       {
         heading: "Who each pick suits",
         paragraphs: [
-          "Choose MISSHA Glow Dewy if you like dewy K-beauty SPF and chemical filters are fine.",
+          "Choose Glowscreen if you want a dewy Supergoop primer-SPF and chemical filters are fine.",
+          "Choose MISSHA Glow Dewy if you like K-beauty essence SPF textures.",
           "Choose CeraVe mineral SPF 30 if you want drugstore zinc-and-titanium with ceramides.",
-          "Choose Anthelios tinted mineral if cast is your main complaint about mineral SPF.",
           "Choose EltaMD UV Clear if you want a lighter fluid that still sits over a cream.",
           "Keep CeraVe cream in the morning stack if your face feels tight after cleansing.",
         ],
@@ -11208,9 +11241,9 @@ export const guides: Guide[] = [
       {
         heading: "Quick comparison",
         paragraphs: [
+          "Supergoop Glowscreen SPF 40 — dewy tinted primer-SPF — dry / glow — Rakuten.",
           "MISSHA Glow Dewy SPF40+ — hydrating essence SPF — dry / dewy finish — Awin.",
           "CeraVe Hydrating Mineral SPF 30 — mineral cream — dry / sensitive drugstore — Amazon.",
-          "La Roche-Posay Anthelios Mineral SPF 50 — tinted mineral — cast reduction — Amazon.",
           "EltaMD UV Clear SPF 46 — fluid face SPF — flexible dry-to-combo — Amazon + Dermstore.",
           "CeraVe Moisturizing Cream — rich cream under SPF — barrier seal — Amazon.",
         ],
@@ -11274,6 +11307,10 @@ export const guides: Guide[] = [
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "best-cleanser-for-dry-skin", label: "Best cleanser for dry skin" },
       { slug: "best-korean-sunscreen-for-daily-wear", label: "Best Korean sunscreen for daily wear" },
+      {
+        slug: "best-supergoop-sunscreens-by-skin-type",
+        label: "Best Supergoop sunscreens by skin type",
+      },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
       { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
     ],
