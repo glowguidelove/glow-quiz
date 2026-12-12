@@ -6,11 +6,13 @@ import GuideEmailSignup from "@/components/GuideEmailSignup";
 import GuideRichText from "@/components/GuideRichText";
 import JsonLd from "@/components/JsonLd";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
+import QuickAnswerBox from "@/components/QuickAnswerBox";
 import QuickPicksTable from "@/components/QuickPicksTable";
 import ShopThisRoutine from "@/components/ShopThisRoutine";
 import SolviCta from "@/components/SolviCta";
 import UpdatedDate from "@/components/UpdatedDate";
 import { getGuide, guides, type Guide } from "@/data/guides";
+import { getQuickAnswer } from "@/data/quick-answers";
 import { getShopBoxProducts } from "@/data/shop-boxes";
 import { SITE_CONTENT_UPDATED } from "@/lib/content-dates";
 import {
@@ -127,6 +129,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
   const shopProducts = getShopBoxProducts(guide.slug, guide.quickPicks);
   const path = `/guides/${guide.slug}`;
+  const quickAnswer = getQuickAnswer(guide.slug);
 
   return (
     <article className="py-16 sm:py-20 px-4">
@@ -165,6 +168,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <span className="font-semibold text-foreground">GlowGuide</span> team
         </p>
         <UpdatedDate />
+        {quickAnswer && <QuickAnswerBox answer={quickAnswer} />}
         <GuideRichText
           text={guide.intro}
           className="mt-5 text-lg text-foreground/80 leading-relaxed"

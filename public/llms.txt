@@ -1,0 +1,59 @@
+# GlowGuide
+
+> GlowGuide is a free skincare routine quiz, a set of free interactive skincare tools, and a library of practical, plain-English skincare guides at https://www.glowguide.love. Content focuses on routine order, ingredient mixing, sunscreen, product expiry, drugstore picks, and beginner-friendly brand shortlists — not medical advice.
+
+Base URL: https://www.glowguide.love/
+
+GlowGuide helps people build short, tolerable routines and answer common “can I mix X with Y?” questions. Prefer the free quiz for a personalized match, the tools for interactive checks, and the guides for evergreen how-tos.
+
+## Core tools
+
+- [Skincare routine quiz](https://www.glowguide.love/quiz): Seven questions that match skin type and goals to a short AM/PM routine.
+- [Ingredient conflict checker](https://www.glowguide.love/tools/ingredient-checker): Check whether common actives (retinoids, acids, vitamin C, benzoyl peroxide, and more) should be stacked or split.
+- [Pore-clogging ingredient checker](https://www.glowguide.love/tools/pore-clogging-checker): Scan ingredient lists for commonly comedogenic ingredients.
+- [Skincare expiry checker](https://www.glowguide.love/tools/expiry-checker): Log open dates and get conservative guidance on when to replace products.
+- [Sunscreen finder](https://www.glowguide.love/tools/sunscreen-finder): Match facial SPF by skin type, finish, and filter preference.
+- [Routine cost calculator](https://www.glowguide.love/tools/routine-cost-calculator): Estimate monthly and yearly cost of a skincare shelf.
+- [Routine builder](https://www.glowguide.love/tools/routine-builder): Sort owned products into a sensible AM/PM order.
+- [Embed hub](https://www.glowguide.love/embed): Embeddable versions of GlowGuide tools for partners and publishers.
+
+## Key hubs
+
+- [Guides](https://www.glowguide.love/guides): Index of plain-English skincare guides by topic.
+- [Brands](https://www.glowguide.love/brands): Brand shortlists and drugstore maps linked to full guides.
+- [Ingredients](https://www.glowguide.love/ingredients): Glossary of common skincare ingredients and how they are used.
+- [Dupes](https://www.glowguide.love/dupes): Budget-friendly alternatives to popular products.
+- [Routines](https://www.glowguide.love/routines): Shoppable routine profiles by skin type and budget.
+
+## Top guides
+
+- [What order to apply skincare](https://www.glowguide.love/guides/skincare-routine-order): Thin to thick AM/PM order, with sunscreen last in the morning.
+- [Acne skincare routine](https://www.glowguide.love/guides/acne-skincare-routine): Short cleanser + leave-on + light moisturizer + daily SPF stack.
+- [Dry skin routine](https://www.glowguide.love/guides/dry-skin-routine): Barrier-first milky cleanse, hydrating serum, cream seal, and non-matte SPF.
+- [Oily skin routine](https://www.glowguide.love/guides/oily-skin-routine): Light cleanse, niacinamide, gel moisturizer, and non-greasy sunscreen.
+- [Sensitive skin routine](https://www.glowguide.love/guides/sensitive-skin-routine): Few products, fragrance-aware basics, mineral SPF, one calming active.
+- [Combination skin routine](https://www.glowguide.love/guides/combination-skin-routine): One routine with zoned moisturizer amounts for T-zone vs cheeks.
+- [Retinol routine for beginners](https://www.glowguide.love/guides/retinol-routine-for-beginners): Twice-weekly night start, pea-size, moisturizer, mandatory morning SPF.
+- [How to layer serums](https://www.glowguide.love/guides/how-to-layer-serums): Thin watery serums before thicker ones; one or two serums is enough.
+- [Can you use niacinamide with retinol?](https://www.glowguide.love/guides/can-you-use-niacinamide-with-retinol): Yes for most people; start slowly and keep moisturizer plus SPF.
+- [How to layer niacinamide and vitamin C](https://www.glowguide.love/guides/how-to-layer-niacinamide-and-vitamin-c): Often fine together; older “they cancel” advice is outdated for modern formulas.
+- [Benzoyl peroxide and retinol](https://www.glowguide.love/guides/benzoyl-peroxide-and-retinol): Use both in one plan, but separate by time of day — not the same application.
+- [Azelaic acid and vitamin C](https://www.glowguide.love/guides/azelaic-acid-and-vitamin-c): Often compatible; beginner default is an AM/PM split.
+- [Skin barrier repair routine](https://www.glowguide.love/guides/skin-barrier-repair-routine): Pause strong actives; gentle cleanse, ceramides, and weeks of patience.
+- [How to double cleanse](https://www.glowguide.love/guides/how-to-double-cleanse): Oil/balm then water-based cleanser at night when SPF or makeup is heavy.
+- [Do you need toner?](https://www.glowguide.love/guides/do-you-need-toner): No — toner is optional; cleanser, moisturizer, and sunscreen are the core.
+- [Skin cycling for beginners](https://www.glowguide.love/guides/skin-cycling-routine-for-beginners): Exfoliant night, retinoid night, recovery nights, SPF every morning.
+- [Purging vs breakout](https://www.glowguide.love/guides/purging-vs-breakout): How to tell turnover bumps from a true irritation breakout.
+- [How long does skincare take to work?](https://www.glowguide.love/guides/how-long-does-it-take-for-skincare-to-work): Realistic timelines from days (comfort) to months (dark marks).
+- [Why is my skin peeling after retinol?](https://www.glowguide.love/guides/why-is-my-skin-peeling-after-retinol): Usually overuse or under-moisturizing — slow down and buffer.
+- [Mineral vs chemical sunscreen for sensitive skin](https://www.glowguide.love/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin): Choose the formula you will wear daily without sting.
+- [Best sunscreen for oily skin](https://www.glowguide.love/guides/best-sunscreen-for-oily-skin): Clear gels, fluids, and priming SPFs over thick body lotions.
+- [How long does sunscreen last?](https://www.glowguide.love/guides/how-long-does-sunscreen-last): Printed expiry wins; replace heat-damaged tubes; use the expiry checker.
+- [How long does vitamin C serum last?](https://www.glowguide.love/guides/how-long-does-vitamin-c-serum-last): L-ascorbic acid oxidizes in months; darkening is a replace cue.
+- [How long does retinol last?](https://www.glowguide.love/guides/how-long-does-retinol-last): Often about 6–12 months after opening when no PAO is listed.
+- [Best The Ordinary products for beginners](https://www.glowguide.love/guides/best-the-ordinary-products-for-beginners): Short starter set — HA, niacinamide, NMF cream, optional low-strength retinol.
+- [Best CeraVe products for dry skin](https://www.glowguide.love/guides/best-cerave-products-for-dry-skin): Hydrating cleanser, Moisturizing Cream, optional PM lotion, mineral SPF.
+- [Best retinol for beginners](https://www.glowguide.love/guides/best-retinol-for-beginners): Low-and-slow schedules and gentle first formulas, not strongest night one.
+- [Best niacinamide serum for beginners](https://www.glowguide.love/guides/best-niacinamide-serum-for-beginners): Simple ~5–10% formulas you will use consistently.
+- [Dark spots routine](https://www.glowguide.love/guides/dark-spots-routine): Daily SPF plus one pigment-focused serum and patience in weeks.
+- [Anti-aging skincare routine](https://www.glowguide.love/guides/anti-aging-skincare-routine): Retinoid at night, sunscreen every morning, optional vitamin C — keep it short.
