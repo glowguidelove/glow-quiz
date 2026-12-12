@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import GuideVideoEmbed from "@/components/GuideVideoEmbed";
 import IngredientPairProducts from "@/components/IngredientPairProducts";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
+import { getToolPairVideo } from "@/data/guide-videos";
 import {
   DISCLAIMER,
   VERDICT_LABELS,
@@ -84,6 +86,7 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
   const otherPairs = getAllSeoPairs()
     .filter((p) => p.slug !== page.slug)
     .slice(0, 6);
+  const pairVideo = getToolPairVideo(page.slug);
 
   return (
     <article className="py-16 sm:py-20 px-4">
@@ -104,6 +107,8 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
           A conservative, plain-English take on combining {aName} and {bName}{" "}
           in the same skincare routine.
         </p>
+
+        {pairVideo && <GuideVideoEmbed video={pairVideo} />}
 
         <div
           className={`mt-8 p-6 rounded-2xl border ${styles.panel} animate-fade-in`}
