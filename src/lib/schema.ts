@@ -178,6 +178,37 @@ export function webApplicationSchema(params: {
   };
 }
 
+/** VideoObject for embedded YouTube Shorts (visible player + matching metadata). */
+export function videoObjectSchema(params: {
+  title: string;
+  description: string;
+  thumbnailUrl: string;
+  uploadDate: string;
+  contentUrl: string;
+  embedUrl: string;
+}): JsonLd {
+  const site = SITE();
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: params.title,
+    description: params.description,
+    thumbnailUrl: params.thumbnailUrl,
+    uploadDate: params.uploadDate,
+    contentUrl: params.contentUrl,
+    embedUrl: params.embedUrl,
+    publisher: {
+      "@type": "Organization",
+      name: "GlowGuide",
+      url: site,
+      logo: {
+        "@type": "ImageObject",
+        url: absoluteUrl("/brand/glowguide-avatar-1024.png"),
+      },
+    },
+  };
+}
+
 /** Serialize one or more JSON-LD graphs for a <script type="application/ld+json"> tag. */
 export function stringifyJsonLd(nodes: Array<JsonLd | null | undefined>): string {
   const valid = nodes.filter((n): n is JsonLd => Boolean(n));
