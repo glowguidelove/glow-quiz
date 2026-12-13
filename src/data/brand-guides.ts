@@ -4,6 +4,7 @@ import {
   amazonUrl,
   cjPaulasChoiceUrl,
   dermstoreSearchLink,
+  rakutenSupergoopUrl,
 } from "@/lib/affiliate";
 
 const TO_NIAC = amazonUrl("B01MDTVZTZ");
@@ -57,8 +58,20 @@ const HYDRO_BOOST = amazonUrl("B00NR1YQHM");
 const ELTAMD = amazonUrl("B002MSN3QQ");
 const PANOXYL = amazonUrl("B081KL2QYJ");
 
+const SUPERGOOP_UNSEEN = rakutenSupergoopUrl(
+  "/products/unseen-sunscreen-spf-50?variant=41610274275426",
+);
+const SUPERGOOP_GLOWSCREEN = rakutenSupergoopUrl("/products/glowscreen-spf-40");
+const SUPERGOOP_MATTE = rakutenSupergoopUrl(
+  "/products/smooth-and-poreless-mattescreen",
+);
+const SUPERGOOP_PROTECTINT = rakutenSupergoopUrl(
+  "/products/protectint-skin-tint-spf-50",
+);
+const SUPERGOOP_PLAY = rakutenSupergoopUrl("/products/everyday-sunscreen");
+
 const DISCLOSURE =
-  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked), Paula's Choice (CJ), and Dermstore (Rakuten). The price you pay stays the same. Check the retailer for live prices and availability.";
+  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked), Paula's Choice (CJ), Supergoop (Rakuten), and Dermstore (Rakuten). The price you pay stays the same. Check the retailer for live prices and availability.";
 
 function pick(
   category: string,
@@ -73,6 +86,10 @@ function pick(
 function shopLine(label: string, url: string, ca?: string): string {
   if (ca) return `${label} ([Amazon](${url}); [Amazon.ca](${ca}))`;
   return `${label} ([Amazon](${url}))`;
+}
+
+function shopSupergoop(label: string, url: string): string {
+  return `${label} ([shop on Supergoop](${url}))`;
 }
 
 /** Brand best-products guides + drugstore sensitive overview. */
@@ -807,6 +824,184 @@ export const brandGuides: Guide[] = [
         question: "Are drugstore brands weaker than prestige?",
         answer:
           "Not by default. For sensitive basics, ceramides, glycerin, and fragrance-free formulas matter more than prestige pricing.",
+      },
+    ],
+  },
+  {
+    slug: "best-supergoop-sunscreens-by-skin-type",
+    title: "Best Supergoop Sunscreens by Skin Type",
+    description:
+      "A GlowGuide shortlist of real Supergoop face SPFs by skin type: oily and acne-prone, dry, sensitive, combination, and deeper tones that hate white cast — with verified Rakuten shop links.",
+    eyebrow: "Brand guide",
+    intro: `Supergoop is easiest to shop when you match finish to skin type instead of buying every viral tube. This hub maps oily and acne-prone, dry, sensitive or redness-prone, combination, and deeper skin tones that need low white cast — using live Supergoop product pages through our Rakuten affiliate helper. Narrow texture further with the [sunscreen finder](/tools/sunscreen-finder), compare Unseen vs Anthelios in our [side-by-side](/guides/supergoop-unseen-vs-la-roche-posay-anthelios), or take the [skin quiz](/quiz) for a full routine around SPF.`,
+    quickPicks: [
+      pick(
+        "Oily / acne-prone",
+        "Supergoop!",
+        "Unseen Sunscreen SPF 50",
+        "Clear, primer-like gel with no white cast for shiny and makeup days.",
+        SUPERGOOP_UNSEEN,
+      ),
+      pick(
+        "Dry",
+        "Supergoop!",
+        "Glowscreen SPF 40",
+        "Dewy, hydrating tinted primer-SPF when matte gels feel chalky.",
+        SUPERGOOP_GLOWSCREEN,
+      ),
+      pick(
+        "Sensitive",
+        "Supergoop!",
+        "Mineral Mattescreen SPF 40",
+        "Mineral matte primer-SPF when chemical filters sting.",
+        SUPERGOOP_MATTE,
+      ),
+      pick(
+        "Combination",
+        "Supergoop!",
+        "Unseen Sunscreen SPF 50",
+        "One invisible finish that works across oily T-zone and drier cheeks for many faces.",
+        SUPERGOOP_UNSEEN,
+      ),
+      pick(
+        "Deeper tones",
+        "Supergoop!",
+        "Protec(tint) Daily Skin Tint SPF 50",
+        "Sheer skin tint SPF with shade range when chalky mineral cast is the blocker.",
+        SUPERGOOP_PROTECTINT,
+      ),
+    ],
+    sections: [
+      {
+        heading: "Oily and acne-prone skin",
+        paragraphs: [
+          `${shopSupergoop("Supergoop Unseen Sunscreen SPF 50", SUPERGOOP_UNSEEN)}. Clear gel, primer-like slip, and no white cast — the finish oily and makeup-heavy faces usually rebuy. Patch test if silicones or chemical filters already bother you. Deep dive: [Supergoop Unseen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).`,
+          `${shopSupergoop("Supergoop Mineral Mattescreen SPF 40", SUPERGOOP_MATTE)}. Matte mineral primer-SPF when you want oil control and a physical-filter lane instead of Unseen.`,
+          "Keep moisture oil-free under SPF. See [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin) and [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin) for non-Supergoop backups.",
+        ],
+      },
+      {
+        heading: "Dry skin",
+        paragraphs: [
+          `${shopSupergoop("Supergoop Glowscreen SPF 40", SUPERGOOP_GLOWSCREEN)}. Dewy, hydrating tinted SPF-primer that feels less chalky than matte gels on tight cheeks. Moisturizer first, then Glowscreen.`,
+          `${shopSupergoop("Supergoop PLAY Everyday Lotion SPF 50", SUPERGOOP_PLAY)}. Creamier face-and-body lotion when you want cushion without a makeup-primer finish.`,
+          "If Glowscreen’s glow is too much, pair a richer cream with a lighter facial SPF from [best sunscreen for dry skin](/guides/best-sunscreen-for-dry-skin).",
+        ],
+      },
+      {
+        heading: "Sensitive and redness-prone skin",
+        paragraphs: [
+          `${shopSupergoop("Supergoop Mineral Mattescreen SPF 40", SUPERGOOP_MATTE)}. Start here when chemical filters sting — mineral filters sit on top of skin for many reactive faces. Introduce on the jaw first.`,
+          "Unseen can feel elegant but is not the default for redness-prone skin that already reacts to chemical SPF. Prefer mineral, keep the rest of the shelf boring, and compare filters in [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin).",
+          "EltaMD UV Clear and other drugstore mineral options remain honest backups when Supergoop’s mineral finish does not agree with you.",
+        ],
+      },
+      {
+        heading: "Combination skin",
+        paragraphs: [
+          `${shopSupergoop("Supergoop Unseen Sunscreen SPF 50", SUPERGOOP_UNSEEN)}. One invisible layer across T-zone shine and drier cheeks beats juggling two SPFs for most combination routines.`,
+          `Zone if needed: thinner Unseen on the T-zone, or swap cheeks to ${shopSupergoop("Glowscreen SPF 40", SUPERGOOP_GLOWSCREEN)} on very dry mornings.`,
+          "Match moisturizer amount by zone — see [best moisturizer for combination skin](/guides/best-moisturizer-for-combination-skin) and the [combination skin routine](/guides/combination-skin-routine).",
+        ],
+      },
+      {
+        heading: "Deeper skin tones (no white cast)",
+        paragraphs: [
+          `${shopSupergoop("Supergoop Unseen Sunscreen SPF 50", SUPERGOOP_UNSEEN)}. Clear gel with effectively no white cast — the simplest daily path when chalky mineral SPF is why you skip.`,
+          `${shopSupergoop("Supergoop Protec(tint) Daily Skin Tint SPF 50", SUPERGOOP_PROTECTINT)}. Sheer tinted SPF with a shade range when you want evening plus protection without a gray cast.`,
+          `${shopSupergoop("Supergoop Glowscreen SPF 40", SUPERGOOP_GLOWSCREEN)}. Tinted glow-primer SPF; match the shade in daylight. For more tinted options outside Supergoop, see [best tinted sunscreen](/guides/best-tinted-sunscreen).`,
+        ],
+      },
+      {
+        heading: "How to choose in 30 seconds",
+        paragraphs: [
+          "Oily / makeup / hate cast → Unseen. Dry / want glow → Glowscreen. Chemical filters sting → Mineral Mattescreen. Need a sheer tint match → Protec(tint). Body or beach lotion feel → PLAY Everyday.",
+          "Worth-it framing for the viral clear gel: [Is Supergoop Unseen worth it?](/guides/is-supergoop-unseen-sunscreen-worth-it).",
+          "Replace aged SPF with help from [how long does sunscreen last](/guides/how-long-does-sunscreen-last).",
+        ],
+      },
+      { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
+    ],
+    routines: [
+      {
+        id: "oily-acne-clinical-budget",
+        title: "The Breakout Fighter",
+        blurb: "Oil-aware path that still ends with a wearable face SPF.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "The Nourishing Glow",
+        blurb: "Cream-forward mornings that need a hydrating SPF finish.",
+      },
+      {
+        id: "combo-dullness-clinical",
+        title: "Combination clinical path",
+        blurb: "When oily zones and dullness share the same face.",
+      },
+    ],
+    relatedGuides: [
+      {
+        slug: "supergoop-unseen-sunscreen-for-oily-skin",
+        label: "Supergoop Unseen for oily skin",
+      },
+      {
+        slug: "is-supergoop-unseen-sunscreen-worth-it",
+        label: "Is Supergoop Unseen worth it?",
+      },
+      {
+        slug: "supergoop-unseen-vs-la-roche-posay-anthelios",
+        label: "Supergoop Unseen vs Anthelios",
+      },
+      {
+        slug: "best-sunscreen-for-oily-skin",
+        label: "Best sunscreen for oily skin",
+      },
+      {
+        slug: "best-sunscreen-for-acne-prone-skin",
+        label: "Best sunscreen for acne-prone skin",
+      },
+      {
+        slug: "best-sunscreen-for-dry-skin",
+        label: "Best sunscreen for dry skin",
+      },
+      {
+        slug: "best-tinted-sunscreen",
+        label: "Best tinted sunscreen",
+      },
+      {
+        slug: "best-mineral-sunscreen-for-sensitive-skin",
+        label: "Best mineral sunscreen for sensitive skin",
+      },
+      {
+        slug: "best-sunscreen-for-dark-spots",
+        label: "Best sunscreen for dark spots",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the best Supergoop sunscreen for oily skin?",
+        answer:
+          "Unseen Sunscreen SPF 50 is the usual pick for oily and makeup days because it is a clear gel with a primer-like finish and no white cast. Choose Mineral Mattescreen if you need a mineral, matte lane instead.",
+      },
+      {
+        question: "Which Supergoop sunscreen is best for dry skin?",
+        answer:
+          "Glowscreen SPF 40 is the more hydrating, dewy direction. PLAY Everyday Lotion SPF 50 is creamier if you want lotion cushion rather than a glow primer.",
+      },
+      {
+        question: "Can sensitive skin use Supergoop Unseen?",
+        answer:
+          "Only if chemical filters already agree with you. Redness-prone faces often do better starting with Mineral Mattescreen or another mineral SPF, then patch testing Unseen later.",
+      },
+      {
+        question: "Which Supergoop SPF has no white cast on deeper skin tones?",
+        answer:
+          "Unseen is clear, so it avoids chalky cast. For sheer coverage, Protec(tint) Daily Skin Tint SPF 50 or a matched Glowscreen shade are better than untinted mineral creams.",
+      },
+      {
+        question: "Do I need a different Supergoop for combination skin?",
+        answer:
+          "Most combination faces can use Unseen as one all-over SPF. Zone with Glowscreen on dry cheeks only if the T-zone stays comfortable with Unseen alone.",
       },
     ],
   },

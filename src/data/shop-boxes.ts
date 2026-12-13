@@ -25,6 +25,13 @@ const PROTINI = amazonUrl("B07934S6WK");
 const UNSEEN = rakutenSupergoopUrl(
   "/products/unseen-sunscreen-spf-50?variant=41610274275426",
 );
+const GLOWSCREEN = rakutenSupergoopUrl("/products/glowscreen-spf-40");
+const MATTE_SCREEN = rakutenSupergoopUrl(
+  "/products/smooth-and-poreless-mattescreen",
+);
+const PROTECTINT = rakutenSupergoopUrl(
+  "/products/protectint-skin-tint-spf-50",
+);
 const PC_BHA = cjPaulasChoiceUrl(
   "/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
 );
@@ -54,11 +61,11 @@ function p(
  */
 export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
   "acne-skincare-routine": [
+    p("SPF", "Supergoop!", "Unseen Sunscreen SPF 50", "Clear primer-feel SPF for oily acne days.", UNSEEN),
     p("Cleanser", "CeraVe", "Foaming Facial Cleanser", "Oil-aware daily wash.", CERAVE_FOAMING),
     p("Treatment", "Paula's Choice", "2% BHA Liquid Exfoliant", "Leave-on for clogged pores.", PC_BHA),
     p("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Oil-look support.", TO_NIACINAMIDE),
     p("Moisturizer", "Paula's Choice", "CLEAR Oil-Free Moisturizer", "Light moisture after treatments.", PC_CLEAR_MOIST),
-    p("SPF", "EltaMD", "UV Clear SPF 46", "Facial SPF for acne-adjacent days.", ELTAMD),
   ],
   "dry-skin-routine": [
     p("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Non-stripping milky wash.", CERAVE_HYDRATING),
@@ -81,10 +88,10 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
     p("SPF", "EltaMD", "UV Physical SPF 41", "Mineral-forward facial SPF.", ELTAMD_PHYSICAL),
   ],
   "combination-skin-routine": [
+    p("SPF", "Supergoop!", "Unseen Sunscreen SPF 50", "One invisible finish across mixed zones.", UNSEEN),
     p("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Gentle enough for dry cheeks.", CERAVE_HYDRATING),
     p("Serum", "Glow Recipe", "Niacinamide Dew Drops", "Dewy finish for mixed zones.", DEW),
     p("Moisturizer", "Glow Recipe", "Pink Juice Moisturizer", "Oil-free gel cream to zone by amount.", PINK),
-    p("SPF", "EltaMD", "UV Clear SPF 46", "One SPF for oily and dry patches.", ELTAMD),
     p("Optional BHA", "Paula's Choice", "2% BHA Liquid Exfoliant", "T-zone nights only.", PC_BHA),
   ],
   "anti-aging-skincare-routine": [
@@ -174,6 +181,42 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
     p("SPF alt", "EltaMD", "UV Clear SPF 46", "Oil-aware fluid SPF.", ELTAMD),
     p("SPF lotion", "La Roche-Posay", "Anthelios UV Hydra SPF 50", "Drugstore facial lotion SPF.", LRP_ANTHELIOS),
     p("Moisturizer", "Neutrogena", "Hydro Boost Water Gel", "Light cream under SPF.", HYDRO_BOOST),
+  ],
+  "best-sunscreen-for-acne-prone-skin": [
+    p("SPF", "Supergoop!", "Unseen Sunscreen SPF 50", "Clear gel SPF oily breakout-prone faces rebuy.", UNSEEN),
+    p("SPF alt", "EltaMD", "UV Clear SPF 46", "Oil-aware facial SPF many acne routines already use.", ELTAMD),
+    p("SPF lotion", "La Roche-Posay", "Anthelios UV Hydra SPF 50", "Drugstore lotion slip.", LRP_ANTHELIOS),
+    p("Moisturizer", "Paula's Choice", "CLEAR Oil-Free Moisturizer", "Oil-free seal under SPF.", PC_CLEAR_MOIST),
+  ],
+  "sunscreen-for-acne-prone-skin": [
+    p("SPF", "Supergoop!", "Unseen Sunscreen SPF 50", "Wearable clear SPF so treatment mornings still get coverage.", UNSEEN),
+    p("SPF alt", "EltaMD", "UV Clear SPF 46", "Familiar oil-free facial SPF backup.", ELTAMD),
+    p("SPF lotion", "La Roche-Posay", "Anthelios UV Hydra SPF 50", "Drugstore face lotion SPF.", LRP_ANTHELIOS),
+    p("Moisturizer", "Paula's Choice", "CLEAR Oil-Free Moisturizer", "Light moisture before SPF.", PC_CLEAR_MOIST),
+  ],
+  "best-sunscreen-for-dry-skin": [
+    p("SPF", "Supergoop!", "Glowscreen SPF 40", "Dewy hydrating primer-SPF dry cheeks actually wear.", GLOWSCREEN),
+    p("SPF mineral", "CeraVe", "Hydrating Mineral SPF 30", "Drugstore mineral with ceramides.", CERAVE_MINERAL),
+    p("SPF alt", "EltaMD", "UV Clear SPF 46", "Lighter fluid over a cream seal.", ELTAMD),
+    p("Moisturizer", "CeraVe", "Moisturizing Cream", "Cream under SPF so dry skin does not look dusty.", CERAVE_CREAM),
+  ],
+  "best-sunscreen-for-dark-spots": [
+    p("SPF", "Supergoop!", "Unseen Sunscreen SPF 50", "Invisible daily SPF so pigment routines stay consistent.", UNSEEN),
+    p("SPF lotion", "La Roche-Posay", "Anthelios UV Hydra SPF 50", "Drugstore lotion when you want slip without prestige pricing.", LRP_ANTHELIOS),
+    p("SPF alt", "EltaMD", "UV Clear SPF 46", "Oil-aware facial SPF many tone routines already use.", ELTAMD),
+    p("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Budget support next to daily SPF.", TO_NIACINAMIDE),
+  ],
+  "best-tinted-sunscreen": [
+    p("SPF", "Supergoop!", "Protec(tint) Daily Skin Tint SPF 50", "Sheer tinted SPF with shade range — no chalky cast.", PROTECTINT),
+    p("SPF glow", "Supergoop!", "Glowscreen SPF 40", "Tinted glow-primer SPF for dewy days.", GLOWSCREEN),
+    p("SPF mineral", "EltaMD", "UV Physical SPF 41", "100% mineral tinted option for reactive skin.", ELTAMD_PHYSICAL),
+    p("SPF clear", "Supergoop!", "Unseen Sunscreen SPF 50", "Clear gel if you add your own sheer tint later.", UNSEEN),
+  ],
+  "best-mineral-sunscreen-for-sensitive-skin": [
+    p("SPF", "Supergoop!", "Mineral Mattescreen SPF 40", "Mineral matte primer-SPF when chemical filters sting.", MATTE_SCREEN),
+    p("SPF alt", "EltaMD", "UV Physical SPF 41", "100% mineral tinted derm-favorite backup.", ELTAMD_PHYSICAL),
+    p("SPF drugstore", "CeraVe", "Hydrating Mineral SPF 30", "Accessible mineral with ceramides.", CERAVE_MINERAL),
+    p("Moisturizer", "La Roche-Posay", "Toleriane Double Repair", "Quiet lotion under mineral SPF.", LRP_TOLERIANE),
   ],
 };
 

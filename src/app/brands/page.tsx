@@ -116,7 +116,8 @@ export default function BrandsHubPage() {
         </h2>
         <p className="mt-2 text-muted leading-relaxed">
           The Ordinary, CeraVe, La Roche-Posay, Paula&apos;s Choice, COSRX, The
-          Inkey List, and a drugstore sensitive map.
+          Inkey List, Supergoop sunscreens by skin type, and a drugstore
+          sensitive map.
         </p>
         <ContentCardGrid
           items={brandBest.map((guide) => ({
