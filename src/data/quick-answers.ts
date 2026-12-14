@@ -237,6 +237,78 @@ export const quickAnswers: Record<string, QuickAnswer> = {
       "Optional Retinol 0.2% only after basics are steady",
     ],
   },
+  "best-the-ordinary-products-for-dry-skin": {
+    summary:
+      "Dry skin does better with The Ordinary when you prioritize water plus a cream seal: Squalane Cleanser, Hyaluronic Acid 2% + B5 on damp skin, Natural Moisturizing Factors cream, and optional Retinol 0.2% only after tightness settles. Pause strong acids while the barrier feels raw.",
+    takeaways: [
+      "HA on damp skin, then NMF cream",
+      "Skip glycolic and strong BHA during flares",
+      "Optional low-strength retinol after calm weeks",
+    ],
+  },
+  "best-the-ordinary-products-for-oily-skin": {
+    summary:
+      "Oily skin still needs moisturizer — just a lighter one. A short Ordinary stack is niacinamide, leave-on BHA a few nights a week, Natural Moisturizing Factors cream, and optional azelaic on alternate nights. Do not stack every acid in week one.",
+    takeaways: [
+      "Niacinamide + light NMF cream as the base",
+      "One leave-on treatment lane at a time",
+      "Morning SPF still matters on oily days",
+    ],
+  },
+  "best-the-ordinary-products-for-sensitive-skin": {
+    summary:
+      "Sensitive skin wants fewer Ordinary bottles: Hyaluronic Acid 2% + B5, Natural Moisturizing Factors cream, and optional azelaic only after stinging stops. Skip glycolic, leave-on BHA, and retinol while the barrier is reactive.",
+    takeaways: [
+      "Hydration + plain cream first",
+      "Pause strong acids and retinoids during flares",
+      "Patch-test azelaic slowly if marks linger",
+    ],
+  },
+  "best-the-ordinary-products-for-anti-aging": {
+    summary:
+      "Anti-aging with The Ordinary stays short: Retinol 0.2% in Squalane on nights you tolerate, Hyaluronic Acid plus NMF cream for comfort, optional Ascorbic Acid 8% + Alpha Arbutin in the morning, and sunscreen every day. Consistency plus SPF beats a crowded peptide shelf.",
+    takeaways: [
+      "Retinol at night + SPF every morning",
+      "Moisturizer makes retinol nights tolerable",
+      "Optional vitamin C AM if the barrier stays calm",
+    ],
+  },
+  "best-la-roche-posay-products-for-acne": {
+    summary:
+      "La Roche-Posay helps acne-prone routines when cleanse, moisture, and SPF stay steady: Effaclar Purifying Foaming Gel, Toleriane Double Repair, Anthelios UV Hydra SPF 50, and Cicaplast for dry patches. Add one leave-on treatment after basics settle — the cleanser alone is not a full acne plan.",
+    takeaways: [
+      "Effaclar cleanse + Toleriane moisture + daily SPF",
+      "Cicaplast for dry patches, not cystic acne",
+      "Add one leave-on treatment after basics are steady",
+    ],
+  },
+  "best-la-roche-posay-products-for-dry-skin": {
+    summary:
+      "Dry skin with La Roche-Posay starts with Toleriane Hydrating Gentle Cleanser, Toleriane Double Repair lotion, Cicaplast Balm B5 on rough patches, and Anthelios UV Hydra SPF 50. Pause foaming acne cleansers and strong acids while skin feels tight.",
+    takeaways: [
+      "Cream cleanser + Toleriane lotion as the core",
+      "Cicaplast on dry patches, not always all-over",
+      "Prefer lotion SPF over chalky matte gels",
+    ],
+  },
+  "best-la-roche-posay-products-for-oily-skin": {
+    summary:
+      "Oily skin still needs moisturizer and SPF. A practical La Roche-Posay shortlist is Effaclar gel cleanse, light Toleriane Double Repair, and Anthelios UV Hydra SPF 50 — then one leave-on treatment if congestion stays. Swap to Toleriane cleanser if foaming gels strip.",
+    takeaways: [
+      "Gel cleanse + thin lotion + daily SPF",
+      "Do not skip moisturizer on oily days",
+      "One leave-on treatment at a time",
+    ],
+  },
+  "best-la-roche-posay-products-for-rosacea": {
+    summary:
+      "Rosacea-prone care with La Roche-Posay stays gentle: Toleriane Hydrating Gentle Cleanser, Toleriane Double Repair, Cicaplast on dry flares, and Anthelios Mineral SPF 50. Skip foaming acne cleansers during redness. This supports comfort — it is not a rosacea cure.",
+    takeaways: [
+      "Cream cleanse + Toleriane + mineral SPF",
+      "Pause acids and retinoids during flares",
+      "See a clinician for persistent facial redness",
+    ],
+  },
   "best-cerave-products-for-dry-skin": {
     summary:
       "CeraVe works for dry skin when you prioritize ceramides and a real cream seal: Hydrating Facial Cleanser, Moisturizing Cream (or lighter PM lotion if the tub feels heavy), and a mineral SPF. Keep strong actives secondary until tightness settles.",

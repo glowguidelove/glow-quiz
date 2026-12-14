@@ -3,7 +3,7 @@
  * Prefer explicit dates when a page records one; otherwise use the site content
  * revision (real calendar date of the latest content ship — not invented).
  */
-export const SITE_CONTENT_UPDATED = "2026-12-04";
+export const SITE_CONTENT_UPDATED = "2026-12-14";
 export const LEGAL_UPDATED = "2026-12-04";
 /** Sales / situation batch ship — keep in sync when those pages revise. */
 export const SALES_GUIDES_UPDATED = "2026-12-04";
