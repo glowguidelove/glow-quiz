@@ -2,7 +2,7 @@
   "_note": "Curated pin copy. Every stat / myth / milestone below is quoted or closely paraphrased from the live page text. Any field of PinSpec can be overridden per slug, including 'layout' and 'theme' (e.g. {\"layout\": \"stat\", \"theme\": \"sage\"}). Overridden slugs are flagged override=true in pins-manifest.json.",
   "how-to-double-cleanse": {
     "stat": {
-      "value": "30\u201360s",
+      "value": "30–60s",
       "unit": "oil cleanse on dry skin",
       "context": "then rinse and follow with a gentle water-based wash"
     }
@@ -23,9 +23,9 @@
   },
   "purging-vs-breakout": {
     "stat": {
-      "value": "2\u20136 wks",
+      "value": "2–6 wks",
       "unit": "how long purging is often discussed",
-      "context": "still climbing after 6\u20138 weeks? Stop and reassess"
+      "context": "still climbing after 6–8 weeks? Stop and reassess"
     }
   },
   "how-to-fade-acne-dark-spots": {
@@ -37,14 +37,14 @@
   },
   "skin-barrier-repair-routine": {
     "stat": {
-      "value": "4\u20136 wks",
+      "value": "4–6 wks",
       "unit": "for full barrier repair",
       "context": "most people feel better in one to two weeks"
     }
   },
   "how-to-get-rid-of-closed-comedones": {
     "stat": {
-      "value": "3\u20134 wks",
+      "value": "3–4 wks",
       "unit": "to see improvement",
       "context": "with consistent salicylic acid use"
     }
@@ -62,7 +62,7 @@
         ""
       ],
       [
-        "8\u201312 wks",
+        "8–12 wks",
         "Retinoid texture goals, on a schedule you can keep",
         ""
       ],
@@ -130,7 +130,7 @@
     "layout": "stat",
     "theme": "peach",
     "stat": {
-      "value": "3\u20137",
+      "value": "3–7",
       "unit": "days to recover",
       "context": "Gentle cleanser, barrier moisture, daytime SPF, and a slow return to actives"
     }
@@ -301,7 +301,7 @@
     "list_label": "Sample AM / PM order",
     "badge": "Free tool",
     "highlight": "builder",
-    "cta": "Build your order \u2192",
+    "cta": "Build your order →",
     "groups": [
       {
         "label": "Morning",
@@ -314,7 +314,7 @@
         "label": "Night",
         "items": [
           "Cleanse, then one treatment lane",
-          "Moisturizer last \u2014 oil after cream if needed"
+          "Moisturizer last — oil after cream if needed"
         ]
       }
     ]
@@ -328,7 +328,7 @@
     "list_label": "Stock up by skin type",
     "badge": "Canada",
     "highlight": "Boxing Day",
-    "cta": "Read the planner \u2192",
+    "cta": "Read the planner →",
     "groups": [
       {
         "label": "Dry / barrier",
@@ -365,7 +365,7 @@
     "list_label": "Worth stocking",
     "badge": "US",
     "highlight": "After-Christmas",
-    "cta": "Read the planner \u2192",
+    "cta": "Read the planner →",
     "beats": [
       "Dry: cleanser + cream you already like",
       "Oily: gentle wash + one known treatment",
@@ -384,8 +384,8 @@
     "theme": "berry",
     "eyebrow": "By situation",
     "title": "Skincare for hard water",
-    "subtitle": "Mineral film makes cleansers feel squeaky \u2014 soften the wash, rinse smarter, reseal the barrier.",
-    "cta": "Read the guide \u2192",
+    "subtitle": "Mineral film makes cleansers feel squeaky — soften the wash, rinse smarter, reseal the barrier.",
+    "cta": "Read the guide →",
     "timeline": [
       [
         "Softer cleanse",
@@ -394,7 +394,7 @@
       ],
       [
         "Shorter hot water",
-        "Keep face rinses lukewarm and short \u2014 heat plus hard water strips faster.",
+        "Keep face rinses lukewarm and short — heat plus hard water strips faster.",
         ""
       ],
       [
@@ -409,9 +409,9 @@
     "theme": "rose",
     "eyebrow": "By situation",
     "title": "Skincare for humid weather",
-    "subtitle": "Lighter textures, the same order \u2014 gel cleanse, thin serum, lotion, non-greasy SPF.",
+    "subtitle": "Lighter textures, the same order — gel cleanse, thin serum, lotion, non-greasy SPF.",
     "list_label": "Humid-climate order",
-    "cta": "Read the guide \u2192",
+    "cta": "Read the guide →",
     "groups": [
       {
         "label": "Morning",
@@ -424,7 +424,7 @@
         "label": "Night",
         "items": [
           "One cleanse unless makeup remains",
-          "Optional BHA a few nights \u2014 keep moisturizer"
+          "Optional BHA a few nights — keep moisturizer"
         ]
       }
     ]
@@ -434,8 +434,8 @@
     "theme": "gold",
     "eyebrow": "By situation",
     "title": "Skincare for dry heated apartments",
-    "subtitle": "Radiators pull water overnight \u2014 fix the air, then the last cream step.",
-    "cta": "Read the guide \u2192",
+    "subtitle": "Radiators pull water overnight — fix the air, then the last cream step.",
+    "cta": "Read the guide →",
     "timeline": [
       [
         "Humidify the room",
@@ -461,13 +461,13 @@
     "title": "Skincare routine for travel",
     "subtitle": "A carry-on core that survives TSA: cleanse, moisturize, SPF, plus one active max.",
     "list_label": "Pack these",
-    "cta": "Read the guide \u2192",
+    "cta": "Read the guide →",
     "groups": [
       {
         "label": "Carry-on core",
         "items": [
           "Cleanser mini, moisturizer you finish, SPF every morning",
-          "One active max \u2014 not retinoid and acid together"
+          "One active max — not retinoid and acid together"
         ]
       },
       {
@@ -484,11 +484,11 @@
     "theme": "mist",
     "eyebrow": "By situation",
     "title": "Skin after a flight",
-    "subtitle": "Cabin air is dry \u2014 rehydrate and seal before you restart actives.",
+    "subtitle": "Cabin air is dry — rehydrate and seal before you restart actives.",
     "list_label": "Landing checklist",
-    "cta": "Read the guide \u2192",
+    "cta": "Read the guide →",
     "bullets": [
-      "Lukewarm cleanse \u2014 skip peels the night you land if you feel tight",
+      "Lukewarm cleanse — skip peels the night you land if you feel tight",
       "Hydrating serum on damp skin, then moisturizer",
       "SPF the next morning even if you feel puffy indoors",
       "Wait a day or two before retinoid or leave-on acids if skin stings"
@@ -505,9 +505,9 @@
     "theme": "berry",
     "eyebrow": "By situation",
     "title": "Scarf and mask irritation",
-    "subtitle": "Winter friction on the chin and cheeks is often irritant dermatitis \u2014 soften fabric and simplify leave-ons.",
+    "subtitle": "Winter friction on the chin and cheeks is often irritant dermatitis — soften fabric and simplify leave-ons.",
     "list_label": "Calm the rub zone",
-    "cta": "Read the guide \u2192",
+    "cta": "Read the guide →",
     "highlight": "friction",
     "beats": [
       "Soft layer under wool scarves",
@@ -543,9 +543,9 @@
     "theme": "sage",
     "eyebrow": "Brands",
     "title": "Brand guides without the hype stack",
-    "subtitle": "Best-product lists by brand and concern \u2014 plus comparisons and honest worth-it pages.",
+    "subtitle": "Best-product lists by brand and concern — plus comparisons and honest worth-it pages.",
     "list_label": "Browse by brand",
-    "cta": "Open Brands \u2192",
+    "cta": "Open Brands →",
     "bullets": [
       "The Ordinary shortlists for acne, beginners, dark marks",
       "CeraVe for dry skin and oily acne-prone skin",
@@ -566,7 +566,7 @@
     "title": "Best The Ordinary products for acne",
     "subtitle": "Keep the stack short: one leave-on treatment, a simple moisturizer, and SPF.",
     "list_label": "Acne shortlist",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "groups": [
       {
         "label": "Treat",
@@ -590,9 +590,9 @@
     "theme": "mist",
     "eyebrow": "Brand guide",
     "title": "Best The Ordinary products for beginners",
-    "subtitle": "A calm starter set \u2014 hydrate, moisturize, then add one active when skin is steady.",
+    "subtitle": "A calm starter set — hydrate, moisturize, then add one active when skin is steady.",
     "list_label": "Beginner stack",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "bullets": [
       "Hyaluronic Acid 2% + B5 on damp skin",
       "Natural Moisturizing Factors + HA as daily cream",
@@ -611,8 +611,8 @@
     "theme": "gold",
     "eyebrow": "Brand guide",
     "title": "Best The Ordinary products for hyperpigmentation",
-    "subtitle": "Brightening is slow \u2014 SPF every morning, then one targeted serum.",
-    "cta": "See the picks \u2192",
+    "subtitle": "Brightening is slow — SPF every morning, then one targeted serum.",
+    "cta": "See the picks →",
     "timeline": [
       [
         "SPF daily",
@@ -621,7 +621,7 @@
       ],
       [
         "One brightener",
-        "Alpha Arbutin 2% + HA or Ascorbyl Glucoside \u2014 not both at once.",
+        "Alpha Arbutin 2% + HA or Ascorbyl Glucoside — not both at once.",
         ""
       ],
       [
@@ -631,7 +631,7 @@
       ],
       [
         "Photograph monthly",
-        "Marks fade over months \u2014 compare in the same light.",
+        "Marks fade over months — compare in the same light.",
         ""
       ]
     ]
@@ -641,9 +641,9 @@
     "theme": "sage",
     "eyebrow": "Brand guide",
     "title": "Best CeraVe products for dry skin",
-    "subtitle": "Ceramide cream, gentle cleanse, and a mineral SPF \u2014 drugstore barrier basics.",
+    "subtitle": "Ceramide cream, gentle cleanse, and a mineral SPF — drugstore barrier basics.",
     "list_label": "Dry-skin kit",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "groups": [
       {
         "label": "Cleanse and seal",
@@ -666,9 +666,9 @@
     "theme": "berry",
     "eyebrow": "Brand guide",
     "title": "Best Supergoop sunscreens by skin type",
-    "subtitle": "Unseen, Glowscreen, Mineral Mattescreen, and Protec(tint) matched to finish \u2014 not hype.",
+    "subtitle": "Unseen, Glowscreen, Mineral Mattescreen, and Protec(tint) matched to finish — not hype.",
     "list_label": "By skin type",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "groups": [
       {
         "label": "Oily, combo, deeper tones",
@@ -691,9 +691,9 @@
     "theme": "berry",
     "eyebrow": "Brand guide",
     "title": "Best CeraVe products for oily acne-prone skin",
-    "subtitle": "Foaming cleanse, SA where needed, light lotion \u2014 without stripping the barrier.",
+    "subtitle": "Foaming cleanse, SA where needed, light lotion — without stripping the barrier.",
     "list_label": "Oily acne kit",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "groups": [
       {
         "label": "Wash",
@@ -706,7 +706,7 @@
         "label": "Treat and seal",
         "items": [
           "Resurfacing Retinol Serum on a schedule you can keep",
-          "PM lotion \u2014 acne routines still need moisturizer"
+          "PM lotion — acne routines still need moisturizer"
         ]
       }
     ]
@@ -716,9 +716,9 @@
     "theme": "rose",
     "eyebrow": "Brand guide",
     "title": "Best La Roche-Posay products for sensitive skin",
-    "subtitle": "Toleriane cleanse, Cicaplast for flares, mineral SPF \u2014 calm first.",
+    "subtitle": "Toleriane cleanse, Cicaplast for flares, mineral SPF — calm first.",
     "list_label": "Sensitive shortlist",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "bullets": [
       "Toleriane Hydrating Gentle Cleanser",
       "Cicaplast Baume B5 on irritated patches",
@@ -732,13 +732,208 @@
       "Fewer actives"
     ]
   },
+  "best-the-ordinary-products-for-dry-skin": {
+    "layout": "soft",
+    "theme": "sage",
+    "eyebrow": "Brand guide",
+    "title": "Best The Ordinary products for dry skin",
+    "subtitle": "Hydrate on damp skin, seal with NMF cream — pause acids while tight.",
+    "list_label": "Dry-skin stack",
+    "cta": "See the picks →",
+    "bullets": [
+      "Squalane Cleanser without a stripped afterfeel",
+      "Hyaluronic Acid 2% + B5 on damp skin",
+      "Natural Moisturizing Factors + HA as daily cream",
+      "Optional Retinol 0.2% after dryness settles"
+    ],
+    "beats": [
+      "Gentle cleanse",
+      "Hydrate",
+      "Seal",
+      "Optional retinol"
+    ]
+  },
+  "best-the-ordinary-products-for-oily-skin": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Brand guide",
+    "title": "Best The Ordinary products for oily skin",
+    "subtitle": "Niacinamide, one leave-on BHA, light cream — not every acid at once.",
+    "list_label": "Oily shortlist",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Treat",
+        "items": [
+          "Niacinamide 10% + Zinc 1% for oil look",
+          "Salicylic Acid 2% Anhydrous a few nights a week",
+          "Optional Azelaic Acid 10% on alternate nights"
+        ]
+      },
+      {
+        "label": "Support",
+        "items": [
+          "Natural Moisturizing Factors + HA",
+          "Morning SPF even on shiny days"
+        ]
+      }
+    ]
+  },
+  "best-the-ordinary-products-for-sensitive-skin": {
+    "layout": "soft",
+    "theme": "mist",
+    "eyebrow": "Brand guide",
+    "title": "Best The Ordinary products for sensitive skin",
+    "subtitle": "Fewer bottles — hydrate, seal, pause strong acids while skin stings.",
+    "list_label": "Sensitive shortlist",
+    "cta": "See the picks →",
+    "bullets": [
+      "Hyaluronic Acid 2% + B5 on damp skin",
+      "Natural Moisturizing Factors + HA",
+      "Optional azelaic after the barrier calms",
+      "Skip glycolic, BHA, and retinol during flares"
+    ],
+    "beats": [
+      "Hydrate",
+      "Seal",
+      "Fewer actives",
+      "Reintroduce slowly"
+    ]
+  },
+  "best-the-ordinary-products-for-anti-aging": {
+    "layout": "timeline",
+    "theme": "gold",
+    "eyebrow": "Brand guide",
+    "title": "Best The Ordinary products for anti-aging",
+    "subtitle": "Low-strength retinol, moisturizer, and SPF — keep the shelf short.",
+    "cta": "See the picks →",
+    "timeline": [
+      [
+        "SPF daily",
+        "Morning sunscreen matters more than stacking peptide bottles.",
+        ""
+      ],
+      [
+        "Retinol nights",
+        "Retinol 0.2% in Squalane a few nights a week to start.",
+        ""
+      ],
+      [
+        "Comfort layers",
+        "HA on damp skin plus Natural Moisturizing Factors cream.",
+        ""
+      ],
+      [
+        "Optional AM",
+        "Ascorbic Acid 8% + Alpha Arbutin when mornings stay calm.",
+        ""
+      ]
+    ]
+  },
+  "best-la-roche-posay-products-for-acne": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Brand guide",
+    "title": "Best La Roche-Posay products for acne",
+    "subtitle": "Effaclar cleanse, Toleriane moisture, daily SPF — then one leave-on.",
+    "list_label": "Acne shortlist",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Base",
+        "items": [
+          "Effaclar Purifying Foaming Gel",
+          "Toleriane Double Repair moisturizer",
+          "Anthelios UV Hydra SPF 50"
+        ]
+      },
+      {
+        "label": "Support",
+        "items": [
+          "Cicaplast Balm B5 on dry patches",
+          "Add one leave-on treatment after basics settle"
+        ]
+      }
+    ]
+  },
+  "best-la-roche-posay-products-for-dry-skin": {
+    "layout": "checklist",
+    "theme": "sage",
+    "eyebrow": "Brand guide",
+    "title": "Best La Roche-Posay products for dry skin",
+    "subtitle": "Toleriane cleanse and lotion, Cicaplast on patches, lotion-feel SPF.",
+    "list_label": "Dry-skin kit",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Cleanse and seal",
+        "items": [
+          "Toleriane Hydrating Gentle Cleanser",
+          "Toleriane Double Repair Face Moisturizer"
+        ]
+      },
+      {
+        "label": "Day and patches",
+        "items": [
+          "Cicaplast Balm B5 on rough spots",
+          "Anthelios UV Hydra SPF 50 in the morning"
+        ]
+      }
+    ]
+  },
+  "best-la-roche-posay-products-for-oily-skin": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Brand guide",
+    "title": "Best La Roche-Posay products for oily skin",
+    "subtitle": "Gel cleanse, light Toleriane, wearable Anthelios — still moisturize.",
+    "list_label": "Oily shortlist",
+    "cta": "See the picks →",
+    "groups": [
+      {
+        "label": "Wash and seal",
+        "items": [
+          "Effaclar Purifying Foaming Gel",
+          "Toleriane Double Repair — thin layer"
+        ]
+      },
+      {
+        "label": "Day",
+        "items": [
+          "Anthelios UV Hydra SPF 50",
+          "Swap to Toleriane cleanser if foaming strips"
+        ]
+      }
+    ]
+  },
+  "best-la-roche-posay-products-for-rosacea": {
+    "layout": "soft",
+    "theme": "rose",
+    "eyebrow": "Brand guide",
+    "title": "Best La Roche-Posay products for rosacea",
+    "subtitle": "Toleriane basics, Cicaplast, mineral SPF — supportive care, not a cure.",
+    "list_label": "Rosacea-prone kit",
+    "cta": "See the picks →",
+    "bullets": [
+      "Toleriane Hydrating Gentle Cleanser",
+      "Toleriane Double Repair moisturizer",
+      "Cicaplast Balm B5 on dry flares",
+      "Anthelios Mineral SPF 50"
+    ],
+    "beats": [
+      "Gentle cleanse",
+      "Barrier lotion",
+      "Patch balm",
+      "Mineral SPF"
+    ]
+  },
   "best-paulas-choice-products-for-beginners": {
     "layout": "timeline",
     "theme": "mist",
     "eyebrow": "Brand guide",
     "title": "Best Paula's Choice products for beginners",
-    "subtitle": "Start with cleanse and moisturizer \u2014 then add 2% BHA a few nights a week.",
-    "cta": "See the picks \u2192",
+    "subtitle": "Start with cleanse and moisturizer — then add 2% BHA a few nights a week.",
+    "cta": "See the picks →",
     "timeline": [
       [
         "Cleanse",
@@ -752,7 +947,7 @@
       ],
       [
         "Add BHA",
-        "Skin Perfecting 2% BHA Liquid \u2014 start a few nights, not every night.",
+        "Skin Perfecting 2% BHA Liquid — start a few nights, not every night.",
         ""
       ],
       [
@@ -767,13 +962,13 @@
     "theme": "sage",
     "eyebrow": "Brand guide",
     "title": "Best COSRX products for acne",
-    "subtitle": "Low-pH cleanse and snail mucin support \u2014 pair with a leave-on treatment you already trust.",
+    "subtitle": "Low-pH cleanse and snail mucin support — pair with a leave-on treatment you already trust.",
     "list_label": "COSRX acne helpers",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "bullets": [
       "Low pH Good Morning Gel Cleanser",
       "Advanced Snail 96 Mucin Power Essence for hydration",
-      "Keep one leave-on acne treatment \u2014 do not stack everything",
+      "Keep one leave-on acne treatment — do not stack everything",
       "Body breakouts? See our bacne routine too"
     ],
     "beats": [
@@ -788,9 +983,9 @@
     "theme": "gold",
     "eyebrow": "Brand guide",
     "title": "Best Inkey List products for beginners",
-    "subtitle": "Clear labels, short ingredients \u2014 niacinamide, HA, vitamin C, then retinol eye cream later.",
+    "subtitle": "Clear labels, short ingredients — niacinamide, HA, vitamin C, then retinol eye cream later.",
     "list_label": "Inkey starter",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "groups": [
       {
         "label": "Day basics",
@@ -813,9 +1008,9 @@
     "theme": "rose",
     "eyebrow": "Brand guide",
     "title": "Best drugstore brands for sensitive skin",
-    "subtitle": "CeraVe, La Roche-Posay, Vanicream, and mineral SPF \u2014 fragrance-free first.",
+    "subtitle": "CeraVe, La Roche-Posay, Vanicream, and mineral SPF — fragrance-free first.",
     "list_label": "Sensitive drugstore map",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "groups": [
       {
         "label": "Cleanse and cream",
@@ -838,8 +1033,8 @@
     "theme": "sage",
     "eyebrow": "Body care",
     "title": "Keratosis pilaris routine",
-    "subtitle": "Gentle cleanse, leave-on lactic or SA moisturizer, then seal \u2014 not harsh scrubs.",
-    "cta": "Read the routine \u2192",
+    "subtitle": "Gentle cleanse, leave-on lactic or SA moisturizer, then seal — not harsh scrubs.",
+    "cta": "Read the routine →",
     "timeline": [
       [
         "Gentle wash",
@@ -870,7 +1065,7 @@
     "title": "Body and back acne routine",
     "subtitle": "Short-contact benzoyl peroxide wash, leave-on help, and fabric habits that matter.",
     "list_label": "Bacne plan",
-    "cta": "Read the routine \u2192",
+    "cta": "Read the routine →",
     "groups": [
       {
         "label": "Wash",
@@ -893,11 +1088,11 @@
     "theme": "mist",
     "eyebrow": "Body care",
     "title": "How to get rid of milia",
-    "subtitle": "Do not dig them out at home \u2014 gentle routine changes and when to see a dermatologist.",
+    "subtitle": "Do not dig them out at home — gentle routine changes and when to see a dermatologist.",
     "list_label": "Milia basics",
-    "cta": "Read the guide \u2192",
+    "cta": "Read the guide →",
     "bullets": [
-      "Tiny keratin cysts \u2014 not regular whiteheads to squeeze",
+      "Tiny keratin cysts — not regular whiteheads to squeeze",
       "Lighten heavy eye creams if they sit in the crease",
       "Optional gentle retinoid only if skin stays calm",
       "Dermatologist extraction is safer than DIY needles"
@@ -914,9 +1109,9 @@
     "theme": "rose",
     "eyebrow": "Body care",
     "title": "Perioral dermatitis routine",
-    "subtitle": "Simplify leave-ons around the mouth \u2014 this is not a DIY steroid situation.",
+    "subtitle": "Simplify leave-ons around the mouth — this is not a DIY steroid situation.",
     "list_label": "Calm the mouth zone",
-    "cta": "Read the guide \u2192",
+    "cta": "Read the guide →",
     "groups": [
       {
         "label": "Pause",
@@ -939,12 +1134,12 @@
     "theme": "gold",
     "eyebrow": "Body care",
     "title": "Rough elbows and knees",
-    "subtitle": "Soak, soft cloth, then urea or lactic cream \u2014 consistency beats pumice.",
-    "cta": "Read the guide \u2192",
+    "subtitle": "Soak, soft cloth, then urea or lactic cream — consistency beats pumice.",
+    "cta": "Read the guide →",
     "timeline": [
       [
         "Soften",
-        "Warm water and a soft cloth \u2014 not aggressive scrapers every day.",
+        "Warm water and a soft cloth — not aggressive scrapers every day.",
         ""
       ],
       [
@@ -969,15 +1164,15 @@
     "theme": "berry",
     "eyebrow": "Body care",
     "title": "Ingrown hairs and razor bumps",
-    "subtitle": "Shave with the grain, cool rinse, then gentle BHA \u2014 skip digging.",
+    "subtitle": "Shave with the grain, cool rinse, then gentle BHA — skip digging.",
     "list_label": "After-shave calm",
-    "cta": "Read the guide \u2192",
+    "cta": "Read the guide →",
     "groups": [
       {
         "label": "Shave smarter",
         "items": [
           "Sharp blade, with the grain",
-          "Cool rinse \u2014 no alcohol splash that burns"
+          "Cool rinse — no alcohol splash that burns"
         ]
       },
       {
@@ -994,11 +1189,11 @@
     "theme": "mist",
     "eyebrow": "Canada",
     "title": "Best sunscreens you can buy in Canada",
-    "subtitle": "DIN or NPN on the label \u2014 Health Canada limits which filters reach Canadian shelves.",
+    "subtitle": "DIN or NPN on the label — Health Canada limits which filters reach Canadian shelves.",
     "list_label": "Shop SPF in Canada",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "bullets": [
-      "Look for a DIN or NPN \u2014 not every US SPF is sold here",
+      "Look for a DIN or NPN — not every US SPF is sold here",
       "Mineral zinc/titanium or monograph chemical filters only",
       "Drugstore picks: CeraVe mineral, Anthelios, EltaMD",
       "Prefer Canadian pharmacies and Amazon.ca listings"
@@ -1017,7 +1212,7 @@
     "title": "Best drugstore skincare in Canada",
     "subtitle": "Pharmacy staples you can grab on Amazon.ca.",
     "list_label": "Canadian drugstore shelf",
-    "cta": "See the picks \u2192",
+    "cta": "See the picks →",
     "groups": [
       {
         "label": "Cleanse and cream",
@@ -1040,13 +1235,13 @@
     "theme": "gold",
     "eyebrow": "Canada",
     "title": "Canadian skincare brands",
-    "subtitle": "The Ordinary/DECIEM, Province Apothecary, Consonant \u2014 made-in-Canada vs ownership, clearly.",
+    "subtitle": "The Ordinary/DECIEM, Province Apothecary, Consonant — made-in-Canada vs ownership, clearly.",
     "list_label": "Brands to know",
-    "cta": "Read the guide \u2192",
+    "cta": "Read the guide →",
     "bullets": [
-      "The Ordinary \u2014 Toronto-made, Est\u00e9e Lauder\u2013owned",
-      "Province Apothecary \u2014 Toronto organic, Canadian-owned",
-      "Consonant \u2014 Toronto clean skincare, Canadian-owned",
+      "The Ordinary — Toronto-made, Estée Lauder–owned",
+      "Province Apothecary — Toronto organic, Canadian-owned",
+      "Consonant — Toronto clean skincare, Canadian-owned",
       "Decide if manufacturing or ownership matters more to you"
     ],
     "beats": [
@@ -1061,15 +1256,15 @@
     "theme": "berry",
     "eyebrow": "Budget",
     "title": "Skincare routine under $25",
-    "subtitle": "Cleanser plus one hero first \u2014 acne, dry, oily, and sensitive starts.",
+    "subtitle": "Cleanser plus one hero first — acne, dry, oily, and sensitive starts.",
     "list_label": "First $25",
-    "cta": "See the plan \u2192",
+    "cta": "See the plan →",
     "groups": [
       {
         "label": "Core buys",
         "items": [
           "CeraVe cleanser or Vanicream",
-          "The Ordinary niacinamide (~$6\u2013$7)"
+          "The Ordinary niacinamide (~$6–$7)"
         ]
       },
       {
@@ -1087,16 +1282,16 @@
     "eyebrow": "Budget",
     "title": "Skincare routine under $50",
     "subtitle": "Four steps with acne, dry, oily, and sensitive variants at drugstore prices.",
-    "cta": "See the plan \u2192",
+    "cta": "See the plan →",
     "timeline": [
       [
         "Cleanse",
-        "CeraVe Hydrating or Foaming \u2014 match your oil level.",
+        "CeraVe Hydrating or Foaming — match your oil level.",
         ""
       ],
       [
         "Treat",
-        "Niacinamide, BHA, or azelaic \u2014 one active, not three.",
+        "Niacinamide, BHA, or azelaic — one active, not three.",
         ""
       ],
       [
@@ -1120,7 +1315,7 @@
     "list_label": "What you get",
     "badge": "Free tool",
     "highlight": "expiry",
-    "cta": "Check a bottle \u2192",
+    "cta": "Check a bottle →",
     "art": "jar",
     "groups": [
       {
@@ -1142,7 +1337,7 @@
     "list_label": "Filter by",
     "badge": "Free tool",
     "highlight": "SPF",
-    "cta": "Find your SPF \u2192",
+    "cta": "Find your SPF →",
     "art": "sun",
     "groups": [
       {
@@ -1150,7 +1345,7 @@
         "items": [
           "Skin type and finish",
           "White cast risk and filter type",
-          "Tinted or not \u2014 US or Canada links"
+          "Tinted or not — US or Canada links"
         ]
       }
     ]
@@ -1164,7 +1359,7 @@
     "list_label": "What it shows",
     "badge": "Free tool",
     "highlight": "cost",
-    "cta": "Calculate cost \u2192",
+    "cta": "Calculate cost →",
     "art": "bottle",
     "beats": [
       "Enter price, size, and use frequency",
@@ -1178,69 +1373,69 @@
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long does sunscreen last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   },
   "how-long-does-vitamin-c-serum-last": {
     "layout": "checklist",
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long does vitamin C serum last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   },
   "how-long-does-retinol-last": {
     "layout": "checklist",
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long does retinol last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   },
   "how-long-does-moisturizer-last": {
     "layout": "checklist",
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long does moisturizer last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   },
   "how-long-does-cleanser-last": {
     "layout": "checklist",
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long does cleanser last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   },
   "how-long-does-face-oil-last": {
     "layout": "checklist",
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long does face oil last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   },
   "how-long-does-eye-cream-last": {
     "layout": "checklist",
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long does eye cream last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   },
   "how-long-does-hyaluronic-acid-serum-last": {
     "layout": "checklist",
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long does HA serum last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   },
   "how-long-does-exfoliating-acids-last": {
     "layout": "checklist",
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long do exfoliating acids last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   },
   "how-long-does-unopened-skincare-last": {
     "layout": "checklist",
     "theme": "mist",
     "eyebrow": "Shelf life",
     "title": "How long does unopened skincare last",
-    "cta": "Read the guide \u2192"
+    "cta": "Read the guide →"
   }
 }
