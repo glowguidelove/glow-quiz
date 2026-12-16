@@ -26,9 +26,7 @@ export const dupesBatch2: DupePage[] = [
     eyebrow: "Dupe",
     originalName: "Drunk Elephant Lala Retro Whipped Cream",
     intro:
-      "Drunk Elephant Lala Retro Whipped Cream is a prestige whipped moisturizer people buy for dry, depleted skin and a ceramide-forward story. This page compares richer creams that share a barrier job — not the same plant-oil blend or packaging. Find the original via Dermstore search ([search Dermstore](" +
-      dermstoreSearchLink("Drunk Elephant Lala Retro Whipped Cream") +
-      ")). Pair with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [skin barrier repair routine](/guides/skin-barrier-repair-routine). It is not medical advice.",
+      "Drunk Elephant Lala Retro Whipped Cream is a prestige whipped moisturizer people buy for dry, depleted skin and a ceramide-forward story. This page compares richer creams that share a barrier job — not the same plant-oil blend or packaging. Pair with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [skin barrier repair routine](/guides/skin-barrier-repair-routine). It is not medical advice.",
     sections: [
       {
         heading: "What the original is",
@@ -127,9 +125,7 @@ export const dupesBatch2: DupePage[] = [
     eyebrow: "Dupe",
     originalName: "Sol de Janeiro Brazilian Bum Bum Cream",
     intro:
-      "Sol de Janeiro Brazilian Bum Bum Cream is a cult body cream people buy for a cushiony texture and a signature gourmand scent as much as for skin feel. This page compares body moisturizers that share a rich cream job — not the same fragrance or marketing claims. Find the original via Dermstore search ([search Dermstore](" +
-      dermstoreSearchLink("Sol de Janeiro Brazilian Bum Bum Cream") +
-      ")). It is not a face treatment and not medical advice. For face barrier care, see [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
+      "Sol de Janeiro Brazilian Bum Bum Cream is a cult body cream people buy for a cushiony texture and a signature gourmand scent as much as for skin feel. This page compares body moisturizers that share a rich cream job — not the same fragrance or marketing claims. It is not a face treatment and not medical advice. For face barrier care, see [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
     sections: [
       {
         heading: "What the original is",
@@ -239,7 +235,7 @@ export const dupesBatch2: DupePage[] = [
         heading: "Cheaper alternatives",
         paragraphs: [
           "Aquaphor Lip Repair or plain Aquaphor ointment — best drugstore occlusive seal when fragrance is optional (widely available at pharmacies; search your usual retailer). Similar: overnight seal that reduces water loss. Different: ointment slip, not a scented jelly mask jar.",
-          `The Ordinary 100% Plant-Derived Squalane — best minimal oil seal for lips and dry patches ([shop on Amazon](${amazonUrl("B07PSKR85S")})). Similar: simple occlusive-leaning last step. Different: liquid oil, no Laneige jelly or scent.`,
+          `The Ordinary 100% Plant-Derived Squalane — best minimal oil seal for lips and dry patches ([shop on Amazon](${amazonUrl("B0719WNNK4")})). Similar: simple occlusive-leaning last step. Different: liquid oil, no Laneige jelly or scent.`,
           `CeraVe Moisturizing Cream — best when lips and perioral skin are both dry and you want ceramides nearby ([shop on Amazon](${amazonUrl("B087GNBPXT")})). Similar: rich moisture support. Different: face/body cream texture, not a dedicated lip mask.`,
         ],
       },
@@ -419,9 +415,7 @@ export const dupesBatch2: DupePage[] = [
     eyebrow: "Dupe",
     originalName: "Summer Fridays Jet Lag Mask",
     intro:
-      "Summer Fridays Jet Lag Mask is a popular hydrating cream-mask people use for dry, tired-looking skin after travel. This page compares richer moisturizers and mask-like creams that share a recovery texture — not the same formula. Find the original via Dermstore search ([search Dermstore](" +
-      dermstoreSearchLink("Summer Fridays Jet Lag Mask") +
-      ")). Pair with [post-holiday skin recovery](/guides/post-holiday-skin-recovery). It is not medical advice.",
+      "Summer Fridays Jet Lag Mask is a popular hydrating cream-mask people use for dry, tired-looking skin after travel. This page compares richer moisturizers and mask-like creams that share a recovery texture — not the same formula. Pair with [post-holiday skin recovery](/guides/post-holiday-skin-recovery). It is not medical advice.",
     sections: [
       {
         heading: "What the original is",
@@ -435,7 +429,7 @@ export const dupesBatch2: DupePage[] = [
         paragraphs: [
           `La Roche-Posay Toleriane Double Repair — best everyday recovery lotion with ceramides ([shop on Amazon](${amazonUrl("B01N9SPQHQ")})). Similar: calm daily moisture after stress weeks. Different: lotion moisturizer, not a marketed mask jar.`,
           `CeraVe Moisturizing Cream — best thick drugstore cream for post-travel dryness ([shop on Amazon](${amazonUrl("B087GNBPXT")})). Similar: sealing hydration. Different: denser pharmacy cream without the mask ritual.`,
-          `The Ordinary Hyaluronic Acid 2% + B5 under cream — best budget damp-skin hydration layer ([shop on Amazon](${amazonUrl("B01MYEZPC8")})). Similar: water-binding step before a seal. Different: serum, not a cream-mask.`,
+          `The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) under cream — best budget damp-skin hydration layer ([shop on Amazon](${amazonUrl("B01MYEZPC8")})). Similar: water-binding step before a seal. Different: serum, not a cream-mask.`,
         ],
       },
       {
@@ -516,9 +510,7 @@ export const dupesBatch2: DupePage[] = [
     eyebrow: "Dupe",
     originalName: "Glossier Futuredew",
     intro:
-      "Glossier Futuredew is an oil-serum hybrid people buy for a glassy, dewy finish more than for a high-percentage treatment active. This page compares glow finishes and niacinamide-leaning alternatives — not a perfect oil clone. Find the original via Dermstore search ([search Dermstore](" +
-      dermstoreSearchLink("Glossier Futuredew") +
-      ")). See [Glow Recipe Dew Drops dupe](/dupes/glow-recipe-dew-drops-dupe) for another glow-serum path. It is not medical advice.",
+      "Glossier Futuredew is an oil-serum hybrid people buy for a glassy, dewy finish more than for a high-percentage treatment active. This page compares glow finishes and niacinamide-leaning alternatives — not a perfect oil clone. See [Glow Recipe Dew Drops dupe](/dupes/glow-recipe-dew-drops-dupe) for another glow-serum path. It is not medical advice.",
     sections: [
       {
         heading: "What the original is",
@@ -532,7 +524,7 @@ export const dupesBatch2: DupePage[] = [
         paragraphs: [
           `Glow Recipe Watermelon Glow Niacinamide Dew Drops — best dewy emulsion when you want glow plus modest niacinamide ([shop on Glow Recipe](${DEW})). Similar: intentional dew finish. Different: emulsion vs oil-serum; fragrance and watermelon story.`,
           `The Ordinary Niacinamide 10% + Zinc 1% — best budget treatment serum if glow marketing is secondary ([shop on Amazon](${amazonUrl("B01MDTVZTZ")})). Similar: can support the look of pores/oil. Different: watery matte-leaning serum, not an oil highlighter.`,
-          `The Ordinary 100% Plant-Derived Squalane — best simple oil sheen for dry patches ([shop on Amazon](${amazonUrl("B07PSKR85S")})). Similar: last-step slip and soft shine. Different: single-ingredient oil, no Glossier hybrid formula.`,
+          `The Ordinary 100% Plant-Derived Squalane — best simple oil sheen for dry patches ([shop on Amazon](${amazonUrl("B0719WNNK4")})). Similar: last-step slip and soft shine. Different: single-ingredient oil, no Glossier hybrid formula.`,
         ],
       },
       {
@@ -629,7 +621,7 @@ export const dupesBatch2: DupePage[] = [
         paragraphs: [
           `CeraVe Skin Brightening Vitamin C Serum — best drugstore vitamin C direction with barrier-friendly extras ([shop on Amazon](${amazonUrl("B07PNCCLD2")})). Similar: daytime brightening serum habit. Different: not L-ascorbic + phloretin + ferulic in the SkinCeuticals system.`,
           `Paula's Choice C15 Brightening Booster — best mid-range vitamin C booster when you shop Paula's Choice ([shop Paula's Choice](${PC_C15})). Similar: active vitamin C step. Different: booster format and supporting ingredients; not Phloretin CF.`,
-          `The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% — best budget L-ascorbic experiment for beginners who accept a watery texture ([shop on Amazon](${amazonUrl("B09SGTWSSD")})). Similar: vitamin C family for the look of dullness. Different: lower prestige stability system; different supporting actives.`,
+          `The Ordinary Ascorbyl Glucoside Solution 12% — best budget vitamin C derivative for beginners who want a lighter water-based serum ([shop on Amazon](${amazonUrl("B074NNVLCM")})). Similar: vitamin C family for the look of dullness. Different: derivative form rather than pure L-ascorbic; different supporting actives.`,
         ],
       },
       {
@@ -710,9 +702,7 @@ export const dupesBatch2: DupePage[] = [
     eyebrow: "Dupe",
     originalName: "Kiehl's Ultra Facial Cream",
     intro:
-      "Kiehl's Ultra Facial Cream is a widely known daily moisturizer people buy for a balanced cream texture that suits many normal-to-dry faces. This page compares accessible creams that share an everyday moisture job — not an identical squalane formula. Find the original via Dermstore search ([search Dermstore](" +
-      dermstoreSearchLink("Kiehl's Ultra Facial Cream") +
-      ")). Pair with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin). It is not medical advice.",
+      "Kiehl's Ultra Facial Cream is a widely known daily moisturizer people buy for a balanced cream texture that suits many normal-to-dry faces. This page compares accessible creams that share an everyday moisture job — not an identical squalane formula. Pair with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin). It is not medical advice.",
     sections: [
       {
         heading: "What the original is",

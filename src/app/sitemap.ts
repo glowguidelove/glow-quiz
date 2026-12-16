@@ -13,7 +13,6 @@ import {
 import { routineProfiles } from "@/data/products";
 import { getAllIngredientGlossary } from "@/lib/ingredient-glossary";
 import { getAllSeoPairs } from "@/lib/ingredient-checker";
-import { allResultSlugs } from "@/lib/share-result";
 import { siteOrigin } from "@/lib/site";
 
 const BASE_URL = siteOrigin();
@@ -219,13 +218,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  const resultPages: MetadataRoute.Sitemap = allResultSlugs().map((slug) => ({
-    url: `${BASE_URL}/result/${slug}`,
-    lastModified: buildTime,
-    changeFrequency: "monthly" as const,
-    priority: 0.6,
-  }));
-
+  // /result/* share pages stay live for social sharing but are noindex and
+  // intentionally omitted from the sitemap (thin/near-duplicate templates).
   return [
     ...staticPages,
     ...toolPairPages,
@@ -233,6 +227,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...guidePages,
     ...dupePages,
     ...routinePages,
-    ...resultPages,
   ];
 }

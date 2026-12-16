@@ -70,7 +70,7 @@ const dryPicks: GuideShopProduct[] = [
   pick(
     "Hydrating serum",
     "The Ordinary",
-    "Hyaluronic Acid 2% + B5",
+    "Hyaluronic Acid 2% + B5 (with Ceramides)",
     "Budget damp-skin hydration that layers under cream.",
     TO_HA,
   ),
@@ -343,7 +343,7 @@ export const bestOf2026Guides: Guide[] = [
         heading: "Editor's picks, explained",
         paragraphs: [
           `Cleanser — Fresh Soy Makeup Removing Face Wash ([shop on Amazon](${FRESH_SOY})). Why: amino-acid cleanse that does not leave dry faces squeaky.`,
-          `Hydrating serum — The Ordinary Hyaluronic Acid 2% + B5 ([shop on Amazon](${TO_HA})). Why: damp-skin hydration that plays under richer cream. See [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin).`,
+          `Hydrating serum — The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([shop on Amazon](${TO_HA})). Why: damp-skin hydration that plays under richer cream. See [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin).`,
           `Treatment — Herbivore Bakuchiol Retinol Alternative Serum ([shop on Amazon](${BAKUCHIOL})). Why: overnight smoothing when retinol is too much. Compare [retinol vs bakuchiol](/guides/retinol-vs-bakuchiol).`,
           `Moisturizer — Drunk Elephant Protini Polypeptide Cream ([shop on Amazon](${PROTINI})). Why: peptide cream dry cheeks finish. Budget seal: CeraVe Moisturizing Cream ([shop on Amazon](${CERAVE_CREAM})).`,
           `SPF — Supergoop Unseen Sunscreen SPF 50 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why: clear daily SPF dry/makeup days finish. Alternate mineral path: CeraVe Hydrating Mineral SPF 30 ([shop on Amazon](${CERAVE_MINERAL})).`,

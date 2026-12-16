@@ -12,7 +12,7 @@ const CERAVE_PM = amazonUrl("B00365DABC");
 const COSRX_SNAIL = amazonUrl("B00PBX3L7K");
 const TO_NIACINAMIDE = amazonUrl("B01MDTVZTZ");
 const TO_HA = amazonUrl("B01MYEZPC8");
-const TO_SQUALANE = amazonUrl("B07PSKR85S");
+const TO_SQUALANE = amazonUrl("B0719WNNK4");
 const TO_BHA = amazonUrl("B09NGJ1PRP");
 const PC_BHA = cjPaulasChoiceUrl(
   "/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
@@ -180,10 +180,10 @@ export const worthItGuides: Guide[] = [
       "Snail secretion filtrate is marketed for hydration and the look of repair. The formula is mostly watery essence with supporting humectants — not a retinoid or acid treatment.",
     cons:
       "Texture can feel stringy. Results are comfort and hydration, not dramatic “glass skin” guarantees. Patch-test if you are new to snail mucin.",
-    cheaper: `Budget damp-skin hydration: The Ordinary Hyaluronic Acid 2% + B5 ([shop on Amazon](${TO_HA})). See [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin) and [best hydrating toner for dry skin](/guides/best-hydrating-toner-for-dry-skin).`,
+    cheaper: `Budget damp-skin hydration: The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([shop on Amazon](${TO_HA})). See [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin) and [best hydrating toner for dry skin](/guides/best-hydrating-toner-for-dry-skin).`,
     shop: [
       pick("Hero", "COSRX", "Advanced Snail 96 Mucin Power Essence", "Slippery essence under cream.", COSRX_SNAIL),
-      pick("Budget alt", "The Ordinary", "Hyaluronic Acid 2% + B5", "Plain damp-skin hydration.", TO_HA),
+      pick("Budget alt", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Plain damp-skin hydration.", TO_HA),
     ],
     relatedGuides: [
       { slug: "dry-skin-routine", label: "Dry skin routine" },

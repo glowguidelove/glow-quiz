@@ -13,7 +13,7 @@ const CERAVE_PM = amazonUrl("B00365DABC");
 const VANICREAM = amazonUrl("B00QY1XZ4W");
 const TO_HA = amazonUrl("B01MYEZPC8");
 const TO_NIACINAMIDE = amazonUrl("B01MDTVZTZ");
-const TO_SQUALANE = amazonUrl("B07PSKR85S");
+const TO_SQUALANE = amazonUrl("B0719WNNK4");
 const ELTAMD = amazonUrl("B002MSN3QQ");
 const ELTAMD_DERM = dermstoreSearchLink("EltaMD UV Clear SPF 46");
 const UNSEEN = rakutenSupergoopUrl(
@@ -58,7 +58,7 @@ export const situationGuides: Guide[] = [
           `Switch to a gentle, low-foam cleanser: CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) or Vanicream Gentle Facial Cleanser ([Amazon](${VANICREAM})).`,
           "Keep showers lukewarm and short on the face. Hot water plus hard water is a fast path to tightness.",
           `Moisturize on damp skin within a minute. CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) or CeraVe PM ([Amazon](${CERAVE_PM})) are straightforward sealers.`,
-          `A hydrating serum on damp skin can help before cream — The Ordinary Hyaluronic Acid 2% + B5 ([Amazon](${TO_HA})).`,
+          `A hydrating serum on damp skin can help before cream — The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([Amazon](${TO_HA})).`,
           "Pause strong acids and retinoids until the tight feeling settles, then reintroduce with the [ingredient checker](/tools/ingredient-checker).",
         ],
       },
@@ -817,7 +817,7 @@ export const situationGuides: Guide[] = [
         paragraphs: [
           `Switch to a gentle cleanse: CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) or Vanicream ([Amazon](${VANICREAM})). Rinse thoroughly around the nostrils.`,
           `On damp skin, press a richer cream into the flaky zone — CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) or La Roche-Posay Toleriane Double Repair ([Amazon](${LRP_TOLERIANE})). Spot-seal angry patches with Cicaplast Balm B5 ([Amazon](${LRP_CICAPLAST})).`,
-          `Optional hydrating serum on damp skin before cream once stinging eases: The Ordinary Hyaluronic Acid 2% + B5 ([Amazon](${TO_HA})).`,
+          `Optional hydrating serum on damp skin before cream once stinging eases: The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([Amazon](${TO_HA})).`,
           "Pause retinoids, BHA, and glycolic on the flaky zone until the skin feels smooth for several days. Congestion can wait; cracks cannot.",
         ],
       },

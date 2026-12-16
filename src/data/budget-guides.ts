@@ -103,7 +103,7 @@ export const budgetGuides: Guide[] = [
         heading: "Dry skin (under $25 start)",
         paragraphs: [
           `${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)}.`,
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)} on damp skin, or jump straight to ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} if cream is the only gap.`,
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} on damp skin, or jump straight to ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} if cream is the only gap.`,
           "More dry-skin structure: [dry skin routine](/guides/dry-skin-routine) and [best CeraVe for dry skin](/guides/best-cerave-products-for-dry-skin).",
         ],
       },
@@ -241,7 +241,7 @@ export const budgetGuides: Guide[] = [
       {
         heading: "Dry skin variant",
         paragraphs: [
-          `${shopLine("CeraVe Hydrating Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)} → optional ${shopLine("Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)} → ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} → mineral SPF.`,
+          `${shopLine("CeraVe Hydrating Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)} → optional ${shopLine("Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} → ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} → mineral SPF.`,
           `If you have room for one night treatment, ${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} a few nights a week (about CAD $25–$26 on Amazon.ca as of Dec 2026).`,
           "See [dry skin routine](/guides/dry-skin-routine) and [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin).",
         ],
