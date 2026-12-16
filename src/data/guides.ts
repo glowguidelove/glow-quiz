@@ -250,17 +250,88 @@ const guidesRaw: Guide[] = [
     slug: "dry-skin-routine",
     title: "A skincare routine for dry, tight skin",
     description:
-      "How to stop the tight feeling after washing, and which steps actually hold water in dry skin.",
+      "How to stop the tight feeling after washing, and which steps actually hold water in dry skin — with an AM/PM plan, product direction, and FAQs.",
     eyebrow: "Dry skin",
     intro:
-      "Dry skin is usually a barrier problem. Foaming cleansers and skipping moisturizer make it worse. The routine that helps is boring: a milky cleanser, a hydrating serum, a cream that seals water in, and sunscreen that is not a matte alcohol spray. If your cream shortlist is CeraVe versus La Roche-Posay, use the CeraVe vs La Roche-Posay moisturizer comparison before you buy both. For a wider cream shortlist, see [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin). Track open jars in the [expiry checker](/tools/expiry-checker) — creams and oils age; see [how long does moisturizer last](/guides/how-long-does-moisturizer-last) and [how long does face oil last](/guides/how-long-does-face-oil-last).",
+      "Dry skin on GlowGuide is a barrier problem first: water leaves faster than your cream can keep up, and foaming washes or skipped moisturizer make the tightness louder by noon. The routine that helps is deliberately boring — a milky cleanser, hydration on damp skin, a cream that seals, and a sunscreen that is not a matte alcohol spray. If your cream shortlist is CeraVe versus La Roche-Posay, use the [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer) comparison before you buy both. For a wider cream shortlist, see [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin). Track open jars in the [expiry checker](/tools/expiry-checker) — creams and oils age; see [how long does moisturizer last](/guides/how-long-does-moisturizer-last) and [how long does face oil last](/guides/how-long-does-face-oil-last). This is shopping and routine education, not a diagnosis for eczema or dermatitis.",
     sections: [
       {
-        heading: "Morning and night",
+        heading: "What dry skin is actually asking for",
         paragraphs: [
-          "Cleanse once at night to remove sunscreen and the day. In the morning, a water rinse is enough for many people with dry skin. Pat dry. Do not rub until the face feels squeaky.",
-          "Put a hydrating serum on damp skin, then a cream. Hyaluronic acid is the usual hydrating serum, and it works best when applied to damp skin. If you use a retinoid or vitamin C, that goes before the cream, at the time of day that product is meant for. Retinoids are a night step. Start twice a week.",
-          "If cheeks flake, the first thing to change is the cleanser, not to add another acid. In cold months, a winter-focused dry-skin routine with richer cream usually helps before any new active.",
+          "Tightness after washing, flaky patches on the cheeks, makeup that catches on dry spots, and a face that feels comfortable only right after cream are classic dry-skin signals. Oiliness in the T-zone with bone-dry cheeks is combination — see the [combination skin routine](/guides/combination-skin-routine) instead of forcing a heavy cream everywhere. Shine with tightness can be dehydrated oily skin; that face still needs water-holding steps, just in lighter textures.",
+          "Most dry faces improve when you stop stripping and start sealing. Humectants (glycerin, hyaluronic acid) pull water in. Occlusives and lipids (ceramides, cholesterol, richer creams, some oils) slow water leaving. A routine with only watery gels and no cream often feels good for ten minutes, then tight again. Cold air, indoor heat, and hard water accelerate that cycle — see [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments) when radiators are the villain.",
+        ],
+      },
+      {
+        heading: "AM / PM dry-skin routine",
+        paragraphs: [
+          "Keep mornings short so you actually leave the house with SPF on. Nights do the repair work. Retinoids and strong acids wait until the barrier feels boringly calm — then start twice a week, not every night. Order still follows [skincare routine order](/guides/skincare-routine-order): thin to thick, sunscreen last in the morning.",
+        ],
+        table: {
+          caption:
+            "Sample dry-skin schedule. Morning rinse is fine for many people; use a full cleanse if you wake oily or wore heavy night cream.",
+          headers: ["Step", "Morning", "Night", "Notes"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Water rinse or milky cleanser",
+              "Milky / cream cleanser once",
+              "Skip squeaky foams while cheeks flake",
+            ],
+            [
+              "2. Hydrate",
+              "HA or glycerin serum on damp skin",
+              "Same, or a richer essence",
+              "Damp skin first — bone-dry HA can feel tight",
+            ],
+            [
+              "3. Treat (optional)",
+              "Vitamin C only if already tolerated",
+              "Retinoid 2 nights/week when calm",
+              "Do not stack new actives in one week",
+            ],
+            [
+              "4. Moisturize",
+              "Ceramide cream",
+              "Richer cream; optional thin oil seal",
+              "Cream matters more than a fifth serum",
+            ],
+            [
+              "5. SPF",
+              "Hydrating or mineral SPF 30+",
+              "—",
+              "Matte alcohol sprays often sting dry faces",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Product direction that holds water",
+        paragraphs: [
+          "Cleanser: CeraVe Hydrating Facial Cleanser is a verified non-foaming drugstore wash many dry faces tolerate ([shop on Amazon](https://www.amazon.com/dp/B01MSSDEPK?tag=glowguidelove-20)). If you prefer a classic milky wash, Cetaphil Gentle Skin Cleanser is another widely available option ([shop on Amazon](https://www.amazon.com/dp/B0014CQ90I?tag=glowguidelove-20)). Lukewarm water and patting dry beat hot water and towel scrubbing. Cleanser shopping detail: [best cleanser for dry skin](/guides/best-cleanser-for-dry-skin).",
+          "Hydration: The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) is a budget damp-skin serum ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)). Apply on a slightly wet face, then cream within a minute. Details: [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). A hydrating toner can sit here if you like that texture — see [best hydrating toner for dry skin](/guides/best-hydrating-toner-for-dry-skin).",
+          "Cream: CeraVe Moisturizing Cream is a thick ceramide jar for dry cheeks and winter ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)). La Roche-Posay Toleriane Double Repair is a lotion-cream alternative if you want a lighter jar feel — compare in the moisturizer guide above. Brand cluster: [best CeraVe for dry skin](/guides/best-cerave-products-for-dry-skin). SPF: CeraVe Hydrating Mineral Sunscreen SPF 30 suits many dry, reactive faces ([shop on Amazon](https://www.amazon.com/dp/B07KL5K96X?tag=glowguidelove-20)); for finish shopping see [best sunscreen for dry skin](/guides/best-sunscreen-for-dry-skin).",
+        ],
+      },
+      {
+        heading: "Season shifts and when cream is not enough",
+        paragraphs: [
+          "In cold months, a [winter skincare routine for dry skin](/guides/winter-skincare-routine-for-dry-skin) with richer cream usually helps before any new active. Heated apartments pull moisture overnight — a slightly heavier night cream often beats buying a new serum. If lips crack, treat them as their own problem rather than rubbing face cream into them all day — see [how to heal chapped lips in winter](/guides/how-to-heal-chapped-lips-in-winter) when that is the loudest complaint.",
+          "Cracking, weeping, persistent rash, or suspected eczema flares need a clinician. GlowGuide can match over-the-counter cleanser and cream direction. It cannot prescribe topical steroids or diagnose dermatitis. If tightness started suddenly with other symptoms, get in-person advice instead of adding oils.",
+        ],
+      },
+      {
+        heading: "Mistakes that keep dry skin stuck",
+        paragraphs: [
+          "Exfoliating flakes away. If cheeks are peeling, the first change is the cleanser and cream — not a glycolic toner. Acids and retinoids on a broken barrier deepen tightness and can leave irritated marks.",
+          "Using hyaluronic acid alone in a dry room without a cream seal can leave the face feeling tighter. Pair humectants with a moisturizer every time. Skipping SPF because mineral formulas feel chalky trades short-term comfort for long-term pigment and barrier stress; pick a hydrating or tinted mineral and wear it.",
+          "Adding three new nourishing oils, essences, and sleeping packs in one weekend makes it impossible to tell what stings. Add one product, give it a week, then decide. Take the [quiz](/quiz) if you want a full matched dry-skin stack instead of guessing bottle order.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use US tag glowguidelove-20 (Amazon.ca glowguidelo0a-20 when a CA helper link is used). We may earn a commission; the price you pay stays the same.",
         ],
       },
     ],
@@ -309,35 +380,96 @@ const guidesRaw: Guide[] = [
       {
         question: "Does hyaluronic acid work on dry skin?",
         answer:
-          "It works best on damp skin under a cream that seals water in. Used alone on a bone-dry face, it can feel tight.",
+          "It works best on damp skin under a cream that seals water in. Used alone on a bone-dry face in dry air, it can feel tight.",
       },
       {
         question: "What should I change first if my cheeks flake?",
         answer:
           "Swap the cleanser before adding another acid. A milky wash plus a richer cream usually helps more than a new exfoliant.",
       },
-      {
-        question: "Is this a treatment plan for eczema?",
-        answer:
-          "No. Cracking, persistent rash, or eczema flares need a clinician. This guide is general routine order, not medical care.",
-      },
     ],
   },
+
   {
     slug: "sensitive-skin-routine",
     title: "A skincare routine for skin that reacts easily",
     description:
-      "A short routine for redness and stingy products, built around mineral sunscreen and one calming active.",
+      "A short GlowGuide routine for redness and stingy products — mineral sunscreen, one calming step, patch testing, and an AM/PM table.",
     eyebrow: "Sensitive skin",
     intro:
-      "Reactive skin does better with fewer products, not a longer list of soothing serums. Fragrance, essential oils, and strong acids are the usual triggers. Start with a cleanser that does not foam hard, a simple moisturizer, and a mineral sunscreen. For a full no-perfume shelf map, see the [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). For wash shopping, see [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin).",
+      "Reactive skin on GlowGuide does better with fewer products, not a longer list of soothing serums stacked on top of each other. Fragrance, essential oils, menthol tingles, and strong acids are the usual triggers. Start with a cleanser that does not foam hard, a simple moisturizer, and a mineral sunscreen you will actually wear. For a full no-perfume shelf map, see the [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). For wash shopping, see [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin). Mid-flare, pause actives and follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin) before you shop again. This page is general routine education — not a rosacea or allergy diagnosis.",
     sections: [
       {
-        heading: "How to add anything new",
+        heading: "Sensitive vs “my acid burned once”",
         paragraphs: [
-          "Add one new product at a time and give it a week. If you add three things on Monday, you will not know which one caused the flush on Thursday. When in doubt, patch test first. Mid-flare, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin) before adding anything new.",
-          "Niacinamide at a modest strength is a reasonable first treatment for redness — or compare [centella vs niacinamide for redness](/guides/centella-vs-niacinamide-for-redness) if you want a soothing ampoule path. Strong retinoids, high-percentage vitamin C, and physical scrubs can wait. If your skin is very reactive, a ceramide moisturizer can help rebuild your barrier before you add any actives.",
-          "Mineral sunscreens (zinc oxide, titanium dioxide) are the safer default if chemical filters sting. A white cast is annoying. A broken barrier is worse.",
+          "True reactive skin flushes, stings, or turns blotchy with products most people shrug off — including fragrance, high-foam cleansers, and alcohol-heavy toners. A one-time peel from starting retinol too fast is irritation from an active, not the same as a face that never tolerates more than three bottles. If you only react to strong actives, you may still build a retinoid later; if water burns, you need barrier quiet time first.",
+          "Rosacea-prone redness, perioral flares, and contact allergy can look similar to sensitive shopping language. Persistent burning, eye-area swelling, or a rash that spreads needs a clinician. For mouth-area specific patterns, see [perioral dermatitis routine](/guides/perioral-dermatitis-routine). Scarf and mask friction is another common flare source — see [scarf and mask irritation](/guides/scarf-and-mask-irritation).",
+        ],
+      },
+      {
+        heading: "AM / PM calm routine",
+        paragraphs: [
+          "The goal of month one is boredom: cleanse, moisturize, SPF, and maybe one gentle treatment after a quiet week. Niacinamide at a modest strength is a reasonable first leave-on for redness for many people — or compare [centella vs niacinamide for redness](/guides/centella-vs-niacinamide-for-redness) if you want a soothing ampoule path. Ceramide moisturizers help rebuild before you add actives.",
+        ],
+        table: {
+          caption:
+            "Keep the table short on purpose. Empty treatment slots mean skip — do not fill them with extra soothing serums in week one.",
+          headers: ["Step", "Morning", "Night", "When to add later"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cream / milky wash or rinse",
+              "Gentle cleanser once",
+              "Second cleanse only if SPF or makeup remains",
+            ],
+            [
+              "2. Treat",
+              "Optional low-strength niacinamide if calm",
+              "None, or same niacinamide",
+              "Retinoid / strong vitamin C after 2–4 quiet weeks",
+            ],
+            [
+              "3. Moisturize",
+              "Fragrance-free ceramide cream",
+              "Same cream; slightly more if tight",
+              "Occlusive seal only if still dry",
+            ],
+            [
+              "4. SPF",
+              "Mineral SPF 30+ (zinc / titanium)",
+              "—",
+              "Tinted mineral if white cast bothers you",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How to add anything new without a flush week",
+        paragraphs: [
+          "Patch test on the jaw or behind the ear for a few nights before a full-face debut — see [how to patch test skincare](/guides/how-to-patch-test-skincare). Add one new product at a time and give it about a week. Three new bottles on Monday means you cannot tell which one caused Thursday’s flush.",
+          "Vanicream Gentle Facial Cleanser ([shop on Amazon](https://www.amazon.com/dp/B00QY1XZ4W?tag=glowguidelove-20)) and La Roche-Posay Toleriane Hydrating Gentle Cleanser ([shop on Amazon](https://www.amazon.com/dp/B01N7T7JKJ?tag=glowguidelove-20)) are fragrance-aware washes many reactive faces try. CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)) or a Toleriane moisturizer covers the cream step — see [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin) for a brand cluster map and [best ceramide moisturizer for sensitive skin](/guides/best-ceramide-moisturizer-for-sensitive-skin) for cream shopping.",
+          "Mineral sunscreens (zinc oxide, titanium dioxide) are the safer default if chemical filters sting. EltaMD UV Physical SPF 41 is a tinted mineral option many reactive faces use ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)). A white cast is annoying. A broken barrier is worse. Compare filter types in [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin) and [best mineral sunscreen for sensitive skin](/guides/best-mineral-sunscreen-for-sensitive-skin).",
+        ],
+      },
+      {
+        heading: "What to leave on the shelf for now",
+        paragraphs: [
+          "Physical scrubs, peel pads every night, high-percentage L-ascorbic acid, fragrance-heavy calming oils, and stacking retinoid plus BHA in week one are common setbacks. Strong actives can wait until a short, calm routine feels comfortable for two weeks straight.",
+          "If you are pregnant or trying to conceive, skip retinoids entirely and use clinician-approved options — see [pregnancy-safe skincare routine](/guides/pregnancy-safe-skincare-routine). Affiliate shopping pages cannot replace prenatal medical advice. Take the [quiz](/quiz) when you want a matched short stack instead of improvising from a ten-step video.",
+        ],
+      },
+            {
+        heading: "Trigger audit outside the bathroom shelf",
+        paragraphs: [
+          "Towels, pillowcases, fragrance laundry detergent, and harsh office wipes can keep a “sensitive skincare” problem alive even when the cleanser is perfect. Change one household factor at a time the same way you patch test leave-ons. Lukewarm water beats hot showers aimed at the face.",
+          "Hard water and mineral buildup can leave faces feeling tight and reactive after washing — see [skincare for hard water](/guides/skincare-for-hard-water) if that matches your apartment. Winter radiators pull water overnight; a slightly richer cream may fix what a new centella ampoule cannot. Travel mini kits with fragrance samples are a common flare after trips.",
+          "If you need actives later for acne or pigment, reintroduce them only after two calm weeks, starting every third night. The [skin barrier repair routine](/guides/skin-barrier-repair-routine) is the better temporary page when stinging is the main symptom. GlowGuide shopping pages are not a substitute for patch testing ordered by a clinician when contact allergy is suspected.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use US tag glowguidelove-20 (Amazon.ca glowguidelo0a-20 when a CA helper link is used). Dermstore Rakuten links may also earn commissions. The price you pay stays the same.",
         ],
       },
     ],
@@ -387,28 +519,89 @@ const guidesRaw: Guide[] = [
         answer:
           "Usually not. Strong retinoids, high-percentage vitamin C, and physical scrubs can wait until a short, calm routine feels comfortable.",
       },
-      {
-        question: "Is this medical advice for rosacea?",
-        answer:
-          "No. Persistent facial redness, burning, or flares that do not settle need a clinician. This is a short general routine outline.",
-      },
     ],
   },
+
   {
     slug: "dark-spots-routine",
     title: "A skincare routine for dark spots",
     description:
-      "Why sunscreen does more for dark spots than another brightening serum, and a routine that uses both.",
+      "Why sunscreen does more for dark spots than another brightening serum — GlowGuide AM/PM plan, pigment ingredient forks, and realistic timelines.",
     eyebrow: "Dark spots",
     intro:
-      "Dark spots fade slowly, and they come back if the skin keeps getting UV. A brightening serum without daily sunscreen is how people spend a year seeing no change. The routine is sunscreen every morning, a pigment-focused serum, and patience measured in weeks. Stubborn mask-like patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home). Pits are not the same as flat color marks — see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks).",
+      "Dark spots fade slowly on GlowGuide timelines, and they come back if the skin keeps getting UV. A brightening serum without daily sunscreen is how people spend a year seeing no change. The useful routine is sunscreen every morning, one pigment-focused serum, and patience measured in weeks — not a five-acid shelf. Stubborn mask-like patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home). Pits are not the same as flat color marks — see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks). For leftover acne color specifically, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
     sections: [
       {
-        heading: "What actually moves the needle",
+        heading: "Name the mark before you buy the serum",
         paragraphs: [
-          "Wear a broad-spectrum SPF 30 or higher on the face every day you go outside, including cloudy days and errands. Reapply if you are outside for hours. This is the step that keeps new spots from forming while older ones fade. When pigment is the main goal, see the [best sunscreen for dark spots](/guides/best-sunscreen-for-dark-spots). For marks left after pimples, a focused plan for acne dark spots adds patience and one brightening step on top of SPF.",
-          "Ingredients with a track record for uneven tone include vitamin C, azelaic acid, and alpha arbutin — compare [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin) if you are choosing a pigment serum fork. Use one, not all three at full strength on night one. If you are adding vitamin C, drugstore options can work if they use a stable form in protective packaging. For the arbutin versus tranexamic fork, see tranexamic acid vs alpha arbutin. Daily SPF habits are covered in best sunscreen for dark spots.",
-          "Spots that are new, irregular, or changing shape should be looked at by a dermatologist before you try to bleach them at home.",
+          "Post-inflammatory hyperpigmentation (PIH) is the flat brown, purple, or gray mark left after a pimple, pick, or rash. Sun spots are discrete brown patches from cumulative UV. Melasma often looks like symmetric cheek, forehead, or upper-lip patches that flare with sun, heat, and hormones. Shopping language collapses all three into dark spots, but the pacing and expectations differ.",
+          "PIH often softens over weeks to a few months with consistent SPF and one well-tolerated treatment. Sun spots move slower. Melasma can improve, stall, or rebound with seasons — judge progress with monthly photos in the same light. Spots that are new, irregular, or changing shape should be looked at by a dermatologist before you try to bleach them at home.",
+        ],
+      },
+      {
+        heading: "AM / PM dark-spot routine",
+        paragraphs: [
+          "Sunscreen is the non-negotiable morning step. Pick one leave-on pigment treatment for the first month — a vitamin C derivative, azelaic acid, alpha arbutin, or a modest niacinamide — not all of them at full strength on night one. Compare forks in [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin) and [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c).",
+        ],
+        table: {
+          caption:
+            "Sample pigment schedule. SPF every morning matters more than adding a second brightening bottle.",
+          headers: ["Step", "Morning", "Night", "Notes"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cleanser or rinse",
+              "Gentle cleanser",
+              "Avoid scrubbing marks",
+            ],
+            [
+              "2. Treat",
+              "Vitamin C derivative or arbutin (pick one)",
+              "Azelaic or arbutin (pick one)",
+              "One primary treatment in month one",
+            ],
+            [
+              "3. Moisturize",
+              "Light cream",
+              "Cream; richer if dry",
+              "Irritation can deepen PIH — keep barrier fed",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+; reapply outdoors",
+              "—",
+              "See best sunscreen for dark spots",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Ingredients and bottles with a track record",
+        paragraphs: [
+          "When pigment is the main goal, see [best sunscreen for dark spots](/guides/best-sunscreen-for-dark-spots) and wear SPF 30+ every day you go outside — cloudy days and errands included. Reapply if you are outside for hours. Hats and shade help melasma more than another acidic toner. EltaMD UV Clear Broad-Spectrum SPF 46 is a daytime finish many acne-prone and pigment-focused faces already tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
+          "The Ordinary Alpha Arbutin 2% + HA is a watery everyday tone serum ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). The Ordinary Azelaic Acid Suspension 10% ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) suits PIH with leftover bumps. The Ordinary Ascorbyl Glucoside Solution 12% ([shop on Amazon](https://www.amazon.com/dp/B074NNVLCM?tag=glowguidelove-20)) is a morning vitamin C derivative under cream and SPF. Brand map: [best The Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). Wider serum shopping: [best serum for dark spots](/guides/best-serum-for-dark-spots).",
+          "Niacinamide can support oil and tone for some people as a supporting step — see [is The Ordinary niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it) and the [niacinamide routine](/guides/niacinamide-routine) — but it is not a melasma cure. Drugstore vitamin C context lives in [best drugstore vitamin C serum](/guides/best-drugstore-vitamin-c-serum).",
+        ],
+      },
+      {
+        heading: "What makes marks worse",
+        paragraphs: [
+          "Picking, harsh scrubs, and stacking glycolic plus retinoid plus strong vitamin C in the same week can inflame skin and deepen PIH, especially on deeper skin tones. Irritation is not a sign the serum is working.",
+          "Skipping sunscreen undoes months of serum work. Heat and visible light can aggravate melasma for some people — tinted or mineral SPF habits often help more than peel-every-night challenges. Lemon juice and unverified brightening kits are common setbacks. Take the [quiz](/quiz) if you want SPF and a single treatment matched together instead of buying three brightening bottles at once.",
+        ],
+      },
+            {
+        heading: "Realistic photo checks and clinician handoffs",
+        paragraphs: [
+          "Take a face photo once a month in the same bathroom light instead of checking marks under different bulbs every morning. PIH often softens gradually; day-to-day mirror anxiety makes steady routines feel like failures. If a mark is new, asymmetric, itching persistently, bleeding, or changing border, pause brightening experiments and get a dermatology visit.",
+          "Prescription options such as hydroquinone regimens, certain retinoids, and in-office procedures sit outside this shopping guide. GlowGuide can help you wear SPF and pick one over-the-counter leave-on. It cannot supervise melasma that rebounds every summer or deep dermal pigment that never budged with arbutin. When home care only stings after eight to twelve careful weeks, that is a handoff signal — not a cue to buy a fifth serum.",
+          "Makeup and tinted SPF can camouflage while treatment works. Camouflage is not failure. Just keep the base non-comedogenic if you also break out, and remove it gently at night so you are not scrubbing pigmented areas raw. Internal links for leftover acne color and scar shape remain useful when you are unsure what you are treating.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use US tag glowguidelove-20 (Amazon.ca glowguidelo0a-20 when a CA helper link is used). We may earn a commission; the price you pay stays the same.",
         ],
       },
     ],
@@ -437,24 +630,106 @@ const guidesRaw: Guide[] = [
       { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
       { slug: "is-la-roche-posay-toleriane-worth-it", label: "Is La Roche-Posay Toleriane worth it?" },
       { slug: "skincare-routine-in-your-40s", label: "Skincare routine in your 40s" },
-
+    ],
+    faqs: [
+      {
+        question: "Can a brightening serum work without sunscreen?",
+        answer:
+          "Rarely for long. UV keeps driving new pigment while you try to fade old marks. Broad-spectrum SPF 30+ every morning is the step that protects progress.",
+      },
+      {
+        question: "How long until dark spots look better?",
+        answer:
+          "Flat PIH often softens over weeks to a few months with steady SPF and one treatment. Sun spots and melasma move slower and may need a clinician for stubborn patches.",
+      },
+      {
+        question: "Should I use vitamin C, azelaic acid, and arbutin together on day one?",
+        answer:
+          "No. Pick one primary leave-on for the first month. Stacking everything raises irritation risk, and irritation can deepen marks.",
+      },
     ],
   },
+
   {
     slug: "oily-skin-routine",
     title: "A skincare routine for oily skin",
     description:
-      "How to cut midday shine without stripping your face, using a cleanser, niacinamide, a light moisturizer, and sunscreen.",
+      "How to cut midday shine without stripping your face — GlowGuide AM/PM plan with niacinamide, light moisturizer, optional BHA, and wearable SPF.",
     eyebrow: "Oily skin",
     intro:
-      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. Match finish with the [sunscreen finder](/tools/sunscreen-finder), and keep leave-on acids current via [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last). For moisturizer shopping alone, see the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin). For zone habits, see [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). For serum focus, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). Congestion shoppers can also read [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).",
+      "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The GlowGuide routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. Match finish with the [sunscreen finder](/tools/sunscreen-finder), and keep leave-on acids current via [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last). For moisturizer shopping alone, see the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin). For zone habits, see [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). For serum focus, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores).",
     sections: [
       {
-        heading: "Morning and night",
+        heading: "Shine, dehydration, and breakouts are not the same job",
         paragraphs: [
-          "Morning: cleanse, apply niacinamide if pores and shine are the complaint, then an oil-free moisturizer and sunscreen. Skipping moisturizer does not make you less oily. It makes the skin feel tight, and a lot of people then blot and pile on powder. If your skin is oily and also feels tight, that is dehydrated oily skin, not just oily skin.",
-          "Night: cleanse again. If you also get clogged pores, use a salicylic acid treatment a few nights a week instead of every night. If you only get shine and almost no breakouts, niacinamide is enough and you can skip the acid.",
-          "Blotting papers are fine. Apricot scrub is not. The grit does not reach oil inside the pore, and it leaves the surface irritated.",
+          "Midday gloss with almost no breakouts is mostly a sebum and finish problem. Congested pores and blackheads ask for a leave-on BHA a few nights a week. Inflamed pimples may need a different acne plan — see the [acne skincare routine](/guides/acne-skincare-routine) — rather than scrubbing harder. Shine with tightness after washing is often dehydrated oily skin: the surface looks greasy while the barrier is thirsty.",
+          "Stripping cleansers and skipping moisturizer commonly backfire. Skin feels tight by noon, then oilier by afternoon as you blot and pile on powder. A gel cream plus blotting papers beats apricot scrub every time. Congestion shoppers can also read [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).",
+        ],
+      },
+      {
+        heading: "AM / PM oily-skin routine",
+        paragraphs: [
+          "Mornings prioritize oil control and SPF you will wear. Nights do the pore work if you need it. Do not run BHA and a strong retinoid on the same night while you are still learning tolerance.",
+        ],
+        table: {
+          caption:
+            "Sample oily-skin schedule. If you only get shine with almost no clogs, you can skip BHA nights entirely.",
+          headers: ["Step", "Morning", "Night (most days)", "BHA nights"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle foam or gel cleanser",
+              "Same cleanser",
+              "Same cleanser",
+            ],
+            [
+              "2. Treat",
+              "Niacinamide serum",
+              "Niacinamide or nothing",
+              "Salicylic acid leave-on",
+            ],
+            [
+              "3. Moisturize",
+              "Oil-free gel cream",
+              "Oil-free gel cream",
+              "Oil-free gel cream after BHA dries",
+            ],
+            [
+              "4. SPF",
+              "Lightweight facial SPF 30+",
+              "—",
+              "—",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Product direction for shine without squeak",
+        paragraphs: [
+          "Cleanser: CeraVe Foaming Facial Cleanser is a verified drugstore wash for oily, acne-prone skin ([shop on Amazon](https://www.amazon.com/dp/B00NQ3463K?tag=glowguidelove-20)). La Roche-Posay Effaclar Purifying Foaming Gel is another gel option ([shop on Amazon](https://www.amazon.com/dp/B002P3L99G?tag=glowguidelove-20)). Stop if your face feels tight and shiny later — that is a cue to gentler wash, not more foam.",
+          "Serum: The Ordinary Niacinamide 10% + Zinc 1% is the budget daily step for pores and shine ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Full niacinamide pacing lives in the [niacinamide routine](/guides/niacinamide-routine). For clogs, Paula's Choice 2% BHA Liquid Exfoliant a few nights a week is a common leave-on ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fskin-perfecting-2pct-bha-liquid-exfoliant%2F201.html); [also on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)).",
+          "Moisturizer and SPF: CeraVe PM Facial Moisturizing Lotion ([shop on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)) or Neutrogena Hydro Boost Water Gel ([shop on Amazon](https://www.amazon.com/dp/B00NR1YQHM?tag=glowguidelove-20)) keep the barrier fed without a heavy film. EltaMD UV Clear SPF 46 ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)) and Supergoop Unseen SPF 50 are frequent oily-face finishes — see [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin) and [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin).",
+        ],
+      },
+      {
+        heading: "Habits that make oily skin worse",
+        paragraphs: [
+          "Hot water, washcloth scrubbing, and twice-daily clay masks leave the surface irritated and often shinier. Blotting papers are fine; crushed apricot kernels are not. The grit does not reach oil inside the pore.",
+          "Humid weather can change how much moisturizer you need midday — see [skincare routine for humid weather](/guides/skincare-routine-for-humid-weather) — but skipping SPF is still a bad trade. If breakouts dominate over shine, shift toward the acne routine rather than adding more mattifiers. Take the [quiz](/quiz) for a matched oily or oily-acne stack.",
+        ],
+      },
+            {
+        heading: "Makeup days, gym days, and humidity",
+        paragraphs: [
+          "On heavy makeup days, a thorough evening cleanse matters more than a second morning foam. Leave-on BHA still goes on clean, dry skin — not over leftover sunscreen. If you work out midday, rinse sweat, reapply a light moisturizer if you feel tight, then SPF again before more outdoor time.",
+          "Humidity can make gel creams feel like enough while winter air suddenly makes the same face flake at the eyebrows. That does not mean you became dry-skinned overnight; it means the environment changed. Keep niacinamide steady and adjust cream thickness before you add clay masks every night.",
+          "Mattifying primers and powder help cosmetically; they do not replace a leave-on that addresses clogged pores. If your main complaint is breakouts rather than shine, shift energy to the acne routine and a wearable SPF from [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin). Shine with zero congestion can stay on niacinamide, gel cream, and SPF alone for months without boredom being a medical failure.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use US tag glowguidelove-20 (Amazon.ca glowguidelo0a-20 when a CA helper link is used). Paula's Choice CJ and Supergoop or Dermstore Rakuten links may also earn commissions. The price you pay stays the same.",
         ],
       },
     ],
@@ -505,28 +780,89 @@ const guidesRaw: Guide[] = [
         answer:
           "If you also get clogged pores, use a salicylic acid leave-on a few nights a week. If you only get shine with almost no breakouts, niacinamide may be enough.",
       },
-      {
-        question: "Is this medical advice?",
-        answer:
-          "No. Sudden oil changes with other symptoms, cystic acne, or rashes that will not settle need a clinician.",
-      },
     ],
   },
+
   {
     slug: "combination-skin-routine",
     title: "A skincare routine for combination skin",
     description:
-      "What to do when your T-zone is oily and your cheeks are dry, without buying two completely different routines.",
+      "What to do when your T-zone is oily and your cheeks are dry — one GlowGuide routine, zoned cream amounts, and an AM/PM table.",
     eyebrow: "Combination",
     intro:
-      "Combination skin does not need two full routines. It needs one routine, and a heavier cream only where the skin feels tight. The forehead, nose, and chin can take a lighter layer. The cheeks get the rest.",
+      "Combination skin does not need two full routines. It needs one GlowGuide routine, and a heavier cream only where the skin feels tight. The forehead, nose, and chin can take a lighter layer. The cheeks get the rest. Zone habits for the shiny center live in [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). Cleanser shopping for mixed faces: [best cleanser for combination skin](/guides/best-cleanser-for-combination-skin). Order basics still follow [skincare routine order](/guides/skincare-routine-order).",
     sections: [
       {
-        heading: "One routine, two amounts",
+        heading: "One routine, two amounts — not two bathrooms",
         paragraphs: [
-          "Use the same gentle cleanser everywhere. Put the treatment serum everywhere too, unless a cheek stings. Then use a light moisturizer on the T-zone and a bit more of the same cream on the cheeks — [oily T-zone control tips](/guides/how-to-control-an-oily-t-zone) help if the center still glistens. Choosing that one cream is easier when you know what to look for in a combination-skin moisturizer.",
-          "If the face looks dull rather than oily, a vitamin C serum in the morning is a reasonable single active — or follow [how to fix dull skin](/guides/how-to-fix-dull-skin) for a short reset before adding acids. Do not add an acid on the same morning.",
-          "Sunscreen goes on the whole face. A matte sunscreen on dry cheeks looks chalky. A dewy sunscreen on an oily nose looks greasy by noon. A lightweight facial SPF is the compromise. Clear, primer-like options such as Supergoop Unseen are one finish many combination and oily faces try.",
+          "Buying an oily-skin cleanser for the T-zone and a dry-skin cleanser for the cheeks is how combination faces end up irritated and confused. Use the same gentle cleanser everywhere. Put the treatment serum everywhere too, unless a cheek stings — then keep acids on the oily center only.",
+          "Moisturizer is where zoning earns its keep: a light layer on the T-zone, a bit more of the same cream on the cheeks. Two completely different moisturizers are optional later, not required on day one. If the face looks dull rather than oily, a vitamin C serum in the morning is a reasonable single active — or follow [how to fix dull skin](/guides/how-to-fix-dull-skin) for a short reset before adding acids.",
+        ],
+      },
+      {
+        heading: "AM / PM combination routine",
+        paragraphs: [
+          "Keep the product list short. Change amounts by zone instead of changing brands by zone. Sunscreen goes on the whole face — a matte sunscreen on dry cheeks looks chalky; a dewy sunscreen on an oily nose looks greasy by noon.",
+        ],
+        table: {
+          caption:
+            "Sample combination schedule. Zone the moisturizer; keep cleanser and SPF consistent.",
+          headers: ["Step", "Morning", "Night", "Zoning tip"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle gel or cream cleanser",
+              "Same cleanser",
+              "One wash for the whole face",
+            ],
+            [
+              "2. Treat",
+              "Optional vitamin C or niacinamide",
+              "Optional BHA on T-zone only if clogged",
+              "Skip acids on stinging cheeks",
+            ],
+            [
+              "3. Moisturize",
+              "Light cream; more on cheeks",
+              "Same cream; richer on dry patches",
+              "Blot T-zone midday if needed",
+            ],
+            [
+              "4. SPF",
+              "Lightweight facial SPF 30+",
+              "—",
+              "Whole face, including dry cheeks",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Product direction for mixed faces",
+        paragraphs: [
+          "Cleanser: CeraVe Foaming Facial Cleanser works for many combination faces that lean oily in the center ([shop on Amazon](https://www.amazon.com/dp/B00NQ3463K?tag=glowguidelove-20)). If cheeks feel stripped, switch to CeraVe Hydrating Facial Cleanser ([shop on Amazon](https://www.amazon.com/dp/B01MSSDEPK?tag=glowguidelove-20)) and keep foam off the menu until the barrier settles.",
+          "Moisturizer: Neutrogena Hydro Boost Water Gel is a common light base ([shop on Amazon](https://www.amazon.com/dp/B00NR1YQHM?tag=glowguidelove-20)); add a pea of CeraVe Moisturizing Cream on dry cheeks at night if needed ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)). Niacinamide helps T-zone shine for many people — The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)).",
+          "SPF: Clear, primer-like options such as Supergoop Unseen Sunscreen SPF 50 are one finish many combination and oily faces try ([shop on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)). La Roche-Posay Anthelios UV Hydra SPF 50 is a lotion compromise ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)). See [is Supergoop Unseen worth it](/guides/is-supergoop-unseen-sunscreen-worth-it) if that is your main SPF question.",
+        ],
+      },
+      {
+        heading: "When combination advice stops fitting",
+        paragraphs: [
+          "If cheeks are flaking and burning, treat the face as dry-sensitive for two weeks — see the [dry skin routine](/guides/dry-skin-routine) and [sensitive skin routine](/guides/sensitive-skin-routine) — before chasing T-zone mattifiers. If cystic breakouts dominate, shift to the [acne skincare routine](/guides/acne-skincare-routine).",
+          "Season and humidity change the balance. Summer may need less cream on the cheeks; winter may need more. A [minimalist 3-step skincare routine](/guides/minimalist-3-step-skincare-routine) is often enough once you know your zones. Take the [quiz](/quiz) for a matched combination stack.",
+        ],
+      },
+            {
+        heading: "Makeup, blotting, and seasonal resets",
+        paragraphs: [
+          "Midday blotting on the T-zone is allowed; washing your face again at lunch usually is not. If powder is caking on dry cheeks by 2 p.m., you likely under-moisturized the sides of the face rather than needing a stronger mattifier on the nose. Primer-like SPF can double as makeup grip for combination mornings without a separate silicone primer.",
+          "Humidity bumps oil in the center; dry heat empties the cheeks. Keep the same product list and change amounts before you change brands. A humid-weather guide helps when summer shine takes over; a dry-skin cream pea on the cheekbones helps when winter offices are the problem. Teen combination skin still follows the same zoning idea — see [teen skincare routine](/guides/teen-skincare-routine) for age-appropriate pacing.",
+          "If you love a dewy serum on the cheeks but it makes your nose slide, apply that serum only on the dry zones and keep niacinamide on the T-zone. Zoning serums is optional advanced play — zoning moisturizer alone fixes most combination complaints without a twelve-step shelf.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use US tag glowguidelove-20 (Amazon.ca glowguidelo0a-20 when a CA helper link is used). Supergoop Rakuten links may also earn commissions. The price you pay stays the same.",
         ],
       },
     ],
@@ -567,28 +903,90 @@ const guidesRaw: Guide[] = [
         answer:
           "If cheeks sting, keep leave-on acids on the oily center only. Otherwise a thin layer everywhere is fine when the formula is mild.",
       },
-      {
-        question: "Is this medical advice?",
-        answer:
-          "No. Persistent redness, painful breakouts, or sudden texture changes need a clinician, not just zone moisturizing.",
-      },
     ],
   },
+
   {
     slug: "retinol-routine-for-beginners",
     title: "How to start a retinol routine",
     description:
-      "When to use a retinol, how often to start, and which step it replaces. Not a medical prescription.",
+      "When to use a retinol, how often to start, and which step it replaces — GlowGuide beginner pacing, AM/PM table, and peel troubleshooting.",
     eyebrow: "Retinol",
     intro:
-      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. Start twice a week at night. Keep the rest of the routine boring. If you are over 40 and want a gentler first bottle, see the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages starter shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). If you are deciding between retinol and a plant alternative, see retinol vs bakuchiol before you buy both. Beginners over 40 can start with the best retinol for beginners over 40 guide, and compare CeraVe Resurfacing retinol vs Paula's Choice 1% retinol before jumping to a strong CLINICAL formula. If new bumps show up, read [purging vs breakout](/guides/purging-vs-breakout). If you flake, see [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
+      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. GlowGuide beginners start twice a week at night and keep the rest of the routine boring. If you are over 40 and want a gentler first bottle, see the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages starter shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Deciding between retinol and a plant alternative? See [retinol vs bakuchiol](/guides/retinol-vs-bakuchiol). If new bumps show up, read [purging vs breakout](/guides/purging-vs-breakout). If you flake, see [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
     sections: [
       {
-        heading: "The order",
+        heading: "What beginners get wrong first",
         paragraphs: [
-          "Night, on the nights you use it: cleanse, let the face dry, apply a pea-sized amount of retinol, then moisturizer. Dry skin first reduces the sting. Moisturizer after reduces the peel. If flakes show up anyway, read [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
-          "Morning: cleanser or a rinse, moisturizer, and sunscreen. Sunscreen is not optional on a retinol routine. The skin is easier to burn, and sun exposure works against the reason you started. Niacinamide can sit here for many people — see [can you use niacinamide with retinol](/guides/can-you-use-niacinamide-with-retinol).",
-          "Do not also start a strong acid and a vitamin C serum in the same week. If your face burns, skip the retinol until it feels normal, then go back to twice a week. A plant alternative such as bakuchiol is the slower option if retinol is too much. If you are treating acne with retinol and benzoyl peroxide, they can be layered carefully, but not at first. New bumps in usual zones may be [purging vs breakout](/guides/purging-vs-breakout) — not a reason to stack more actives.",
+          "Retinol is a night treatment. More nights in week one does not equal faster results — it equals a compromised barrier and a bottle abandoned in a drawer. Pea-sized amount for the whole face is enough. Eyes, lips, and nostrils get a buffer of moisturizer first if those areas sting easily.",
+          "Sunscreen every morning is part of the retinol routine, not optional homework. Skin on retinoids is easier to burn, and UV works against the reason you started. Niacinamide can sit in the morning for many people — see [can you use niacinamide with retinol](/guides/can-you-use-niacinamide-with-retinol).",
+        ],
+      },
+      {
+        heading: "AM / PM beginner retinol schedule",
+        paragraphs: [
+          "Dry face before retinol reduces sting for many people. Moisturizer after reduces peel. Some beginners prefer moisturizer, then a thin retinol layer on top (sandwich or buffer) for the first month — milder, slower, often more wearable.",
+        ],
+        table: {
+          caption:
+            "Sample beginner schedule. Retinol nights start at twice a week; non-retinol nights stay simple.",
+          headers: ["Step", "Morning (every day)", "Retinol night", "Recovery night"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cleanse or rinse",
+              "Gentle cleanser",
+              "Gentle cleanser",
+            ],
+            [
+              "2. Treat",
+              "Optional niacinamide",
+              "Pea-sized retinol on dry skin",
+              "None — or hydrating serum only",
+            ],
+            [
+              "3. Moisturize",
+              "Cream",
+              "Cream after retinol (or buffer first)",
+              "Cream generously",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Starter bottles and how to climb",
+        paragraphs: [
+          "CeraVe Resurfacing Retinol Serum is a common drugstore beginner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). The Ordinary Retinol 0.2% in Squalane is an entry strength in a nourishing base when that listing is in stock ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20)). When you outgrow baby strength, compare [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol) before jumping to a clinical 1%.",
+          "Week one to two: twice weekly. If calm, move to every other night. Nightly use is optional, not required for progress. Do not also start a strong acid and a high-percentage vitamin C serum in the same week. If your face burns, skip retinol until it feels normal, then return to twice a week.",
+          "Bakuchiol is the slower plant-leaning option if retinol is too much — see [bakuchiol skincare routine for beginners](/guides/bakuchiol-skincare-routine-for-beginners). Acne stackers comparing benzoyl peroxide should read [benzoyl peroxide and retinol](/guides/benzoyl-peroxide-and-retinol) before layering both.",
+        ],
+      },
+      {
+        heading: "Peel, purge, and when to stop",
+        paragraphs: [
+          "Mild dryness and light flaking in the first weeks can happen. Painful cracking, swelling, or a rash that worsens means stop and repair with cleanser, cream, and SPF only. New bumps in your usual breakout zones may be purge; bumps in brand-new places with itching may be irritation — see [purging vs breakout](/guides/purging-vs-breakout).",
+          "Pregnant or trying to conceive? Skip retinoids and ask a clinician for approved alternatives — see [pregnancy-safe skincare routine](/guides/pregnancy-safe-skincare-routine). Changing moles or lesions are dermatologist territory, not a retinol shopping problem. Take the [quiz](/quiz) to match moisturizer and SPF around your first retinoid.",
+        ],
+      },
+            {
+        heading: "Sample first-month calendar",
+        paragraphs: [
+          "Week one: retinol Monday and Thursday only. Every other night is cleanser, moisturizer, and nothing heroic. Morning is always moisturizer and SPF. If you wake tight, add a hydrating serum on recovery nights before cream — not a new acid.",
+          "Week two: keep twice weekly unless the face is fully calm, in which case you may try a third night. Photograph once under the same light. Flakes at the nose and chin are common early; painful fissures are not. Pause for several days of cream-only nights if the skin looks shiny-red or feels hot.",
+          "Week three to four: many beginners settle at every other night. That is a complete routine, not a half effort. Only then consider whether a morning vitamin C belongs in the plan. If you are also treating acne, do not debut benzoyl peroxide and retinol in the same fortnight without reading the pairing guide. Keep moisturizer jars honest with [how long does moisturizer last](/guides/how-long-does-moisturizer-last) and retinoid bottles with [how long does retinol last](/guides/how-long-does-retinol-last).",
+          "If you travel in month one, pack the same cream and SPF you already tolerate rather than hotel samples. New fragranced minis on top of a fresh retinoid are a classic peel trigger. Missed nights are fine — skip and resume at the old frequency instead of “making up” with nightly use.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use US tag glowguidelove-20 (Amazon.ca glowguidelo0a-20 when a CA helper link is used). Paula's Choice CJ links may also earn commissions. The price you pay stays the same.",
         ],
       },
     ],
@@ -613,22 +1011,105 @@ const guidesRaw: Guide[] = [
       { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
       { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
     ],
+    faqs: [
+      {
+        question: "How often should I use retinol as a beginner?",
+        answer:
+          "Start twice a week at night. If your skin stays calm after one to two weeks, move to every other night. Nightly use is optional.",
+      },
+      {
+        question: "Do I need sunscreen on a retinol routine?",
+        answer:
+          "Yes, every morning. Retinoids make skin easier to burn, and UV works against the reason you started.",
+      },
+      {
+        question: "Can I use acids on the same night as retinol?",
+        answer:
+          "Not while you are learning. Keep strong acids and retinol on separate nights until your barrier feels steady.",
+      },
+    ],
   },
+
   {
     slug: "niacinamide-routine",
     title: "A simple niacinamide skincare routine",
     description:
-      "Where niacinamide fits for pores, oil, and uneven tone, and the rest of the routine around it.",
+      "Where niacinamide fits for pores, oil, and uneven tone — GlowGuide AM/PM plan, strength tips, and what to pair it with.",
     eyebrow: "Niacinamide",
     intro:
-      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping to a retinoid. It is usually used morning and night, on clean skin, under moisturizer. If you are choosing between Glow Recipe Dew Drops and The Ordinary Niacinamide 10% + Zinc 1%, the Dew Drops vs Ordinary niacinamide comparison covers finish, strength, and fragrance tradeoffs. For redness-focused shopping, see azelaic acid vs niacinamide for redness before you stack both. For oily pore goals specifically, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). For a beginner serum shortlist, see [best niacinamide serum for beginners](/guides/best-niacinamide-serum-for-beginners). For dullness forks, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin). Wondering about retinoids too? See [can you use niacinamide with retinol](/guides/can-you-use-niacinamide-with-retinol).",
+      "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping straight to a retinoid. On GlowGuide it is usually used morning and night, on clean skin, under moisturizer. For oily pore goals specifically, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). For a beginner serum shortlist, see [best niacinamide serum for beginners](/guides/best-niacinamide-serum-for-beginners). For dullness forks, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin). Wondering about retinoids too? See [can you use niacinamide with retinol](/guides/can-you-use-niacinamide-with-retinol).",
     sections: [
       {
-        heading: "How to use it",
+        heading: "What niacinamide is good at — and what it is not",
         paragraphs: [
-          "After cleansing, apply a few drops and wait until it is dry before moisturizer. Ten percent is the common strength in inexpensive serums. If it itches, use it once a day or switch to a lower strength. Shine-heavy T-zones can pair this with [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). Itching is a reason to stop, not a sign that it is working. If you also use vitamin C, learn how to layer niacinamide and vitamin C without overdoing both.",
-          "It pairs with sunscreen in the morning and with a plain moisturizer at night. You do not need a second niacinamide product in the moisturizer if the serum is already there.",
-          "For clogged pores, salicylic acid a few nights a week does the clearing. Niacinamide is the daily step. They can live in the same routine if they are not stacked in the same minute on a face that stings.",
+          "Niacinamide (vitamin B3) is a flexible supporting active: oil look, the appearance of pores, uneven tone, and barrier support show up often in dermatology-facing summaries. It is not a cystic-acne prescription, not a melasma cure, and not a reason to quit sunscreen. Itching, burning, or a rash means stop — that is not a sign it is working.",
+          "Ten percent is the common strength in inexpensive serums. Some faces prefer lower strengths or once-daily use if 10% itches. You do not need a second niacinamide product in the moisturizer if the serum is already there. Shine-heavy T-zones can pair this with [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone).",
+        ],
+      },
+      {
+        heading: "AM / PM niacinamide routine",
+        paragraphs: [
+          "After cleansing, apply a few drops and wait until the serum is dry before moisturizer. It pairs with sunscreen in the morning and with a plain moisturizer at night. Layering details: [how to layer serums](/guides/how-to-layer-serums).",
+        ],
+        table: {
+          caption:
+            "Sample niacinamide-centered schedule. BHA nights are optional for congestion only.",
+          headers: ["Step", "Morning", "Night (most days)", "Optional BHA night"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cleanser or rinse",
+              "Gentle cleanser",
+              "Gentle cleanser",
+            ],
+            [
+              "2. Treat",
+              "Niacinamide serum",
+              "Niacinamide serum",
+              "Salicylic acid leave-on (skip niacinamide if you sting)",
+            ],
+            [
+              "3. Moisturize",
+              "Light cream",
+              "Light cream",
+              "Cream after acid dries",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Bottles, pairing, and stacking rules",
+        paragraphs: [
+          "The Ordinary Niacinamide 10% + Zinc 1% is the budget default on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Worth-it context: [is The Ordinary niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it). If you are choosing between Glow Recipe Dew Drops and Ordinary niacinamide, compare finish and fragrance tradeoffs before you buy both.",
+          "For clogged pores, salicylic acid a few nights a week does the clearing; niacinamide is the daily step. They can live in the same routine if they are not stacked in the same minute on a face that stings. Redness shoppers can compare [azelaic acid vs niacinamide for redness](/guides/azelaic-acid-vs-niacinamide-for-redness) before stacking both.",
+          "With retinol: many people use niacinamide in the morning and retinol at night, or moisturizer as a buffer — see the pairing guide above. With vitamin C: introduce one at a time; some formulas layer fine, others pill or sting. Moisturizer partners for oily users: [best moisturizer for oily skin](/guides/best-moisturizer-for-oily-skin).",
+        ],
+      },
+      {
+        heading: "When to look past niacinamide",
+        paragraphs: [
+          "Painful cysts, scarring acne, or sudden rashes need a clinician, not a stronger B3 serum. If uneven tone is the only goal and SPF is inconsistent, fix sunscreen first — see the [dark spots routine](/guides/dark-spots-routine). If fine lines are the main goal, a paced retinoid will usually matter more than a second niacinamide bottle — see [retinol routine for beginners](/guides/retinol-routine-for-beginners).",
+          "Take the [quiz](/quiz) if you want cleanser, niacinamide, moisturizer, and SPF matched as a short stack instead of improvising from conflicting ingredient charts.",
+        ],
+      },
+            {
+        heading: "Strength, zinc, and finish quirks",
+        paragraphs: [
+          "Ten percent with zinc is popular because it is cheap and widely stocked, but zinc can feel chalky or look a bit matte under makeup on some faces. If the texture pills under sunscreen, apply less serum, wait longer, or switch to a niacinamide moisturizer instead of stacking two B3 products. Flushing that resolves in under a minute can be transient; flushing that lasts or worsens means stop.",
+          "Oily beginners often want niacinamide as their first active because it is less intimidating than retinol. That is a solid GlowGuide path — just keep expectations honest. Pore appearance can look softer with consistent use and good lighting habits; pores do not permanently shrink to a new anatomy. Sebum look can improve without your skin becoming “dry,” which is why a gel moisturizer still belongs in the routine.",
+          "If you shop The Inkey List or Paula’s Choice beginners shelves next, stay on one niacinamide leave-on at a time. Brand hopping every week resets the tolerance clock and wastes money. Log open dates in the [expiry checker](/tools/expiry-checker) so watery serums are not lingering past their useful window.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use US tag glowguidelove-20 (Amazon.ca glowguidelo0a-20 when a CA helper link is used). Other partner links on related pages may also earn commissions. The price you pay stays the same.",
         ],
       },
     ],
@@ -659,22 +1140,107 @@ const guidesRaw: Guide[] = [
       { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
       { slug: "is-glow-recipe-dew-drops-worth-it", label: "Is Glow Recipe Dew Drops worth it?" },
     ],
+    faqs: [
+      {
+        question: "Can I use niacinamide every day?",
+        answer:
+          "Most people can, morning and night, if the strength agrees with them. If it itches, drop to once a day or a lower percentage.",
+      },
+      {
+        question: "Does niacinamide replace retinol?",
+        answer:
+          "No. Niacinamide supports oil, pores, and tone for many people. Retinoids remain the stronger option for photoaging when you are ready for them.",
+      },
+      {
+        question: "Can I use niacinamide with vitamin C?",
+        answer:
+          "Often yes once both are tolerated, but introduce one product at a time. If either stings or pills, separate them by time of day.",
+      },
+    ],
   },
+
   {
     slug: "anti-aging-skincare-routine",
     title: "An anti-aging skincare routine that stays short",
     description:
-      "The morning and night order for fine lines: vitamin C or a retinoid, a cream, and sunscreen. Not a ten-step shelf.",
+      "The morning and night order for fine lines: retinoid, cream, and sunscreen — GlowGuide keeps the shelf short with an AM/PM table and FAQs.",
     eyebrow: "Anti-aging",
     intro:
-      "Anti-aging routines get expensive when every jar claims to be the one that matters. Two ingredients have the track record: a retinoid at night, and sunscreen every morning. Shoppers over 40 who want a true beginner bottle can start with the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Vitamin C in the morning is a reasonable third if your skin tolerates it. If you are specifically building habits in your thirties, the how to build an anti-aging routine in your 30s guide keeps the plan realistic. Prestige-to-drugstore peptide and vitamin C context: [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe), [Drunk Elephant Lala Retro dupe](/dupes/drunk-elephant-lala-retro-dupe), [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe), and [SkinCeuticals Phloretin CF dupe](/dupes/skinceuticals-phloretin-cf-dupe).",
+      "Anti-aging routines get expensive when every jar claims to be the one that matters. On GlowGuide, two habits have the track record that actually moves the needle: a retinoid at night you can stick with, and sunscreen every morning. Shoppers over 40 who want a true beginner bottle can start with the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Vitamin C in the morning is a reasonable third if your skin tolerates it. Prestige-to-drugstore context: [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe), [Drunk Elephant Lala Retro dupe](/dupes/drunk-elephant-lala-retro-dupe), and [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
     sections: [
       {
-        heading: "Morning and night",
+        heading: "What is worth the shelf space",
         paragraphs: [
-          "Morning: cleanse or rinse, vitamin C if you use it, moisturizer, sunscreen. Sunscreen prevents the lines you are trying to fade from being rewritten by the sun the same day. If you are adding vitamin C, see which drugstore serums work.",
-          "Night: cleanse, retinoid on the nights you tolerate it, then a cream that does not sting. Dry skin needs the cream more than oily skin does. When you outgrow a baby strength, compare [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol). Start the retinoid twice a week.",
-          "Eye creams are optional. The retinoid, used carefully and kept off the eyelids, does more than a tiny jar of the same moisturizer. See a dermatologist for anything that is a changing spot rather than a line.",
+          "Daily broad-spectrum SPF prevents new UV damage while you try to soften the look of existing lines. A paced retinoid supports collagen-related changes over months — not weekend transformations. Moisturizer keeps both wearable. Everything else is optional seasoning.",
+          "Eye creams are optional. The retinoid, used carefully and kept off the eyelids, often does more than a tiny jar of the same moisturizer with a different label. See a dermatologist for anything that is a changing spot rather than a line. Age-band habits: [skincare routine in your 40s](/guides/skincare-routine-in-your-40s) and [skincare routine in your 50s](/guides/skincare-routine-in-your-50s).",
+        ],
+      },
+      {
+        heading: "AM / PM short anti-aging routine",
+        paragraphs: [
+          "Keep mornings about prevention and nights about the retinoid. Start the retinoid twice a week. Do not debut strong acids, a new vitamin C, and a new retinoid in the same seven days.",
+        ],
+        table: {
+          caption:
+            "Sample short anti-aging schedule. Retinoid frequency climbs only when the barrier stays calm.",
+          headers: ["Step", "Morning", "Retinoid night", "Recovery night"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cleanse or rinse",
+              "Gentle cleanser",
+              "Gentle cleanser",
+            ],
+            [
+              "2. Treat",
+              "Optional vitamin C",
+              "Retinoid (pea-sized)",
+              "Optional hydrating serum only",
+            ],
+            [
+              "3. Moisturize",
+              "Cream suited to your dryness",
+              "Cream after retinoid",
+              "Cream generously",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Starter products that earn their keep",
+        paragraphs: [
+          "Retinoid: CeraVe Resurfacing Retinol Serum is a drugstore beginner many faces start with ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). Full beginner pacing: [retinol routine for beginners](/guides/retinol-routine-for-beginners). When you outgrow it, compare [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol).",
+          "Vitamin C (optional morning): CeraVe Skin Renewing Vitamin C Serum is a cushioned drugstore option ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)); see [best drugstore vitamin C serum](/guides/best-drugstore-vitamin-c-serum). Moisturizer: CeraVe Moisturizing Cream for dry, mature skin ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)) or a lighter lotion if you run combination.",
+          "SPF: EltaMD UV Clear SPF 46 ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)) or a hydrating mineral such as CeraVe Hydrating Mineral SPF 30 ([shop on Amazon](https://www.amazon.com/dp/B07KL5K96X?tag=glowguidelove-20)) if chemical filters bother you. Order refresher: [skincare routine order](/guides/skincare-routine-order).",
+        ],
+      },
+      {
+        heading: "Timelines, peptides, and noise",
+        paragraphs: [
+          "Judge retinoid progress in months with consistent SPF, not daily zoomed selfies. Peptides and fancy oils can feel nice; they do not replace sunscreen or a retinoid you quit after three harsh nights. If retinol is intolerable, bakuchiol is a slower alternate path — see [retinol vs bakuchiol](/guides/retinol-vs-bakuchiol).",
+          "Budget constraints are fine — see [skincare routine under $50](/guides/skincare-routine-under-50). A short routine you wear beats a luxury shelf you skip. Take the [quiz](/quiz) for a matched anti-aging stack instead of collecting jars that claim collagen in the marketing copy only.",
+        ],
+      },
+            {
+        heading: "Barrier first, then actives",
+        paragraphs: [
+          "If your cheeks are already flaky or stingy, repair with cleanser, cream, and SPF for one to two quiet weeks before the first retinoid night. A retinoid on a damaged barrier creates the exact peeling cycle that makes people swear anti-aging products do not work. Patch test new bottles — see [how to patch test skincare](/guides/how-to-patch-test-skincare) — and add one change at a time.",
+          "Dry, mature skin usually wants a richer cream on retinoid nights than oily skin does. Combination faces can zone cream amounts the same way the [combination skin routine](/guides/combination-skin-routine) describes. If you peel, drop frequency before you drop SPF. The [sensitive skin routine](/guides/sensitive-skin-routine) is the better temporary home if redness takes over.",
+          "Do not expect a peptide cream alone to replace daily sunscreen. Marketing language around “youth” is loud; UV math is quieter and more reliable. Keep the shelf short enough that you still leave the house with SPF on. If budget is the blocker, a drugstore retinoid plus drugstore mineral SPF beats an unfinished luxury serum set.",
+          "Neck and chest get the same UV story as the face. If lines there bother you, extend a thin layer of cream and SPF downward rather than buying a separate “neck cream” first. Hands show sun spots early too — sunscreen on the backs of hands during driving and walking days is cheap prevention.",
+          "When results feel slow, audit consistency before strength. Most people under-apply SPF, skip cloudy days, or use retinol five nights in a row then quit. Fix those habits before graduating to a clinical 1% formula.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use US tag glowguidelove-20 (Amazon.ca glowguidelo0a-20 when a CA helper link is used). Paula's Choice CJ and Dermstore Rakuten links on related pages may also earn commissions. The price you pay stays the same.",
         ],
       },
     ],
@@ -695,8 +1261,28 @@ const guidesRaw: Guide[] = [
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
       { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "retinol-routine-for-beginners", label: "Retinol routine for beginners" },
+      { slug: "best-retinol-for-beginners", label: "Best retinol for beginners" },
+    ],
+    faqs: [
+      {
+        question: "What matters more — retinol or sunscreen?",
+        answer:
+          "You want both, but sunscreen every morning prevents new UV damage while a paced retinoid works at night. Skipping SPF undoes a lot of expensive serum work.",
+      },
+      {
+        question: "Do I need an eye cream for anti-aging?",
+        answer:
+          "Not required. A careful retinoid kept off the eyelids plus SPF often matters more than a tiny jar of similar moisturizer.",
+      },
+      {
+        question: "How long until I see changes?",
+        answer:
+          "Think in months of consistent use with daily SPF, not days. Mild dryness can appear early; visible line softening is slower.",
+      },
     ],
   },
+
   {
     slug: "how-to-use-paulas-choice-2-percent-bha",
     title: "How to use Paula's Choice 2% BHA liquid",
@@ -8454,81 +9040,123 @@ const guidesRaw: Guide[] = [
     slug: "best-sunscreen-for-acne-prone-skin",
     title: "Best sunscreen for acne-prone skin",
     description:
-      "How to choose a face SPF for breakout-prone skin: finish, filters, non-comedogenic labels, and shoppable options you will actually wear.",
+      "How to choose a face SPF for breakout-prone skin: finish, filters, non-comedogenic labels, shoppable options, and how SPF sits in an AM/PM acne routine.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. Narrow finishes in the [sunscreen finder](/tools/sunscreen-finder), and replace heat-damaged tubes using [how long does sunscreen last](/guides/how-long-does-sunscreen-last). For a Supergoop-only map by skin type, see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It is not medical advice. Take the quiz for a full match. For Unseen-style primer SPF comparisons, see [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
+      "The best sunscreen for acne-prone skin on GlowGuide is the one you will wear every morning without feeling greased or clogged — not the highest SPF number abandoned in a gym bag. This page covers how to choose, a comparison table of verified shoppable directions, where SPF sits next to cleanser and treatment, and honest limits. Narrow finishes in the [sunscreen finder](/tools/sunscreen-finder), and replace heat-damaged tubes using [how long does sunscreen last](/guides/how-long-does-sunscreen-last). For a Supergoop-only map by skin type, see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). Unseen-style primer SPF comparisons: [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe). This is not medical advice — take the [quiz](/quiz) for a full match.",
     sections: [
       {
-        heading: "How to choose SPF for breakout-prone skin",
+        heading: "How breakout-prone skin chooses SPF differently",
         paragraphs: [
-          "Look for a facial formula labeled broad spectrum SPF 30 or higher — body beach lotions are often too heavy.",
-          "Oil-free or non-comedogenic labels are useful filters, not guarantees for your pores.",
-          "Finish matters: clear gels and fluid lotions usually beat thick creams for oily, congested faces.",
-          "If chemical filters sting, try a mineral option and accept possible white cast rather than skipping SPF.",
-          "Apply last in the morning after moisturizer, covering the whole face including the nose and hairline.",
+          "Facial formulas labeled broad spectrum SPF 30 or higher beat body beach lotions that leave a heavy film on the T-zone. Oil-free or non-comedogenic labels are useful filters, not guarantees for your pores — patch a new SPF along the jaw for a few mornings before full-face trust.",
+          "Finish matters as much as filter chemistry. Clear gels and fluid lotions usually beat thick creams for oily, congested faces. If chemical filters sting or flush you, try a mineral option and accept possible white cast rather than skipping SPF. Acids and retinoids make daily SPF more important, not less — see the [acne skincare routine](/guides/acne-skincare-routine) for the rest of the stack.",
         ],
       },
       {
-        heading: "Our SPF picks",
+        heading: "SPF comparison for acne-prone faces",
         paragraphs: [
-          "Supergoop Unseen Sunscreen SPF 50 — best for oily or makeup users who want a clear, primer-like finish. Shop Supergoop via Rakuten, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)) and Dermstore search as a retailer backup.",
-          "La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 — best for a lightweight drugstore lotion feel on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)).",
-          "MISSHA Glow Weightless Priming Sunscreen SPF50+ — best for a soft-blur K-beauty finish under makeup. Shop MISSHA via Awin, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0GZSP8VR3?tag=glowguidelove-20)).",
-          "EltaMD UV Physical SPF 41 — best when you want a 100% mineral tinted option for reactive skin ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)). Dermstore search can locate EltaMD too.",
-          "Paula's Choice CLEAR Oil-Free Moisturizer under SPF — not a sunscreen, but the moisture layer many acne routines need before SPF. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
+          "Use this table to match finish and filter to your mornings. Wearability beats collecting backup bottles you never open. Paula's Choice CLEAR moisturizer is listed as the under-SPF moisture step many acne routines need — it is not a sunscreen.",
+        ],
+        table: {
+          caption:
+            "Shoppable SPF directions used on GlowGuide. Check live retailer listings for stock; prices move.",
+          headers: ["Product", "SPF / type", "Finish", "Best when", "Watch-outs"],
+          rows: [
+            [
+              "Supergoop Unseen SPF 50",
+              "Chemical / hybrid feel; SPF 50",
+              "Clear gel, primer-like",
+              "Oily or makeup mornings",
+              "Not for filter-sensitive faces",
+            ],
+            [
+              "La Roche-Posay Anthelios UV Hydra SPF 50",
+              "Chemical lotion; SPF 50",
+              "Lightweight lotion",
+              "Drugstore slip without prestige pricing",
+              "Patch if fragrance-sensitive",
+            ],
+            [
+              "MISSHA Glow Weightless Priming SPF50+",
+              "K-beauty priming SPF",
+              "Soft blur",
+              "Makeup days; Awin or Amazon path",
+              "Confirm your filter tolerance",
+            ],
+            [
+              "EltaMD UV Physical SPF 41",
+              "100% mineral tinted",
+              "Tinted mineral",
+              "Reactive skin; chemical filters sting",
+              "Tint and cast vary by shade match",
+            ],
+            [
+              "EltaMD UV Clear SPF 46",
+              "Mineral + chemical hybrid feel",
+              "Smooth, often with niacinamide",
+              "Acne-prone faces that already tolerate it",
+              "Higher price than drugstore lotions",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Where to shop each pick",
+        paragraphs: [
+          "Supergoop Unseen Sunscreen SPF 50 — best for oily or makeup users who want a clear, primer-like finish. Shop Supergoop via Rakuten, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)) and Dermstore search as a retailer backup. Deep dive: [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).",
+          "La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50 — best for a lightweight drugstore lotion feel on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)). MISSHA Glow Weightless Priming Sunscreen SPF50+ — best for a soft-blur K-beauty finish under makeup via Awin, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0GZSP8VR3?tag=glowguidelove-20)).",
+          "EltaMD UV Physical SPF 41 — best when you want a 100% mineral tinted option for reactive skin ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)). EltaMD UV Clear Broad-Spectrum SPF 46 remains a frequent acne- and redness-prone daytime finish ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)). Paula's Choice CLEAR Oil-Free Moisturizer under SPF — CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
         ],
       },
       {
-        heading: "Which SPF fits which face",
+        heading: "AM / PM: how SPF sits in an acne week",
         paragraphs: [
-          "Pick Unseen when chemical filters feel fine and you want a clear, primer-like finish under makeup.",
-          "Pick Anthelios UV Hydra when you want drugstore lotion slip without prestige pricing.",
-          "Pick MISSHA Glow Weightless when you like a soft-blur priming sunscreen and will buy via MISSHA or Amazon.",
-          "Pick EltaMD UV Physical when mineral-only is non-negotiable or chemical filters sting.",
-          "Keep CLEAR moisturizer in the routine when your face feels tight under SPF.",
+          "Sunscreen is a morning last step after moisturizer. At night there is no SPF — that is when leave-on BHA or benzoyl peroxide usually lives. Do not judge a new SPF in the same week you also debut a new acid; you will not know which product clogged you.",
         ],
+        table: {
+          caption:
+            "Sample week framing SPF inside a short acne-prone routine. Adjust treatment nights to tolerance.",
+          headers: ["Step", "Morning", "Night (treatment)", "Night (recovery)"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cleanse or rinse",
+              "Gentle cleanser",
+              "Gentle cleanser",
+            ],
+            [
+              "2. Treat",
+              "Optional niacinamide",
+              "BHA or BP (not both new at once)",
+              "None",
+            ],
+            [
+              "3. Moisturize",
+              "Oil-free gel cream",
+              "Oil-free gel cream",
+              "Oil-free gel cream",
+            ],
+            [
+              "4. SPF",
+              "Facial SPF 30+ you will reapply outdoors",
+              "—",
+              "—",
+            ],
+          ],
+        },
       },
       {
-        heading: "Quick comparison",
+        heading: "Mistakes that look like “sunscreen broke me out”",
         paragraphs: [
-          "Supergoop Unseen SPF 50 — clear gel — oily / makeup — Rakuten + Amazon.",
-          "La Roche-Posay Anthelios UV Hydra SPF 50 — lotion — everyday drugstore — Amazon.",
-          "MISSHA Glow Weightless SPF50+ — priming blur — K-beauty finish — Awin + Amazon.",
-          "EltaMD UV Physical SPF 41 — mineral tinted — sensitive / reactive — Amazon + Dermstore.",
-          "Paula's Choice CLEAR moisturizer — oil-free gel-cream under SPF — CJ + Amazon.",
+          "Using a pea-sized dab for the whole face under-applies protection and still can pill under makeup, so people blame the formula when the real issue is amount or layering order. Apply last after moisturizer; do not put cream on top of SPF.",
+          "Starting three new products with a new SPF creates false congestion stories. Heat-damaged or expired sunscreen can feel odd and protect poorly — check [how long does sunscreen last](/guides/how-long-does-sunscreen-last). Shine-only problems without breakouts may fit [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin) better than an acne SPF hunt.",
+          "Filter chemistry intolerance is real for some faces — see [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin). Cystic acne, scarring, or suspected SPF allergy belongs with a clinician, not another Amazon order.",
         ],
       },
       {
         heading: "Affiliate disclosure",
         paragraphs: [
-          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20), Supergoop Rakuten, MISSHA Awin, Paula's Choice CJ, and Dermstore Rakuten links may earn commissions. The price you pay stays the same.",
-        ],
-      },
-      {
-        heading: "What this page cannot promise",
-        paragraphs: [
-          "No sunscreen permanently prevents every breakout. Congestion still needs a calm cleanse and treatment plan.",
-          "Wearability beats chasing the highest SPF number on a bottle you leave in the bag.",
-          "See a clinician for cystic acne, scarring, or SPF allergy questions.",
-        ],
-      },
-      {
-        heading: "Related reading",
-        paragraphs: [
-          "See [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).",
-          "See [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin).",
-          "See [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin) when shine — not breakouts — is the main SPF problem.",
-          "See [acne skincare routine](/guides/acne-skincare-routine) when breakouts need a full plan around SPF.",
-        ],
-      },
-      {
-        heading: "Frequently asked questions",
-        paragraphs: [
-          "Can sunscreen cause breakouts? Sometimes the formula disagrees with you — patch new SPF on the jaw first.",
-          "Is SPF 30 enough? Broad spectrum 30+ used well beats SPF 100 left in the bag.",
-          "Do I need SPF on cloudy days? Yes for daytime routines that include acids or retinoids.",
-          "Take the quiz if you want cleanser and treatment matched around SPF.",
+          "Affiliate disclosure: Amazon Associates (tag glowguidelove-20; Amazon.ca glowguidelo0a-20 when a CA helper link is used), Supergoop Rakuten, MISSHA Awin, Paula's Choice CJ, and Dermstore Rakuten links may earn commissions. The price you pay stays the same.",
         ],
       },
     ],
@@ -8554,9 +9182,28 @@ const guidesRaw: Guide[] = [
         label: "Best Supergoop sunscreens by skin type",
       },
       { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
-
+      { slug: "oily-skin-routine", label: "Oily skin routine" },
+      { slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin", label: "Mineral vs chemical sunscreen for sensitive skin" },
+    ],
+    faqs: [
+      {
+        question: "Can sunscreen cause breakouts?",
+        answer:
+          "Sometimes a formula disagrees with your pores. Patch new SPF on the jaw for a few mornings, change one product at a time, and prefer lighter facial finishes over heavy body lotions.",
+      },
+      {
+        question: "Is SPF 30 enough for acne-prone skin?",
+        answer:
+          "Broad-spectrum SPF 30 or higher used every morning beats SPF 100 left in the bag. Reapply when you are outdoors for hours.",
+      },
+      {
+        question: "Do I need SPF on cloudy days if I use acids or retinoids?",
+        answer:
+          "Yes for daytime routines that include those actives. UV still reaches skin through cloud cover and window light on many schedules.",
+      },
     ],
   },
+
   {
     slug: "best-gentle-cleanser-for-sensitive-skin",
     title: "Best gentle cleanser for sensitive skin",
