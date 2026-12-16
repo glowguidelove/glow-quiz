@@ -4,7 +4,10 @@ import { notFound } from "next/navigation";
 import GuideRichText from "@/components/GuideRichText";
 import JsonLd from "@/components/JsonLd";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
+import UpdatedDate from "@/components/UpdatedDate";
 import { dupes, getDupe } from "@/data/dupes";
+import { getDupeDates } from "@/data/page-dates";
+import { SITE_CONTENT_UPDATED } from "@/lib/content-dates";
 import {
   articleSchema,
   breadcrumbListSchema,
@@ -57,6 +60,10 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
   if (!dupe) notFound();
 
   const path = `/dupes/${dupe.slug}`;
+  const dates = getDupeDates(dupe.slug);
+  const published = dates?.published ?? SITE_CONTENT_UPDATED;
+  const reviewed = dates?.reviewed;
+  const dateModified = reviewed ?? published;
 
   return (
     <article className="py-16 sm:py-20 px-4">
@@ -68,6 +75,8 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
               description: dupe.description,
               path,
               imagePath: `/pins/${dupe.slug}.png`,
+              datePublished: published,
+              dateModified,
             }),
             breadcrumbListSchema([
               { name: "Home", path: "/" },
@@ -91,6 +100,7 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
           By the{" "}
           <span className="font-semibold text-foreground">GlowGuide</span> team
         </p>
+        <UpdatedDate published={published} reviewed={reviewed} />
         <p className="mt-2 text-sm text-muted">
           Comparing:{" "}
           <span className="font-medium text-foreground">{dupe.originalName}</span>

@@ -11,6 +11,7 @@ import QuickAnswerBox from "@/components/QuickAnswerBox";
 import QuickPicksTable from "@/components/QuickPicksTable";
 import ShopThisRoutine from "@/components/ShopThisRoutine";
 import SolviCta from "@/components/SolviCta";
+import SourcesBlock from "@/components/SourcesBlock";
 import UpdatedDate from "@/components/UpdatedDate";
 import { getGuideVideo } from "@/data/guide-videos";
 import { getGuide, guides, type Guide } from "@/data/guides";
@@ -133,6 +134,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
   const path = `/guides/${guide.slug}`;
   const quickAnswer = getQuickAnswer(guide.slug);
   const guideVideo = getGuideVideo(guide.slug);
+  const published = guide.published ?? SITE_CONTENT_UPDATED;
+  const reviewed = guide.reviewed;
+  const dateModified = reviewed ?? published;
 
   return (
     <article className="py-16 sm:py-20 px-4">
@@ -144,8 +148,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
               description: guide.description,
               path,
               imagePath: `/guides/${guide.slug}/opengraph-image`,
-              datePublished: SITE_CONTENT_UPDATED,
-              dateModified: SITE_CONTENT_UPDATED,
+              datePublished: published,
+              dateModified,
+              citations: guide.sources,
             }),
             breadcrumbListSchema([
               { name: "Home", path: "/" },
@@ -170,7 +175,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           By the{" "}
           <span className="font-semibold text-foreground">GlowGuide</span> team
         </p>
-        <UpdatedDate />
+        <UpdatedDate published={published} reviewed={reviewed} />
         {quickAnswer && <QuickAnswerBox answer={quickAnswer} />}
         <GuideRichText
           text={guide.intro}
@@ -283,6 +288,10 @@ export default async function GuidePage({ params }: GuidePageProps) {
           </section>
         )}
 
+        {guide.sources && guide.sources.length > 0 && (
+          <SourcesBlock sources={guide.sources} />
+        )}
+
         <section className="mt-12">
           <h2 className="text-2xl font-bold text-foreground">
             Routines you can shop
@@ -336,12 +345,27 @@ export default async function GuidePage({ params }: GuidePageProps) {
 
         <p className="mt-8 text-xs text-muted leading-relaxed">
           General information, not a diagnosis or a personal treatment plan.
-          See a dermatologist for anything painful, spreading, or not improving.{" "}
+          See a dermatologist for anything painful, spreading, or not improving.
+          Read{" "}
+          <Link
+            href="/how-we-pick"
+            className="underline underline-offset-2 hover:text-primary-ink"
+          >
+            how we pick
+          </Link>
+          , our{" "}
+          <Link
+            href="/terms"
+            className="underline underline-offset-2 hover:text-primary-ink"
+          >
+            medical disclaimer
+          </Link>
+          , and the{" "}
           <Link
             href="/affiliate-disclosure"
             className="underline underline-offset-2 hover:text-primary-ink"
           >
-            Affiliate disclosure
+            affiliate disclosure
           </Link>
           .
         </p>

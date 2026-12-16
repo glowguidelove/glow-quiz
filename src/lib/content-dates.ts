@@ -1,7 +1,8 @@
 /**
- * Editorial “Updated” dates for trust UI.
- * Prefer explicit dates when a page records one; otherwise use the site content
- * revision (real calendar date of the latest content ship — not invented).
+ * Editorial date helpers for trust UI.
+ * Prefer per-page published/reviewed dates from `src/data/page-dates.ts`.
+ * SITE_CONTENT_UPDATED remains only as a last-resort fallback for pages
+ * that still lack an entry (should be rare).
  */
 export const SITE_CONTENT_UPDATED = "2026-12-14";
 export const LEGAL_UPDATED = "2026-12-04";
@@ -22,4 +23,19 @@ export function formatUpdatedDate(isoDate: string): string {
 
 export function updatedLabel(isoDate: string = SITE_CONTENT_UPDATED): string {
   return `Updated ${formatUpdatedDate(isoDate)}`;
+}
+
+/** "Published X · Last reviewed Y" or just "Published X". */
+export function publishedReviewedLabel(
+  published: string,
+  reviewed?: string,
+): string {
+  const pub = `Published ${formatUpdatedDate(published)}`;
+  if (reviewed && reviewed !== published) {
+    return `${pub} · Last reviewed ${formatUpdatedDate(reviewed)}`;
+  }
+  if (reviewed && reviewed === published) {
+    return `${pub} · Last reviewed ${formatUpdatedDate(reviewed)}`;
+  }
+  return pub;
 }

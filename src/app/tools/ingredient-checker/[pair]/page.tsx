@@ -4,7 +4,10 @@ import { notFound } from "next/navigation";
 import GuideVideoEmbed from "@/components/GuideVideoEmbed";
 import IngredientPairProducts from "@/components/IngredientPairProducts";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
+import UpdatedDate from "@/components/UpdatedDate";
 import { getToolPairVideo } from "@/data/guide-videos";
+import { getPairDates } from "@/data/page-dates";
+import { SITE_CONTENT_UPDATED } from "@/lib/content-dates";
 import {
   DISCLAIMER,
   VERDICT_LABELS,
@@ -87,6 +90,9 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
     .filter((p) => p.slug !== page.slug)
     .slice(0, 6);
   const pairVideo = getToolPairVideo(page.slug);
+  const dates = getPairDates(page.slug);
+  const published = dates?.published ?? SITE_CONTENT_UPDATED;
+  const reviewed = dates?.reviewed;
 
   return (
     <article className="py-16 sm:py-20 px-4">
@@ -103,6 +109,7 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight leading-tight">
           Can you use {aName} with {bName}?
         </h1>
+        <UpdatedDate published={published} reviewed={reviewed} />
         <p className="mt-4 text-lg text-foreground/80 leading-relaxed">
           A conservative, plain-English take on combining {aName} and {bName}{" "}
           in the same skincare routine.
