@@ -93,7 +93,7 @@ export default async function RoutinePage({ params }: RoutinePageProps) {
         />
         <img
           src={`/pins/${routine.id}.png`}
-          alt={`${routine.title}: ${routine.subtitle}`}
+          alt={`Pinterest graphic for ${routine.title}: ${routine.subtitle}`}
           width={1000}
           height={1500}
           className="mt-6 w-full max-w-sm rounded-2xl"

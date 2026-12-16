@@ -43,6 +43,7 @@ export default function QuizPage() {
           <GuideVideoEmbed
             video={skinTypeVideo}
             heading="Not sure of your skin type?"
+            priority
           />
         </div>
       )}

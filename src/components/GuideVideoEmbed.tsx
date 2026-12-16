@@ -9,6 +9,8 @@ type GuideVideoEmbedProps = {
   /** Optional heading above the player */
   heading?: string;
   className?: string;
+  /** When true, load the thumbnail eagerly (quiz LCP / above-the-fold). */
+  priority?: boolean;
 };
 
 /**
@@ -19,9 +21,11 @@ export default function GuideVideoEmbed({
   video,
   heading = "Watch the Short",
   className = "",
+  priority = false,
 }: GuideVideoEmbedProps) {
   const [playing, setPlaying] = useState(false);
   const schema = videoObjectSchema(video);
+  const thumbAlt = `YouTube thumbnail for “${video.title}” — GlowGuide Short`;
 
   return (
     <section
@@ -42,7 +46,7 @@ export default function GuideVideoEmbed({
               src={`${video.embedUrl}?autoplay=1&rel=0&modestbranding=1`}
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
-              loading="lazy"
+              loading={priority ? "eager" : "lazy"}
               referrerPolicy="strict-origin-when-cross-origin"
               className="absolute inset-0 h-full w-full border-0"
             />
@@ -56,10 +60,11 @@ export default function GuideVideoEmbed({
               {/* eslint-disable-next-line @next/next/no-img-element -- remote YT thumb; avoid next.config remotePatterns for a facade */}
               <img
                 src={video.thumbnailUrl}
-                alt=""
+                alt={thumbAlt}
                 width={480}
                 height={360}
-                loading="lazy"
+                loading={priority ? "eager" : "lazy"}
+                fetchPriority={priority ? "high" : "auto"}
                 decoding="async"
                 className="absolute inset-0 h-full w-full object-cover"
               />

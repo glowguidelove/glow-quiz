@@ -67,7 +67,7 @@ export default function DupesHubPage() {
         <div className="relative mt-8 w-full max-w-sm aspect-[2/3]">
           <Image
             src="/pins/dupes.png"
-            alt="Skincare Dupes Worth Trying"
+            alt="Pinterest graphic: Skincare Dupes Worth Trying — prestige products with cheaper comparisons"
             fill
             sizes="(max-width: 640px) 90vw, 384px"
             className="rounded-2xl object-cover"

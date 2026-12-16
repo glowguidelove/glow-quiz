@@ -4,7 +4,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
-import QuickPicksTable from "@/components/QuickPicksTable";
 import ShopThisRoutine from "@/components/ShopThisRoutine";
 import UpdatedDate from "@/components/UpdatedDate";
 import {
@@ -144,9 +143,6 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
         </p>
 
         {entry.quickPicks.length > 0 && (
-          <QuickPicksTable picks={entry.quickPicks} />
-        )}
-        {entry.quickPicks.length > 0 && (
           <ShopThisRoutine
             products={entry.quickPicks}
             title={`Shop ${entry.name} picks`}
@@ -156,7 +152,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
         <div className="relative mt-10 w-full max-w-sm aspect-[2/3]">
           <Image
             src={`/pins/${entry.slug}.png`}
-            alt={entry.name}
+            alt={`Pinterest graphic explaining ${entry.name}: ingredient tip card with GlowGuide branding`}
             fill
             sizes="(max-width: 640px) 90vw, 384px"
             className="rounded-2xl object-cover"

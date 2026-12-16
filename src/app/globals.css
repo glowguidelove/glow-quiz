@@ -3,15 +3,16 @@
 @theme inline {
   --color-background: #FFF9F5;
   --color-foreground: #2D2D2D;
-  /* Solid button / fill pink — keep for CTAs */
-  --color-primary: #D4849A;
-  --color-primary-dark: #B8647E;
+  /* Solid CTA pink — WCAG AA (≥4.5:1) with white label text */
+  --color-primary: #A04A66;
+  --color-primary-dark: #8B3A52;
   --color-primary-light: #F2D1DC;
   /* AA text/links on cream (≥4.5:1) */
   --color-primary-ink: #9A3F58;
-  --color-accent: #C9A96E;
+  /* Accent/sage as text on cream must meet AA; light tints stay for fills */
+  --color-accent: #7A6230;
   --color-accent-light: #E8D9B8;
-  --color-sage: #A8C5A0;
+  --color-sage: #4F5E48;
   --color-sage-light: #D4E5D0;
   --color-muted: #6B6560;
   --color-border: #E8E0D8;

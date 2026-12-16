@@ -46,7 +46,7 @@ export default function EmbedSunscreenFinderPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/brand/glowguide-avatar-circle-96.webp"
-              alt=""
+              alt="GlowGuide circular brand avatar"
               width={20}
               height={20}
               className="h-5 w-5 rounded-full object-cover"

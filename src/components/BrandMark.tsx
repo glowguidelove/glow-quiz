@@ -4,7 +4,7 @@
  */
 export default function BrandMark({
   className = "h-11 w-11",
-  title = "GlowGuide",
+  title = "GlowGuide watercolor avatar mark",
   priority = false,
 }: {
   className?: string;

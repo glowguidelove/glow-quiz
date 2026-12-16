@@ -70,7 +70,7 @@ export default function ShopThisRoutine({
               <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
                 {product.category}
               </p>
-              <p className="font-semibold text-foreground truncate">
+              <p className="font-semibold text-foreground break-words whitespace-normal">
                 {product.brand} {product.name}
               </p>
               <p className="text-sm text-muted leading-snug">{product.reason}</p>
