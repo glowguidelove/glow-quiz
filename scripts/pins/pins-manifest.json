@@ -1881,6 +1881,58 @@
       "cta": "Read the guide →"
     },
     {
+      "slug": "how-to-heal-chapped-lips-in-winter",
+      "image": "how-to-heal-chapped-lips-in-winter.png",
+      "url": "https://www.glowguide.love/guides/how-to-heal-chapped-lips-in-winter",
+      "source": "guide",
+      "kind": "howto",
+      "layout": "timeline",
+      "theme": "rose",
+      "override": true,
+      "content_quality": "curated",
+      "title": "How to heal chapped lips in winter",
+      "cta": "Read the guide →"
+    },
+    {
+      "slug": "cracked-dry-hands-in-winter",
+      "image": "cracked-dry-hands-in-winter.png",
+      "url": "https://www.glowguide.love/guides/cracked-dry-hands-in-winter",
+      "source": "guide",
+      "kind": "other",
+      "layout": "timeline",
+      "theme": "gold",
+      "override": true,
+      "content_quality": "curated",
+      "title": "Cracked, dry hands in winter",
+      "cta": "Read the guide →"
+    },
+    {
+      "slug": "flaky-skin-around-the-nose",
+      "image": "flaky-skin-around-the-nose.png",
+      "url": "https://www.glowguide.love/guides/flaky-skin-around-the-nose",
+      "source": "guide",
+      "kind": "other",
+      "layout": "checklist",
+      "theme": "mist",
+      "override": true,
+      "content_quality": "curated",
+      "title": "Flaky skin around the nose",
+      "cta": "Read the guide →"
+    },
+    {
+      "slug": "windburn-and-red-cheeks",
+      "image": "windburn-and-red-cheeks.png",
+      "url": "https://www.glowguide.love/guides/windburn-and-red-cheeks",
+      "source": "guide",
+      "kind": "other",
+      "layout": "timeline",
+      "theme": "berry",
+      "override": true,
+      "content_quality": "curated",
+      "title": "Windburn and red cheeks",
+      "cta": "Read the guide →"
+    },
+    {
       "slug": "best-the-ordinary-products-for-acne",
       "image": "best-the-ordinary-products-for-acne.png",
       "url": "https://www.glowguide.love/guides/best-the-ordinary-products-for-acne",

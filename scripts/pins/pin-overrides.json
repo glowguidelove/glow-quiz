@@ -538,6 +538,118 @@
       }
     ]
   },
+  "how-to-heal-chapped-lips-in-winter": {
+    "layout": "timeline",
+    "theme": "rose",
+    "eyebrow": "By situation",
+    "title": "How to heal chapped lips in winter",
+    "subtitle": "Stop licking, skip minty tingles, and seal with a plain overnight occlusive.",
+    "cta": "Read the guide →",
+    "timeline": [
+      [
+        "Stop the strip cycle",
+        "Licking and flavored tingles feel soothing for a second, then leave lips drier.",
+        ""
+      ],
+      [
+        "Seal all day",
+        "Reapply a bland balm or oil after meals, washing, and cold walks.",
+        ""
+      ],
+      [
+        "Thicker overnight",
+        "Use a lip mask or plain occlusive at night — skip sugar scrubs on cracks.",
+        ""
+      ]
+    ]
+  },
+  "cracked-dry-hands-in-winter": {
+    "layout": "timeline",
+    "theme": "gold",
+    "eyebrow": "By situation",
+    "title": "Cracked, dry hands in winter",
+    "subtitle": "Cream after every wash beats collecting another thin lotion.",
+    "cta": "Read the guide →",
+    "timeline": [
+      [
+        "Wash smarter",
+        "Lukewarm water and a gentle cleanser — hot soap cycles strip knuckles fast.",
+        ""
+      ],
+      [
+        "Seal while damp",
+        "Apply a rich cream within a minute of every wash, not only at bedtime.",
+        ""
+      ],
+      [
+        "Occlude overnight",
+        "Thicker cream under cotton gloves; wear outdoor gloves in wind.",
+        ""
+      ]
+    ]
+  },
+  "flaky-skin-around-the-nose": {
+    "layout": "checklist",
+    "theme": "mist",
+    "eyebrow": "By situation",
+    "title": "Flaky skin around the nose",
+    "subtitle": "The crease flakes from dry air and over-exfoliation — seal it, do not peel harder.",
+    "list_label": "Calm the crease",
+    "cta": "Read the guide →",
+    "beats": [
+      "Gentle cleanse, rinse the nostrils well",
+      "Richer cream on damp folds",
+      "Pause retinoids and acids on the zone",
+      "Skip morning scrubs on flakes"
+    ],
+    "bullets": [
+      "Gentle cleanse, rinse the nostrils well",
+      "Richer cream on damp folds",
+      "Pause retinoids and acids on the zone",
+      "Skip morning scrubs on flakes"
+    ],
+    "groups": [
+      {
+        "label": "Cleanse",
+        "items": [
+          "Gentle cleanse, rinse the nostrils well"
+        ]
+      },
+      {
+        "label": "Repair",
+        "items": [
+          "Richer cream on damp folds",
+          "Pause retinoids and acids on the zone",
+          "Skip morning scrubs on flakes"
+        ]
+      }
+    ]
+  },
+  "windburn-and-red-cheeks": {
+    "layout": "timeline",
+    "theme": "berry",
+    "eyebrow": "By situation",
+    "title": "Windburn and red cheeks",
+    "subtitle": "Cold wind leaves cheeks tight and flushed — treat it like a barrier flare.",
+    "cta": "Read the guide →",
+    "timeline": [
+      [
+        "Gentle basics",
+        "Cream cleanser, ceramide cream, pause acids and retinoids on red zones.",
+        ""
+      ],
+      [
+        "SPF outdoors",
+        "Bright snow days still need comfortable SPF on exposed cheeks.",
+        ""
+      ],
+      [
+        "Prevent the next flush",
+        "Cream before cold walks and a soft scarf layer that does not rub.",
+        ""
+      ]
+    ]
+  },
   "brands": {
     "layout": "soft",
     "theme": "sage",
