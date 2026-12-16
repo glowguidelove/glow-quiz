@@ -1065,7 +1065,7 @@ export const guides: Guide[] = [
       {
         heading: "What it does",
         paragraphs: [
-          "Azelaic acid works in three ways. First, it is a mild exfoliant that unclogs pores and clears dead skin, which helps with acne and rough texture. Second, it has anti-inflammatory properties, which is why it calms redness and rosacea. Third, it inhibits melanin production, which fades dark spots and evens out skin tone.",
+          "Azelaic acid is used in three common ways in cosmetic routines. First, it is a mild exfoliant that can help with the look of clogged pores and rough texture. Second, it may help calm the look of redness on reactive skin. Third, it is often chosen for the look of dark spots and uneven tone. It is not a medical treatment for rosacea or other disease diagnoses — see a clinician for those concerns.",
           "The strength you will find in over-the-counter products is 10%. Prescription azelaic acid is 15% or 20%, but those need a dermatologist. For most people starting out, 10% is enough to see results without irritation.",
           "It is slower than stronger actives, but it is also less likely to wreck your barrier. That makes it the right choice if you have tried salicylic acid or retinoids and had too much flaking or stinging.",
         ],
@@ -1098,7 +1098,7 @@ export const guides: Guide[] = [
         heading: "What to pair it with",
         paragraphs: [
           "A simple routine is the best routine when you are starting a new active. Use a gentle cleanser, the azelaic acid, a basic moisturizer, and sunscreen in the morning. Azelaic acid makes your skin more sensitive to the sun, so skipping SPF will undo the brightening effect.",
-          "If you want to add something for hydration, a hyaluronic acid serum or niacinamide in the morning pairs well with azelaic acid at night. The Ordinary's Hyaluronic Acid 2% + B5 or Niacinamide 10% + Zinc 1% are both budget picks. Apply after cleansing and before your morning moisturizer.",
+          "If you want to add something for hydration, a hyaluronic acid serum or niacinamide in the morning pairs well with azelaic acid at night. The Ordinary's Hyaluronic Acid 2% + B5 (with Ceramides) or Niacinamide 10% + Zinc 1% are both budget picks. Apply after cleansing and before your morning moisturizer.",
           "Avoid layering it with vitamin C, retinol, or other acids in the same step during the first month. Those combinations can work, but they require a stable barrier and a tolerance you do not have in week one. Add complexity slowly, one product at a time, with a week between each addition.",
         ],
       },
@@ -1281,7 +1281,7 @@ export const guides: Guide[] = [
       {
         heading: "Drugstore options that work",
         paragraphs: [
-          "The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% is a budget pick that uses L-ascorbic acid at a lower strength. The 8% concentration is gentler than the usual 10% to 20%, which makes it a good starting point if you have never used vitamin C before. It also includes alpha arbutin, which is a brightening ingredient that pairs well with vitamin C. The texture is slightly gritty because L-ascorbic acid does not dissolve smoothly in water-based serums, but it absorbs within a minute or two. This is widely available on Amazon.",
+          "The Ordinary Ascorbyl Glucoside Solution 12% is a budget vitamin C derivative that converts to active vitamin C on skin. It is typically gentler and more water-stable than high-strength L-ascorbic acid, which makes it a practical starting point if you have never used vitamin C before. The texture is a lightweight water-based serum rather than a gritty pure ascorbic mix. This is widely available on Amazon ([shop on Amazon](https://www.amazon.com/dp/B074NNVLCM?tag=glowguidelove-20)).",
           "CeraVe Skin Renewing Vitamin C Serum uses a stabilized form of vitamin C along with ceramides and hyaluronic acid. It is gentler than pure L-ascorbic acid and less likely to sting. The packaging is opaque, which protects the serum from light. It is a good option if you want a vitamin C serum that also hydrates and supports your skin barrier ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)). The price is usually around twenty to thirty dollars at drugstores.",
           "Neutrogena Rapid Tone Repair Vitamin C Serum Capsules come in single-use capsules that keep the serum fresh until you use it. That solves the oxidation problem because you are not opening and closing the same bottle for weeks. Each capsule has enough serum for one application. The form of vitamin C is not disclosed on the label, but the capsule format keeps it stable. This is a good option if you are concerned about your serum oxidizing before you finish the bottle.",
           "The Inkey List 15% Vitamin C and EGF Serum uses a stable form of vitamin C along with epidermal growth factor. It is in a pump bottle that limits air exposure. The texture is smooth and absorbs quickly. It is priced around fifteen dollars, which makes it one of the more affordable options that still uses a reasonable concentration of vitamin C.",
@@ -1659,7 +1659,7 @@ export const guides: Guide[] = [
       {
         heading: "Best ceramide moisturizers for sensitive skin",
         paragraphs: [
-          "If you are stuck between CeraVe and La Roche-Posay specifically, read the CeraVe vs La Roche-Posay moisturizer comparison before you buy both. CeraVe Moisturizing Cream is the gold standard. It has ceramides 1, 3, and 6-II, plus cholesterol, hyaluronic acid, and niacinamide. It is fragrance-free, non-comedogenic, and comes in a tub or a pump bottle. The pump is more hygienic, but the tub gives you more product for the price. It is thick but absorbs well, and it works for both face and body. This is widely available at drugstores and on Amazon.",
+          "If you are stuck between CeraVe and La Roche-Posay specifically, read the CeraVe vs La Roche-Posay moisturizer comparison before you buy both. CeraVe Moisturizing Cream is a widely recommended drugstore cream. It has ceramides 1, 3, and 6-II, plus cholesterol, hyaluronic acid, and niacinamide. It is fragrance-free, non-comedogenic, and comes in a tub or a pump bottle. The pump is more hygienic, but the tub gives you more product for the price. It is thick but absorbs well, and it works for both face and body. This is widely available at drugstores and on Amazon.",
           "La Roche-Posay Toleriane Double Repair Face Moisturizer is another strong option. It has ceramides, niacinamide, and glycerin in a lightweight lotion. It is fragrance-free, paraben-free, and formulated for sensitive skin. It absorbs faster than CeraVe and works well under makeup. The price is higher, but the formula is gentler if CeraVe feels too heavy.",
           "Cetaphil Redness Relieving Daily Facial Moisturizer SPF 20 has ceramides, niacinamide, and licorice root extract, which calms redness. It also has SPF 20, so it works as a daytime moisturizer and sunscreen in one. The SPF is not strong enough to be your only sun protection, but it is a good base layer. This is a good option if redness is your main concern.",
           "Aveeno Eczema Therapy Daily Moisturizing Cream has colloidal oatmeal and ceramides. It is fragrance-free, steroid-free, and formulated for very sensitive, eczema-prone skin. It is thicker than the other options and works well for nighttime or for very dry, irritated skin. If your skin is so reactive that even gentle products sting, this is the one to try.",
@@ -2061,7 +2061,7 @@ export const guides: Guide[] = [
       {
         heading: "Best hyaluronic acid serums for dry skin",
         paragraphs: [
-          "The Ordinary Hyaluronic Acid 2% + B5 is a budget pick with multiple molecular weights of hyaluronic acid plus vitamin B5, which helps with hydration and healing. It is fragrance-free, oil-free, and absorbs quickly. It works for all skin types, but it is especially good for dry skin because it layers well under richer moisturizers ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)).",
+          "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) is a budget pick with multiple molecular weights of hyaluronic acid plus vitamin B5, which helps with hydration and healing. It is fragrance-free, oil-free, and absorbs quickly. It works for all skin types, but it is especially good for dry skin because it layers well under richer moisturizers ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)).",
           "Neutrogena Hydro Boost Hyaluronic Acid Serum is a drugstore option with hyaluronic acid and glycerin. It is fragrance-free, dye-free, and non-comedogenic. The texture is lightweight and absorbs within seconds. It works well for dry skin that also gets oily, because it hydrates without adding oil ([shop on Amazon](https://www.amazon.com/dp/B08937VD6Z?tag=glowguidelove-20)).",
           "CeraVe Hydrating Hyaluronic Acid Serum has hyaluronic acid, ceramides, and vitamin B5. It is fragrance-free, non-comedogenic, and formulated for dry, sensitive skin. The ceramides help rebuild your barrier while the hyaluronic acid hydrates. It is slightly thicker than The Ordinary, so it works well for very dry skin. Available on Amazon.",
           "La Roche-Posay Hyalu B5 Pure Hyaluronic Acid Serum has two molecular weights of hyaluronic acid plus vitamin B5 and madecassoside, which calms inflammation. It is fragrance-free, paraben-free, and formulated for sensitive skin. The price is higher, but the formula is gentler if your skin is very reactive. Available at drugstores and on Amazon.",
@@ -9578,7 +9578,7 @@ export const guides: Guide[] = [
         heading: "Our picks",
         paragraphs: [
           "The Ordinary Caffeine Solution 5% + EGCG — best budget watery eye serum for the look of morning puffiness ([shop on Amazon](https://www.amazon.com/dp/B01MUZVE1C?tag=glowguidelove-20)). Use a tiny drop; more liquid is not more benefit.",
-          "CeraVe Eye Cream — best drugstore peptide, caffeine, and niacinamide cream for dry under-eyes ([shop on Amazon](https://www.amazon.com/dp/B0B3GCCRVH?tag=glowguidelove-20)).",
+          "CeraVe Eye Repair Cream — best drugstore peptide, caffeine, and niacinamide cream for dry under-eyes ([shop on Amazon](https://www.amazon.com/dp/B0B3GCCRVH?tag=glowguidelove-20)).",
           "Neutrogena Rapid Wrinkle Repair Retinol Eye Cream — best widely available retinol-leaning eye cream when you already tolerate gentle retinoids ([shop on Amazon](https://www.amazon.com/dp/B004D24818?tag=glowguidelove-20)).",
           "Obagi Elastiderm Eye Cream — best premium clinical-lane option if budget allows and you want a richer eye cream texture ([shop on Amazon](https://www.amazon.com/dp/B00303GLXY?tag=glowguidelove-20)).",
           "The Ordinary Alpha Arbutin 2% + HA — nearby tone-support serum for the look of uneven pigment on the face, not an eye cream ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). Do not treat it as under-eye safe by default; keep it off the lash line.",
@@ -9588,7 +9588,7 @@ export const guides: Guide[] = [
         heading: "Who each pick suits",
         paragraphs: [
           "Choose Ordinary Caffeine Solution if you want a cheap watery step for the look of puffiness and will seal with moisturizer.",
-          "Choose CeraVe Eye Cream if dryness and a fragrance-aware cream texture matter more than a strong active.",
+          "Choose CeraVe Eye Repair Cream if dryness and a fragrance-aware cream texture matter more than a strong active.",
           "Choose Neutrogena retinol eye cream only after face retinol nights already feel quiet.",
           "Choose Obagi Elastiderm if you prefer a premium cream and will pay for that lane.",
           "Use Ordinary Alpha Arbutin on face tone goals — not as a substitute eye cream for circles.",
@@ -9598,7 +9598,7 @@ export const guides: Guide[] = [
         heading: "Quick comparison",
         paragraphs: [
           "Ordinary Caffeine 5% + EGCG — watery serum — puffiness look / budget — Amazon.",
-          "CeraVe Eye Cream — peptide cream — dry under-eyes — Amazon.",
+          "CeraVe Eye Repair Cream — peptide cream — dry under-eyes — Amazon.",
           "Neutrogena Rapid Wrinkle Repair Eye — retinol eye cream — later beginners — Amazon.",
           "Obagi Elastiderm Eye — richer cream — premium clinical lane — Amazon.",
           "Ordinary Alpha Arbutin 2% + HA — face tone serum — not an eye cream — Amazon.",
@@ -9679,7 +9679,7 @@ export const guides: Guide[] = [
       {
         heading: "Our picks",
         paragraphs: [
-          "The Ordinary Hyaluronic Acid 2% + B5 — best budget classic HA serum for damp-skin layering ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)).",
+          "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — best budget classic HA serum for damp-skin layering ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)).",
           "COSRX Advanced Snail 96 Mucin Power Essence — best slippery essence alternative when you want more slip than a thin HA gel ([shop on Amazon](https://www.amazon.com/dp/B00PBX3L7K?tag=glowguidelove-20)).",
           "Peter Thomas Roth Water Drench Hyaluronic Cloud Cream — best richer HA-forward cream when you want a cloud-soft seal ([shop on Amazon](https://www.amazon.com/dp/B00YP4XGOO?tag=glowguidelove-20)).",
           "The Ordinary Natural Moisturizing Factors + HA — best lightweight cream-gel seal after a watery HA step ([shop on Amazon](https://www.amazon.com/dp/B07N74F8NP?tag=glowguidelove-20)).",
@@ -10419,7 +10419,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "The Ordinary Azelaic Acid Suspension 10% — best budget azelaic leave-on on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). Use a thin layer.",
           "CeraVe Skin Brightening Vitamin C Serum — best drugstore vitamin C with ceramides for cushioned mornings ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)).",
-          "The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2% — best lower-percentage L-ascorbic option with tone support ([shop on Amazon](https://www.amazon.com/dp/B09SGTWSSD?tag=glowguidelove-20)). Expect a slightly oily feel for a moment; it is a water-free formula.",
+          "The Ordinary Ascorbyl Glucoside Solution 12% — best budget vitamin C derivative with a lighter water-based feel ([shop on Amazon](https://www.amazon.com/dp/B074NNVLCM?tag=glowguidelove-20)). Often a calmer starting point than high-strength L-ascorbic acid.",
           "Paula's Choice C15 Super Booster — stronger mid-range vitamin C via our CJ helper on paulaschoice.com first, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B00EYVSOKY?tag=glowguidelove-20)) when you already tolerate a gentler C.",
           "EltaMD UV Clear Broad-Spectrum SPF 46 — daytime finish after morning actives ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)). Seal dry nights with CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
         ],
@@ -10973,7 +10973,7 @@ export const guides: Guide[] = [
       {
         heading: "Product picks that illustrate the idea",
         paragraphs: [
-          "Watery serum example: The Ordinary Hyaluronic Acid 2% + B5 on damp skin ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)), then cream. Prefer a K-beauty essence instead? MISSHA Time Revolution The First Essence 5X is a verified watery step ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)).",
+          "Watery serum example: The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) on damp skin ([shop on Amazon](https://www.amazon.com/dp/B01MYEZPC8?tag=glowguidelove-20)), then cream. Prefer a K-beauty essence instead? MISSHA Time Revolution The First Essence 5X is a verified watery step ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)).",
           "Treatment example: The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) before moisturizer.",
           "Seal: CeraVe Moisturizing Cream ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)). Daytime finish: EltaMD UV Clear SPF 46 ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
         ],

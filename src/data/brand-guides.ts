@@ -15,8 +15,9 @@ const TO_AZE = amazonUrl("B06WD5J8KY");
 const TO_BHA = amazonUrl("B09NGJ1PRP");
 const TO_ARB = amazonUrl("B06XCZFCFZ");
 const TO_NMF = amazonUrl("B07N74F8NP");
-const TO_SQUALANE = amazonUrl("B07PSKR85S");
-const TO_C_ARB = amazonUrl("B09SGTWSSD");
+const TO_SQUALANE_CLEANSER = amazonUrl("B07PSKR85S");
+const TO_SQUALANE_OIL = amazonUrl("B0719WNNK4");
+const TO_ASCORBYL_GLUC = amazonUrl("B074NNVLCM");
 const TO_GLYCOLIC = amazonUrl("B071914GGL");
 const TO_RET_02 = amazonUrl("B077DWJ4H5");
 
@@ -214,7 +215,7 @@ export const brandGuides: Guide[] = [
     eyebrow: "Brand guide",
     intro: `Beginners do well with The Ordinary when the list stays short. Build cleanser → optional serum → moisturizer → SPF, then add one active. Use the [routine builder](/tools/routine-builder) for order and the [quiz](/quiz) for a full match.`,
     quickPicks: [
-      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5", "Damp-skin hydration under cream.", TO_HA),
+      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin hydration under cream.", TO_HA),
       pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Simple first active for oil and look of pores.", TO_NIAC),
       pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Plain daily cream.", TO_NMF),
       pick("Optional", "The Ordinary", "Retinol 0.2% in Squalane", "Low-strength night option after basics settle.", TO_RET_02),
@@ -223,10 +224,10 @@ export const brandGuides: Guide[] = [
       {
         heading: "Starter picks",
         paragraphs: [
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream.`,
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream.`,
           `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}. A common first leave-on if oil or uneven tone is the concern.`,
           `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free seal for morning and night.`,
-          `${shopLine("The Ordinary Squalane", TO_SQUALANE)}. Optional last step when cheeks feel tight — not required for oily faces.`,
+          `${shopLine("The Ordinary 100% Plant-Derived Squalane", TO_SQUALANE_OIL)}. Optional last step when cheeks feel tight — not required for oily faces.`,
           `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}. Only after moisturizer and SPF habits are steady; a few nights a week to start.`,
         ],
       },
@@ -304,7 +305,7 @@ export const brandGuides: Guide[] = [
     quickPicks: [
       pick("Serum", "The Ordinary", "Alpha Arbutin 2% + HA", "Simple watery tone-focused serum.", TO_ARB),
       pick("Treatment", "The Ordinary", "Azelaic Acid Suspension 10%", "When marks and bumps overlap.", TO_AZE),
-      pick("Serum", "The Ordinary", "Ascorbic Acid 8% + Alpha Arbutin 2%", "Budget vitamin C plus arbutin lane.", TO_C_ARB),
+      pick("Serum", "The Ordinary", "Ascorbyl Glucoside Solution 12%", "Stable budget vitamin C derivative for the look of uneven tone.", TO_ASCORBYL_GLUC),
       pick("Optional", "The Ordinary", "Glycolic Acid 7% Toning Solution", "Night exfoliant only after barrier is steady.", TO_GLYCOLIC),
     ],
     sections: [
@@ -313,7 +314,7 @@ export const brandGuides: Guide[] = [
         paragraphs: [
           `${shopLine("The Ordinary Alpha Arbutin 2% + HA", TO_ARB)}. Thin serum for the look of uneven tone; pair with SPF every morning.`,
           `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Thick; helpful when post-breakout marks linger.`,
-          `${shopLine("The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2%", TO_C_ARB)}. Morning option for some; expect a less elegant texture than prestige vitamin C.`,
+          `${shopLine("The Ordinary Ascorbyl Glucoside Solution 12%", TO_ASCORBYL_GLUC)}. Morning option for some; a water-based vitamin C derivative with a lighter feel than pure L-ascorbic acid.`,
           `${shopLine("The Ordinary Glycolic Acid 7% Toning Solution", TO_GLYCOLIC)}. Optional night exfoliant — not for broken barriers or the same night as retinoids.`,
           "Compare lanes in [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin) and [best serum for dark spots](/guides/best-serum-for-dark-spots).",
         ],
@@ -397,8 +398,8 @@ export const brandGuides: Guide[] = [
     eyebrow: "Brand guide",
     intro: `Dry skin does better with The Ordinary when you prioritize water + cream seal over stacking acids. Keep the shelf short, map order in the [routine builder](/tools/routine-builder), and browse more brand shortlists on the [/brands](/brands) hub. Take the [quiz](/quiz) if you want a full matched routine.`,
     quickPicks: [
-      pick("Cleanser", "The Ordinary", "Squalane Cleanser", "Non-foaming cleanse that does not squeak dry cheeks.", TO_SQUALANE),
-      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5", "Damp-skin hydration under cream.", TO_HA),
+      pick("Cleanser", "The Ordinary", "Squalane Cleanser", "Non-foaming cleanse that does not squeak dry cheeks.", TO_SQUALANE_CLEANSER),
+      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin hydration under cream.", TO_HA),
       pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Plain daily cream seal for tight skin.", TO_NMF),
       pick("Optional", "The Ordinary", "Retinol 0.2% in Squalane", "Low-strength night option after dryness settles.", TO_RET_02),
     ],
@@ -406,8 +407,8 @@ export const brandGuides: Guide[] = [
       {
         heading: "Editor's picks for dry skin",
         paragraphs: [
-          `${shopLine("The Ordinary Squalane Cleanser", TO_SQUALANE)}. Melty cleanse for makeup and SPF nights without a stripped afterfeel.`,
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream — HA alone on a dry face can feel tight.`,
+          `${shopLine("The Ordinary Squalane Cleanser", TO_SQUALANE_CLEANSER)}. Melty cleanse for makeup and SPF nights without a stripped afterfeel.`,
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream — HA alone on a dry face can feel tight.`,
           `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free cream that seals hydration morning and night.`,
           `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}. Optional after tightness settles; a few nights a week with morning SPF. Skip while skin is flaking or stinging.`,
           `If NMF is not enough on cheeks, layer a richer drugstore cream such as ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}.`,
@@ -595,7 +596,7 @@ export const brandGuides: Guide[] = [
     eyebrow: "Brand guide",
     intro: `Sensitive skin wants fewer bottles, not a full Ordinary wall. Start with hydration and a plain cream; pause strong acids and retinoids while you sting. Cross-check new actives in the [ingredient checker](/tools/ingredient-checker), browse [/brands](/brands), and take the [quiz](/quiz) for a matched calm routine.`,
     quickPicks: [
-      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5", "Simple damp-skin hydration without fragrance theater.", TO_HA),
+      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Simple damp-skin hydration without fragrance theater.", TO_HA),
       pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Plain cream seal for reactive days.", TO_NMF),
       pick("Optional", "The Ordinary", "Azelaic Acid Suspension 10%", "Slow introduce when marks or uneven texture linger.", TO_AZE),
       pick("Cleanser partner", "Vanicream", "Gentle Facial Cleanser", "Ultra-minimal wash when Ordinary cleanse still feels like too much.", VANICREAM),
@@ -604,7 +605,7 @@ export const brandGuides: Guide[] = [
       {
         heading: "Sensitive-skin picks",
         paragraphs: [
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream. Stop if it stings on a compromised barrier.`,
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream. Stop if it stings on a compromised barrier.`,
           `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free daily seal — keep this boring while you heal.`,
           `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Optional later for the look of marks and uneven texture; patch test and start a few nights a week. Some faces sting — stop if burning lasts.`,
           `Ultra-gentle wash partner: ${shopLine("Vanicream Gentle Facial Cleanser", VANICREAM)}.`,
@@ -697,18 +698,18 @@ export const brandGuides: Guide[] = [
     intro: `Anti-aging with The Ordinary works when the routine stays short: a retinoid you tolerate, moisturizer, and sunscreen every morning. Optional vitamin C is a third step — not a ten-serum shelf. Confirm order in the [routine builder](/tools/routine-builder), browse [/brands](/brands), and take the [quiz](/quiz).`,
     quickPicks: [
       pick("Treatment", "The Ordinary", "Retinol 0.2% in Squalane", "Beginner-friendly night retinoid in a conditioning base.", TO_RET_02),
-      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5", "Plumping hydration under cream.", TO_HA),
+      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Plumping hydration under cream.", TO_HA),
       pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Daily cream so retinol nights stay comfortable.", TO_NMF),
-      pick("Optional AM", "The Ordinary", "Ascorbic Acid 8% + Alpha Arbutin 2%", "Budget vitamin C plus arbutin when mornings tolerate it.", TO_C_ARB),
+      pick("Optional AM", "The Ordinary", "Ascorbyl Glucoside Solution 12%", "Stable budget vitamin C derivative when mornings tolerate it.", TO_ASCORBYL_GLUC),
     ],
     sections: [
       {
         heading: "Editor's anti-aging picks",
         paragraphs: [
           `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}. Start a few nights a week; refrigerate after opening; pair with morning SPF. See [retinol routine for beginners](/guides/retinol-routine-for-beginners).`,
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)}. Damp-skin hydration that supports a comfortable retinol month.`,
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Damp-skin hydration that supports a comfortable retinol month.`,
           `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free cream — buffer retinol over moisturizer if you peel easily.`,
-          `${shopLine("The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2%", TO_C_ARB)}. Optional morning brightener; expect a less elegant texture than prestige vitamin C.`,
+          `${shopLine("The Ordinary Ascorbyl Glucoside Solution 12%", TO_ASCORBYL_GLUC)}. Optional morning brightener; a water-based vitamin C derivative that is often gentler than high-strength L-ascorbic acid.`,
           `${shopLine("The Ordinary Glycolic Acid 7% Toning Solution", TO_GLYCOLIC)}. Optional texture nights only after retinol tolerance is boring — never the same night as retinol.`,
         ],
       },

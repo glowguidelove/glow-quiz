@@ -239,7 +239,7 @@ export const quickAnswers: Record<string, QuickAnswer> = {
   },
   "best-the-ordinary-products-for-dry-skin": {
     summary:
-      "Dry skin does better with The Ordinary when you prioritize water plus a cream seal: Squalane Cleanser, Hyaluronic Acid 2% + B5 on damp skin, Natural Moisturizing Factors cream, and optional Retinol 0.2% only after tightness settles. Pause strong acids while the barrier feels raw.",
+      "Dry skin does better with The Ordinary when you prioritize water plus a cream seal: Squalane Cleanser, Hyaluronic Acid 2% + B5 (with Ceramides) on damp skin, Natural Moisturizing Factors cream, and optional Retinol 0.2% only after tightness settles. Pause strong acids while the barrier feels raw.",
     takeaways: [
       "HA on damp skin, then NMF cream",
       "Skip glycolic and strong BHA during flares",
@@ -257,7 +257,7 @@ export const quickAnswers: Record<string, QuickAnswer> = {
   },
   "best-the-ordinary-products-for-sensitive-skin": {
     summary:
-      "Sensitive skin wants fewer Ordinary bottles: Hyaluronic Acid 2% + B5, Natural Moisturizing Factors cream, and optional azelaic only after stinging stops. Skip glycolic, leave-on BHA, and retinol while the barrier is reactive.",
+      "Sensitive skin wants fewer Ordinary bottles: Hyaluronic Acid 2% + B5 (with Ceramides), Natural Moisturizing Factors cream, and optional azelaic only after stinging stops. Skip glycolic, leave-on BHA, and retinol while the barrier is reactive.",
     takeaways: [
       "Hydration + plain cream first",
       "Pause strong acids and retinoids during flares",
@@ -266,7 +266,7 @@ export const quickAnswers: Record<string, QuickAnswer> = {
   },
   "best-the-ordinary-products-for-anti-aging": {
     summary:
-      "Anti-aging with The Ordinary stays short: Retinol 0.2% in Squalane on nights you tolerate, Hyaluronic Acid plus NMF cream for comfort, optional Ascorbic Acid 8% + Alpha Arbutin in the morning, and sunscreen every day. Consistency plus SPF beats a crowded peptide shelf.",
+      "Anti-aging with The Ordinary stays short: Retinol 0.2% in Squalane on nights you tolerate, Hyaluronic Acid plus NMF cream for comfort, optional Ascorbyl Glucoside Solution 12% in the morning, and sunscreen every day. Consistency plus SPF beats a crowded peptide shelf.",
     takeaways: [
       "Retinol at night + SPF every morning",
       "Moisturizer makes retinol nights tolerable",

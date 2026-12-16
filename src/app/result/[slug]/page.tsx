@@ -37,6 +37,7 @@ export async function generateMetadata({
   return {
     title: `${headline} — GlowGuide`,
     description: subhead,
+    robots: { index: false, follow: true },
     alternates: { canonical: url },
     openGraph: {
       title: headline,

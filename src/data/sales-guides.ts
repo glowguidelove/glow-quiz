@@ -65,7 +65,7 @@ export const salesGuides: Guide[] = [
         heading: "GlowGuide picks to watch",
         paragraphs: [
           `Niacinamide if it is already in your routine: The Ordinary Niacinamide 10% + Zinc 1% ([Amazon.ca](${TO_NIACINAMIDE_CA}); [Amazon.com](${TO_NIACINAMIDE})).`,
-          `Hydrating serum for dry heat indoors: The Ordinary Hyaluronic Acid 2% + B5 on damp skin ([Amazon](${TO_HA})).`,
+          `Hydrating serum for dry heat indoors: The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) on damp skin ([Amazon](${TO_HA})).`,
           "Build order before you buy extras — use the [routine builder](/tools/routine-builder) and check actives in the [ingredient checker](/tools/ingredient-checker).",
         ],
       },

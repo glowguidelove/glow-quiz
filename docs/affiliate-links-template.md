@@ -57,11 +57,13 @@ These keys were updated because the prior Amazon listing was often **unavailable
 | `ordinary-azelaic-10` | The Ordinary | Azelaic Acid Suspension 10% | `https://www.amazon.com/dp/B06WD5J8KY` | |
 | `paulas-choice-calm-moisturizer` | Paula's Choice | CLEAR Oil-Free Moisturizer | `https://www.paulaschoice.com/clear-oil-free-moisturizer/380.html` | CJ 7% |
 | `eltamd-uv-physical-41` | EltaMD | UV Physical Broad-Spectrum SPF 41 | `https://www.amazon.com/dp/B00C8FVZZY` | |
-| `ordinary-ha-b5` | The Ordinary | Hyaluronic Acid 2% + B5 **(with ceramides)** | `https://www.amazon.com/dp/B01MYEZPC8` | |
+| `ordinary-ha-b5` | The Ordinary | Hyaluronic Acid 2% + B5 (with Ceramides) | `https://www.amazon.com/dp/B01MYEZPC8` | |
 | `ordinary-alpha-arbutin` | The Ordinary | Alpha Arbutin 2% + HA | `https://www.amazon.com/dp/B06XCZFCFZ` | |
 | `image-iluma-brightening` | IMAGE Skincare | ILUMA Intense Brightening Crème | `https://www.amazon.com/dp/B00KFXILRG` | |
 | `image-prevention-spf30` | IMAGE Skincare | DAILY PREVENTION sheer matte moisturizer SPF 30 *(replaces older Prevention+ hydrating Amazon SKU)* | `https://www.amazon.com/dp/B09Q9LL6RL` · IMAGE: `https://imageskincare.com/products/daily-prevention-sheer-matte-moisturizer-spf-30` | |
 | `ordinary-squalane-cleanser` | The Ordinary | Squalane Cleanser | `https://www.amazon.com/dp/B07PSKR85S` | |
+| `ordinary-squalane-oil` | The Ordinary | 100% Plant-Derived Squalane | `https://www.amazon.com/dp/B0719WNNK4` | |
+| `ordinary-ascorbyl-glucoside` | The Ordinary | Ascorbyl Glucoside Solution 12% *(replaces discontinued Ascorbic Acid 8% + Alpha Arbutin 2%, `B09SGTWSSD`)* | `https://www.amazon.com/dp/B074NNVLCM` | |
 | `ordinary-nmf-ha` | The Ordinary | Natural Moisturizing Factors + HA | `https://www.amazon.com/dp/B07N74F8NP` | |
 | `ordinary-mineral-uv-spf15` | Neutrogena | Ultra Gentle Daily Facial Moisturizer SPF 30 *(replaces Ordinary mineral SPF / prior CeraVe pick; key name kept for merges; Amazon listing is 3.4 fl oz × 2)* | `https://www.amazon.com/dp/B0GHD8QSJM` | |
 

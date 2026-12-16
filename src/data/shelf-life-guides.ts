@@ -16,7 +16,7 @@ const UNSEEN = rakutenSupergoopUrl(
 const UNSEEN_AMZ = amazonUrl("B0DPNL864S");
 const CERAVE_MINERAL = amazonUrl("B07KL5K96X");
 const CERAVE_VITC = amazonUrl("B07PNCCLD2");
-const TO_C_ARB = amazonUrl("B09SGTWSSD");
+const TO_ASCORBYL_GLUC = amazonUrl("B074NNVLCM");
 const INKEY_VITC = dermstoreSearchLink("The Inkey List Vitamin C");
 const CERAVE_RET = amazonUrl("B09NM9TFF2");
 const CERAVE_RET_CA =
@@ -29,7 +29,7 @@ const CERAVE_HYDRATING = amazonUrl("B01MSSDEPK");
 const CERAVE_HYDRATING_CA = amazonCaUrl("B01MSSDEPK");
 const CERAVE_FOAMING = amazonUrl("B00NQ3463K");
 const VANICREAM = amazonUrl("B00QY1XZ4W");
-const TO_SQUALANE = amazonUrl("B07PSKR85S");
+const TO_SQUALANE = amazonUrl("B0719WNNK4");
 const TO_HA = amazonUrl("B01MYEZPC8");
 const TO_HA_CA = amazonCaUrl("B01MYEZPC8");
 const TO_NIAC = amazonUrl("B01MDTVZTZ");
@@ -235,9 +235,9 @@ export const shelfLifeGuides: Guide[] = [
       pick(
         "Serum",
         "The Ordinary",
-        "Ascorbic Acid 8% + Alpha Arbutin 2%",
-        "Budget vitamin C plus arbutin lane — finish within a few months.",
-        TO_C_ARB,
+        "Ascorbyl Glucoside Solution 12%",
+        "Stable budget vitamin C derivative — still finish within a sensible open window.",
+        TO_ASCORBYL_GLUC,
       ),
       pick(
         "Serum",
@@ -275,7 +275,7 @@ export const shelfLifeGuides: Guide[] = [
       {
         heading: "When to replace",
         paragraphs: [
-          `Replace when color darkens meaningfully, when PAO ends, or when the texture smells wrong. Fresh picks: ${shopLine("CeraVe Skin Renewing Vitamin C Serum", CERAVE_VITC)}, ${shopLine("The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2%", TO_C_ARB)}, or The Inkey List vitamin C ([Dermstore search](${INKEY_VITC})).`,
+          `Replace when color darkens meaningfully, when PAO ends, or when the texture smells wrong. Fresh picks: ${shopLine("CeraVe Skin Renewing Vitamin C Serum", CERAVE_VITC)}, ${shopLine("The Ordinary Ascorbyl Glucoside Solution 12%", TO_ASCORBYL_GLUC)}, or The Inkey List vitamin C ([Dermstore search](${INKEY_VITC})).`,
           "Pair morning vitamin C with daily SPF — [how long does sunscreen last](/guides/how-long-does-sunscreen-last) covers the bottle that protects the serum’s work.",
           "Log the new open date in the [expiry checker](/tools/expiry-checker).",
         ],
@@ -858,7 +858,7 @@ export const shelfLifeGuides: Guide[] = [
       pick(
         "Serum",
         "The Ordinary",
-        "Hyaluronic Acid 2% + B5",
+        "Hyaluronic Acid 2% + B5 (with Ceramides)",
         "Budget HA many faces finish within a year.",
         TO_HA,
         TO_HA_CA,
@@ -908,7 +908,7 @@ export const shelfLifeGuides: Guide[] = [
       {
         heading: "When to replace",
         paragraphs: [
-          `Replace within the general 6–12 month opened window, at PAO end, or sooner if the serum clouds or smells sour. A straightforward refill: ${shopLine("The Ordinary Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)} under ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}.`,
+          `Replace within the general 6–12 month opened window, at PAO end, or sooner if the serum clouds or smells sour. A straightforward refill: ${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} under ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}.`,
           "Sibling shelf life: [how long does vitamin C serum last](/guides/how-long-does-vitamin-c-serum-last) and [how long does moisturizer last](/guides/how-long-does-moisturizer-last).",
           "Track the new bottle in the [expiry checker](/tools/expiry-checker).",
         ],
@@ -1084,7 +1084,7 @@ export const shelfLifeGuides: Guide[] = [
       pick(
         "Serum",
         "The Ordinary",
-        "Hyaluronic Acid 2% + B5",
+        "Hyaluronic Acid 2% + B5 (with Ceramides)",
         "Small bottles you will finish beat sealed backups that sit for years.",
         TO_HA,
         TO_HA_CA,

@@ -69,7 +69,7 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
   ],
   "dry-skin-routine": [
     p("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Non-stripping milky wash.", CERAVE_HYDRATING),
-    p("Serum", "The Ordinary", "Hyaluronic Acid 2% + B5", "Damp-skin hydration.", TO_HA),
+    p("Serum", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin hydration.", TO_HA),
     p("Moisturizer", "CeraVe", "Moisturizing Cream", "Ceramide seal for dry cheeks.", CERAVE_CREAM),
     p("Alt cream", "Drunk Elephant", "Protini Polypeptide Cream", "Richer peptide cream option.", PROTINI),
     p("SPF", "CeraVe", "Hydrating Mineral SPF 30", "Mineral SPF dry skin finishes.", CERAVE_MINERAL),
@@ -165,7 +165,7 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
   ],
   "valentines-skincare-gifts-under-30": [
     p("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Usually well under $30.", TO_NIACINAMIDE),
-    p("Hydration", "The Ordinary", "Hyaluronic Acid 2% + B5", "Damp-skin hydrator gift.", TO_HA),
+    p("Hydration", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin hydrator gift.", TO_HA),
     p("Cream", "The Ordinary", "Natural Moisturizing Factors + HA", "No-drama daily cream.", TO_NMF),
     p("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Safe surprise wash.", CERAVE_HYDRATING),
     p("Gel cream", "Neutrogena", "Hydro Boost Water Gel", "Gel moisturizer gift energy.", HYDRO_BOOST),

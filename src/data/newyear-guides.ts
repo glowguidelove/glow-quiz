@@ -10,7 +10,7 @@ import {
 const TO_NIACINAMIDE = amazonUrl("B01MDTVZTZ");
 const TO_HA = amazonUrl("B01MYEZPC8");
 const TO_NMF = amazonUrl("B07N74F8NP");
-const TO_SQUALANE = amazonUrl("B07PSKR85S");
+const TO_SQUALANE = amazonUrl("B0719WNNK4");
 const CERAVE_HYDRATING = amazonUrl("B01MSSDEPK");
 const CERAVE_PM = amazonUrl("B00365DABC");
 const CERAVE_CREAM = amazonUrl("B087GNBPXT");
@@ -69,7 +69,7 @@ export const newYearGuides: Guide[] = [
           "Week two or three: add one product you already know, not a brand-new haul. Give it several days before judging.",
           "A modest niacinamide or hydrating serum is a common first add once the barrier feels quiet — for example The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](" +
             TO_NIACINAMIDE +
-            ")) or The Ordinary Hyaluronic Acid 2% + B5 on damp skin ([shop on Amazon](" +
+            ")) or The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) on damp skin ([shop on Amazon](" +
             TO_HA +
             ")).",
           "Leave-on acids and retinoids wait until moisturizer alone feels comfortable. If congestion is the only leftover issue, a leave-on BHA a few nights a week can return later — see [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners) and Paula's Choice 2% BHA Liquid Exfoliant ([shop Paula's Choice](" +
@@ -170,7 +170,7 @@ export const newYearGuides: Guide[] = [
         paragraphs: [
           "Days 1–3: gentle cleanser, hydrating serum or essence on damp skin, ceramide cream, daytime SPF. No new acids or retinoids.",
           `Cleanser options: CeraVe Hydrating Facial Cleanser ([shop on Amazon](${CERAVE_HYDRATING})) or Vanicream ([shop on Amazon](${VANICREAM})).`,
-          `Hydration options: The Ordinary Hyaluronic Acid 2% + B5 ([shop on Amazon](${TO_HA})), The Ordinary Natural Moisturizing Factors + HA ([shop on Amazon](${TO_NMF})), or MISSHA Time Revolution The First Essence 5X if you like a watery essence step ([shop on MISSHA](${MISSHA_ESSENCE})).`,
+          `Hydration options: The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([shop on Amazon](${TO_HA})), The Ordinary Natural Moisturizing Factors + HA ([shop on Amazon](${TO_NMF})), or MISSHA Time Revolution The First Essence 5X if you like a watery essence step ([shop on MISSHA](${MISSHA_ESSENCE})).`,
           `Seal with La Roche-Posay Toleriane Double Repair ([shop on Amazon](${LRP_TOLERIANE})) or CeraVe Moisturizing Cream ([shop on Amazon](${CERAVE_CREAM})). Very dry patches can take a thin ointment layer at night.`,
           "Days 4–7: if skin feels calmer, return one familiar active only. Congestion can wait for a leave-on BHA a few nights later — not a scrub. Dullness often improves with sleep and SPF before vitamin C.",
         ],
@@ -277,7 +277,7 @@ export const newYearGuides: Guide[] = [
           "Morning: rinse or the gentlest cleanser, ceramide cream on damp skin, mineral or comfortable facial SPF. Night: one cleanse, same cream, optional thin ointment on cracks.",
           `Gentle cleanse: Vanicream Gentle Facial Cleanser ([shop on Amazon](${VANICREAM})) or CeraVe Hydrating Facial Cleanser ([shop on Amazon](${CERAVE_HYDRATING})).`,
           `Barrier creams: CeraVe Moisturizing Cream ([shop on Amazon](${CERAVE_CREAM})) or La Roche-Posay Toleriane Double Repair ([shop on Amazon](${LRP_TOLERIANE})).`,
-          `Optional damp-skin hydration once stinging eases: The Ordinary Hyaluronic Acid 2% + B5 ([shop on Amazon](${TO_HA})), then cream. Squalane can seal dry patches ([shop on Amazon](${TO_SQUALANE})).`,
+          `Optional damp-skin hydration once stinging eases: The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([shop on Amazon](${TO_HA})), then cream. Squalane can seal dry patches ([shop on Amazon](${TO_SQUALANE})).`,
           `SPF that is less likely to burn for many reactive faces: CeraVe Hydrating Mineral Sunscreen SPF 30 ([shop on Amazon](${CERAVE_MINERAL})) or EltaMD UV Clear if you already tolerate it ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})).`,
         ],
       },
