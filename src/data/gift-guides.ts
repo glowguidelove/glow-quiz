@@ -158,8 +158,8 @@ export const giftGuides: Guide[] = [
         label: "Skincare gifts for him",
       },
       {
-        slug: "drugstore-skincare-routine",
-        label: "A skincare routine under $50",
+        slug: "skincare-routine-under-50",
+        label: "Skincare routine under $50",
       },
       { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
       { slug: "is-laneige-lip-sleeping-mask-worth-it", label: "Is Laneige lip sleeping mask worth it?" },
@@ -547,8 +547,8 @@ export const giftGuides: Guide[] = [
         label: "Skincare gifts for him",
       },
       {
-        slug: "drugstore-skincare-routine",
-        label: "A skincare routine under $50",
+        slug: "skincare-routine-under-50",
+        label: "Skincare routine under $50",
       },
       {
         slug: "best-niacinamide-serum-for-beginners",
@@ -885,8 +885,8 @@ export const giftGuides: Guide[] = [
         label: "After-Christmas skincare sales 2026 (US)",
       },
       {
-        slug: "drugstore-skincare-routine",
-        label: "A skincare routine under $50",
+        slug: "skincare-routine-under-50",
+        label: "Skincare routine under $50",
       },
     ],
     faqs: [

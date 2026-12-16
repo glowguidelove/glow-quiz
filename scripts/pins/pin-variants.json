@@ -64,7 +64,7 @@
     "highlight": "irritated",
     "eyebrow": "Sensitive skin",
     "stat": {
-      "value": "3–7",
+      "value": "3\u20137",
       "unit": "days on a calm-only routine",
       "context": "Cleanser, moisturizer, and SPF only. Add nothing else until sting-free days stack up."
     }
@@ -96,18 +96,6 @@
       "It pairs with sunscreen in the morning and with a plain moisturizer at night",
       "If it itches, use it once a day or a lower strength. Itching is a reason to stop."
     ]
-  },
-  "sunscreen-for-acne-prone-skin": {
-    "layout": "mythfact",
-    "theme": "rose",
-    "title": "Sunscreen myths for breakout-prone skin",
-    "subtitle": "",
-    "highlight": "breakout-prone",
-    "eyebrow": "Sunscreen",
-    "myth": {
-      "myth": "Skip SPF when you're breaking out",
-      "fact": "A breakout routine without sunscreen is half a routine. Several of the treatments that help acne also make the sun do more damage."
-    }
   },
   "retinol-routine-for-beginners": {
     "layout": "spotlight",
@@ -144,7 +132,7 @@
     "list_label": "What to know",
     "badge": "3 tips",
     "bullets": [
-      "Tint reduces white cast on many mineral formulas — it is not foundation coverage",
+      "Tint reduces white cast on many mineral formulas \u2014 it is not foundation coverage",
       "Look for broad spectrum SPF 30 or higher labeled for the face",
       "If chemical filters sting, lean mineral-tinted rather than skipping SPF"
     ]

@@ -223,7 +223,7 @@ export const shelfLifeGuides: Guide[] = [
     description:
       "How long L-ascorbic acid and drugstore vitamin C serums typically last after opening, oxidation cues, storage tips, and when to replace the bottle.",
     eyebrow: "Shelf life",
-    intro: `Vitamin C — especially L-ascorbic acid — is one of the fastest actives to age once air and light get in. Track your open date in the [expiry checker](/tools/expiry-checker), and treat darkening as a replace cue rather than a challenge to finish the bottle. For product shortlists see [best drugstore vitamin C serum](/guides/best-drugstore-vitamin-c-serum) and [how to layer niacinamide and vitamin C](/guides/how-to-layer-niacinamide-and-vitamin-c).`,
+    intro: `Vitamin C serums do not age like a bland moisturizer. Pure L-ascorbic acid is eager to oxidize once air and light reach the liquid, which is why color is often a better timer than the calendar alone. GlowGuide treats darkening, a metallic tang, and a sticky crystalline texture as replace cues — not a challenge to finish every drop. Log the first open in the [expiry checker](/tools/expiry-checker), buy a bottle you will finish in a few months, and keep the dropper out of the steamy shower niche. For shortlists and layering, see [best drugstore vitamin C serum](/guides/best-drugstore-vitamin-c-serum) and [how to layer niacinamide and vitamin C](/guides/how-to-layer-niacinamide-and-vitamin-c).`,
     quickPicks: [
       pick(
         "Serum",
@@ -249,35 +249,60 @@ export const shelfLifeGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "How long vitamin C typically lasts after opening",
+        heading: "Opened windows for L-ascorbic acid vs derivatives",
         paragraphs: [
-          "L-ascorbic acid formulas often oxidize within a few months after opening. Buy sizes you will finish, not giant backup bottles.",
-          "Follow any PAO printed on the pack. Derivative forms can feel more stable, but still replace anything that darkens or smells off.",
-          "Unopened vitamin C still prefers cool, dark storage — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "L-ascorbic acid formulas often lose punch within a few months after opening, even when the printed PAO looks generous. Plan on finishing a working bottle in roughly three to six months if the brand does not print a tighter window — and sooner if the liquid darkens. Giant multi-ounce bottles are a false economy when half the serum oxidizes on the shelf.",
+          "Derivative forms such as ascorbyl glucoside or other stabilized vitamin C esters can feel more stable day to day, but they are not immortal. Follow any PAO on the pack, still watch for color and smell shifts, and replace anything that turns brown or metallic. Unopened backups want cool, dark storage until you crack them — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Airless pumps and opaque tubes slow oxidation better than clear droppers left half-open on a sunny vanity. If you love a dropper formula, keep the tip wiped, never leave it resting in the bottle neck overnight, and close the cap the moment you finish dispensing.",
         ],
       },
       {
-        heading: "Signs it's gone bad",
+        heading: "Oxidation and color cues that mean replace",
         paragraphs: [
-          "Serum darkens from pale to deep orange or brown.",
-          "Smell turns metallic or sour compared with day one.",
-          "Texture thickens, crystallizes, or separates and will not remix.",
+          "Fresh L-ascorbic acid serums are often water-clear to pale straw. Meaningful darkening toward deep orange, amber, or brown is the classic oxidation cue — treat it as a stop sign even if you have product left. A faint creaminess can appear with some emulsions; a sudden muddy brown is different.",
+          "Smell matters alongside color. A sharp metallic, sour, or “old juice” note that was not there on day one usually means the antioxidant has broken down. Texture clues include unexpected crystals, stringy thickening, or a watery separation that will not remix after a gentle roll between your palms.",
+          "Skip the “it still feels fine” experiment on your face. Oxidized vitamin C is more likely to irritate and less likely to deliver the brightening you bought it for. When in doubt, open a fresh bottle and log it in the [expiry checker](/tools/expiry-checker).",
         ],
       },
       {
-        heading: "Storage tips",
+        heading: "Where to keep the bottle so it ages slower",
         paragraphs: [
-          "Store opaque or amber bottles away from bright bathroom lights and heat.",
-          "Keep the dropper clean and the bottle closed between uses.",
-          "Do not leave the dropper sitting in a steamy shower cabinet if you can help it.",
+          "Heat and light speed oxidation. A cool, dark drawer beats a windowsill or a steamy shower cabinet. Amber or opaque packaging helps; clear glass on a lit vanity works against you. Fridge storage is optional for some formulas — useful if your bathroom runs hot — but avoid freezing, condensation in the neck, and dirty droppers going back into a cold bottle.",
+          "Dispense onto clean fingertips or the back of your hand; do not touch the dropper to wet skin or a damp cotton pad and then return it to the bottle. Water and skin oils introduced into a low-pH serum invite mess and can nudge color change earlier than the calendar suggests.",
         ],
+        table: {
+          caption: "Vitamin C storage habits that slow oxidation",
+          headers: ["Habit", "Why it helps", "Skip this"],
+          rows: [
+            [
+              "Opaque or amber bottle, capped tight",
+              "Limits light and air that drive L-ascorbic acid breakdown",
+              "Leaving the dropper propped open on the vanity",
+            ],
+            [
+              "Cool, dark drawer",
+              "Slows heat-driven color darkening",
+              "Windowsill, hot car, or shower niche",
+            ],
+            [
+              "Wipe the tip before resealing",
+              "Keeps residue from crusting and sealing poorly",
+              "Dipping a used dropper back into the bottle",
+            ],
+            [
+              "Smaller bottle you will finish",
+              "Less half-used liquid sitting for months",
+              "Bulk size you open once a week",
+            ],
+          ],
+        },
       },
       {
-        heading: "When to replace",
+        heading: "When to buy a fresh bottle",
         paragraphs: [
-          `Replace when color darkens meaningfully, when PAO ends, or when the texture smells wrong. Fresh picks: ${shopLine("CeraVe Skin Renewing Vitamin C Serum", CERAVE_VITC)}, ${shopLine("The Ordinary Ascorbyl Glucoside Solution 12%", TO_ASCORBYL_GLUC)}, or The Inkey List vitamin C ([Dermstore search](${INKEY_VITC})).`,
-          "Pair morning vitamin C with daily SPF — [how long does sunscreen last](/guides/how-long-does-sunscreen-last) covers the bottle that protects the serum’s work.",
-          "Log the new open date in the [expiry checker](/tools/expiry-checker).",
+          `Replace when color darkens meaningfully, when PAO ends, or when smell or texture turns. Fresh picks: ${shopLine("CeraVe Skin Renewing Vitamin C Serum", CERAVE_VITC)}, ${shopLine("The Ordinary Ascorbyl Glucoside Solution 12%", TO_ASCORBYL_GLUC)}, or The Inkey List vitamin C ([Dermstore search](${INKEY_VITC})). Derivatives can buy you a calmer open window; pure L-ascorbic acid still wants a finish-fast mindset.`,
+          "Morning vitamin C pairs with daily SPF — [how long does sunscreen last](/guides/how-long-does-sunscreen-last) covers the bottle that protects the serum’s work. If you also keep a hydrating serum in rotation, [how long does hyaluronic acid serum last](/guides/how-long-does-hyaluronic-acid-serum-last) uses different spoilage cues than oxidation color.",
+          "Write the open date on masking tape under the bottle or in the [expiry checker](/tools/expiry-checker) the same morning you crack the seal. Future-you will not remember “sometime in spring.”",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -310,22 +335,32 @@ export const shelfLifeGuides: Guide[] = [
       {
         question: "Is a dark orange vitamin C serum still okay?",
         answer:
-          "Treat strong darkening as a cue to replace. Mild shifts happen; deep brown or metallic smell means it is time for a new bottle.",
+          "Treat strong darkening as a cue to replace. Mild cream-to-straw shifts can happen with some formulas; deep orange, brown, or a metallic smell means open a new bottle rather than finishing the old one.",
       },
       {
         question: "Should I refrigerate vitamin C?",
         answer:
-          "Cool, dark storage helps. Fridge storage is optional — avoid freezing and keep the dropper clean either way.",
+          "Cool, dark storage helps. Fridge storage is optional for heat-prone bathrooms — avoid freezing, keep the dropper clean, and do not store the bottle where condensation drips into the neck.",
       },
       {
         question: "How often should I open a new bottle?",
         answer:
-          "Often within a few months for L-ascorbic acid. Smaller bottles you finish beat large ones that sit half-used.",
+          "Often within a few months for L-ascorbic acid. Smaller bottles you finish beat large ones that sit half-used. Derivatives may last longer after opening, but color and smell still win over wishful thinking.",
+      },
+      {
+        question: "Does a pump packaging last longer than a dropper?",
+        answer:
+          "Airless pumps usually expose less oxygen per use than open droppers, which can slow visible oxidation. Packaging helps; it does not erase PAO or a bottle that already turned brown.",
+      },
+      {
+        question: "Can I mix leftover vitamin C into moisturizer to use it up?",
+        answer:
+          "Better not. Mixing an oxidizing serum into cream contaminates both, muddies open dates, and can irritate. Finish or discard the serum on its own timeline.",
       },
       {
         question: "Is this medical advice?",
         answer:
-          "No. Persistent irritation or unexpected reactions need a clinician.",
+          "No. GlowGuide shares general product-care education. Persistent irritation or unexpected reactions need a clinician.",
       },
     ],
   },
@@ -336,7 +371,7 @@ export const shelfLifeGuides: Guide[] = [
     description:
       "Conservative guidance on how long retinol and retinoid products last after opening, storage tips, spoilage cues, and when to replace.",
     eyebrow: "Shelf life",
-    intro: `Opened retinol is usually a months-long project, not a multi-year shelf ornament. Log the first open in the [expiry checker](/tools/expiry-checker), keep the formula cool and capped, and replace anything that smells or looks wrong. For how to use it safely, start with [retinol routine for beginners](/guides/retinol-routine-for-beginners) or [best retinol for beginners](/guides/best-retinol-for-beginners).`,
+    intro: `Retinol and related retinoids are light- and air-sensitive actives — the night cream that sits uncapped under a vanity lamp is working against itself. GlowGuide treats opened retinol as a months-long project, not a multi-year shelf ornament: log the first crack of the seal in the [expiry checker](/tools/expiry-checker), prefer opaque tubes or pumps over open jars when you can, and replace anything that smells, separates, or looks newly yellowed. For how to introduce it without torching your barrier, start with [retinol routine for beginners](/guides/retinol-routine-for-beginners) or [best retinol for beginners](/guides/best-retinol-for-beginners).`,
     quickPicks: [
       pick(
         "Treatment",
@@ -356,35 +391,60 @@ export const shelfLifeGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "How long retinol typically lasts after opening",
+        heading: "Typical open life for leave-on retinoids",
         paragraphs: [
-          "Many leave-on retinoids are used within about 6–12 months after opening when no PAO is listed.",
-          "Prefer the PAO symbol when printed. Discard sooner if the formula separates oddly, changes color, or smells off.",
-          "Unopened backups still want cool, dark storage — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Many over-the-counter leave-on retinols are finished within about six to twelve months after opening when no PAO symbol is printed. Prefer the printed PAO when it exists — that months-after-opening window starts the night you first pump or unscrew the pack, not the day you bought it.",
+          "Slow, twice-weekly use still ages the formula. Open time counts even if the bottle feels “barely used.” Buy a smaller size if you are a cautious beginner; a half-full jar from two years ago is not a savings. Unopened backups still want cool, dark storage — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Oil-based retinol serums and cream emulsions can age differently in texture, but both lose reliability when air and light get repeated access. Discard sooner if the formula separates oddly, shifts color, or smells off compared with week one.",
         ],
       },
       {
-        heading: "Signs it's gone bad",
+        heading: "Air and light sensitivity — why packaging matters",
         paragraphs: [
-          "Unexpected color change or oil separation that will not mix back.",
-          "Strong off smell compared with day one.",
-          "More irritation than your usual adjustment period without other routine changes — pause use and replace if the product itself seems degraded.",
+          "Retinol breaks down with oxygen and UV exposure. Clear jars left open while you do other steps invite both. Opaque tubes, airless pumps, and tightly capped droppers limit the dose of air that hits the remaining product after each use. If your favorite comes in a jar, scoop with a clean spatula, close the lid immediately, and keep the jar in a dark drawer — not on a lit counter.",
+          "Bathroom steam is another quiet enemy. Heat softens emulsions and can nudge separation; light from vanity bulbs does the rest. A bedroom drawer or cool cabinet is kinder than the shower niche next to your cleanser.",
+          "Do not “air out” a thick retinol cream by leaving the lid off. That habit belongs in cooking, not retinoid care. Cap, pump closed, tube rolled — every night.",
         ],
       },
       {
-        heading: "Storage tips",
+        heading: "Spoilage cues that are not normal adjustment",
         paragraphs: [
-          "Keep cool and out of direct light. Opaque tubes and pumps help.",
-          "Avoid leaving a jar open while you do other steps.",
-          "Skip the steamy shower cabinet when you have a cooler drawer or cabinet.",
+          "Unexpected yellowing or browning, oil separation that will not remix, or a strong off smell compared with day one are product problems — replace the bottle. More peeling than your usual ramp-up period without other routine changes can also mean a degraded formula; pause use, check smell and texture, and open a fresh pack if the old one looks wrong.",
+          "Normal beginner dryness is not the same as a rancid or separated cream. For routine fixes when skin peels but the bottle still looks fine, see [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
         ],
+        table: {
+          caption: "Retinol packaging and storage that protect potency",
+          headers: ["Choice", "Benefit", "Watch-out"],
+          rows: [
+            [
+              "Opaque tube or airless pump",
+              "Less air and light per use than a wide jar",
+              "Clear jar left open under vanity lights",
+            ],
+            [
+              "Cool, dark drawer",
+              "Slows heat- and light-driven breakdown",
+              "Steamy shower shelf or sunny windowsill",
+            ],
+            [
+              "Cap closed between steps",
+              "Limits oxygen hitting the remaining cream",
+              "Leaving the lid off while you floss or scroll",
+            ],
+            [
+              "Smaller beginner size",
+              "You finish before the open window ends",
+              "Giant jar used twice a week for years",
+            ],
+          ],
+        },
       },
       {
-        heading: "When to replace",
+        heading: "Replace timing and what to buy next",
         paragraphs: [
-          `Replace at the end of PAO, around the 6–12 month opened window when no PAO is printed, or immediately if smell or texture fails. Fresh starts: ${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} or ${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}.`,
-          "Morning SPF still matters on retinol nights — [how long does sunscreen last](/guides/how-long-does-sunscreen-last).",
-          "Record the new open date in the [expiry checker](/tools/expiry-checker).",
+          `Replace at the end of PAO, around the six-to-twelve-month opened window when no PAO is printed, or immediately if smell or texture fails. Fresh starts: ${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} or ${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}.`,
+          "Morning SPF still matters on retinol nights — [how long does sunscreen last](/guides/how-long-does-sunscreen-last). If you also rotate acids, do not assume the same open rules; see [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last) and keep cream current via [how long does moisturizer last](/guides/how-long-does-moisturizer-last).",
+          "Record the new open date in the [expiry checker](/tools/expiry-checker) the night you start the bottle so the next repurchase is not a guess.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -408,12 +468,12 @@ export const shelfLifeGuides: Guide[] = [
       {
         question: "Does retinol expire if I only use it twice a week?",
         answer:
-          "Yes — open time still counts. Slow use is a reason to buy smaller bottles, not to keep one jar for years.",
+          "Yes — open time still counts. Slow use is a reason to buy smaller bottles, not to keep one jar for years while air and light chip away at the formula.",
       },
       {
         question: "Can I keep retinol in the fridge?",
         answer:
-          "Cool storage helps some formulas. Avoid freezing, and follow any brand storage note on the pack.",
+          "Cool storage helps some formulas. Avoid freezing, follow any brand note on the pack, and keep lids sealed so condensation does not drip into a jar.",
       },
       {
         question: "Is peeling a sign the bottle is expired?",
@@ -421,9 +481,19 @@ export const shelfLifeGuides: Guide[] = [
           "Not by itself. Peeling can be normal adjustment. Replace the bottle if smell, color, or separation look wrong, and see [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol) for routine fixes.",
       },
       {
+        question: "Are clear jars worse than opaque tubes for retinol?",
+        answer:
+          "Often yes for light exposure. If you prefer a jar, scoop cleanly, close immediately, and store it in the dark. Tubes and airless pumps are usually kinder to air- and light-sensitive retinoids.",
+      },
+      {
+        question: "Can I decant retinol into a prettier bottle?",
+        answer:
+          "Skip it. Decanting adds air, light, and contamination risk. Keep the original opaque pack and track the open date instead.",
+      },
+      {
         question: "Is this medical advice?",
         answer:
-          "No. Prescription retinoids and persistent irritation belong with a clinician.",
+          "No. GlowGuide offers general product-care notes. Prescription retinoids and persistent irritation belong with a clinician.",
       },
     ],
   },
@@ -434,7 +504,7 @@ export const shelfLifeGuides: Guide[] = [
     description:
       "How long face moisturizers typically last after opening, jar vs pump contamination, spoilage signs, storage tips, and when to replace cream.",
     eyebrow: "Shelf life",
-    intro: `Creams and lotions are everyday workhorses — and jar formats pick up more contamination than pumps. Log open dates in the [expiry checker](/tools/expiry-checker), scoop cleanly, and replace when smell or texture turns. For picks by skin type see [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) or [best ceramide moisturizer for sensitive skin](/guides/best-ceramide-moisturizer-for-sensitive-skin).`,
+    intro: `Face creams and lotions are everyday workhorses — and the pack format decides how much bathroom life they can take. Wide jars invite fingers (and whatever those fingers just touched); tubes and pumps keep more of the emulsion sealed. GlowGuide logs open dates in the [expiry checker](/tools/expiry-checker), scoops jars cleanly, and replaces cream when smell, water separation, or odd graininess shows up. For picks by skin type see [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) or [best ceramide moisturizer for sensitive skin](/guides/best-ceramide-moisturizer-for-sensitive-skin).`,
     quickPicks: [
       pick(
         "Moisturizer",
@@ -461,35 +531,59 @@ export const shelfLifeGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "How long moisturizer typically lasts after opening",
+        heading: "Opened cream timelines that actually hold up",
         paragraphs: [
-          "Creams and lotions are commonly used within about 6–12 months after opening when no PAO is listed.",
-          "Follow printed PAO when present. Jar products deserve extra caution because fingers introduce more bacteria than sealed pumps.",
-          "Unopened tubs still follow printed expiry — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Creams and lotions are commonly finished within about six to twelve months after opening when no PAO is listed. Prefer the printed PAO months-after-opening symbol when it appears on the tub or carton — that clock starts the day you break the seal, not the day the cream arrived in a tote bag.",
+          "Rich barrier creams you use morning and night often empty before they age out. Lightweight lotions you dab on sparsely can linger past a sensible open window, which is when smell and texture checks matter more than the last smear at the bottom. Unopened tubs still follow printed expiry — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
         ],
       },
       {
-        heading: "Signs it's gone bad",
+        heading: "Jar vs tube vs pump — contamination is the real difference",
         paragraphs: [
-          "Watery layer that will not remix, or a newly grainy texture.",
-          "Mold spots, unusual fuzz, or color streaks.",
-          "Smell turns rancid or yeasty compared with day one.",
+          "Jar moisturizers are not “bad,” but they ask for hygiene. Digging in after touching your face, phone, or a damp washcloth introduces microbes the preservative system was not designed to fight every night. Use washed hands or a clean spatula, take what you need, and close the lid before you spread cream — do not leave the jar open while you do other steps.",
+          "Tubes and pumps keep most of the emulsion behind a smaller opening. Wipe the nozzle if residue builds, and do not suck cream back into a tube with wet fingers. If you love a tub for texture, treat the surface like a food jar: no double-dipping after facial contact, and no adding water “to loosen” a thick cream.",
+          "Family-shared jars age faster in practice because more hands visit the surface. Personal tubs with a spatula habit last cleaner than a bathroom-counter free-for-all.",
         ],
       },
       {
-        heading: "Storage tips",
+        heading: "Smell, separation, and other stop signs",
         paragraphs: [
-          "For jars, scoop with clean fingers or a spatula — do not dig in after touching your face.",
-          "Keep lids closed between uses.",
-          "Avoid leaving cream on a hot windowsill or in a steamy shower niche.",
+          "A watery layer that will not remix, newly grainy or curdled texture, mold spots, color streaks, or a rancid or yeasty smell compared with day one all mean replace — do not stir and hope. Mild settling that remixes with a clean spatula can be fine for some emulsions; permanent split or fuzz is not.",
+          "Stinging that appears only with this cream, with no other routine changes, can also signal a spoiled or contaminated jar. Pause, inspect, and open a fresh pack if the old one looks wrong.",
         ],
+        table: {
+          caption: "Moisturizer pack formats and hygiene habits",
+          headers: ["Format", "Hygiene upside", "Habit to keep"],
+          rows: [
+            [
+              "Wide jar",
+              "Easy to scoop rich cream",
+              "Clean spatula or washed hands; lid closed between steps",
+            ],
+            [
+              "Tube",
+              "Less finger contact with the bulk formula",
+              "Wipe the nozzle; do not introduce water into the opening",
+            ],
+            [
+              "Pump bottle",
+              "Metered dose with a sealed reservoir",
+              "Rinse residue off the pump head; store upright",
+            ],
+            [
+              "Travel mini",
+              "Finish-fast size for trips",
+              "Discard after heat-damaged travel or an uncapped toiletry bag",
+            ],
+          ],
+        },
       },
       {
-        heading: "When to replace",
+        heading: "When to replace and what to put on the shelf next",
         paragraphs: [
-          `Replace at PAO end, within the general 6–12 month opened window, or immediately if contamination shows. Reliable refills: ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}, ${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)}, or ${shopLine("La Roche-Posay Toleriane Double Repair", LRP_TOLERIANE)}.`,
-          "Neighboring pages: [how long does cleanser last](/guides/how-long-does-cleanser-last) and [how long does face oil last](/guides/how-long-does-face-oil-last).",
-          "Track the new tub in the [expiry checker](/tools/expiry-checker).",
+          `Replace at PAO end, within the general six-to-twelve-month opened window, or immediately if contamination shows. Reliable refills: ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}, ${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)}, or ${shopLine("La Roche-Posay Toleriane Double Repair", LRP_TOLERIANE)}.`,
+          "Neighboring pages: [how long does cleanser last](/guides/how-long-does-cleanser-last) for the wash beside the cream, [how long does face oil last](/guides/how-long-does-face-oil-last) if you seal with oil, and [how long does eye cream last](/guides/how-long-does-eye-cream-last) for small orbital jars.",
+          "Track the new tub in the [expiry checker](/tools/expiry-checker) so the next open date is not lost under the sink.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -517,22 +611,32 @@ export const shelfLifeGuides: Guide[] = [
       {
         question: "Are jar moisturizers less safe than pumps?",
         answer:
-          "Jars can pick up more contamination from fingers. Use a clean spatula or washed hands, and replace sooner if the cream looks or smells wrong.",
+          "Jars can pick up more contamination from fingers. Use a clean spatula or washed hands, close the lid between steps, and replace sooner if the cream looks or smells wrong. Tubes and pumps reduce finger contact with the bulk formula.",
       },
       {
         question: "Can I add water to stretch a thick cream?",
         answer:
-          "No. Diluting the original bottle can invite contamination and break the formula.",
+          "No. Diluting the original jar or bottle can invite contamination and break the emulsion. Use less cream, warm it between clean hands, or switch to a lotion texture instead.",
       },
       {
         question: "Does a humidifier change how long cream lasts?",
         answer:
-          "It changes how your skin feels, not the printed PAO. Still store cream cool and capped.",
+          "It changes how your skin feels, not the printed PAO. Still store cream cool and capped away from steam when you can.",
+      },
+      {
+        question: "Is a watery layer on top always expired?",
+        answer:
+          "Gentle remixing can be fine for some emulsions. Permanent separation, graininess, mold, or a rancid smell means replace — do not keep stirring a spoiled tub.",
+      },
+      {
+        question: "Should I keep moisturizer in the fridge?",
+        answer:
+          "Cool storage helps in a hot bathroom, but refrigeration is optional. Avoid freezing and condensation dripping into an open jar.",
       },
       {
         question: "Is this medical advice?",
         answer:
-          "No. Infected-looking rashes or mold contact on broken skin need clinical care.",
+          "No. GlowGuide shares general product-care education. Infected-looking rashes or mold contact on broken skin need clinical care.",
       },
     ],
   },
@@ -543,7 +647,7 @@ export const shelfLifeGuides: Guide[] = [
     description:
       "How long facial cleansers typically last after opening, spoilage signs, storage tips, and when to replace a wash.",
     eyebrow: "Shelf life",
-    intro: `Rinse-off cleansers often outlast leave-on actives, but open bottles still age — especially if water sits in the neck. Use the [expiry checker](/tools/expiry-checker) when you crack a new wash, and see [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin) or [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin) when you are ready to refill.`,
+    intro: `Rinse-off cleansers often outlast leave-on actives, but an open wash still ages — especially when shower water sits in the neck of a flip-top or when a jar balm meets wet fingers twice a day. GlowGuide logs the first crack of a new bottle in the [expiry checker](/tools/expiry-checker), prefers pumps over open jars for hygiene, and replaces anything that smells sour or separates for good. When you are ready to refill, see [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin) or [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin).`,
     quickPicks: [
       pick(
         "Cleanser",
@@ -570,35 +674,60 @@ export const shelfLifeGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "How long cleanser typically lasts after opening",
+        heading: "How long an opened wash usually stays workable",
         paragraphs: [
-          "Rinse-off cleansers are often fine for about 12 months after opening when sealed well and no PAO is listed.",
-          "Follow PAO when printed. Large family bottles that sit half-full for years are not automatically better value.",
-          "Once opened, the unopened rules stop applying — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last) for sealed backups.",
+          "Rinse-off cleansers are often fine for about twelve months after opening when sealed well and no PAO is listed. Follow the printed PAO when it appears — that months-after-opening window starts the day you first use the bottle, not the day it sat in a shopping bag.",
+          "Large family bottles that sit half-full for years are not automatically better value. Once opened, the unopened rules stop applying — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last) for sealed backups you have not cracked yet.",
+          "Gel cleansers, cream washes, and oil balms can spoil in different ways — sour smell for watery gels, rancid notes for oil balms — so learn the day-one scent of your specific formula.",
         ],
       },
       {
-        heading: "Signs it's gone bad",
+        heading: "Pump vs jar vs flip-top — hygiene at the sink",
         paragraphs: [
-          "Smell turns sour or rancid.",
-          "Texture separates permanently or grows unexpected chunks.",
-          "Color changes dramatically from the day you opened it.",
+          "Pump bottles keep most of the formula sealed and meter a dose without wet hands diving into the bulk product. Wipe the pump head if residue builds, and store upright so the formula does not pool and dry in the mechanism. Flip-tops and squeeze tubes work well when you cap them tightly so shower spray does not dilute the neck.",
+          "Jar cleansers and cleansing balms ask more of you. Scoop with dry, clean fingers or a spatula — never dig in after washing your face and go back for more with the same wet hands. Water introduced into a jar is a contamination shortcut. If your favorite balm only comes in a tub, keep a dedicated scoop nearby and close the lid between uses.",
+          "Shared family washes age messier in practice. Personal bottles, or a pump everyone uses without dipping, stay cleaner than an open jar on a crowded shower ledge.",
         ],
       },
       {
-        heading: "Storage tips",
+        heading: "Sour smell, chunks, and other replace cues",
         paragraphs: [
-          "Keep the cap closed so shower water does not sit in the bottle.",
-          "Rinse pump tips if residue builds up.",
-          "Store upright so the formula does not pool in the cap.",
+          "Smell that turns sour or rancid, permanent separation, unexpected chunks, or a dramatic color shift from day one all mean replace. Mild gel settling that remixes can be fine; fuzzy growth or a newly chemical odor is not.",
+          "A bottle that suddenly stings eyes or skin when it never did before — with no other routine change — deserves a pause and a fresh wash if the old one looks or smells wrong.",
         ],
+        table: {
+          caption: "Cleanser packaging and sink habits",
+          headers: ["Pack", "Hygiene note", "Daily habit"],
+          rows: [
+            [
+              "Pump bottle",
+              "Least finger contact with the bulk formula",
+              "Wipe the pump tip; store upright",
+            ],
+            [
+              "Flip-top or tube",
+              "Good seal if capped after every wash",
+              "Keep shower water out of the neck",
+            ],
+            [
+              "Jar balm or cream cleanser",
+              "Highest contamination risk from wet fingers",
+              "Dry scoop or spatula; lid closed between uses",
+            ],
+            [
+              "Travel mini",
+              "Finish-fast, but toiletry bags get hot",
+              "Discard after heat damage or an uncapped trip",
+            ],
+          ],
+        },
       },
       {
-        heading: "When to replace",
+        heading: "When to replace and easy refills",
         paragraphs: [
           `Replace around a year after opening when no PAO is printed, sooner if smell or texture fails. Easy refills: ${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)}, ${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)}, or ${shopLine("Vanicream Gentle Facial Cleanser", VANICREAM)}.`,
-          "Pair with [how long does moisturizer last](/guides/how-long-does-moisturizer-last) so the rest of the sink shelf stays current.",
-          "Log the new bottle in the [expiry checker](/tools/expiry-checker).",
+          "Pair with [how long does moisturizer last](/guides/how-long-does-moisturizer-last) so the cream beside the wash stays current, and keep acid nights honest via [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last).",
+          "Log the new bottle in the [expiry checker](/tools/expiry-checker) the morning you open it — sink products are easy to forget because they feel forever.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -619,7 +748,7 @@ export const shelfLifeGuides: Guide[] = [
         slug: "best-cleanser-for-oily-acne-prone-skin",
         label: "Best cleanser for oily acne-prone skin",
       },
-      { slug: "drugstore-skincare-routine", label: "Drugstore skincare routine" },
+      { slug: "skincare-routine-under-50", label: "Drugstore skincare routine" },
       SIBLING_MOIST,
       SIBLING_ACIDS,
       SIBLING_UNOPENED,
@@ -628,7 +757,7 @@ export const shelfLifeGuides: Guide[] = [
       {
         question: "Can shower steam shorten cleanser shelf life?",
         answer:
-          "Steam and standing water in the neck can encourage mess. Cap tightly and store outside the wettest zone when you can.",
+          "Steam and standing water in the neck can encourage mess. Cap tightly, prefer a pump when you can, and store outside the wettest zone when space allows.",
       },
       {
         question: "Is a separated gel cleanser always expired?",
@@ -638,12 +767,22 @@ export const shelfLifeGuides: Guide[] = [
       {
         question: "Do travel minis last as long as full sizes?",
         answer:
-          "Open-date rules are similar. Decant after heat-damaged travel or if the mini sat uncapped in a toiletry bag.",
+          "Open-date rules are similar. Discard after heat-damaged travel or if the mini sat uncapped in a toiletry bag.",
+      },
+      {
+        question: "Are jar cleansing balms riskier than pump gels?",
+        answer:
+          "Often yes for contamination, because wet fingers visit the surface. Scoop dry, use a spatula, and close the lid — or switch to a tube or pump if jars keep going cloudy.",
+      },
+      {
+        question: "Can I dilute a thick cleanser with water in the bottle?",
+        answer:
+          "No. Adding water invites contamination and can break preservative balance. Dispense less product or choose a lighter wash instead.",
       },
       {
         question: "Is this medical advice?",
         answer:
-          "No. Eye exposure reactions or infected-looking rashes need a clinician.",
+          "No. GlowGuide shares general product-care notes. Eye exposure reactions or infected-looking rashes need a clinician.",
       },
     ],
   },
@@ -654,7 +793,7 @@ export const shelfLifeGuides: Guide[] = [
     description:
       "How long face oils typically last after opening, rancid smell cues, storage tips, and when to replace plant oils and squalane.",
     eyebrow: "Shelf life",
-    intro: `Plant oils go rancid — smell is often clearer than the calendar. Track open dates in the [expiry checker](/tools/expiry-checker), keep bottles cool and capped, and replace when the scent turns like old crayons. A simple seal such as The Ordinary squalane sits well after cream for many dry faces.`,
+    intro: `Plant oils go rancid — your nose is often clearer than the calendar. GlowGuide tracks open dates in the [expiry checker](/tools/expiry-checker), keeps bottles cool and capped away from vanity lamps, and replaces oil when the scent turns like old crayons, paint, or stale nuts. A simple seal such as The Ordinary squalane sits well after cream for many dry faces, but even stable oils are not a forever stash once air and heat keep visiting the dropper.`,
     quickPicks: [
       pick(
         "Oil",
@@ -674,35 +813,60 @@ export const shelfLifeGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "How long face oil typically lasts after opening",
+        heading: "Opened timelines for seed oils vs squalane",
         paragraphs: [
-          "Many face oils are used within about 6–12 months after opening when no PAO is listed.",
-          "Prefer printed PAO. Buy smaller bottles if you only use a few drops a week.",
-          "Unopened oil still likes cool, dark storage — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Many face oils are finished within about six to twelve months after opening when no PAO is listed. Prefer printed PAO. Buy smaller bottles if you only use a few drops a week — slow use still ages the oil while oxygen and light work on what is left in the bottle.",
+          "Unsaturated plant seed oils (rosehip, hemp, many blends with a nutty aroma) tend to go rancid faster than more stable options such as squalane. Stability is relative: squalane often lasts more gracefully, but open-date rules and smell checks still apply. Unopened oil likes cool, dark storage — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Blends with essential oils or fragrance can smell complex when fresh — learn the day-one scent so you can spot a rancid shift later, rather than assuming every strong aroma means spoil.",
         ],
       },
       {
-        heading: "Signs it's gone bad",
+        heading: "Rancidity — smell first, then look",
         paragraphs: [
-          "Smell turns rancid or like old crayons.",
-          "Oil thickens, clouds, or separates oddly.",
-          "Skin stings when the same oil used to feel comfortable.",
+          "Rancid oil smells sharp, crayon-like, paint-like, or like stale nuts compared with the fresh bottle. Trust that cue even if the liquid still looks pretty. Clouding, unexpected thickening, or odd separation that will not clear after a gentle warm-up in your hands are secondary stop signs.",
+          "Skin that suddenly stings with an oil that used to feel comfortable can also mean the bottle aged out — especially if smell shifted. Do not blend leftover oils into one dropper to “use them up”; mixing ages and contaminates unpredictably.",
+          "If you travel with oil, keep the dropper capped in a cool toiletry pocket — hot cars and beach bags accelerate rancidity the same way they ruin sunscreen emulsions.",
         ],
       },
       {
-        heading: "Storage tips",
+        heading: "Light, heat, and dropper habits",
         paragraphs: [
-          "Keep away from heat and bright light.",
-          "Close droppers tightly after each use.",
-          "Do not leave the bottle open on a sunny vanity while you do other steps.",
+          "Keep oils away from heat and bright light. Close droppers tightly after each use, and wipe the tip so crusted oil does not prop the cap open. Do not leave the bottle open on a sunny vanity while you do other steps — every minute of air and light nudges oxidation.",
+          "Amber glass helps; a clear bottle on a lit counter works against you. Skip the steamy shower niche. A cool drawer is kinder than a windowsill, and a fridge is optional for fragile seed oils if the brand allows it — avoid freezing and wet droppers going back into a cold bottle.",
         ],
+        table: {
+          caption: "Face oil storage that slows rancidity",
+          headers: ["Factor", "Better habit", "Riskier habit"],
+          rows: [
+            [
+              "Light",
+              "Amber bottle in a dark drawer",
+              "Clear glass under vanity bulbs",
+            ],
+            [
+              "Heat",
+              "Cool cabinet away from showers",
+              "Hot car or sunny windowsill",
+            ],
+            [
+              "Air",
+              "Cap closed the moment you dispense",
+              "Dropper left sitting in an open neck",
+            ],
+            [
+              "Use rate",
+              "Small bottle you finish in months",
+              "Large blend used twice a month for years",
+            ],
+          ],
+        },
       },
       {
-        heading: "When to replace",
+        heading: "When to replace and simple refills",
         paragraphs: [
-          `Replace at PAO end, within the general 6–12 month opened window, or as soon as the smell turns. A simple refill: ${shopLine("The Ordinary 100% Plant-Derived Squalane", TO_SQUALANE)} after ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} on dry nights.`,
-          "Related shelf life: [how long does moisturizer last](/guides/how-long-does-moisturizer-last) and [how long does eye cream last](/guides/how-long-does-eye-cream-last).",
-          "Log the new bottle in the [expiry checker](/tools/expiry-checker).",
+          `Replace at PAO end, within the general six-to-twelve-month opened window, or as soon as the smell turns. A simple refill: ${shopLine("The Ordinary 100% Plant-Derived Squalane", TO_SQUALANE)} after ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} on dry nights.`,
+          "Related shelf life: [how long does moisturizer last](/guides/how-long-does-moisturizer-last) for the cream under the oil, and [how long does eye cream last](/guides/how-long-does-eye-cream-last) if you keep a separate orbital product.",
+          "Log the new bottle in the [expiry checker](/tools/expiry-checker) so the next repurchase is not driven by a mystery scent alone.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -726,7 +890,7 @@ export const shelfLifeGuides: Guide[] = [
       {
         question: "Does squalane go rancid like plant seed oils?",
         answer:
-          "It is often more stable than many seed oils, but open-date and smell rules still apply. Replace if the scent turns.",
+          "It is often more stable than many seed oils, but open-date and smell rules still apply. Replace if the scent turns crayon-like or sharp compared with day one.",
       },
       {
         question: "Can I mix leftover oils into one bottle?",
@@ -739,9 +903,19 @@ export const shelfLifeGuides: Guide[] = [
           "You may be using too much, or the formula does not suit humidity. Stickiness alone is not always expiry — smell and clouding are clearer cues.",
       },
       {
+        question: "Should I refrigerate rosehip or similar seed oils?",
+        answer:
+          "Cool, dark storage helps fragile seed oils. Fridge storage is optional if the brand allows it — avoid freezing and keep the dropper clean and dry.",
+      },
+      {
+        question: "Can I keep using oil that smells faintly different but looks clear?",
+        answer:
+          "Smell is the primary rancidity cue. If the scent shifted toward crayons, paint, or stale nuts, replace even if the liquid still looks clear.",
+      },
+      {
         question: "Is this medical advice?",
         answer:
-          "No. Persistent dermatitis after an oil needs a clinician’s eye.",
+          "No. GlowGuide shares general product-care education. Persistent dermatitis after an oil needs a clinician’s eye.",
       },
     ],
   },
@@ -752,7 +926,7 @@ export const shelfLifeGuides: Guide[] = [
     description:
       "How long eye creams typically last after opening, contamination tips, spoilage signs, and when to replace under-eye products.",
     eyebrow: "Shelf life",
-    intro: `Eye-area leave-ons sit on thin skin and often live in jars or narrow tubes — cleanliness matters. Track open dates with the [expiry checker](/tools/expiry-checker), and see [best eye cream for dark circles](/guides/best-eye-cream-for-dark-circles) when you are choosing a refill. Many people can also use a gentle face moisturizer around the orbital bone instead of a separate cream.`,
+    intro: `Eye-area leave-ons sit on thin skin and often live in tiny jars — a small surface area that still sees a lot of fingertip traffic. GlowGuide tracks open dates with the [expiry checker](/tools/expiry-checker), treats dirty digs into a petite pot as a contamination risk, and replaces cream that separates, smells off, or stings newly. See [best eye cream for dark circles](/guides/best-eye-cream-for-dark-circles) when you are choosing a refill. Many people can also use a gentle face moisturizer carefully around the orbital bone instead of keeping a second open jar.`,
     quickPicks: [
       pick(
         "Eye cream",
@@ -772,35 +946,59 @@ export const shelfLifeGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "How long eye cream typically lasts after opening",
+        heading: "Opened windows for orbital leave-ons",
         paragraphs: [
-          "Eye-area leave-ons are often replaced within about 6–12 months after opening when no PAO is listed.",
-          "Prefer printed PAO. Discard sooner if contamination is possible — do not share eye products.",
-          "Sealed backups follow printed expiry — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Eye-area leave-ons are often replaced within about six to twelve months after opening when no PAO is listed. Prefer printed PAO. Discard sooner if contamination is possible — do not share eye products between people, and do not keep a jar that looks cloudy after months of fingertip dips.",
+          "Small jars empty slowly if you use a rice-grain amount, which means open time can outlast the calendar you hoped for. That is a reason to buy travel sizes or tubes, not to stretch a contaminated pot. Sealed backups follow printed expiry — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
         ],
       },
       {
-        heading: "Signs it's gone bad",
+        heading: "Small jars and contamination near the eyes",
         paragraphs: [
-          "Separation, graininess, or unexpected color change.",
-          "Off smell compared with day one.",
-          "Stinging that is new for you without other product changes.",
+          "Petite jars concentrate the hygiene problem: every scoop visits a small surface, and fingers that just touched lashes, mascara, or the under-eye area can carry microbes back into the cream. Use a clean spatula or freshly washed fingertips, take what you need, and close the lid before you pat product on — never dip after contacting the eye area and go back into the jar.",
+          "Tubes with narrow tips are usually cleaner for the same reason pumps beat wide moisturizer jars. Wipe the tip, keep it capped, and do not “warm” product by scraping it back into the tube with a used finger. If your eye cream includes a retinoid, also respect air and light habits from [how long does retinol last](/guides/how-long-does-retinol-last).",
+          "Sharing eye cream is a hard no. Personal pots only — the orbital skin does not need someone else’s flora.",
         ],
       },
       {
-        heading: "Storage tips",
+        heading: "Texture and sting cues that mean stop",
         paragraphs: [
-          "Use a clean spatula or washed fingertips — never dip after touching the eye area and go back into a jar.",
-          "Keep tube tips clean and capped.",
-          "Do not share eye creams between people.",
+          "Separation, graininess, unexpected color change, or an off smell compared with day one are replace cues. New stinging without other product changes can also mean the cream aged or contaminated — pause and inspect before you push through.",
+          "Do not keep stirring a jar that looks moldy or permanently split. Mild settling that remixes cleanly can be fine; fuzz, streaks, or a yeasty smell are not.",
         ],
+        table: {
+          caption: "Eye cream formats and cleaner habits",
+          headers: ["Format", "Contamination risk", "Better habit"],
+          rows: [
+            [
+              "Small wide jar",
+              "High — many fingertip visits to a tiny surface",
+              "Clean spatula; lid closed before you pat on skin",
+            ],
+            [
+              "Narrow tube",
+              "Lower if the tip stays clean",
+              "Wipe tip; never scrape used cream back in",
+            ],
+            [
+              "Pump or airless",
+              "Lowest finger contact with the bulk cream",
+              "Store upright; log the open date",
+            ],
+            [
+              "Face cream used near eyes",
+              "Depends on the parent jar or tube",
+              "Wash hands; use a fresh scoop for the orbital bone",
+            ],
+          ],
+        },
       },
       {
-        heading: "When to replace",
+        heading: "When to replace and refill options",
         paragraphs: [
-          `Replace within the general 6–12 month opened window, at PAO end, or immediately if the cream looks contaminated. A drugstore refill: ${shopLine("CeraVe Eye Repair Cream", CERAVE_EYE)}, or use ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} carefully around the orbital bone if you prefer one tub.`,
-          "Sibling pages: [how long does moisturizer last](/guides/how-long-does-moisturizer-last) and [how long does retinol last](/guides/how-long-does-retinol-last) if your eye cream includes a retinoid.",
-          "Log the new open date in the [expiry checker](/tools/expiry-checker).",
+          `Replace within the general six-to-twelve-month opened window, at PAO end, or immediately if the cream looks contaminated. A drugstore refill: ${shopLine("CeraVe Eye Repair Cream", CERAVE_EYE)}, or use ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} carefully around the orbital bone if you prefer one tub.`,
+          "Sibling pages: [how long does moisturizer last](/guides/how-long-does-moisturizer-last) for jar-vs-tube cream habits, and [how long does face oil last](/guides/how-long-does-face-oil-last) if you seal dryness with oil elsewhere on the face.",
+          "Log the new open date in the [expiry checker](/tools/expiry-checker) — tiny jars are easy to forget at the back of a drawer.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -827,12 +1025,12 @@ export const shelfLifeGuides: Guide[] = [
       {
         question: "Do I need a separate eye cream for shelf-life reasons?",
         answer:
-          "Not necessarily. A gentle face moisturizer used carefully can replace a separate jar for many people — fewer open products to track.",
+          "Not necessarily. A gentle face moisturizer used carefully can replace a separate jar for many people — fewer open products to track and one less small pot to contaminate.",
       },
       {
         question: "Can mascara rules apply to eye cream?",
         answer:
-          "Eye cream is not mascara, but sharing and dirty fingertips are still bad habits. Keep tips clean and replace if contaminated.",
+          "Eye cream is not mascara, but sharing and dirty fingertips are still bad habits. Keep tips clean, never double-dip after touching the eye area, and replace if contaminated.",
       },
       {
         question: "My eye cream separated — can I stir it?",
@@ -840,9 +1038,19 @@ export const shelfLifeGuides: Guide[] = [
           "If separation will not remix cleanly or smell is off, replace it. Do not keep stirring a jar that looks moldy or grainy.",
       },
       {
+        question: "Why do small jars seem to go bad faster?",
+        answer:
+          "You often use them slowly, so open time stretches, and every scoop visits a tiny surface. Tubes, pumps, or a shared face cream used cleanly can be easier to keep hygienic.",
+      },
+      {
+        question: "Can I use retinol eye cream past a year if it looks fine?",
+        answer:
+          "Prefer PAO and a six-to-twelve-month opened ceiling when no PAO is printed. Retinoid eye creams also dislike air and light — replace sooner if color or smell shifts.",
+      },
+      {
         question: "Is this medical advice?",
         answer:
-          "No. Eye pain, swelling, or vision changes need urgent clinical care — not a new cream.",
+          "No. GlowGuide offers general product-care notes. Eye pain, swelling, or vision changes need urgent clinical care — not a new cream.",
       },
     ],
   },
@@ -853,7 +1061,7 @@ export const shelfLifeGuides: Guide[] = [
     description:
       "How long hyaluronic acid serums typically last after opening, cloudiness cues, storage tips, and when to replace HA.",
     eyebrow: "Shelf life",
-    intro: `Water-based HA serums are workhorse hydrators — and they still expire. Log the open date in the [expiry checker](/tools/expiry-checker), apply on damp skin, and seal with cream. For product picks see [best hyaluronic acid serum](/guides/best-hyaluronic-acid-serum) and layering notes in [how to layer serums](/guides/how-to-layer-serums).`,
+    intro: `Water-based hyaluronic acid serums are workhorse hydrators — and because they are mostly water, preservative systems and clean droppers matter as much as the humectant itself. GlowGuide logs the open date in the [expiry checker](/tools/expiry-checker), applies HA on damp skin, seals with cream, and replaces bottles that cloud, sour, or grow unexpected particles. For product picks see [best hyaluronic acid serum](/guides/best-hyaluronic-acid-serum) and layering notes in [how to layer serums](/guides/how-to-layer-serums).`,
     quickPicks: [
       pick(
         "Serum",
@@ -882,35 +1090,60 @@ export const shelfLifeGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "How long HA serum typically lasts after opening",
+        heading: "Opened life for water-based HA",
         paragraphs: [
-          "Water-based HA serums are commonly finished within about 6–12 months after opening when no PAO is listed.",
-          "Follow PAO when printed. Cloudiness, particles, or a sour smell are earlier stop signs.",
-          "Unopened HA still prefers cool storage — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Water-based HA serums are commonly finished within about six to twelve months after opening when no PAO is listed. Follow PAO when printed. Cloudiness, particles, or a sour smell are earlier stop signs than “I still have half a bottle.”",
+          "Because these formulas are watery, they rely on preservative systems to stay safe after repeated dropper dips. Introducing tap water, wet fingers, or a damp cotton pad into the bottle short-circuits that protection. Unopened HA still prefers cool storage — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Multi-molecular HA blends and simple single-weight serums follow the same open-date logic. The humectant percentage does not rewrite PAO; hygiene and preservative integrity do.",
         ],
       },
       {
-        heading: "Signs it's gone bad",
+        heading: "Preservatives, damp skin, and why dilution is a bad idea",
         paragraphs: [
-          "Cloudiness, unexpected particles, or mold-like spots.",
-          "Smell turns sour.",
-          "Texture thins to water or thickens into gel clumps that will not spread.",
+          "Hyaluronic acid loves water on the skin — that is why GlowGuide suggests applying it on a damp face, then sealing with moisturizer so the humectant does not sit sticky in dry air. That damp-skin step is for your face, not for the bottle. Never add water to “stretch” a serum; dilution invites contamination and can overwhelm the preservative balance the lab designed.",
+          "Keep droppers clean and bottles capped. Dispense onto clean fingertips or the back of your hand; do not touch the tip to wet skin and return it to the reservoir. Heat and steam are not ideal either — a cool drawer beats a steamy shower cabinet for a water-rich serum.",
+          "If you mix HA into a moisturizer jar to “simplify,” you contaminate both products and erase clean open dates. Layer on skin instead, and track each bottle separately in the [expiry checker](/tools/expiry-checker).",
         ],
       },
       {
-        heading: "Storage tips",
+        heading: "Cloudiness and texture changes that mean replace",
         paragraphs: [
-          "Keep droppers clean and bottles capped.",
-          "Store away from high heat.",
-          "Do not add water to “stretch” the bottle — that invites contamination.",
+          "Cloudiness, unexpected particles, mold-like spots, a sour smell, thinning to plain water, or thickening into gel clumps that will not spread are replace cues. Sticky feel alone is often too much product on dry skin — use less on damp skin, then cream — but stickiness plus sour smell or particles means open a new bottle.",
+          "Travel minis and refillable droppers still need an open date. A leaky tip that sits wet between uses is a contamination risk — wipe the tip, recap, and replace early if the liquid looks cloudy after a trip.",
         ],
+        table: {
+          caption: "HA serum habits that protect a water-based formula",
+          headers: ["Habit", "Why it matters", "Avoid"],
+          rows: [
+            [
+              "Apply on damp skin, then cream",
+              "Helps humectants feel comfortable without watering down the bottle",
+              "Adding tap water into the serum",
+            ],
+            [
+              "Clean, capped dropper",
+              "Limits microbes entering a water-rich formula",
+              "Touching the tip to wet skin then resealing",
+            ],
+            [
+              "Cool, capped storage",
+              "Supports preservative performance away from steam",
+              "Shower niche or hot windowsill",
+            ],
+            [
+              "Finish within PAO / 6–12 months",
+              "Preservatives are not a forever guarantee after opening",
+              "Half-used bottles sitting for years",
+            ],
+          ],
+        },
       },
       {
-        heading: "When to replace",
+        heading: "When to replace and what to buy next",
         paragraphs: [
-          `Replace within the general 6–12 month opened window, at PAO end, or sooner if the serum clouds or smells sour. A straightforward refill: ${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} under ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}.`,
-          "Sibling shelf life: [how long does vitamin C serum last](/guides/how-long-does-vitamin-c-serum-last) and [how long does moisturizer last](/guides/how-long-does-moisturizer-last).",
-          "Track the new bottle in the [expiry checker](/tools/expiry-checker).",
+          `Replace within the general six-to-twelve-month opened window, at PAO end, or sooner if the serum clouds or smells sour. A straightforward refill: ${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} under ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}.`,
+          "Sibling shelf life: [how long does vitamin C serum last](/guides/how-long-does-vitamin-c-serum-last) for oxidation color cues that HA usually does not share, and [how long does moisturizer last](/guides/how-long-does-moisturizer-last) for the cream that seals hydration.",
+          "Track the new bottle in the [expiry checker](/tools/expiry-checker) the day you open it.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -934,12 +1167,12 @@ export const shelfLifeGuides: Guide[] = [
       {
         question: "Does HA serum expire faster in humid bathrooms?",
         answer:
-          "Heat and steam are not ideal. Cap tightly and store cooler when you can; humidity alone does not rewrite PAO.",
+          "Heat and steam are not ideal for a water-based bottle. Cap tightly and store cooler when you can; humidity alone does not rewrite PAO, but a steamy niche is still a poor home.",
       },
       {
         question: "Why does my HA feel sticky?",
         answer:
-          "Often too much product on dry skin. Use less on damp skin, then cream. Stickiness is not always a spoilage sign.",
+          "Often too much product on dry skin. Use less on damp skin, then cream. Stickiness is not always a spoilage sign — sour smell or particles are clearer cues.",
       },
       {
         question: "Can I mix HA into my moisturizer jar?",
@@ -947,9 +1180,19 @@ export const shelfLifeGuides: Guide[] = [
           "Better to layer on skin. Mixing into a jar contaminates both products and muddies open dates.",
       },
       {
+        question: "Is cloudy HA always expired?",
+        answer:
+          "Unexpected cloudiness, particles, or a sour smell mean replace. If a formula was lightly opalescent from day one and still smells fine within PAO, compare against how it looked when new.",
+      },
+      {
+        question: "Do preservative-free HA gels last as long?",
+        answer:
+          "Water-rich formulas without a robust preservative system are riskier after opening. Prefer products designed for multi-use bottles, finish them faster, and replace at the first cloud or sour note.",
+      },
+      {
         question: "Is this medical advice?",
         answer:
-          "No. Persistent irritation after a hydrating serum needs a clinician if it will not settle.",
+          "No. GlowGuide shares general product-care education. Persistent irritation after a hydrating serum needs a clinician if it will not settle.",
       },
     ],
   },
@@ -960,7 +1203,7 @@ export const shelfLifeGuides: Guide[] = [
     description:
       "How long AHA and BHA exfoliants typically last after opening, contamination cues, storage tips, and when to replace acid toners and liquids.",
     eyebrow: "Shelf life",
-    intro: `Leave-on AHA and BHA liquids are often a year-long project once opened — if the bottle stays clean. Log the first use in the [expiry checker](/tools/expiry-checker), wipe the neck so the cap seals, and do not share pads dunked back into the bottle. For how to use acids gently, pair with [drugstore skincare routine](/guides/drugstore-skincare-routine) and barrier care in [skin barrier repair routine](/guides/skin-barrier-repair-routine).`,
+    intro: `Leave-on AHA and BHA liquids are often a year-long project once opened — if the bottle stays clean and the applicator does not ferry bathroom life back into the formula. GlowGuide logs the first use in the [expiry checker](/tools/expiry-checker), wipes the neck so the cap seals, and treats dunked-back pads as a contamination risk that leave-on liquids do not share with sealed pumps. For gentler use, pair with [drugstore skincare routine](/guides/skincare-routine-under-50) and barrier care in [skin barrier repair routine](/guides/skin-barrier-repair-routine).`,
     quickPicks: [
       pick(
         "Exfoliant",
@@ -986,35 +1229,58 @@ export const shelfLifeGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "How long AHA/BHA typically lasts after opening",
+        heading: "Opened timelines for leave-on AHA and BHA",
         paragraphs: [
-          "Leave-on AHA and BHA liquids are often finished within about 12 months after opening when no PAO is listed.",
-          "Prefer printed PAO. Replace contaminated applicators and bottles that no longer seal.",
-          "Unopened acids still follow printed expiry — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Leave-on AHA and BHA liquids are often finished within about twelve months after opening when no PAO is listed. Prefer printed PAO. Replace contaminated applicators and bottles that no longer seal. Unopened acids still follow printed expiry — [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
+          "Anhydrous (water-free) BHA solutions and classic watery toners can feel different on skin, but both still age after opening. Track the open date either way, and do not assume a stronger tingle means the bottle is “still potent” if the liquid has clouded.",
         ],
       },
       {
-        heading: "Signs it's gone bad",
+        heading: "Leave-on liquids vs pads — two contamination stories",
         paragraphs: [
-          "Liquid clouds, separates, or grows unexpected particles.",
-          "Cap or pad dries out and the formula no longer spreads evenly.",
-          "Smell turns vinegary or otherwise off from the original in a new way.",
+          "Pour-on liquids and dropper exfoliants stay cleaner when you dispense onto a fresh cotton pad or clean fingertips and never return a used pad to the bottle. Wipe the neck so the cap seats cleanly; crusted acid around the rim can keep a bottle from sealing and invites air and dust.",
+          "Jarred or tubbed pads are a different hygiene story. Each pad you pull is fine; dunking a used pad back into the reservoir, or fishing with wet fingers, seeds the whole pack. Prefer single-use pads from a sealed stack, or pour liquid onto a clean pad every time. If a pad pack dries out, smells newly vinegary in a wrong way, or shows unexpected particles in the liquid, replace the whole product.",
+          "Do not dilute acids with water in the original bottle to “make them gentler.” That invites contamination and muddies strength. Use less product, buffer with moisturizer, or choose a lower percentage instead.",
         ],
       },
       {
-        heading: "Storage tips",
+        heading: "Clouding, dried caps, and smell shifts",
         paragraphs: [
-          "Wipe the bottle neck so the cap seals cleanly.",
-          "Keep away from high heat.",
-          "Do not dilute acids with water in the original bottle.",
+          "Liquid that clouds, separates, or grows unexpected particles is a stop sign. A cap or pad that dries out so the formula no longer spreads evenly is another. Some acids smell sharp when fresh — replace if the scent turns newly vinegary or off in a way that was not there on day one, or if the liquid looks wrong.",
         ],
+        table: {
+          caption: "Acid formats and cleaner use habits",
+          headers: ["Format", "Shelf-life note", "Cleaner habit"],
+          rows: [
+            [
+              "Leave-on liquid / toner",
+              "Often ~12 months after opening if sealed well",
+              "Pour onto a clean pad; wipe the bottle neck",
+            ],
+            [
+              "Dropper treatment",
+              "Air and light still age the formula",
+              "Cap tight; do not touch tip to used pads",
+            ],
+            [
+              "Pad jar or tub",
+              "Shared reservoir — higher contamination risk",
+              "Never return a used pad; discard if liquid looks off",
+            ],
+            [
+              "Travel decant",
+              "Extra air and unknown clean containers",
+              "Prefer original packaging; skip kitchen-sink transfers",
+            ],
+          ],
+        },
       },
       {
-        heading: "When to replace",
+        heading: "When to replace and what to open next",
         paragraphs: [
           `Replace around a year after opening when no PAO is printed, or sooner if the liquid looks contaminated. Fresh options: Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA})), ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)}, or ${shopLine("The Ordinary Glycolic Acid 7% Toning Solution", TO_GLYCOLIC)}.`,
-          "Do not stack a new acid with a new retinoid the same week — see [how long does retinol last](/guides/how-long-does-retinol-last) and keep SPF current via [how long does sunscreen last](/guides/how-long-does-sunscreen-last).",
-          "Record the open date in the [expiry checker](/tools/expiry-checker).",
+          "Do not stack a new acid with a new retinoid the same week — see [how long does retinol last](/guides/how-long-does-retinol-last) and keep SPF current via [how long does sunscreen last](/guides/how-long-does-sunscreen-last). Keep the wash beside them honest with [how long does cleanser last](/guides/how-long-does-cleanser-last).",
+          "Record the open date in the [expiry checker](/tools/expiry-checker) so pad jars and liquids do not quietly age past a year.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1027,7 +1293,7 @@ export const shelfLifeGuides: Guide[] = [
       },
     ],
     relatedGuides: [
-      { slug: "drugstore-skincare-routine", label: "Drugstore skincare routine" },
+      { slug: "skincare-routine-under-50", label: "Drugstore skincare routine" },
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
       { slug: "is-paulas-choice-2-bha-worth-it", label: "Is Paula's Choice 2% BHA worth it?" },
       SIBLING_RETINOL,
@@ -1038,22 +1304,32 @@ export const shelfLifeGuides: Guide[] = [
       {
         question: "Can I pour leftover acid into a spray bottle?",
         answer:
-          "Better not. Transferring invites contamination and makes open dates harder to track.",
+          "Better not. Transferring invites contamination and makes open dates harder to track. Keep acids in the original pack.",
       },
       {
         question: "Do cotton pads in the bottle shorten shelf life?",
         answer:
-          "Dunking used pads back in is a contamination risk. Pour onto a clean pad instead.",
+          "Dunking used pads back in is a contamination risk. Pour onto a clean pad instead, and treat pad jars as a shared reservoir you never re-dip into.",
       },
       {
         question: "Is a stronger smell a sign acids expired?",
         answer:
-          "Some acids smell sharp when fresh. Replace if the scent is newly vinegary or the liquid clouds unexpectedly.",
+          "Some acids smell sharp when fresh. Replace if the scent is newly vinegary or the liquid clouds unexpectedly compared with day one.",
+      },
+      {
+        question: "Do leave-on liquids last longer than pad jars?",
+        answer:
+          "Liquids you pour onto a fresh pad often stay cleaner because you are not returning used material to the bottle. Pad jars can be fine if you never re-dunk — replace at the first odd look or smell.",
+      },
+      {
+        question: "Can I water down a strong AHA in the original bottle?",
+        answer:
+          "No. Diluting in-bottle invites contamination and unclear strength. Use less, buffer with moisturizer, or buy a lower percentage.",
       },
       {
         question: "Is this medical advice?",
         answer:
-          "No. Chemical burns, severe peeling, or infected-looking skin need a clinician.",
+          "No. GlowGuide shares general product-care education. Chemical burns, severe peeling, or infected-looking skin need a clinician.",
       },
     ],
   },
@@ -1141,7 +1417,7 @@ export const shelfLifeGuides: Guide[] = [
       SIBLING_HA,
       SIBLING_ACIDS,
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
-      { slug: "drugstore-skincare-routine", label: "Drugstore skincare routine" },
+      { slug: "skincare-routine-under-50", label: "Drugstore skincare routine" },
     ],
     faqs: [
       {

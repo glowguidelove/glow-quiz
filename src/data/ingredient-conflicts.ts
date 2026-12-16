@@ -1264,7 +1264,7 @@ export const seoPairPages: SeoPairPage[] = [
     b: "spf",
     relatedGuideSlugs: [
       "retinol-routine-for-beginners",
-      "sunscreen-for-acne-prone-skin",
+      "best-sunscreen-for-acne-prone-skin",
       "skincare-routine-order",
       "anti-aging-skincare-routine",
     ],

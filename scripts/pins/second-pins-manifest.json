@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-04",
-  "note": "Second Pinterest pin designs for the 10 strongest guides. Existing first pins are unchanged. Images are 1000×1500, 256-color PNG.",
+  "note": "Second Pinterest pin designs for the 10 strongest guides. Existing first pins are unchanged. Images are 1000\u00d71500, 256-color PNG.",
   "pins": [
     {
       "slug": "acne-skincare-routine",
@@ -41,14 +41,6 @@
       "headline": "How to use niacinamide",
       "url": "https://www.glowguide.love/guides/niacinamide-routine",
       "image": "niacinamide-routine-2.png"
-    },
-    {
-      "slug": "sunscreen-for-acne-prone-skin",
-      "layout": "mythfact",
-      "theme": "rose",
-      "headline": "Sunscreen myths for breakout-prone skin",
-      "url": "https://www.glowguide.love/guides/sunscreen-for-acne-prone-skin",
-      "image": "sunscreen-for-acne-prone-skin-2.png"
     },
     {
       "slug": "retinol-routine-for-beginners",

@@ -225,7 +225,7 @@ export const SUNSCREEN_CATALOG: SunscreenPick[] = [
     amazonUrl: amazonUrl("B0GHD8QSJM"),
     amazonAsin: "B0GHD8QSJM",
     imageUrl: "/products/neutrogena-ultra-gentle-spf.jpg",
-    guideSlug: "drugstore-skincare-routine",
+    guideSlug: "skincare-routine-under-50",
     blurb:
       "Fragrance-free, non-comedogenic facial moisturizer SPF for sensitive and acne-prone skin.",
   },

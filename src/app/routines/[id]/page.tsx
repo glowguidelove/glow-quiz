@@ -35,6 +35,8 @@ export async function generateMetadata({
   return {
     title,
     description,
+    // Quiz/tool output pages — keep live for users, do not index as thin SEO pages.
+    robots: { index: false, follow: true },
     alternates: { canonical: `${SITE}/routines/${routine.id}` },
     openGraph: {
       title,

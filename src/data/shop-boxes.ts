@@ -101,13 +101,6 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
     p("Moisturizer", "Drunk Elephant", "Protini Polypeptide Cream", "Peptide cream after retinoid nights.", PROTINI),
     p("SPF", "Supergoop!", "Unseen Sunscreen SPF 50", "Daily SPF — non-negotiable with retinoids.", UNSEEN),
   ],
-  "drugstore-skincare-routine": [
-    p("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Drugstore staple wash.", CERAVE_HYDRATING),
-    p("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Budget treatment serum.", TO_NIACINAMIDE),
-    p("Moisturizer", "CeraVe", "PM Facial Moisturizing Lotion", "Light ceramide lotion.", CERAVE_PM),
-    p("SPF", "CeraVe", "Hydrating Mineral SPF 30", "Accessible mineral SPF.", CERAVE_MINERAL),
-    p("Optional C", "CeraVe", "Skin Brightening Vitamin C Serum", "Drugstore vitamin C direction.", CERAVE_VIT_C),
-  ],
   "retinol-routine-for-beginners": [
     p("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Boring wash on retinol nights.", CERAVE_HYDRATING),
     p("Treatment", "The Ordinary", "Retinol 0.2% in Squalane", "Low-strength start.", ORDINARY_RETINOL),
@@ -181,12 +174,6 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
     p("SPF alt", "EltaMD", "UV Clear SPF 46", "Oil-aware facial SPF many acne routines already use.", ELTAMD),
     p("SPF lotion", "La Roche-Posay", "Anthelios UV Hydra SPF 50", "Drugstore lotion slip.", LRP_ANTHELIOS),
     p("Moisturizer", "Paula's Choice", "CLEAR Oil-Free Moisturizer", "Oil-free seal under SPF.", PC_CLEAR_MOIST),
-  ],
-  "sunscreen-for-acne-prone-skin": [
-    p("SPF", "Supergoop!", "Unseen Sunscreen SPF 50", "Wearable clear SPF so treatment mornings still get coverage.", UNSEEN),
-    p("SPF alt", "EltaMD", "UV Clear SPF 46", "Familiar oil-free facial SPF backup.", ELTAMD),
-    p("SPF lotion", "La Roche-Posay", "Anthelios UV Hydra SPF 50", "Drugstore face lotion SPF.", LRP_ANTHELIOS),
-    p("Moisturizer", "Paula's Choice", "CLEAR Oil-Free Moisturizer", "Light moisture before SPF.", PC_CLEAR_MOIST),
   ],
   "best-sunscreen-for-dry-skin": [
     p("SPF", "Supergoop!", "Glowscreen SPF 40", "Dewy hydrating primer-SPF dry cheeks actually wear.", GLOWSCREEN),
