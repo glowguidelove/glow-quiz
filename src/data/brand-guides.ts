@@ -458,28 +458,11 @@ export const brandGuides: Guide[] = [
         ],
       },
       {
-        heading: "Keep the pigment plan short on purpose",
+        heading: "Keep the plan short — and watch irritation",
         paragraphs: [
-          "Hyperpigmentation shopping often fails because the cart grows faster than the barrier can adapt. A useful Ordinary plan is one leave-on treatment, one moisturizer, and one sunscreen you will actually reapply. Extra toners, sheet masks with acids, and “brightening” oils are optional noise until the first treatment has a fair trial of several weeks. If you love experimenting, rotate products between finished bottles — not between unfinished ones fighting for the same night.",
-          "Budget helps here: The Ordinary price points make it easy to buy four serums for the cost of one prestige bottle. That convenience is also the trap. Finish or clearly abandon a product before the next purchase so you can tell what changed. Use the [routine cost calculator](/tools/routine-cost-calculator) if you want a reality check on how fast a “cheap” shelf becomes expensive through duplication.",
-          "When breakouts are still active, treat congestion as its own problem with a short acne-aware plan rather than drowning marks in glycolic every night. The [Ordinary acne shortlist](/guides/best-the-ordinary-products-for-acne) covers BHA and related picks. Calm inflammation first when you can; fading color on a face that is still being picked and peeled is an uphill fight.",
-        ],
-      },
-      {
-        heading: "Skin tone, PIH risk, and irritation",
-        paragraphs: [
-          "People with deeper skin tones often see PIH more readily after acne, waxing, or aggressive exfoliation. That does not mean Ordinary products are off-limits; it means irritation control is part of pigment control. Lower frequency, generous moisturizer, and strict SPF usually beat higher acid percentages. If a treatment repeatedly leaves you darker where you were trying to go lighter, stop and reset with bland care.",
-          "Lighter skin tones still get PIH and sun spots — they may simply show as pink-brown or freckle-like patches that are easier to ignore until summer. The same rules apply: protect, do not pick, and introduce one active at a time. Freckles from sun exposure are not the same project as a post-cyst mark on the jaw, even when both look “brown” in a phone photo.",
-          "Across tones, heat from workouts, saunas, and hot yoga can aggravate melasma-prone skin for some people. Cool down, blot sweat gently instead of scrubbing, and reapply sunscreen after outdoor sessions. None of that replaces medical care when patches are extensive, but it stops everyday habits from working against the serums you already bought.",
-        ],
-      },
-      {
-        heading: "Common mistakes on Ordinary pigment routines",
-        paragraphs: [
-          "Using glycolic, azelaic, and a retinoid on alternating nights in week one until the face peels — then blaming “hyperpigmentation products” for the rebound darkness. Slow down before you swap brands.",
-          "Applying alpha arbutin or vitamin C derivatives without sunscreen and expecting store lighting to prove the serum failed. The missing step is usually UV protection, not a more expensive bottle.",
-          "Treating melasma like a single stubborn freckle and cycling through every Ordinary brightener while skipping a dermatologist visit. Patterned facial pigment deserves a clearer diagnosis when home care stalls.",
-          "Judging progress daily in different bathroom bulbs. Monthly photos, same window light, same angle, tell a truer story than morale checks at midnight.",
+          "A useful Ordinary pigment plan is one leave-on treatment, one moisturizer, and one sunscreen you will reapply. Cheap bottles make it easy to buy four serums at once; finish or abandon one before the next so you can tell what changed. If breakouts are still active, calm congestion with the [Ordinary acne shortlist](/guides/best-the-ordinary-products-for-acne) rather than glycolic every night on picked marks.",
+          "Deeper skin tones often hold PIH longer after acne, waxing, or harsh exfoliation — irritation control is part of pigment control. Lower frequency, generous moisturizer, and strict SPF beat chasing higher acid percentages. Heat from workouts and saunas can aggravate melasma-prone skin; cool down, blot sweat gently, and reapply sunscreen outdoors.",
+          "Common traps: stacking glycolic, azelaic, and a retinoid in week one; using brighteners without SPF; treating melasma like a freckle while skipping a dermatologist; judging progress in different bathroom bulbs every night. Monthly photos in the same light tell a clearer story.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -534,27 +517,27 @@ export const brandGuides: Guide[] = [
       {
         question: "What Ordinary products are good for hyperpigmentation?",
         answer:
-          "The most useful The Ordinary options for uneven tone and dark marks are Alpha Arbutin 2% + HA, Azelaic Acid Suspension 10%, and Ascorbyl Glucoside Solution 12%. Glycolic Acid 7% Toning Solution is an optional night exfoliant only after your barrier feels steady. Pair any of these with daily broad-spectrum SPF. Start with one leave-on treatment, not all four. Azelaic acid is often the better first pick when post-breakout marks and leftover bumps overlap; alpha arbutin or ascorbyl glucoside fit calmer skin that mainly wants tone support. Niacinamide can be a later add for oil and tone, but it is not required to begin a pigment-focused Ordinary routine.",
+          "The most useful options are Alpha Arbutin 2% + HA, Azelaic Acid Suspension 10%, and Ascorbyl Glucoside Solution 12%. Glycolic Acid 7% Toning Solution is optional only after your barrier feels steady. Pair any pick with daily broad-spectrum SPF and start with one leave-on, not all four. Azelaic acid fits post-breakout marks with leftover bumps; arbutin or ascorbyl glucoside fit calmer skin that mainly wants tone support.",
       },
       {
         question: "What is The Ordinary's best serum for dark spots?",
         answer:
-          "There is no single winner for every face. Alpha Arbutin 2% + HA is the simplest watery serum many people start with for dark marks and blotchiness. Ascorbyl Glucoside Solution 12% is a strong morning alternative when you want a vitamin C derivative under SPF. Azelaic Acid Suspension 10% is thicker and often preferred when marks sit next to texture or mild breakouts. Choose based on texture preference and whether bumps are still part of the picture, then give the pick several weeks with consistent sunscreen before switching. “Best” without SPF is usually a wasted bottle.",
+          "There is no single winner. Alpha Arbutin 2% + HA is the simplest watery start. Ascorbyl Glucoside Solution 12% is a strong morning alternative under SPF. Azelaic Acid Suspension 10% is thicker when marks sit next to texture or mild breakouts. Give your pick several weeks with consistent sunscreen before switching — “best” without SPF is usually a wasted bottle.",
       },
       {
         question: "What's the best skincare routine for hyperpigmentation?",
         answer:
-          "A practical routine is: gentle cleanse, one pigment-focused treatment (arbutin, azelaic, or ascorbyl glucoside), moisturizer, and broad-spectrum SPF every morning. At night, use your treatment and moisturizer; add glycolic only on separate nights once skin tolerates the basics. Do not pick at marks, and do not stack multiple strong acids in week one. Melasma and rapidly changing spots deserve a dermatologist visit alongside any drugstore plan. Build product order in the routine builder and confirm conflicts in the ingredient checker. Patience measured in months beats a crowded shelf measured in days.",
+          "Gentle cleanse, one pigment-focused treatment (arbutin, azelaic, or ascorbyl glucoside), moisturizer, and broad-spectrum SPF every morning. At night, use treatment and moisturizer; add glycolic only on separate nights once basics are tolerated. Do not pick at marks or stack strong acids in week one. Melasma and changing spots deserve a dermatologist visit beside any drugstore plan.",
       },
       {
         question: "Can I use vitamin C and arbutin together?",
         answer:
-          "Some people use ascorbyl glucoside in the morning and alpha arbutin at night once each product is tolerated alone. Introduce one at a time for a week or two. If you sting or flake, separate them further or drop back to a single serum. Ascorbyl glucoside is a vitamin C derivative, not the same formula as pure L-ascorbic acid, so tolerance still varies by person. Moisturizer between watery layers can help if your face feels tight.",
+          "Some people use ascorbyl glucoside in the morning and alpha arbutin at night once each is tolerated alone. Introduce one at a time. If you sting or flake, separate them or drop back to a single serum. Ascorbyl glucoside is a vitamin C derivative, not pure L-ascorbic acid, so tolerance still varies.",
       },
       {
         question: "Will Ordinary alpha arbutin erase melasma?",
         answer:
-          "No. Treat alpha arbutin as support for uneven tone, not a melasma erase button. Melasma often needs clinician-guided care, strict UV habits, and realistic expectations about rebound with heat and seasons. The Ordinary products on this page may sit beside that plan; they do not replace it, and aggressive glycolic use on melasma-prone skin can make the situation feel worse if irritation follows.",
+          "No. Treat it as support for uneven tone, not a melasma erase button. Melasma often needs clinician-guided care, strict UV habits, and realistic expectations about seasonal rebound. Aggressive glycolic use can make irritation — and the pigment story — worse.",
       },
     ],
   },
