@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import GuideEmailSignup from "@/components/GuideEmailSignup";
 import GuideRichText from "@/components/GuideRichText";
+import GuideSectionTable from "@/components/GuideSectionTable";
 import GuideVideoEmbed from "@/components/GuideVideoEmbed";
 import JsonLd from "@/components/JsonLd";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
@@ -130,7 +131,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
   const guide = getGuide(slug);
   if (!guide) notFound();
 
-  const shopProducts = getShopBoxProducts(guide.slug, guide.quickPicks);
+  const shopProducts = getShopBoxProducts(guide.slug);
   const path = `/guides/${guide.slug}`;
   const quickAnswer = getQuickAnswer(guide.slug);
   const guideVideo = getGuideVideo(guide.slug);
@@ -241,6 +242,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
                   />
                 ))}
               </div>
+              {section.table ? (
+                <GuideSectionTable table={section.table} />
+              ) : null}
             </section>
           ))}
         </div>

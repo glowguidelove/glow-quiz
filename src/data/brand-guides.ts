@@ -101,34 +101,33 @@ export const brandGuides: Guide[] = [
     slug: "best-the-ordinary-products-for-acne",
     title: "Best The Ordinary products for acne",
     description:
-      "A short The Ordinary shortlist for clogged pores and breakouts: cleanser partners, BHA, niacinamide, azelaic acid, and what to skip while skin is angry.",
+      "The Ordinary for clogged pores and breakouts: leave-on BHA, niacinamide, optional azelaic, and a plain cream — plus what to pause while skin is angry.",
     eyebrow: "Brand guide",
-    intro: `The Ordinary is useful for acne-prone skin when you keep the stack short. Start with one leave-on treatment, a simple moisturizer, and SPF — then use the [ingredient checker](/tools/ingredient-checker) before you combine acids and retinoids. Take the [skin quiz](/quiz) if you want a full matched routine.`,
+    intro: `Active breakouts and blackheads need a leave-on plan, not a full Ordinary wall. This page is for congestion and blemishes — if midday shine without acne is the main issue, start with [Ordinary for oily skin](/guides/best-the-ordinary-products-for-oily-skin) instead. Pick one acid or azelaic, seal with a light cream, wear SPF, and confirm mixes in the [ingredient checker](/tools/ingredient-checker) before you add a retinoid.`,
     quickPicks: [
-      pick("Treatment", "The Ordinary", "Salicylic Acid 2% Anhydrous Solution", "Leave-on BHA texture for clogged pores.", TO_BHA),
-      pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Oil-look support at a refill price.", TO_NIAC),
-      pick("Treatment", "The Ordinary", "Azelaic Acid Suspension 10%", "Texture + mark support when BP feels harsh.", TO_AZE),
-      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Plain seal so treatments do not strip.", TO_NMF),
+      pick("Treatment", "The Ordinary", "Salicylic Acid 2% Anhydrous Solution", "Primary leave-on for blackheads and congestion.", TO_BHA),
+      pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Daytime support beside a night BHA habit.", TO_NIAC),
+      pick("Treatment", "The Ordinary", "Azelaic Acid Suspension 10%", "Alternate-night option when bumps and leftover marks overlap.", TO_AZE),
+      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Plain cream so BHA nights do not strip.", TO_NMF),
     ],
     sections: [
       {
         heading: "Editor's picks for breakouts",
         paragraphs: [
           `${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)}. Oil-like leave-on for blackheads and congestion. Patch test; start a few nights a week.`,
-          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}. Morning or night oil-look support. Do not stack with strong acids the same night while you are learning tolerance.`,
-          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Thick texture; useful when marks and bumps overlap. Some faces sting — stop if burning lasts.`,
+          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}. Morning or night support beside BHA — do not stack with strong acids the same night while you are learning tolerance.`,
+          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Thick texture; useful when bumps and leftover marks overlap. Some faces sting — stop if burning lasts.`,
           `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free cream so BHA nights do not leave you tight.`,
         ],
       },
       {
         heading: "How to use them without overdoing it",
         paragraphs: [
-          "Pick one treatment lane at a time: BHA nights or azelaic nights, not both plus a retinoid in week one.",
+          "Use one leave-on treatment at a time: BHA nights or azelaic nights, not both plus a retinoid in week one.",
           "Pair with a gentle cleanser you already tolerate — CeraVe Foaming is a common drugstore partner ([Amazon](" +
             CERAVE_FOAMING +
             ")).",
-          "Build order in the [routine builder](/tools/routine-builder). Morning SPF still matters on treatment days.",
-          "See [Paula's Choice BHA vs The Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid) if you want a watery BHA instead.",
+          "Morning SPF still matters on treatment days. Compare watery vs oil-like BHA in [Paula's Choice BHA vs The Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid).",
         ],
       },
       {
@@ -144,7 +143,7 @@ export const brandGuides: Guide[] = [
       {
         id: "oily-acne-clinical-budget",
         title: "The Breakout Fighter",
-        blurb: "Oil-aware acne path that pairs with a short Ordinary stack.",
+        blurb: "Congestion-first path that pairs with a short Ordinary stack.",
       },
     ],
     relatedGuides: [
@@ -198,7 +197,7 @@ export const brandGuides: Guide[] = [
       {
         question: "Is azelaic acid an acne cure?",
         answer:
-          "It is a helpful leave-on for the look of marks and bumps for some people. Persistent cystic acne still belongs with a clinician.",
+          "It can help with leftover marks and bumpy texture for some people. Persistent cystic acne still belongs with a clinician.",
       },
       {
         question: "Do I need every Ordinary bottle for acne?",
@@ -211,14 +210,14 @@ export const brandGuides: Guide[] = [
     slug: "best-the-ordinary-products-for-beginners",
     title: "Best The Ordinary products for beginners",
     description:
-      "A calm starter set from The Ordinary: hydration, niacinamide, a gentle cream, and optional low-strength retinol — without stacking five acids on day one.",
+      "First The Ordinary bottles for a new shelf: hyaluronic acid, niacinamide, NMF cream, and optional low-strength retinol — introduced one at a time.",
     eyebrow: "Brand guide",
-    intro: `Beginners do well with The Ordinary when the list stays short. Build cleanser → optional serum → moisturizer → SPF, then add one active. Use the [routine builder](/tools/routine-builder) for order and the [quiz](/quiz) for a full match.`,
+    intro: `New to The Ordinary? Buy for a four-step shape — cleanse, one optional serum, moisturizer, SPF — before you chase every acid on the wall. This starter set is about order and pacing, not fixing acne or fading marks yet. When a specific concern takes over, jump to the matching Ordinary guide. Check combinations in the [ingredient checker](/tools/ingredient-checker) before acids meet retinoids.`,
     quickPicks: [
-      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin hydration under cream.", TO_HA),
-      pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Simple first active for oil and look of pores.", TO_NIAC),
-      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Plain daily cream.", TO_NMF),
-      pick("Optional", "The Ordinary", "Retinol 0.2% in Squalane", "Low-strength night option after basics settle.", TO_RET_02),
+      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "First damp-skin step under cream.", TO_HA),
+      pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Common first leave-on when oil or uneven texture is the worry.", TO_NIAC),
+      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Plain daily cream before any retinol.", TO_NMF),
+      pick("Optional", "The Ordinary", "Retinol 0.2% in Squalane", "Low-strength night add only after basics feel boring.", TO_RET_02),
     ],
     sections: [
       {
@@ -236,7 +235,7 @@ export const brandGuides: Guide[] = [
         paragraphs: [
           "Introduce one new product every one to two weeks.",
           "Check conflicts in the [ingredient checker](/tools/ingredient-checker) before mixing acids and retinoids.",
-          "See [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it) for a honest single-bottle take.",
+          "See [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it) for an honest single-bottle take.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -245,7 +244,7 @@ export const brandGuides: Guide[] = [
       {
         id: "any-any-budget",
         title: "Balanced starter path",
-        blurb: "Simple AM/PM shape for new shelves.",
+        blurb: "First-shelf AM/PM shape before concern-specific guides.",
       },
     ],
     relatedGuides: [
@@ -299,34 +298,171 @@ export const brandGuides: Guide[] = [
     slug: "best-the-ordinary-products-for-hyperpigmentation",
     title: "Best The Ordinary products for hyperpigmentation",
     description:
-      "The Ordinary options people use for the look of dark spots: alpha arbutin, azelaic acid, a vitamin C mix, and the SPF habits that actually matter.",
+      "The Ordinary shortlist for uneven tone and dark marks: Alpha Arbutin 2% + HA, Azelaic Acid Suspension 10%, Ascorbyl Glucoside 12%, and optional Glycolic Acid 7% — plus SPF habits, mark types, and a paced AM/PM plan.",
     eyebrow: "Brand guide",
-    intro: `Hyperpigmentation routines fail when SPF is optional. Use one brightening serum, a calm moisturizer, and daily sunscreen. Cross-check actives with the [ingredient checker](/tools/ingredient-checker), and take the [quiz](/quiz) for a full plan.`,
+    intro: `Uneven tone and dark marks ask for a short The Ordinary stack, not a crowded shelf. This page is for post-inflammatory marks, sun spots, and the blotchiness people try to quiet with budget serums — not a general beginners tour and not an anti-aging retinoid plan. Start with one pigment-focused leave-on, a calm moisturizer, and [daily sunscreen](/guides/best-sunscreen-for-dark-spots). Cross-check combinations in the [ingredient checker](/tools/ingredient-checker), build order in the [routine builder](/tools/routine-builder), and take the [quiz](/quiz) if you want a full matched routine. Mask-like cheek or upper-lip patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home) and a clinician for stubborn facial pigment that keeps returning after careful SPF.`,
     quickPicks: [
-      pick("Serum", "The Ordinary", "Alpha Arbutin 2% + HA", "Simple watery tone-focused serum.", TO_ARB),
-      pick("Treatment", "The Ordinary", "Azelaic Acid Suspension 10%", "When marks and bumps overlap.", TO_AZE),
-      pick("Serum", "The Ordinary", "Ascorbyl Glucoside Solution 12%", "Stable budget vitamin C derivative for the look of uneven tone.", TO_ASCORBYL_GLUC),
-      pick("Optional", "The Ordinary", "Glycolic Acid 7% Toning Solution", "Night exfoliant only after barrier is steady.", TO_GLYCOLIC),
+      pick("Serum", "The Ordinary", "Alpha Arbutin 2% + HA", "Watery serum many people start with for uneven tone.", TO_ARB),
+      pick("Treatment", "The Ordinary", "Azelaic Acid Suspension 10%", "Thick cream-gel when marks and leftover bumps overlap.", TO_AZE),
+      pick("Serum", "The Ordinary", "Ascorbyl Glucoside Solution 12%", "Stable vitamin C derivative for morning tone support.", TO_ASCORBYL_GLUC),
+      pick("Optional", "The Ordinary", "Glycolic Acid 7% Toning Solution", "Night AHA only after the barrier feels steady.", TO_GLYCOLIC),
     ],
     sections: [
       {
-        heading: "Tone-focused picks",
+        heading: "Three kinds of marks — and which picks fit",
         paragraphs: [
-          `${shopLine("The Ordinary Alpha Arbutin 2% + HA", TO_ARB)}. Thin serum for the look of uneven tone; pair with SPF every morning.`,
-          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Thick; helpful when post-breakout marks linger.`,
-          `${shopLine("The Ordinary Ascorbyl Glucoside Solution 12%", TO_ASCORBYL_GLUC)}. Morning option for some; a water-based vitamin C derivative with a lighter feel than pure L-ascorbic acid.`,
-          `${shopLine("The Ordinary Glycolic Acid 7% Toning Solution", TO_GLYCOLIC)}. Optional night exfoliant — not for broken barriers or the same night as retinoids.`,
-          "Compare lanes in [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin) and [best serum for dark spots](/guides/best-serum-for-dark-spots).",
+          "Post-inflammatory hyperpigmentation (PIH) is the flat brown, purple, or gray mark left after a pimple, pick, burn, or rash. It is color sitting in the skin, not a pitted scar. Depth and how long the mark stays depend on how inflamed the original injury was and on skin tone — deeper tones often hold PIH longer, which is a reason to avoid picking and harsh scrubs. Azelaic Acid Suspension 10% is often the most useful Ordinary option when leftover bumps and marks show up together, because it can sit in a texture-and-tone role without requiring a separate acid toner on night one. Alpha Arbutin 2% + HA is a thinner daily serum when the skin is otherwise calm and you mainly want tone support under moisturizer. Ascorbyl Glucoside Solution 12% can live in the morning under cream and SPF once you tolerate it. For acne-mark context outside this brand page, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks).",
+          "Sun spots (solar lentigines) are discrete brown patches that show up after years of UV on cheeks, temples, hands, and chest. They respond slowly to leave-on care. Alpha arbutin or ascorbyl glucoside plus strict SPF is the realistic Ordinary path; glycolic toning can help surface dullness and texture for some people, but it is optional and easy to overdo on a face that already uses other actives. No serum replaces shade, hats, and reapplication outdoors. If a “sun spot” changes shape, develops an irregular border, or looks unlike your other freckles, get it checked before you try to fade it at home.",
+          "Melasma tends to look like symmetric patches on cheeks, forehead, or upper lip and often flares with sun, heat, and hormones. Over-the-counter The Ordinary products may support tone around the edges of a plan, but they are not a melasma cure and they will not outpace UV if sunscreen is inconsistent. Prefer gentle daily options (arbutin or a well-tolerated vitamin C derivative) over aggressive glycolic stacking, and see a dermatologist for prescription options when patches are deep, spreading, or rebound every summer. Home pacing notes live in [how to get rid of melasma at home](/guides/how-to-get-rid-of-melasma-at-home). If you are unsure whether you have PIH, sun spots, or melasma, that uncertainty alone is a good reason for an in-person exam rather than buying three brightening bottles at once.",
         ],
       },
       {
-        heading: "Non-negotiables",
+        heading: "Comparison: four Ordinary products for uneven tone",
         paragraphs: [
-          "Daily broad-spectrum SPF matters more than stacking three brightening bottles. EltaMD UV Clear is a frequent oily-skin pick ([Amazon](" +
-            ELTAMD +
-            ")).",
-          "Use the [routine builder](/tools/routine-builder) so serums stay in a sane order.",
-          "More Ordinary shortlists: [dry skin](/guides/best-the-ordinary-products-for-dry-skin), [oily skin](/guides/best-the-ordinary-products-for-oily-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), and [beginners](/guides/best-the-ordinary-products-for-beginners). Pharmacy-sensitive backup: [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin).",
+          "Use this table to choose one primary treatment first. Adding every bottle at once is the fastest way to sting, flake, and quit — irritation can deepen PIH, which is the opposite of the goal. Price bands are drugstore / Amazon ranges; check the live listing on the day you buy because sale prices move.",
+        ],
+        table: {
+          caption:
+            "The Ordinary tone-focused options. Strengths are as labeled on product packaging; textures and fit are shopping guidance, not clinical rankings.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Alpha Arbutin 2% + HA",
+              "Alpha arbutin 2% with hyaluronic acid",
+              "Thin watery serum",
+              "Everyday uneven tone; PIH when skin is calm",
+              "Needs consistent SPF; slow visible change",
+              "$",
+            ],
+            [
+              "Azelaic Acid Suspension 10%",
+              "Azelaic acid 10%",
+              "Opaque cream-gel / suspension",
+              "PIH with leftover bumps or uneven texture",
+              "Can pill under makeup; may tingle; thick feel",
+              "$",
+            ],
+            [
+              "Ascorbyl Glucoside Solution 12%",
+              "Ascorbyl glucoside 12% (vitamin C derivative)",
+              "Light water-based serum",
+              "Morning tone support under SPF",
+              "Introduce slowly; not the same as L-ascorbic acid",
+              "$",
+            ],
+            [
+              "Glycolic Acid 7% Toning Solution",
+              "Glycolic acid 7%",
+              "Watery toner / leave-on liquid",
+              "Optional night exfoliation for dull, uneven surface",
+              "Skip on broken barriers; not same night as retinoids",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product earns a place",
+        paragraphs: [
+          `${shopLine("The Ordinary Alpha Arbutin 2% + HA", TO_ARB)} is the simplest watery entry for uneven tone. Apply a few drops on clean skin, then moisturizer. Morning or night works; morning only makes sense if you will wear SPF afterward. Alpha arbutin is a long-game serum — think weeks of steady use, not a weekend glow-up. Compare ingredient forks in [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin) and the wider [best serum for dark spots](/guides/best-serum-for-dark-spots) shortlist when you want options beyond Ordinary.`,
+          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)} is thicker and more texture-forward. Many people use a thin layer at night when post-breakout marks linger and the skin still feels a little bumpy. Some faces tingle on the first applications; stop if burning lasts or the skin looks raw, shiny, or freshly inflamed. A pea-sized amount for the face is usually enough — more product does not equal faster fading. If you also want vitamin C in the mix, read [azelaic acid and vitamin C](/guides/azelaic-acid-and-vitamin-c) before stacking both on day one.`,
+          `${shopLine("The Ordinary Ascorbyl Glucoside Solution 12%", TO_ASCORBYL_GLUC)} is a water-based vitamin C derivative — usually gentler-feeling than high-strength L-ascorbic acids, and a common morning partner under cream and sunscreen. It is still an active: patch test, then add a few mornings a week before daily use. Store and finish bottles within a reasonable window; oxidized or neglected vitamin C products are a poor investment. Drugstore vitamin C shopping outside Ordinary: [best drugstore vitamin C serum](/guides/best-drugstore-vitamin-c-serum).`,
+          `${shopLine("The Ordinary Glycolic Acid 7% Toning Solution", TO_GLYCOLIC)} is optional. Use it as a leave-on liquid on intact skin a few nights a week only after your barrier feels boring and predictable. Do not combine it with retinoids or other strong acids the same night. Skip it entirely while skin is peeling, stinging, or freshly irritated after breakouts. Glycolic can help dullness and surface unevenness for some people; it is also one of the easiest ways to create new irritation marks if you rush frequency.`,
+        ],
+      },
+      {
+        heading: "What can make pigmentation worse",
+        paragraphs: [
+          "Skipping sunscreen undoes months of serum work. UV keeps melanin production busy while you try to quiet old marks, so new color can arrive faster than old color leaves. Broad-spectrum SPF 30 or higher every morning — cloudy days, work-from-home days, and short errands included — matters more than buying a second brightening bottle. Reapply when you are outdoors for hours, and remember that windows and outdoor commutes still count as exposure for many pigment plans.",
+          "Picking at pimples, rubbing marks with harsh scrubs, and stacking glycolic, retinoids, and strong vitamin C in the same week can inflame skin and deepen PIH, especially on deeper skin tones. Irritation is not a sign the product is “working.” If the face burns, turns angrily red, or feels hot after a serum, strip back to cleanse, moisturizer, and SPF until calm returns. Then reintroduce one product at a lower frequency instead of rotating through new actives out of frustration.",
+          "Heat and visible light can aggravate melasma for some people. Hats, shade, and a tinted or mineral SPF habit often help more than another acidic toner. Fragranced “brightening” kits, peel-every-night challenges, and lemon-juice folklore are common setbacks. At-home microneedling or aggressive devices on pigmented marks without clinical guidance can also backfire — when in doubt, leave procedures to professionals.",
+        ],
+      },
+      {
+        heading: "Realistic timelines — and when to see a dermatologist",
+        paragraphs: [
+          "Flat PIH often softens over weeks to a few months with consistent SPF and one well-tolerated treatment. Newer, shallow marks usually move faster than marks that have been present for years. Sun spots move slower still; some barely change with drugstore leave-ons and need clinician options if they bother you. Melasma can improve, stall, or rebound with seasons and hormones — judge progress in monthly photos under the same lighting, not daily mirror checks after one late night.",
+          "See a dermatologist if a spot is new, irregular, changing shape or color, bleeding, itching persistently, or otherwise unlike your usual marks. Pigment products are not a substitute for checking lesions that might need medical evaluation. See a dermatologist for melasma that covers large facial areas, keeps returning after careful SPF, or sits alongside pregnancy, contraception changes, or other hormonal shifts you want supervised care for. Prescription topicals, chemical peels, and laser decisions belong in that visit — not in an affiliate shopping guide.",
+          "If home care only stings and never softens color after a few months of patient use, that is another reason to get in-person advice rather than adding a fifth serum. GlowGuide pages are shopping and routine education for matching products to goals. They are not a diagnosis, a prescription, or a promise that every mark will clear.",
+        ],
+      },
+      {
+        heading: "AM / PM routine with these products",
+        paragraphs: [
+          "Keep the order watery to creamy. One primary pigment treatment is enough in the first month. Moisturizer seals; sunscreen finishes the morning. Niacinamide can support oil and tone for some people, but it is not required on this page — see [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it) if that is your next add after the barrier feels steady. If your skin runs dry, err on the side of a creamier moisturizer rather than adding more acids to “speed results.”",
+        ],
+        table: {
+          caption:
+            "Sample schedule. Adjust frequency down if you feel sting or tightness. Glycolic nights replace other strong actives — do not stack them.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (most days)",
+            "Night (glycolic nights)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cleanser",
+              "Gentle cleanser",
+              "Gentle cleanser",
+              "Daily",
+            ],
+            [
+              "2. Treatment",
+              "Ascorbyl glucoside or alpha arbutin (pick one)",
+              "Alpha arbutin or azelaic (pick one)",
+              "Glycolic toning solution only",
+              "Build to daily only if calm; glycolic 2–3 nights/week max at first",
+            ],
+            [
+              "3. Moisturizer",
+              "Light cream (e.g. NMF)",
+              "Cream; thicker if dry",
+              "Cream after toner absorbs",
+              "Daily",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How to introduce actives without a setback",
+        paragraphs: [
+          "Week one: patch test your first pick on the jaw for a few nights. Use only cleanser, moisturizer, and SPF on the rest of the face. If the patch site stays quiet, you have permission to expand — not a mandate to go daily immediately.",
+          "Week two: apply the first treatment on the full face every other day (or every other morning for ascorbyl glucoside). Keep moisturizer generous if you feel tight. Photograph your face once in consistent light so you are not judging progress by bathroom lighting alone.",
+          "Weeks three and four: move toward daily use only if the skin stays quiet. Then — and only then — consider a second product on opposite times of day (for example, ascorbyl glucoside in the morning and azelaic at night), not both at full strength on night one. If you need a buffer, apply moisturizer first, then a thinner layer of the treatment on top.",
+          "Glycolic waits until the first treatment is boring. Never use glycolic on the same night as a retinoid or another strong acid. If you peel or sting, drop back to moisturizer and SPF for several days before retrying at a lower frequency. A setback week is normal; quitting SPF during that week is not.",
+        ],
+      },
+      {
+        heading: "Moisturizer and SPF partners",
+        paragraphs: [
+          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)} is a fragrance-free cream seal that keeps treatment nights from feeling stripped. If cheeks need more cushion in dry weather, ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} is a common richer drugstore option. Hydration under cream can help when skin feels tight but not inflamed — ${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} on damp skin, then moisturizer, is a simple add.`,
+          `Morning sunscreen is non-negotiable on a pigment plan. ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is a frequent face SPF many oily or breakout-prone shoppers finish. For mineral preferences, see La Roche-Posay options on the [sensitive-skin LRP guide](/guides/best-la-roche-posay-products-for-sensitive-skin). Match finish with the [sunscreen finder](/tools/sunscreen-finder), and treat SPF as the step that protects your serum investment rather than an optional fifth product.`,
+          "Wider Ordinary shortlists if your concern shifts: [beginners](/guides/best-the-ordinary-products-for-beginners), [dry](/guides/best-the-ordinary-products-for-dry-skin), [oily](/guides/best-the-ordinary-products-for-oily-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [acne](/guides/best-the-ordinary-products-for-acne), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging). Full habit shape beyond this brand page: [dark spots routine](/guides/dark-spots-routine).",
+        ],
+      },
+      {
+        heading: "Keep the plan short — and watch irritation",
+        paragraphs: [
+          "A useful Ordinary pigment plan is one leave-on treatment, one moisturizer, and one sunscreen you will reapply. Cheap bottles make it easy to buy four serums at once; finish or abandon one before the next so you can tell what changed. If breakouts are still active, calm congestion with the [Ordinary acne shortlist](/guides/best-the-ordinary-products-for-acne) rather than glycolic every night on picked marks.",
+          "Deeper skin tones often hold PIH longer after acne, waxing, or harsh exfoliation — irritation control is part of pigment control. Lower frequency, generous moisturizer, and strict SPF beat chasing higher acid percentages. Heat from workouts and saunas can aggravate melasma-prone skin; cool down, blot sweat gently, and reapply sunscreen outdoors.",
+          "Common traps: stacking glycolic, azelaic, and a retinoid in week one; using brighteners without SPF; treating melasma like a freckle while skipping a dermatologist; judging progress in different bathroom bulbs every night. Monthly photos in the same light tell a clearer story.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -335,7 +471,7 @@ export const brandGuides: Guide[] = [
       {
         id: "any-darkspots-clinical",
         title: "Tone-focused path",
-        blurb: "When dark marks are the main brief.",
+        blurb: "When dark marks and uneven tone are the main goal.",
       },
     ],
     relatedGuides: [
@@ -345,24 +481,24 @@ export const brandGuides: Guide[] = [
         label: "Tranexamic acid vs alpha arbutin",
       },
       {
+        slug: "best-serum-for-dark-spots",
+        label: "Best serum for dark spots",
+      },
+      {
+        slug: "how-to-fade-acne-dark-spots",
+        label: "How to fade acne dark spots",
+      },
+      {
+        slug: "how-to-get-rid-of-melasma-at-home",
+        label: "How to get rid of melasma at home",
+      },
+      {
+        slug: "azelaic-acid-and-vitamin-c",
+        label: "Azelaic acid and vitamin C",
+      },
+      {
         slug: "best-the-ordinary-products-for-beginners",
         label: "Best The Ordinary products for beginners",
-      },
-      {
-        slug: "best-the-ordinary-products-for-dry-skin",
-        label: "Best The Ordinary products for dry skin",
-      },
-      {
-        slug: "best-the-ordinary-products-for-oily-skin",
-        label: "Best The Ordinary products for oily skin",
-      },
-      {
-        slug: "best-the-ordinary-products-for-sensitive-skin",
-        label: "Best The Ordinary products for sensitive skin",
-      },
-      {
-        slug: "best-the-ordinary-products-for-anti-aging",
-        label: "Best The Ordinary products for anti-aging",
       },
       {
         slug: "best-the-ordinary-products-for-acne",
@@ -379,14 +515,29 @@ export const brandGuides: Guide[] = [
     ],
     faqs: [
       {
-        question: "Will Ordinary alpha arbutin erase melasma?",
+        question: "What Ordinary products are good for hyperpigmentation?",
         answer:
-          "Treat it as support for the look of uneven tone, not a melasma cure. See a dermatologist for persistent facial pigmentation.",
+          "The most useful options are Alpha Arbutin 2% + HA, Azelaic Acid Suspension 10%, and Ascorbyl Glucoside Solution 12%. Glycolic Acid 7% Toning Solution is optional only after your barrier feels steady. Pair any pick with daily broad-spectrum SPF and start with one leave-on, not all four. Azelaic acid fits post-breakout marks with leftover bumps; arbutin or ascorbyl glucoside fit calmer skin that mainly wants tone support.",
+      },
+      {
+        question: "What is The Ordinary's best serum for dark spots?",
+        answer:
+          "There is no single winner. Alpha Arbutin 2% + HA is the simplest watery start. Ascorbyl Glucoside Solution 12% is a strong morning alternative under SPF. Azelaic Acid Suspension 10% is thicker when marks sit next to texture or mild breakouts. Give your pick several weeks with consistent sunscreen before switching — “best” without SPF is usually a wasted bottle.",
+      },
+      {
+        question: "What's the best skincare routine for hyperpigmentation?",
+        answer:
+          "Gentle cleanse, one pigment-focused treatment (arbutin, azelaic, or ascorbyl glucoside), moisturizer, and broad-spectrum SPF every morning. At night, use treatment and moisturizer; add glycolic only on separate nights once basics are tolerated. Do not pick at marks or stack strong acids in week one. Melasma and changing spots deserve a dermatologist visit beside any drugstore plan.",
       },
       {
         question: "Can I use vitamin C and arbutin together?",
         answer:
-          "Some formulas already combine them. If using separate bottles, introduce one at a time and watch for stinging.",
+          "Some people use ascorbyl glucoside in the morning and alpha arbutin at night once each is tolerated alone. Introduce one at a time. If you sting or flake, separate them or drop back to a single serum. Ascorbyl glucoside is a vitamin C derivative, not pure L-ascorbic acid, so tolerance still varies.",
+      },
+      {
+        question: "Will Ordinary alpha arbutin erase melasma?",
+        answer:
+          "No. Treat it as support for uneven tone, not a melasma erase button. Melasma often needs clinician-guided care, strict UV habits, and realistic expectations about seasonal rebound. Aggressive glycolic use can make irritation — and the pigment story — worse.",
       },
     ],
   },
@@ -394,14 +545,14 @@ export const brandGuides: Guide[] = [
     slug: "best-the-ordinary-products-for-dry-skin",
     title: "Best The Ordinary products for dry skin",
     description:
-      "A short The Ordinary shortlist for dry, tight skin: hyaluronic acid on damp skin, NMF cream, a gentle squalane cleanse, and optional low-strength retinol once the barrier feels calm.",
+      "The Ordinary for tight, flaky skin: squalane cleanse, hyaluronic acid on damp skin, NMF cream, and optional low-strength retinol only after dryness settles.",
     eyebrow: "Brand guide",
-    intro: `Dry skin does better with The Ordinary when you prioritize water + cream seal over stacking acids. Keep the shelf short, map order in the [routine builder](/tools/routine-builder), and browse more brand shortlists on the [/brands](/brands) hub. Take the [quiz](/quiz) if you want a full matched routine.`,
+    intro: `Tight, flaky cheeks ask for water-plus-cream sealing before any retinoid or toner. This page is moisture-first Ordinary — not the reactive-sting plan on [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin) and not the oil-control stack. Apply hyaluronic acid on damp skin, lock it with NMF, and pause glycolic or strong BHA until tightness eases. Barrier rebuild habits also live in [skin barrier repair](/guides/skin-barrier-repair-routine).`,
     quickPicks: [
       pick("Cleanser", "The Ordinary", "Squalane Cleanser", "Non-foaming cleanse that does not squeak dry cheeks.", TO_SQUALANE_CLEANSER),
-      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin hydration under cream.", TO_HA),
-      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Plain daily cream seal for tight skin.", TO_NMF),
-      pick("Optional", "The Ordinary", "Retinol 0.2% in Squalane", "Low-strength night option after dryness settles.", TO_RET_02),
+      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin water step that needs a cream seal.", TO_HA),
+      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Daily cream lock for tight, thirsty skin.", TO_NMF),
+      pick("Optional", "The Ordinary", "100% Plant-Derived Squalane", "Last-step oil when cheeks still feel tight after cream.", TO_SQUALANE_OIL),
     ],
     sections: [
       {
@@ -410,7 +561,8 @@ export const brandGuides: Guide[] = [
           `${shopLine("The Ordinary Squalane Cleanser", TO_SQUALANE_CLEANSER)}. Melty cleanse for makeup and SPF nights without a stripped afterfeel.`,
           `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream — HA alone on a dry face can feel tight.`,
           `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free cream that seals hydration morning and night.`,
-          `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}. Optional after tightness settles; a few nights a week with morning SPF. Skip while skin is flaking or stinging.`,
+          `${shopLine("The Ordinary 100% Plant-Derived Squalane", TO_SQUALANE_OIL)}. Optional last step on cheeks when cream alone is not enough.`,
+          `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}. Only after tightness settles; a few nights a week with morning SPF. Skip while skin is flaking or stinging.`,
           `If NMF is not enough on cheeks, layer a richer drugstore cream such as ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}.`,
         ],
       },
@@ -419,7 +571,7 @@ export const brandGuides: Guide[] = [
         paragraphs: [
           "Pause glycolic toners and strong BHA while the barrier feels raw — see [skin barrier repair](/guides/skin-barrier-repair-routine).",
           "Use the [ingredient checker](/tools/ingredient-checker) before combining retinol with acids.",
-          "More Ordinary shortlists: [oily skin](/guides/best-the-ordinary-products-for-oily-skin), [sensitive skin](/guides/best-the-ordinary-products-for-sensitive-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), and [beginners](/guides/best-the-ordinary-products-for-beginners).",
+          "Sibling Ordinary pages: [oily](/guides/best-the-ordinary-products-for-oily-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [beginners](/guides/best-the-ordinary-products-for-beginners).",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -428,7 +580,7 @@ export const brandGuides: Guide[] = [
       {
         id: "dry-aging-clean-mid",
         title: "The Nourishing Glow",
-        blurb: "Cream-forward path that pairs with a short Ordinary hydrate stack.",
+        blurb: "Moisture-seal path for tight, flaky Ordinary shelves.",
       },
     ],
     relatedGuides: [
@@ -492,34 +644,34 @@ export const brandGuides: Guide[] = [
     slug: "best-the-ordinary-products-for-oily-skin",
     title: "Best The Ordinary products for oily skin",
     description:
-      "The Ordinary picks for oily and shiny skin: niacinamide, leave-on BHA, a light NMF seal, and optional azelaic — without stacking every acid on day one.",
+      "The Ordinary for shiny, oil-prone skin: niacinamide first, light NMF cream, optional leave-on BHA, and gel-cleanse partners — without stacking every acid on day one.",
     eyebrow: "Brand guide",
-    intro: `Oily skin still needs moisturizer — just a lighter one. Keep The Ordinary stack to one leave-on treatment plus a plain cream and SPF. See sibling shortlists on [/brands](/brands), confirm mixes in the [ingredient checker](/tools/ingredient-checker), and take the [quiz](/quiz) for a full plan.`,
+    intro: `Midday shine and enlarged-looking pores are the focus here — not active cystic acne. Lead with niacinamide and a thin cream so you do not strip the barrier into making more oil. Add leave-on BHA only if pores stay clogged; for angry breakouts as the main story, use [Ordinary for acne](/guides/best-the-ordinary-products-for-acne). Cross-check new mixes in the [ingredient checker](/tools/ingredient-checker).`,
     quickPicks: [
-      pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Oil-look support at a refill price.", TO_NIAC),
-      pick("Treatment", "The Ordinary", "Salicylic Acid 2% Anhydrous Solution", "Leave-on BHA for clogged pores.", TO_BHA),
-      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Light cream so treatments do not strip.", TO_NMF),
-      pick("Optional", "The Ordinary", "Azelaic Acid Suspension 10%", "Texture and mark support on alternate nights.", TO_AZE),
+      pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Lead pick for shine and pore appearance at a refill price.", TO_NIAC),
+      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Thin cream so you do not skip moisture after gel cleanses.", TO_NMF),
+      pick("Treatment", "The Ordinary", "Salicylic Acid 2% Anhydrous Solution", "Add only if congestion stays after niacinamide + cream.", TO_BHA),
+      pick("Cleanser partner", "La Roche-Posay", "Effaclar Purifying Foaming Gel", "Common gel wash for oily mornings — swap if it leaves you tight.", LRP_EFFACLAR),
     ],
     sections: [
       {
         heading: "Editor's picks for oily skin",
         paragraphs: [
-          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}. Morning or night support for the look of oil and pores. See [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it).`,
-          `${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)}. Oil-like leave-on for congestion; start a few nights a week.`,
+          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}. Morning or night support for shine and pores. See [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it).`,
           `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Thin cream seal — skipping moisturizer often worsens midday shine.`,
-          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Optional on nights you are not using BHA, when marks and bumps overlap.`,
-          `Gel cleanse partner many oily faces like: ${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)} or ${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}.`,
+          `${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)}. Oil-like leave-on for congestion; start a few nights a week once the cream habit sticks.`,
+          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Optional on nights you are not using BHA, when bumps linger — not a day-one add for shine alone.`,
+          `Gel cleanse partners many oily faces like: ${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)} or ${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}.`,
         ],
       },
       {
         heading: "Oily-skin pacing",
         paragraphs: [
-          "One treatment lane at a time: BHA nights or azelaic nights — not both plus a retinoid in week one.",
+          "Niacinamide + cream first. Add BHA or azelaic on separate nights — not both plus a retinoid in week one.",
           "Morning SPF still matters; EltaMD UV Clear is a frequent oily-skin pick ([Amazon](" +
             ELTAMD +
             ")).",
-          "More Ordinary guides: [acne](/guides/best-the-ordinary-products-for-acne), [dry skin](/guides/best-the-ordinary-products-for-dry-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation).",
+          "Sibling Ordinary pages: [acne](/guides/best-the-ordinary-products-for-acne), [dry](/guides/best-the-ordinary-products-for-dry-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation).",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -528,7 +680,7 @@ export const brandGuides: Guide[] = [
       {
         id: "oily-acne-clinical-budget",
         title: "The Breakout Fighter",
-        blurb: "Oil-aware path that pairs with a short Ordinary stack.",
+        blurb: "Shine-control path with niacinamide and a light cream seal.",
       },
     ],
     relatedGuides: [
@@ -592,14 +744,14 @@ export const brandGuides: Guide[] = [
     slug: "best-the-ordinary-products-for-sensitive-skin",
     title: "Best The Ordinary products for sensitive skin",
     description:
-      "A calm The Ordinary shortlist for reactive skin: hyaluronic acid, plain NMF cream, cautious azelaic, and what to skip while skin stings.",
+      "The Ordinary when skin stings: hyaluronic acid, plain NMF cream, a minimal cleanser partner, and cautious azelaic only after calm weeks.",
     eyebrow: "Brand guide",
-    intro: `Sensitive skin wants fewer bottles, not a full Ordinary wall. Start with hydration and a plain cream; pause strong acids and retinoids while you sting. Cross-check new actives in the [ingredient checker](/tools/ingredient-checker), browse [/brands](/brands), and take the [quiz](/quiz) for a matched calm routine.`,
+    intro: `If products burn, flush, or leave you red after a normal wash, shrink the Ordinary shelf to hydration and a boring cream. Pause BHA, glycolic, and retinol until stinging stops for two calm weeks — this is a recovery list, not an anti-aging or acne plan. For pharmacy fragrance-aware bases outside Ordinary, see [La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Patch-test anything new before it goes on the whole face.`,
     quickPicks: [
-      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Simple damp-skin hydration without fragrance theater.", TO_HA),
-      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Plain cream seal for reactive days.", TO_NMF),
-      pick("Optional", "The Ordinary", "Azelaic Acid Suspension 10%", "Slow introduce when marks or uneven texture linger.", TO_AZE),
-      pick("Cleanser partner", "Vanicream", "Gentle Facial Cleanser", "Ultra-minimal wash when Ordinary cleanse still feels like too much.", VANICREAM),
+      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin hydration without fragrance extras.", TO_HA),
+      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Boring cream seal while the barrier recovers.", TO_NMF),
+      pick("Cleanser partner", "Vanicream", "Gentle Facial Cleanser", "Ultra-minimal wash when even mild cleansers sting.", VANICREAM),
+      pick("Optional later", "The Ordinary", "Azelaic Acid Suspension 10%", "Only after two calm weeks if marks or uneven texture linger.", TO_AZE),
     ],
     sections: [
       {
@@ -607,9 +759,9 @@ export const brandGuides: Guide[] = [
         paragraphs: [
           `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream. Stop if it stings on a compromised barrier.`,
           `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free daily seal — keep this boring while you heal.`,
-          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Optional later for the look of marks and uneven texture; patch test and start a few nights a week. Some faces sting — stop if burning lasts.`,
           `Ultra-gentle wash partner: ${shopLine("Vanicream Gentle Facial Cleanser", VANICREAM)}.`,
-          `For a pharmacy sensitive stack outside Ordinary, see [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin).`,
+          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Optional later for leftover marks and uneven texture; patch test and start a few nights a week. Some faces sting — stop if burning lasts.`,
+          `For a pharmacy sensitive stack outside Ordinary, see [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Persistent flushing and rosacea triggers belong on [LRP for rosacea](/guides/best-la-roche-posay-products-for-rosacea), not this recovery list alone.`,
         ],
       },
       {
@@ -626,7 +778,7 @@ export const brandGuides: Guide[] = [
       {
         id: "sensitive-redness-clean",
         title: "Calm sensitive path",
-        blurb: "When redness and reactivity lead.",
+        blurb: "Sting-and-recovery path — pause actives first.",
       },
     ],
     relatedGuides: [
@@ -693,14 +845,14 @@ export const brandGuides: Guide[] = [
     slug: "best-the-ordinary-products-for-anti-aging",
     title: "Best The Ordinary products for anti-aging",
     description:
-      "The Ordinary anti-aging shortlist: low-strength retinol, hydration, NMF cream, optional vitamin C mix, and the SPF habit that actually matters.",
+      "The Ordinary for fine lines and firmness habits: low-strength retinol, hydration, NMF cream, optional ascorbyl glucoside, and morning SPF.",
     eyebrow: "Brand guide",
-    intro: `Anti-aging with The Ordinary works when the routine stays short: a retinoid you tolerate, moisturizer, and sunscreen every morning. Optional vitamin C is a third step — not a ten-serum shelf. Confirm order in the [routine builder](/tools/routine-builder), browse [/brands](/brands), and take the [quiz](/quiz).`,
+    intro: `Fine lines respond better to a retinoid you finish than to a ten-serum shelf. This page paces Retinol 0.2% in Squalane with moisturizer and non-negotiable morning SPF — vitamin C is optional, not required on day one. Uneven tone and dark marks have their own Ordinary plan on [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). Confirm acid-and-retinoid conflicts in the [ingredient checker](/tools/ingredient-checker).`,
     quickPicks: [
-      pick("Treatment", "The Ordinary", "Retinol 0.2% in Squalane", "Beginner-friendly night retinoid in a conditioning base.", TO_RET_02),
-      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Plumping hydration under cream.", TO_HA),
+      pick("Treatment", "The Ordinary", "Retinol 0.2% in Squalane", "Lead night retinoid in a conditioning base.", TO_RET_02),
+      pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Comfort support under cream on retinol nights.", TO_HA),
       pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Daily cream so retinol nights stay comfortable.", TO_NMF),
-      pick("Optional AM", "The Ordinary", "Ascorbyl Glucoside Solution 12%", "Stable budget vitamin C derivative when mornings tolerate it.", TO_ASCORBYL_GLUC),
+      pick("Optional AM", "The Ordinary", "Ascorbyl Glucoside Solution 12%", "Budget vitamin C derivative once mornings tolerate it.", TO_ASCORBYL_GLUC),
     ],
     sections: [
       {
@@ -720,7 +872,7 @@ export const brandGuides: Guide[] = [
             ELTAMD +
             ")).",
           "Check conflicts in the [ingredient checker](/tools/ingredient-checker) before mixing acids and retinoids.",
-          "Related Ordinary pages: [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [dry skin](/guides/best-the-ordinary-products-for-dry-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [beginners](/guides/best-the-ordinary-products-for-beginners).",
+          "Sibling Ordinary pages: [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [dry](/guides/best-the-ordinary-products-for-dry-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [beginners](/guides/best-the-ordinary-products-for-beginners).",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -729,7 +881,7 @@ export const brandGuides: Guide[] = [
       {
         id: "dry-aging-clinical-premium",
         title: "Tone and firmness path",
-        blurb: "When fine lines and uneven tone share the brief.",
+        blurb: "Retinol-paced path for fine lines — SPF every morning.",
       },
     ],
     relatedGuides: [
@@ -933,34 +1085,204 @@ export const brandGuides: Guide[] = [
     slug: "best-la-roche-posay-products-for-sensitive-skin",
     title: "Best La Roche-Posay products for sensitive skin",
     description:
-      "La Roche-Posay shortlist for reactive skin: Toleriane moisturizer, gentle cleanse partners, Cicaplast for dry patches, and mineral SPF notes.",
+      "La Roche-Posay shortlist for reactive and barrier-stressed skin: Toleriane Hydrating Gentle Cleanser, Toleriane Double Repair, Cicaplast Balm B5, and Anthelios Mineral SPF 50 — plus patch testing, fragrance notes, and how LRP compares with CeraVe.",
     eyebrow: "Brand guide",
-    intro: `Sensitive skin wants fragrance-free formulas and a short list. La Roche-Posay's Toleriane and Cicaplast lines are common drugstore anchors. Confirm fits with the [quiz](/quiz) and keep new actives out until stinging stops.`,
+    intro: `Sensitive skin wants a short, fragrance-aware routine — not a foaming acne cleanse by default. This page is for reactive faces and barrier-damaged stretches (tightness, sting, flaking after too many actives), not a rosacea-only plan. If flushing, persistent central redness, or rosacea triggers are your main story, use [best La Roche-Posay products for rosacea](/guides/best-la-roche-posay-products-for-rosacea) instead. Here the Toleriane cleanser and moisturizer, Cicaplast for angry dry patches, and a mineral Anthelios SPF do the heavy lifting. Confirm fit with the [quiz](/quiz), keep new actives out until stinging stops, and browse more brand pages on [/brands](/brands).`,
     quickPicks: [
-      pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Lighter ceramide lotion many sensitive faces finish.", LRP_TOLERIANE),
-      pick("Balm", "La Roche-Posay", "Cicaplast Balm B5", "Rich soothe for dry, irritated patches.", LRP_CICAPLAST),
-      pick("Cleanser", "La Roche-Posay", "Effaclar Purifying Foaming Gel", "Optional gel cleanse if you run oily and sensitive.", LRP_EFFACLAR),
-      pick("SPF", "La Roche-Posay", "Anthelios Mineral SPF 50", "Tinted mineral option for sensitive mornings.", LRP_ANTH_MIN),
+      pick(
+        "Cleanser",
+        "La Roche-Posay",
+        "Toleriane Hydrating Gentle Facial Cleanser",
+        "Creamy wash that cleans without a stripped afterfeel.",
+        LRP_TOLERIANE_CLEANSER,
+      ),
+      pick(
+        "Moisturizer",
+        "La Roche-Posay",
+        "Toleriane Double Repair Face Moisturizer",
+        "Ceramide lotion many sensitive faces finish morning and night.",
+        LRP_TOLERIANE,
+      ),
+      pick(
+        "Balm",
+        "La Roche-Posay",
+        "Cicaplast Balm B5",
+        "Rich soothe for dry, irritated patches.",
+        LRP_CICAPLAST,
+      ),
+      pick(
+        "SPF",
+        "La Roche-Posay",
+        "Anthelios Mineral SPF 50",
+        "Mineral face SPF option for cautious mornings.",
+        LRP_ANTH_MIN,
+      ),
     ],
     sections: [
       {
-        heading: "Sensitive-skin picks",
+        heading: "What “sensitive” means on this page",
         paragraphs: [
-          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. See [is Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it) and the [CeraVe vs LRP moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer) comparison.`,
-          `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)}. Multi-purpose balm for dry, chapped, or irritated patches — not a steroid.`,
-          `${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}. Only if you need a gel cleanse; switch to a cream cleanser if you feel stripped.`,
-          `${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)}. Tinted mineral SPF; patch test around the eyes.`,
-          "Vanicream Gentle Facial Cleanser remains a strong ultra-gentle wash partner ([Amazon](" +
-            VANICREAM +
-            ")).",
+          "Reactive skin flares with sting, heat, or redness after products, weather, fabric, or friction — even when the barrier is not fully broken. You may tolerate a formula one week and reject it the next after travel, hard water, or a stressful stretch. The goal is fewer variables: a gentle cleanse, one moisturizer, SPF, and patience before actives return. “Sensitive” on a marketing label is not the same as your personal trigger list, so patch testing still beats brand loyalty.",
+          "Barrier-damaged skin feels tight, rough, or flaky after over-exfoliation, retinoid stacking, harsh gels, or weather extremes. It often burns when watery serums or toners go on. Pause acids and retinoids. Rebuild with cleanser, moisturizer, and sunscreen until the face feels boring again — boring is the win. Patch testing still matters when you reintroduce anything new — see [how to patch test skincare](/guides/how-to-patch-test-skincare). If skin is cracked, oozing, or rapidly worsening, that is clinic territory, not a longer product haul.",
+          "Rosacea-prone skin can overlap with sensitivity, but it is not the same checklist. Persistent facial redness, flushing triggers, visible vessels, and bumpy rosacea patterns deserve the dedicated [La Roche-Posay rosacea guide](/guides/best-la-roche-posay-products-for-rosacea) and, when symptoms disrupt life, a clinician. This page stays on reactive and barrier sensitivity so the product shortlist stays coherent and does not pretend a drugstore cleanser treats a medical diagnosis.",
         ],
       },
       {
-        heading: "Sensitive rules",
+        heading: "Comparison: four LRP anchors for sensitive routines",
         paragraphs: [
-          "Pause acids and retinoids while skin stings. Rebuild with cleanse + moisturizer + SPF.",
-          "Use the [ingredient checker](/tools/ingredient-checker) before reintroducing actives.",
-          "More LRP shortlists: [acne](/guides/best-la-roche-posay-products-for-acne), [dry skin](/guides/best-la-roche-posay-products-for-dry-skin), [oily skin](/guides/best-la-roche-posay-products-for-oily-skin), and [rosacea](/guides/best-la-roche-posay-products-for-rosacea). Ordinary tone support: [best The Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation).",
+          "These four cover cleanse, daily moisture, spot comfort, and morning SPF. Effaclar Purifying Foaming Gel is intentionally not the lead cleanser here — foaming acne washes can leave reactive faces tight even when the brand is familiar. Save Effaclar for oilier, breakout-led routines on the [LRP acne](/guides/best-la-roche-posay-products-for-acne) and [LRP oily](/guides/best-la-roche-posay-products-for-oily-skin) pages once the barrier is no longer angry.",
+        ],
+        table: {
+          caption:
+            "La Roche-Posay sensitive-leaning staples. Read the carton you buy — Anthelios and Toleriane have multiple formulas.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Toleriane Hydrating Gentle Facial Cleanser",
+              "Gentle surfactants; ceramide-3; niacinamide (formula-dependent labeling)",
+              "Creamy cleanser",
+              "Daily wash for reactive or dry-leaning sensitive skin",
+              "May feel too rich for very oily faces; rinse fully",
+              "$$",
+            ],
+            [
+              "Toleriane Double Repair Face Moisturizer",
+              "Ceramide-3, niacinamide, glycerin, thermal water",
+              "Light cream-lotion",
+              "Morning and night seal under SPF or alone",
+              "Very dry winter cheeks may want a richer cream on top",
+              "$$",
+            ],
+            [
+              "Cicaplast Balm B5",
+              "Panthenol (B5), madecassoside, shea; soothing balm base",
+              "Rich opaque balm",
+              "Dry, chapped, or irritated patches",
+              "Heavy for full-face oily skin; avoid eyes; not a steroid",
+              "$$",
+            ],
+            [
+              "Anthelios Mineral SPF 50",
+              "Mineral (zinc/titanium) filters; SPF 50",
+              "Fluid / tinted mineral finish (variant-dependent)",
+              "Sensitive mornings that prefer mineral UV filters",
+              "Can leave a cast on deeper skin; patch test near eyes",
+              "$$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product fits a calm routine",
+        paragraphs: [
+          `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)} is the preferred wash on this page. It cleans without the squeaky finish many people get from foaming acne gels. Use lukewarm water, keep contact time short, and follow with moisturizer while skin is slightly damp. If you only cleanse once daily, make night the non-negotiable wash and rinse with water in the morning while skin is healing.`,
+          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)} is a ceramide lotion many sensitive and combination faces wear morning and night. It absorbs faster than a heavy tub cream, which helps under sunscreen and makeup. Worth-it context: [is La Roche-Posay Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it). If winter air still leaves cheeks tight, layer a richer cream on dry zones at night rather than switching cleansers every week.`,
+          `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)} is a multi-purpose balm for dry, irritated patches — lips, cheeks, post-procedure dryness when your clinician allows bland care. It is not a steroid and not a cure for infection. Use a thin layer on hotspots rather than as a greasy full-face default if you run oily. Keep it away from the eyes, and stop if redness worsens after application.`,
+          `${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)} covers the morning UV step with a mineral filter option many reactive shoppers prefer while the barrier settles. Patch test along the hairline and near the eyes. If you prefer a lighter lotion once skin is calm, ${shopLine("La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50", LRP_ANTHELIOS)} is a related drugstore face SPF — still patch test, because “Anthelios” is a family of formulas, not one universal texture.`,
+        ],
+      },
+      {
+        heading: "Patch testing and fragrance-free habits",
+        paragraphs: [
+          "Patch test on the side of the jaw or inner forearm for a few nights before a full-face debut. Sensitive routines fail when three new products launch on the same evening and you cannot tell which one stung. Add one SKU per week while the rest of the shelf stays fixed. Write down the open date so you are not guessing later.",
+          "Fragrance is a common trigger, but “fragrance-free” on a carton still needs a personal trial — preservatives, surfactants, and botanical extracts can bother some faces too. Essential-oil “natural” products are not automatically safer for reactive skin. If a product stings on unbroken skin, stop. Burning that worsens over hours is a reason to rinse, moisturize, and pause experimentation rather than layering another balm on top of a bad reaction.",
+          "Keep acids, retinoids, and strong vitamin C out until cleanse + moisturizer + SPF feel uneventful for at least a week or two. Reintroduce one active at a low frequency. The [ingredient checker](/tools/ingredient-checker) helps you spot overlap before you stack. A fuller fragrance-aware plan: [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin).",
+        ],
+      },
+      {
+        heading: "La Roche-Posay vs CeraVe for sensitive skin",
+        paragraphs: [
+          "Both brands show up constantly in drugstore sensitive shopping. CeraVe leans hard into ceramides and hyaluronic acid across cleansers and creams; La Roche-Posay Toleriane pairs ceramides with a lighter face-lotion feel and a long Anthelios SPF catalog. Neither brand is universally gentler — tolerance is individual, and both have fans who cannot wear the other. The useful question is texture and rinse feel, not which logo “wins.”",
+          `${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} is often the richer, higher-value seal for very dry or barrier-stressed cheeks and for face-and-body use from one tub. ${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING)} is a common creamy wash alternative if Toleriane cleanser is unavailable or feels wrong on your face. Toleriane Double Repair usually wins when you want a faster-absorbing face lotion under makeup. Side-by-side detail: [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).`,
+          `${shopLine("Vanicream Gentle Facial Cleanser", VANICREAM)} remains a minimal backup when even popular “sensitive” cleansers feel like too much. For a wider drugstore map, see [best drugstore brands for sensitive skin](/guides/best-drugstore-brands-for-sensitive-skin). Pick one cleanser and one moisturizer first; buying both brands’ entire lines at once makes it impossible to tell what helped and wastes money on half-used bottles.`,
+        ],
+      },
+      {
+        heading: "AM / PM routine for reactive or barrier-stressed skin",
+        paragraphs: [
+          "Keep mornings and nights nearly identical until sting stops. SPF is the only major morning-only step. Cicaplast is a patch product, not a mandatory fourth step on calm skin. If you wear makeup, simplify that too while healing — fewer new primers and fragranced setting sprays means fewer variables.",
+        ],
+        table: {
+          caption:
+            "Baseline sensitive schedule. Add actives only after this feels uneventful. Cicaplast is as-needed on dry patches.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night",
+            "How often",
+            "Notes",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Toleriane Hydrating Gentle Cleanser",
+              "Toleriane Hydrating Gentle Cleanser",
+              "Daily (once at night is enough for some)",
+              "Lukewarm water; short contact time",
+            ],
+            [
+              "2. Moisturizer",
+              "Toleriane Double Repair",
+              "Toleriane Double Repair",
+              "Daily",
+              "Apply on slightly damp skin",
+            ],
+            [
+              "3. Patch balm",
+              "Cicaplast on dry spots if needed",
+              "Cicaplast on dry spots if needed",
+              "As needed",
+              "Thin layer; avoid eyes",
+            ],
+            [
+              "4. SPF",
+              "Anthelios Mineral SPF 50",
+              "—",
+              "Every morning",
+              "Reapply outdoors; patch test near eyes",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How to reintroduce actives later",
+        paragraphs: [
+          "When the baseline routine is quiet for a steady stretch, add one active at a low frequency — for example, a mild azelaic product a few nights a week, or a low-strength retinoid after moisturizer. Do not restart glycolic peels, strong BHA every night, and a retinoid in the same week. The point of waiting is to re-enter with information: you will know the new sting came from the new product, not from a chaotic shelf.",
+          "If redness returns, drop the active and keep Toleriane + SPF until calm. Oily-sensitive faces sometimes tolerate a gel cleanse later; that is still not a reason to lead with Effaclar while the barrier is angry. Breakout-led shopping belongs on the [LRP acne guide](/guides/best-la-roche-posay-products-for-acne) once you can wash without tightness.",
+          "Sibling LRP pages when your goal shifts: [dry](/guides/best-la-roche-posay-products-for-dry-skin), [oily](/guides/best-la-roche-posay-products-for-oily-skin), [acne](/guides/best-la-roche-posay-products-for-acne), [rosacea](/guides/best-la-roche-posay-products-for-rosacea). Ordinary tone support after the barrier settles: [best The Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). Sensitive Ordinary basics: [best The Ordinary for sensitive skin](/guides/best-the-ordinary-products-for-sensitive-skin).",
+        ],
+      },
+      {
+        heading: "Quiet triggers outside the bottle",
+        paragraphs: [
+          "Hard water, hot showers, wool scarves, and mask friction can mimic “product sensitivity” even when the cleanser is mild. If your face only burns after long scarf days or post-workout heat, adjust the environment before you abandon a moisturizer that was working. Rinse with lukewarm water, pat dry, and moisturize within a minute so damp skin does not sit bare in dry air.",
+          "Makeup and sunscreen removers matter as much as the leave-on cream. A harsh double-cleanse with fragrant balms can undo a careful Toleriane routine. If evenings sting, simplify removal: a gentle cleanse, or a wipe you already tolerate, then moisturizer. New primers, setting sprays, and “skin tints” count as leave-on products — patch test them like serums.",
+          "Travel, hotel soap, and airplane air are classic barrier stressors. Pack the short stack you already know (cleanser, Double Repair, SPF, travel-size Cicaplast) instead of sampling every amenity bottle. Consistency across a week away often prevents the Monday morning sting that people blame on “random sensitivity.”",
+        ],
+      },
+      {
+        heading: "When to stop self-experimenting",
+        paragraphs: [
+          "Pause the product carousel if you have swelling, oozing, honey-colored crusts, pain that wakes you up, or a rash that spreads past the face. Those signs need clinical care, not a different Amazon moisturizer. Moisturizer and mineral SPF can support comfort while you wait for an appointment; they do not replace evaluation for infection or severe dermatitis.",
+          "If you have a known diagnosis — rosacea, eczema, perioral dermatitis, contact allergy — follow the plan from your clinician first. GlowGuide brand pages help you shop bland drugstore textures that often fit sensitive goals; they do not reinterpret a prescription regimen. Bring ingredient lists to appointments when a product repeatedly fails so you are not guessing in the aisle alone.",
+          "Pregnancy, nursing, and medication changes can shift what your skin tolerates. When hormones or drugs change, shrink the routine back to cleanse, moisturize, and SPF before you add brightening or anti-aging actives again. Ask a qualified clinician about specific ingredients if you are unsure — affiliate guides are not prenatal medical advice.",
+        ],
+      },
+      {
+        heading: "Common sensitive-skin shopping mistakes",
+        paragraphs: [
+          "Leading with Effaclar foaming gel because it is a popular La Roche-Posay cleanser, then wondering why reactive cheeks feel tighter by noon. Match the cleanser to the barrier you have today, not to last year’s oily-skin routine.",
+          "Buying Cicaplast, Double Repair, a rich night cream, and a face oil in one order “just in case.” Start with cleanser + moisturizer + SPF; add the balm only where patches demand it.",
+          "Assuming mineral SPF will feel identical across skin tones and climates. White cast, flashback, and dryness vary — patch test and give yourself permission to try a different Anthelios texture once the face is calm.",
+          "Returning to a seven-step acid routine the moment redness fades for two days. Give the calm week a real chance before you celebrate with peels.",
+          "Reading every Toleriane or Anthelios review as a personal guarantee. Formulas and batches differ, and your water, climate, and other products change the result. A short patch test on your own jaw beats a hundred conflicting comments.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -969,33 +1291,25 @@ export const brandGuides: Guide[] = [
       {
         id: "sensitive-redness-clean",
         title: "Calm sensitive path",
-        blurb: "When redness and reactivity lead.",
+        blurb: "When reactivity and barrier stress lead the routine.",
       },
     ],
     relatedGuides: [
       {
-        slug: "best-la-roche-posay-products-for-acne",
-        label: "Best La Roche-Posay products for acne",
+        slug: "best-la-roche-posay-products-for-rosacea",
+        label: "Best La Roche-Posay products for rosacea",
       },
       {
         slug: "best-la-roche-posay-products-for-dry-skin",
         label: "Best La Roche-Posay products for dry skin",
       },
       {
+        slug: "best-la-roche-posay-products-for-acne",
+        label: "Best La Roche-Posay products for acne",
+      },
+      {
         slug: "best-la-roche-posay-products-for-oily-skin",
         label: "Best La Roche-Posay products for oily skin",
-      },
-      {
-        slug: "best-la-roche-posay-products-for-rosacea",
-        label: "Best La Roche-Posay products for rosacea",
-      },
-      {
-        slug: "best-the-ordinary-products-for-hyperpigmentation",
-        label: "Best The Ordinary products for hyperpigmentation",
-      },
-      {
-        slug: "best-the-ordinary-products-for-sensitive-skin",
-        label: "Best The Ordinary products for sensitive skin",
       },
       {
         slug: "is-la-roche-posay-toleriane-worth-it",
@@ -1010,21 +1324,43 @@ export const brandGuides: Guide[] = [
         label: "Fragrance-free routine for sensitive skin",
       },
       {
-        slug: "best-moisturizer-for-rosacea-prone-skin",
-        label: "Best moisturizer for rosacea-prone skin",
+        slug: "best-drugstore-brands-for-sensitive-skin",
+        label: "Best drugstore brands for sensitive skin",
       },
-      { slug: "pregnancy-safe-skincare-routine", label: "Pregnancy-safe skincare routine" },
+      {
+        slug: "best-the-ordinary-products-for-sensitive-skin",
+        label: "Best The Ordinary products for sensitive skin",
+      },
+      {
+        slug: "how-to-patch-test-skincare",
+        label: "How to patch test skincare",
+      },
     ],
     faqs: [
       {
-        question: "Is Cicaplast only for babies?",
+        question: "What La Roche-Posay products are best for sensitive skin?",
         answer:
-          "No. It is a multi-purpose balm many adults use on dry patches. Avoid eyes and stop if irritation worsens.",
+          "For reactive or barrier-stressed skin, start with Toleriane Hydrating Gentle Facial Cleanser, Toleriane Double Repair Face Moisturizer, Cicaplast Balm B5 on dry irritated patches, and Anthelios Mineral SPF 50 in the morning. That set covers cleanse, moisture, spot comfort, and UV without leading on a foaming acne wash. Skip stacking new actives until those habits feel calm. If rosacea is the main diagnosis or pattern, use the La Roche-Posay rosacea guide instead of this shortlist alone. Effaclar foaming gel can wait until oil and breakouts are the priority and the barrier is steady.",
       },
       {
-        question: "Can sensitive skin use Effaclar?",
+        question: "Are La Roche-Posay products good for sensitive skin?",
         answer:
-          "Some oily-sensitive faces tolerate it; if you feel tight or red, switch to a non-foaming cleanser.",
+          "Many people with sensitive skin do well with Toleriane and Cicaplast formulas because they are widely available, often fragrance-aware relative to scented prestige lines, and built around barrier-supporting moisturizers and gentle cleansing. “Good for sensitive skin” is still personal: patch test, introduce one product at a time, and stop if burning persists. No brand is automatically safe for every reactive face, and Anthelios textures vary enough that one SPF success does not guarantee the next variant will feel identical. A calm week on cleanser, moisturizer, and SPF is a better proof point than a long ingredient story on the carton.",
+      },
+      {
+        question: "Do dermatologists recommend La Roche-Posay?",
+        answer:
+          "La Roche-Posay is commonly mentioned in dermatology-adjacent drugstore advice for gentle cleansing, ceramide moisturizers, mineral or Anthelios sunscreens, and bland balms — especially Toleriane and Cicaplast styles. Recommendations vary by clinician and by your exact diagnosis. A brand appearing often in sensitive-skin shopping is not a personal medical endorsement for your face. Follow your own dermatologist when you have one, especially for rosacea, eczema flares, or infections that need prescription care.",
+      },
+      {
+        question: "Is La Roche-Posay or CeraVe better for sensitive skin?",
+        answer:
+          "Neither wins for everyone. Choose CeraVe Moisturizing Cream when you want a richer, usually cheaper-per-ounce seal for very dry or barrier-damaged skin. Choose Toleriane Double Repair when you want a lighter face lotion that settles faster under SPF and makeup. Cleansers follow the same logic: creamy hydrating washes beat foaming acne gels while skin is reactive. Compare textures on your jaw for a week each rather than buying both full lines at once. See the CeraVe vs La Roche-Posay moisturizer guide for a focused cream-versus-lotion breakdown, and keep Vanicream in mind if both still feel like too many ingredients.",
+      },
+      {
+        question: "Can sensitive skin use Effaclar cleanser?",
+        answer:
+          "Some oily-sensitive faces tolerate Effaclar Purifying Foaming Gel once the barrier is steady, but it is a poor first cleanser while skin is stinging or tight. Prefer Toleriane Hydrating Gentle Facial Cleanser (or another non-foaming wash) until calm returns. If Effaclar leaves you red or squeaky, switch back without finishing the bottle out of stubbornness. Breakout care can resume after the wash step stops being the painful part of the day.",
       },
     ],
   },
@@ -1032,14 +1368,14 @@ export const brandGuides: Guide[] = [
     slug: "best-la-roche-posay-products-for-acne",
     title: "Best La Roche-Posay products for acne",
     description:
-      "La Roche-Posay shortlist for breakout-prone skin: Effaclar cleanse, Toleriane moisture, a wearable Anthelios SPF, and calm Cicaplast for dry patches — plus a leave-on partner when you need one.",
+      "La Roche-Posay for breakout-prone skin: Effaclar gel cleanse, Toleriane moisture, Anthelios SPF, Cicaplast for treatment dryness, and one leave-on BHA partner.",
     eyebrow: "Brand guide",
-    intro: `La Roche-Posay helps acne-prone routines when you keep cleanse + moisture + SPF steady and add one leave-on treatment — not five new bottles. Browse more brand pages on [/brands](/brands), build order in the [routine builder](/tools/routine-builder), and take the [quiz](/quiz).`,
+    intro: `Breakouts need a steady pharmacy base — cleanse, moisturize, SPF — before you pile on acids. This page is for blemish-prone routines that start with Effaclar and Toleriane, then add one leave-on BHA. If shine without acne is the issue, see [LRP for oily skin](/guides/best-la-roche-posay-products-for-oily-skin). Full leave-on detail lives on [Ordinary for acne](/guides/best-the-ordinary-products-for-acne).`,
     quickPicks: [
-      pick("Cleanser", "La Roche-Posay", "Effaclar Purifying Foaming Gel", "Gel cleanse aimed at oily, blemish-prone mornings.", LRP_EFFACLAR),
-      pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Ceramide lotion so acne care does not strip.", LRP_TOLERIANE),
-      pick("SPF", "La Roche-Posay", "Anthelios UV Hydra Sunscreen SPF 50", "Lightweight drugstore face SPF for daily wear.", LRP_ANTHELIOS),
-      pick("Balm", "La Roche-Posay", "Cicaplast Balm B5", "Rich soothe for dry patches beside breakouts.", LRP_CICAPLAST),
+      pick("Cleanser", "La Roche-Posay", "Effaclar Purifying Foaming Gel", "Lead gel cleanse for oily, blemish-prone mornings.", LRP_EFFACLAR),
+      pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Ceramide lotion under leave-on treatments.", LRP_TOLERIANE),
+      pick("SPF", "La Roche-Posay", "Anthelios UV Hydra Sunscreen SPF 50", "Daily face SPF acne routines still need every morning.", LRP_ANTHELIOS),
+      pick("Balm", "La Roche-Posay", "Cicaplast Balm B5", "Spot soothe for dry patches from washes and treatments.", LRP_CICAPLAST),
     ],
     sections: [
       {
@@ -1049,7 +1385,7 @@ export const brandGuides: Guide[] = [
           `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. Light ceramide lotion under treatments; see [is Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it).`,
           `${shopLine("La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50", LRP_ANTHELIOS)}. Daily face SPF with lotion slip — acne routines still need morning sunscreen.`,
           `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)}. Spot-soothe dry, irritated patches; not a spot treatment for deep cysts.`,
-          `Add one leave-on when cleanse + moisture are steady: ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} or Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA})). Full Ordinary acne shortlist: [best The Ordinary for acne](/guides/best-the-ordinary-products-for-acne).`,
+          `Add one leave-on when cleanse + moisture are steady: ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} or Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA})). Full Ordinary acne picks: [best The Ordinary for acne](/guides/best-the-ordinary-products-for-acne).`,
         ],
       },
       {
@@ -1065,7 +1401,7 @@ export const brandGuides: Guide[] = [
       {
         id: "oily-acne-clinical-budget",
         title: "The Breakout Fighter",
-        blurb: "Oil-aware acne path that pairs with LRP cleanse and moisture.",
+        blurb: "Pharmacy cleanse-moisture-SPF base before one leave-on BHA.",
       },
     ],
     relatedGuides: [
@@ -1121,18 +1457,18 @@ export const brandGuides: Guide[] = [
     slug: "best-la-roche-posay-products-for-dry-skin",
     title: "Best La Roche-Posay products for dry skin",
     description:
-      "La Roche-Posay picks for dry, tight skin: Toleriane cleanser and moisturizer, Cicaplast for rough patches, and Anthelios options that will not feel chalky on thirsty cheeks.",
+      "La Roche-Posay for dry, thirsty skin: Toleriane cream cleanse and lotion, Cicaplast for rough patches, and Anthelios with lotion slip — not a foaming Effaclar habit.",
     eyebrow: "Brand guide",
-    intro: `Dry skin wants a gentle cleanse, a real cream or lotion seal, and SPF you will wear. La Roche-Posay's Toleriane and Cicaplast lines are common drugstore anchors. See more brand shortlists on [/brands](/brands) and take the [quiz](/quiz).`,
+    intro: `Dry, tight skin wants creamy cleanse and a lotion you will reapply — not a foaming Effaclar habit. This page is thirst and flaking first; if sting and fragrance reactivity lead instead, use [LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Cicaplast covers rough patches; Anthelios UV Hydra is the wear-it-daily SPF when matte gels feel chalky.`,
     quickPicks: [
-      pick("Cleanser", "La Roche-Posay", "Toleriane Hydrating Gentle Facial Cleanser", "Creamy wash for normal-to-dry sensitive mornings.", LRP_TOLERIANE_CLEANSER),
-      pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Ceramide lotion seal for tight, depleted skin.", LRP_TOLERIANE),
-      pick("Balm", "La Roche-Posay", "Cicaplast Balm B5", "Thicker soothe for dry patches and chapped areas.", LRP_CICAPLAST),
+      pick("Cleanser", "La Roche-Posay", "Toleriane Hydrating Gentle Facial Cleanser", "Creamy wash for tight, thirsty mornings.", LRP_TOLERIANE_CLEANSER),
+      pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Daily ceramide lotion for depleted cheeks.", LRP_TOLERIANE),
+      pick("Balm", "La Roche-Posay", "Cicaplast Balm B5", "Thicker seal for rough patches and chapped areas.", LRP_CICAPLAST),
       pick("SPF", "La Roche-Posay", "Anthelios UV Hydra Sunscreen SPF 50", "Lotion-feel face SPF when matte gels feel chalky.", LRP_ANTHELIOS),
     ],
     sections: [
       {
-        heading: "Dry-skin shortlist",
+        heading: "Dry-skin picks",
         paragraphs: [
           `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)}. Cream cleanser with a soft finish — better default than foaming gels on tight cheeks.`,
           `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. Daily ceramide lotion; compare with CeraVe in [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).`,
@@ -1154,7 +1490,7 @@ export const brandGuides: Guide[] = [
       {
         id: "dry-aging-clean-mid",
         title: "The Nourishing Glow",
-        blurb: "Cream-forward mornings that pair with Toleriane and Anthelios.",
+        blurb: "Thirst-first path with creamy Toleriane and lotion SPF.",
       },
     ],
     relatedGuides: [
@@ -1210,30 +1546,30 @@ export const brandGuides: Guide[] = [
     slug: "best-la-roche-posay-products-for-oily-skin",
     title: "Best La Roche-Posay products for oily skin",
     description:
-      "La Roche-Posay shortlist for oily and shiny skin: Effaclar gel cleanse, light Toleriane moisture, Anthelios UV Hydra SPF, and when to add a leave-on treatment.",
+      "La Roche-Posay for oily, shiny skin: Effaclar gel cleanse, light Toleriane lotion, Anthelios UV Hydra SPF, and when to soften the wash — shine first, not breakout treatment.",
     eyebrow: "Brand guide",
-    intro: `Oily skin still needs moisturizer and SPF — just lighter textures. Keep La Roche-Posay to cleanse + lotion + sunscreen, then add one treatment if congestion stays. More brand hubs live on [/brands](/brands); take the [quiz](/quiz) for a full match.`,
+    intro: `Oil and midday shine call for a gel cleanse and a thin lotion — skipping moisturizer usually backfires by afternoon. This page is texture and shine control with La Roche-Posay base products; active breakout treatment lives on [LRP for acne](/guides/best-la-roche-posay-products-for-acne). Keep one optional leave-on if pores stay clogged, and swap to Toleriane cleanser if foaming gels leave you tight.`,
     quickPicks: [
       pick("Cleanser", "La Roche-Posay", "Effaclar Purifying Foaming Gel", "Gel cleanse for oily, shiny mornings.", LRP_EFFACLAR),
-      pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Light ceramide lotion that will not feel like a heavy cream.", LRP_TOLERIANE),
-      pick("SPF", "La Roche-Posay", "Anthelios UV Hydra Sunscreen SPF 50", "Drugstore face SPF with lotion slip oily users often finish.", LRP_ANTHELIOS),
+      pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Thin ceramide lotion so gel cleanses do not strip.", LRP_TOLERIANE),
+      pick("SPF", "La Roche-Posay", "Anthelios UV Hydra Sunscreen SPF 50", "Drugstore face SPF oily users often finish without chalk.", LRP_ANTHELIOS),
       pick("Optional cleanse", "La Roche-Posay", "Toleriane Hydrating Gentle Facial Cleanser", "Swap here if Effaclar leaves you tight or red.", LRP_TOLERIANE_CLEANSER),
     ],
     sections: [
       {
         heading: "Oily-skin picks",
         paragraphs: [
-          `${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}. Morning gel cleanse for oil and congestion — rinse well and stop if you feel squeaky-tight.`,
+          `${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}. Morning gel cleanse for oil — rinse well and stop if you feel squeaky-tight.`,
           `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. Thin lotion seal so you do not skip moisturizer after gel cleanses.`,
           `${shopLine("La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50", LRP_ANTHELIOS)}. Daily SPF; blot midday if needed. Compare finishes in [Supergoop Unseen vs Anthelios](/guides/supergoop-unseen-vs-la-roche-posay-anthelios).`,
           `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)}. Backup if foaming gels strip a combination-oily face.`,
-          `Leave-on partners when pores stay clogged: ${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} or ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)}. See [best The Ordinary for oily skin](/guides/best-the-ordinary-products-for-oily-skin).`,
+          `Leave-on partners when pores stay clogged: ${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} first for shine, or ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} if congestion leads. See [best The Ordinary for oily skin](/guides/best-the-ordinary-products-for-oily-skin).`,
         ],
       },
       {
         heading: "Oily-skin pacing",
         paragraphs: [
-          "One treatment at a time. Map order in the [routine builder](/tools/routine-builder).",
+          "Get cleanse + lotion + SPF steady before adding a leave-on. One treatment at a time.",
           "Sibling LRP pages: [acne](/guides/best-la-roche-posay-products-for-acne), [sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin), [dry](/guides/best-la-roche-posay-products-for-dry-skin), [rosacea](/guides/best-la-roche-posay-products-for-rosacea).",
         ],
       },
@@ -1243,7 +1579,7 @@ export const brandGuides: Guide[] = [
       {
         id: "oily-acne-clinical-budget",
         title: "The Breakout Fighter",
-        blurb: "Oil-aware path with gel cleanse and light lotion.",
+        blurb: "Shine-control path with gel cleanse and light lotion.",
       },
     ],
     relatedGuides: [
@@ -1299,32 +1635,53 @@ export const brandGuides: Guide[] = [
     slug: "best-la-roche-posay-products-for-rosacea",
     title: "Best La Roche-Posay products for rosacea",
     description:
-      "A calm La Roche-Posay shortlist for rosacea-prone skin: Toleriane cleanse and moisture, Cicaplast for dry flares, mineral Anthelios SPF, and honest limits — this is not medical treatment.",
+      "La Roche-Posay for rosacea-prone facial redness: Toleriane cleanse and lotion, Cicaplast during dry flares, mineral Anthelios SPF, trigger habits, and when azelaic or niacinamide may enter later — supportive care, not a cure.",
     eyebrow: "Brand guide",
-    intro: `Rosacea-prone skin usually wants fragrance-free basics and fewer actives — not a full Effaclar stack. La Roche-Posay Toleriane, Cicaplast, and mineral Anthelios are common drugstore anchors. This is supportive skincare, not a diagnosis or cure. See a clinician for persistent facial redness. Browse [/brands](/brands) and take the [quiz](/quiz) for a gentle matched routine.`,
+    intro: `Rosacea-prone skin is about patterned facial redness, flushing, and trigger management — not the same project as a general “sensitive” shelf that only stings after new products. If your main issue is barrier sting or fragrance reactions without flush patterns, use [LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin) instead. Here the job is calm basics (Toleriane, Cicaplast, mineral Anthelios), fewer actives during flares, and a clear line to a dermatologist when redness is persistent, spreading, or involves the eyes. Drugstore balms support comfort. They do not diagnose or treat rosacea.`,
     quickPicks: [
-      pick("Cleanser", "La Roche-Posay", "Toleriane Hydrating Gentle Facial Cleanser", "Creamy wash when foaming gels flush the face.", LRP_TOLERIANE_CLEANSER),
-      pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Quiet ceramide lotion many redness-prone faces finish.", LRP_TOLERIANE),
-      pick("Balm", "La Roche-Posay", "Cicaplast Balm B5", "Rich soothe for dry, irritated patches during flares.", LRP_CICAPLAST),
-      pick("SPF", "La Roche-Posay", "Anthelios Mineral SPF 50", "Tinted mineral option when chemical filters sting.", LRP_ANTH_MIN),
+      pick("Cleanser", "La Roche-Posay", "Toleriane Hydrating Gentle Facial Cleanser", "Creamy wash when foaming gels trigger flush.", LRP_TOLERIANE_CLEANSER),
+      pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Quiet ceramide lotion for redness-prone days.", LRP_TOLERIANE),
+      pick("Balm", "La Roche-Posay", "Cicaplast Balm B5", "Rich soothe for dry patches during flares.", LRP_CICAPLAST),
+      pick("SPF", "La Roche-Posay", "Anthelios Mineral SPF 50", "Mineral daytime protection when heat and sun are triggers.", LRP_ANTH_MIN),
     ],
     sections: [
       {
-        heading: "Rosacea-prone shortlist",
+        heading: "Rosacea-prone vs general sensitive skin",
         paragraphs: [
-          `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)}. Prefer this over Effaclar foaming gels while redness is active.`,
-          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. Daily lotion; see [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin) and [is Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it).`,
-          `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)}. Patch balm for dry, angry areas — not a prescription rosacea therapy.`,
-          `${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)}. Mineral SPF many reactive faces start with; patch test around the eyes.`,
-          `Optional later leave-on some clinicians discuss for the look of marks: ${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)} — only after the barrier is calm, and never as a substitute for medical care. See [best The Ordinary for sensitive skin](/guides/best-the-ordinary-products-for-sensitive-skin).`,
+          "Rosacea-prone patterns often include central-face redness, flushing after heat, spicy food, alcohol, exercise, or sun, and sometimes bumps that look acne-like but do not behave like ordinary breakouts. General sensitive skin may sting from a new serum without that flush-and-trigger story. Keep this page for redness and triggers; keep the [sensitive LRP guide](/guides/best-la-roche-posay-products-for-sensitive-skin) for reactive or barrier-damaged routines without a rosacea frame.",
+          "Self-labeling “rosacea” from a phone photo is risky. Persistent facial redness, eye symptoms (gritty eyes, lid irritation), sudden painful flares, or redness that does not settle with bland care deserve a clinician visit. Pharmacy routines can sit beside medical care; they should not delay it.",
         ],
       },
       {
-        heading: "Rosacea-care rules",
+        heading: "Triggers to watch while you shop",
         paragraphs: [
-          "Pause acids, retinoids, and scrubs during flares. Rebuild with cleanse + moisturizer + SPF.",
-          "Sibling LRP pages: [sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin), [dry](/guides/best-la-roche-posay-products-for-dry-skin), [oily](/guides/best-la-roche-posay-products-for-oily-skin), [acne](/guides/best-la-roche-posay-products-for-acne). Tone support outside LRP: [best The Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation).",
-          "Painful, sudden, or eye-involving redness is a reason to see a dermatologist — drugstore balms are not enough.",
+          "Common everyday triggers include hot showers, saunas, intense workouts without cool-down, alcohol, spicy meals, wind, and midday sun. Skincare triggers include foaming acne washes, fragrance, menthol, strong acids, retinoids during a flare, and physical scrubs. You do not need to avoid every possible trigger forever — map what reliably flushes your face and protect those edges first.",
+          "Sunscreen is part of trigger control for many people, not an optional “anti-aging” add. Mineral Anthelios is a frequent starting texture when chemical filters sting; the goal is daily SPF you will wear without finishing the morning already red. Hats and shade still matter on outdoor days.",
+        ],
+      },
+      {
+        heading: "Rosacea-prone product shortlist",
+        paragraphs: [
+          `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)}. Prefer this over Effaclar foaming gels while redness is active — foaming acne cleansers are a classic flush trigger even when the brand is familiar.`,
+          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. Daily lotion; see [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin) and [is Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it).`,
+          `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)}. Patch balm for dry, angry areas during flares — not a prescription rosacea therapy and not a steroid.`,
+          `${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)}. Mineral SPF many redness-prone faces start with; patch test around the eyes and give white cast a fair trial before abandoning daytime protection.`,
+        ],
+      },
+      {
+        heading: "Azelaic acid and niacinamide — later, not day one",
+        paragraphs: [
+          `After cleanse + moisturizer + SPF feel uneventful and a flare has settled, some people add a low-frequency leave-on that clinicians often discuss for redness-adjacent texture: ${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Use a thin layer, a few nights a week, and stop if burning lasts. Azelaic acid is not a stand-in for medical rosacea care.`,
+          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} can support oil and uneven tone for some faces, but 10% is a poor first experiment during an active flush. If you try it, wait until the baseline LRP routine is calm, patch test, and consider buffering with moisturizer. Neither serum replaces prescription options your dermatologist may recommend.`,
+          "Do not stack azelaic, niacinamide, glycolic, and a retinoid in the same week while chasing redness. Irritation can look like a worse flush. For Ordinary recovery basics without a rosacea frame, see [Ordinary for sensitive skin](/guides/best-the-ordinary-products-for-sensitive-skin).",
+        ],
+      },
+      {
+        heading: "When to see a dermatologist",
+        paragraphs: [
+          "See a dermatologist for persistent central-face redness, flushing that disrupts life, bumps that do not behave like ordinary acne, eye involvement, or flares that keep returning despite a bland routine. Ask about prescription topicals, oral options when appropriate, and trigger counseling tailored to your pattern.",
+          "Urgent or same-week care is wiser for sudden painful swelling, spreading rash, vision changes, or open sores. Cicaplast and Toleriane can comfort dry patches while you wait for an appointment; they are not emergency treatment.",
+          "Sibling LRP pages when the goal is different: [sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin) for reactive/barrier sting, [dry](/guides/best-la-roche-posay-products-for-dry-skin) for thirst without flush patterns, [oily](/guides/best-la-roche-posay-products-for-oily-skin) and [acne](/guides/best-la-roche-posay-products-for-acne) when oil or breakouts lead. Tone support outside LRP: [Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation).",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1332,14 +1689,22 @@ export const brandGuides: Guide[] = [
     routines: [
       {
         id: "sensitive-redness-clean",
-        title: "Calm sensitive path",
-        blurb: "When redness and reactivity lead.",
+        title: "Calm redness path",
+        blurb: "When flushing and rosacea-prone redness lead — not a general sensitive haul.",
       },
     ],
     relatedGuides: [
       {
         slug: "best-la-roche-posay-products-for-sensitive-skin",
         label: "Best La Roche-Posay products for sensitive skin",
+      },
+      {
+        slug: "best-moisturizer-for-rosacea-prone-skin",
+        label: "Best moisturizer for rosacea-prone skin",
+      },
+      {
+        slug: "how-to-calm-irritated-red-skin",
+        label: "How to calm irritated red skin",
       },
       {
         slug: "best-la-roche-posay-products-for-dry-skin",
@@ -1358,18 +1723,6 @@ export const brandGuides: Guide[] = [
         label: "Best The Ordinary products for sensitive skin",
       },
       {
-        slug: "best-the-ordinary-products-for-hyperpigmentation",
-        label: "Best The Ordinary products for hyperpigmentation",
-      },
-      {
-        slug: "best-moisturizer-for-rosacea-prone-skin",
-        label: "Best moisturizer for rosacea-prone skin",
-      },
-      {
-        slug: "how-to-calm-irritated-red-skin",
-        label: "How to calm irritated red skin",
-      },
-      {
         slug: "fragrance-free-skincare-routine-for-sensitive-skin",
         label: "Fragrance-free routine for sensitive skin",
       },
@@ -1378,7 +1731,12 @@ export const brandGuides: Guide[] = [
       {
         question: "Can La Roche-Posay cure rosacea?",
         answer:
-          "No. These products support comfort and barrier care. Persistent facial redness needs a clinician — sometimes prescription care.",
+          "No. Toleriane, Cicaplast, and Anthelios support comfort and daily SPF habits. Persistent facial redness needs a clinician — sometimes prescription care.",
+      },
+      {
+        question: "How is this different from the LRP sensitive guide?",
+        answer:
+          "This page targets rosacea-prone redness, flushing, and triggers. The sensitive guide is for reactive or barrier-damaged skin that stings from products without that flush pattern. Overlap in bottles is normal; the angle and when to see a dermatologist are not.",
       },
       {
         question: "Should rosacea-prone skin use Effaclar?",
@@ -1386,9 +1744,14 @@ export const brandGuides: Guide[] = [
           "Usually skip foaming acne cleansers during redness flares. Prefer Toleriane Hydrating Gentle Cleanser unless your clinician says otherwise.",
       },
       {
+        question: "When can I add azelaic acid or niacinamide?",
+        answer:
+          "Only after cleanse, moisturizer, and SPF feel calm and a flare has settled. Introduce one product at a low frequency, patch test, and stop if burning lasts. Neither replaces medical treatment for rosacea.",
+      },
+      {
         question: "Is mineral SPF required for rosacea?",
         answer:
-          "Not always, but many reactive faces tolerate mineral filters better. The goal is daily SPF you will actually wear without sting.",
+          "Not always, but many redness-prone faces tolerate mineral filters better — especially when sun and heat are triggers. The goal is daily SPF you will actually wear without sting.",
       },
     ],
   },
@@ -1542,7 +1905,7 @@ export const brandGuides: Guide[] = [
     quickPicks: [
       pick("Serum", "The Inkey List", "10% Niacinamide Serum", "Oil-look and uneven tone support.", INKEY_NIAC),
       pick("Serum", "The Inkey List", "Hyaluronic Acid Serum", "Damp-skin hydration layer.", INKEY_HA),
-      pick("Serum", "The Inkey List", "15% Vitamin C + EGF Serum", "Morning brightening lane after SPF habits exist.", INKEY_VITC),
+      pick("Serum", "The Inkey List", "15% Vitamin C + EGF Serum", "Morning brightening option after SPF habits exist.", INKEY_VITC),
       pick("Eye", "The Inkey List", "Retinol Eye Cream", "Optional eye-area retinol — go slow.", INKEY_RET),
     ],
     sections: [
@@ -1737,7 +2100,7 @@ export const brandGuides: Guide[] = [
         heading: "Oily and acne-prone skin",
         paragraphs: [
           `${shopSupergoop("Supergoop Unseen Sunscreen SPF 50", SUPERGOOP_UNSEEN)}. Clear gel, primer-like slip, and no white cast — the finish oily and makeup-heavy faces usually rebuy. Patch test if silicones or chemical filters already bother you. Deep dive: [Supergoop Unseen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).`,
-          `${shopSupergoop("Supergoop Mineral Mattescreen SPF 40", SUPERGOOP_MATTE)}. Matte mineral primer-SPF when you want oil control and a physical-filter lane instead of Unseen.`,
+          `${shopSupergoop("Supergoop Mineral Mattescreen SPF 40", SUPERGOOP_MATTE)}. Matte mineral primer-SPF when you want oil control and a physical-filter option instead of Unseen.`,
           "Keep moisture oil-free under SPF. See [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin) and [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin) for non-Supergoop backups.",
         ],
       },
@@ -1842,7 +2205,7 @@ export const brandGuides: Guide[] = [
       {
         question: "What is the best Supergoop sunscreen for oily skin?",
         answer:
-          "Unseen Sunscreen SPF 50 is the usual pick for oily and makeup days because it is a clear gel with a primer-like finish and no white cast. Choose Mineral Mattescreen if you need a mineral, matte lane instead.",
+          "Unseen Sunscreen SPF 50 is the usual pick for oily and makeup days because it is a clear gel with a primer-like finish and no white cast. Choose Mineral Mattescreen if you need a mineral, matte option instead.",
       },
       {
         question: "Which Supergoop sunscreen is best for dry skin?",

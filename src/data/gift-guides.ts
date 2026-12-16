@@ -681,33 +681,33 @@ export const giftGuides: Guide[] = [
     slug: "skincare-gifts-for-him",
     title: "Skincare gifts for him",
     description:
-      "Simple skincare gifts men will actually use — short routines, fragrance-light cleansers, light moisturizers, and SPF without a ten-step lecture.",
+      "Simple skincare gifts men will actually use — short routines, fragrance-light cleansers, light moisturizers, and SPF without a ten-step lecture. Works for holidays and Valentine's.",
     eyebrow: "Gift guide",
     intro:
-      "Most men want fewer steps, not a vanity tray. Gift a cleanser, a light moisturizer, and SPF — or one serum that solves a named problem like oil or dryness. Keep fragrance low. Approximate ranges only. For acne-leaning picks see [gifts for acne-prone skin](/guides/skincare-gifts-for-acne-prone-skin). Check mystery “beard oils” in the [pore-clogging checker](/tools/pore-clogging-checker) before you wrap them.",
+      "Most men want fewer steps, not a vanity tray. Gift a cleanser, a light moisturizer, and SPF — or one serum that solves a named problem like oil or dryness. Keep fragrance low. Approximate ranges only. This is the main gifts-for-him list for holidays and Valentine's (the old Valentine's-only URL redirects here). For acne-leaning picks see [gifts for acne-prone skin](/guides/skincare-gifts-for-acne-prone-skin). Couples sharing a bathroom shelf: [couples skincare gift ideas](/guides/couples-skincare-gift-ideas). Check mystery “beard oils” in the [pore-clogging checker](/tools/pore-clogging-checker) before you wrap them.",
     sections: [
       {
         heading: "Keep the routine short",
         paragraphs: [
           "Three steps beat ten: cleanse, moisturize, sunscreen. Add one treatment only if he asked for it.",
           "Skip heavy fragrance kits and glitter masks. Boring textures get used.",
-          "Write the order on a card: wash → (optional serum) → cream → SPF in the morning.",
+          "Write the order on a card: wash → (optional serum) → cream → SPF in the morning. For Valentine's, a short handwritten note with that order often matters more than wrapping paper.",
         ],
       },
       {
         heading: "Gifts he will actually finish",
         paragraphs: [
-          `CeraVe Foaming Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_FOAMING})). Why gift it: a no-story wash for oily or combination faces. Suits gym-to-sink habits.`,
-          `CeraVe Hydrating Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_HYDRATING})). Why gift it: a creamier cleanse for dry or tight skin after shaving. Suits sensitive washers.`,
-          `Cetaphil Gentle Skin Cleanser — drugstore pricing usually under $15 ([shop on Amazon](${CETAPHIL})). Why gift it: the classic “just wash your face” bottle. Suits beginners who hate foam.`,
-          `CeraVe PM Facial Moisturizing Lotion — usually around $15–20 ([shop on Amazon](${CERAVE_PM})). Why gift it: light night cream with ceramides so he does not skip moisture. Suits oily or combination skin.`,
-          `CeraVe Moisturizing Cream — usually around $15–25 ([shop on Amazon](${CERAVE_CREAM})). Why gift it: a tub for dry faces and post-shave cheeks. Suits cold-weather dryness.`,
-          `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: one serum for oil and the look of pores without a long routine. Suits shiny T-zones.`,
-          `The Ordinary Natural Moisturizing Factors + HA — usually around $8–12 ([shop on Amazon](${TO_NMF})). Why gift it: a plain daily cream with zero branding lecture. Suits minimalists.`,
-          `La Roche-Posay Effaclar Purifying Foaming Gel — usually around $15–25 ([shop on Amazon](${LRP_EFFACLAR})). Why gift it: a gel cleanser aimed at oily, blemish-prone skin. Suits breakout-prone teens and adults.`,
-          `Paula's Choice CLEAR Oil-Free Moisturizer — usually around $35–45 ([shop Paula's Choice](${PC_CLEAR_MOIST}); [also on Amazon](${PC_CLEAR_MOIST_AMZ})). Why gift it: moisture without a greasy finish after treatments. Suits acne-aware combination skin.`,
-          `EltaMD UV Clear Broad-Spectrum SPF 46 — usually around $35–45 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})). Why gift it: facial SPF that does not feel like beach lotion. Suits anyone who “forgets” sunscreen.`,
-          `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear SPF that disappears under the day. Suits oily skin and no-white-cast priorities.`,
+          `CeraVe Foaming Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_FOAMING})). Why gift it: a no-story wash for oily or combination faces — especially gym-to-sink habits.`,
+          `CeraVe Hydrating Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_HYDRATING})). Why gift it: a creamier cleanse for dry or tight skin after shaving, including sensitive washers.`,
+          `Cetaphil Gentle Skin Cleanser — drugstore pricing usually under $15 ([shop on Amazon](${CETAPHIL})). Why gift it: the classic “just wash your face” bottle for beginners who hate foam.`,
+          `CeraVe PM Facial Moisturizing Lotion — usually around $15–20 ([shop on Amazon](${CERAVE_PM})). Why gift it: light night cream with ceramides so he does not skip moisture on oily or combination skin.`,
+          `CeraVe Moisturizing Cream — usually around $15–25 ([shop on Amazon](${CERAVE_CREAM})). Why gift it: a tub for dry faces and post-shave cheeks in cold weather.`,
+          `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: one serum for oil and visible pores without a long routine — useful for shiny T-zones.`,
+          `The Ordinary Natural Moisturizing Factors + HA — usually around $8–12 ([shop on Amazon](${TO_NMF})). Why gift it: a plain daily cream with zero branding lecture for minimalists.`,
+          `La Roche-Posay Effaclar Purifying Foaming Gel — usually around $15–25 ([shop on Amazon](${LRP_EFFACLAR})). Why gift it: a gel cleanser aimed at oily, blemish-prone skin for breakout-prone teens and adults.`,
+          `Paula's Choice CLEAR Oil-Free Moisturizer — usually around $35–45 ([shop Paula's Choice](${PC_CLEAR_MOIST}); [also on Amazon](${PC_CLEAR_MOIST_AMZ})). Why gift it: moisture without a greasy finish after treatments for acne-aware combination skin.`,
+          `EltaMD UV Clear Broad-Spectrum SPF 46 — usually around $35–45 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})). Why gift it: facial SPF that does not feel like beach lotion — especially for anyone who “forgets” sunscreen.`,
+          `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear SPF that disappears under the day for oily skin and no-white-cast priorities.`,
         ],
       },
       {

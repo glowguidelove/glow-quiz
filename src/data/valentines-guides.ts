@@ -16,22 +16,17 @@ const TO_NMF = amazonUrl("B07N74F8NP");
 const TO_HA = amazonUrl("B01MYEZPC8");
 const CERAVE_PM = amazonUrl("B00365DABC");
 const CERAVE_HYDRATING = amazonUrl("B01MSSDEPK");
-const CERAVE_FOAMING = amazonUrl("B00NQ3463K");
 const CERAVE_CREAM = amazonUrl("B087GNBPXT");
 const CERAVE_MINERAL = amazonUrl("B07KL5K96X");
 const HYDRO_BOOST = amazonUrl("B00NR1YQHM");
 const VANICREAM = amazonUrl("B00QY1XZ4W");
-const CETAPHIL = amazonUrl("B0014CQ90I");
 const ELTAMD = amazonUrl("B002MSN3QQ");
 const ELTAMD_DERM = dermstoreSearchLink("EltaMD UV Clear SPF 46");
 const LRP_TOLERIANE = amazonUrl("B01N9SPQHQ");
-const LRP_EFFACLAR = amazonUrl("B002P3L99G");
 const PC_BHA = cjPaulasChoiceUrl(
   "/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
 );
 const PC_BHA_AMZ = amazonUrl("B00949CTQQ");
-const PC_CLEAR_MOIST = cjPaulasChoiceUrl("/clear-oil-free-moisturizer/380.html");
-const PC_CLEAR_MOIST_AMZ = amazonUrl("B07HZWXGJ7");
 const UNSEEN = rakutenSupergoopUrl(
   "/products/unseen-sunscreen-spf-50?variant=41610274275426",
 );
@@ -89,44 +84,6 @@ const herPicks: GuideShopProduct[] = [
     "Niacinamide 10% + Zinc 1%",
     "Small, useful, hard to mess up if you are unsure of her shelf.",
     TO_NIACINAMIDE,
-  ),
-];
-
-const himPicks: GuideShopProduct[] = [
-  pick(
-    "Cleanser",
-    "CeraVe",
-    "Foaming Facial Cleanser",
-    "No-story wash for gym-to-sink habits.",
-    CERAVE_FOAMING,
-  ),
-  pick(
-    "Moisturizer",
-    "CeraVe",
-    "PM Facial Moisturizing Lotion",
-    "Light night cream so he does not skip moisture.",
-    CERAVE_PM,
-  ),
-  pick(
-    "Serum",
-    "The Ordinary",
-    "Niacinamide 10% + Zinc 1%",
-    "One serum for oil and the look of pores.",
-    TO_NIACINAMIDE,
-  ),
-  pick(
-    "SPF",
-    "EltaMD",
-    "UV Clear SPF 46",
-    "Facial SPF that does not feel like beach lotion.",
-    ELTAMD,
-  ),
-  pick(
-    "Alt wash",
-    "Cetaphil",
-    "Gentle Skin Cleanser",
-    "Classic “just wash your face” bottle for beginners.",
-    CETAPHIL,
   ),
 ];
 
@@ -229,14 +186,14 @@ export const valentinesGuides: Guide[] = [
       {
         heading: "Valentine's picks for her",
         paragraphs: [
-          `Fresh Soy Makeup Removing Face Wash — usually around the low-$40s band ([shop on Amazon](${FRESH_SOY}); [search Dermstore](${FRESH_SOY_DERM})). Why gift it: a cult makeup melt-away that feels like a treat. Suits dry or makeup-heavy evenings.`,
-          `Glow Recipe Watermelon Glow Niacinamide Dew Drops — usually mid-tier serum pricing ([shop on Glow Recipe](${DEW})). Why gift it: dewy texture with a recognizable bottle. Suits glow seekers who tolerate light fragrance after a patch test.`,
-          `Drunk Elephant Protini Polypeptide Cream — usually around the mid-$60s band ([shop on Amazon](${PROTINI})). Why gift it: a peptide moisturizer with a clean-leaning reputation. Suits fragrance-avoidant firmness goals.`,
-          `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear primer-feel SPF people hesitate to buy themselves. Suits oily or makeup days.`,
-          `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: small, useful, hard to mess up. Suits oily or pore-focused skin when you are budget-aware.`,
-          `La Roche-Posay Toleriane Double Repair — usually around $20–30 ([shop on Amazon](${LRP_TOLERIANE})). Why gift it: clinical barrier lotion with a calm reputation. Suits sensitive or depleted skin.`,
-          `EltaMD UV Clear Broad-Spectrum SPF 46 — usually around $35–45 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})). Why gift it: a facial SPF many people upgrade to and then refill. Suits oily, acne-prone, or redness-prone faces.`,
-          `CeraVe Moisturizing Cream — usually around $15–25 ([shop on Amazon](${CERAVE_CREAM})). Why gift it: the tub people keep buying for dry cheeks. Suits winter dryness when prestige is not the goal.`,
+          `Fresh Soy Makeup Removing Face Wash — usually around the low-$40s band ([shop on Amazon](${FRESH_SOY}); [search Dermstore](${FRESH_SOY_DERM})). Why gift it: a cult makeup melt-away that feels like a treat. — a solid match for dry or makeup-heavy evenings.`,
+          `Glow Recipe Watermelon Glow Niacinamide Dew Drops — usually mid-tier serum pricing ([shop on Glow Recipe](${DEW})). Why gift it: dewy texture with a recognizable bottle. — a solid match for glow seekers who tolerate light fragrance after a patch test.`,
+          `Drunk Elephant Protini Polypeptide Cream — usually around the mid-$60s band ([shop on Amazon](${PROTINI})). Why gift it: a peptide moisturizer with a clean-leaning reputation. — a solid match for fragrance-avoidant firmness goals.`,
+          `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear primer-feel SPF people hesitate to buy themselves. — a solid match for oily or makeup days.`,
+          `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: small, useful, hard to mess up. — a solid match for oily or pore-focused skin when you are budget-aware.`,
+          `La Roche-Posay Toleriane Double Repair — usually around $20–30 ([shop on Amazon](${LRP_TOLERIANE})). Why gift it: clinical barrier lotion with a calm reputation. — a solid match for sensitive or depleted skin.`,
+          `EltaMD UV Clear Broad-Spectrum SPF 46 — usually around $35–45 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})). Why gift it: a facial SPF many people upgrade to and then refill. — a solid match for oily, acne-prone, or redness-prone faces.`,
+          `CeraVe Moisturizing Cream — usually around $15–25 ([shop on Amazon](${CERAVE_CREAM})). Why gift it: the tub people keep buying for dry cheeks. — a solid match for winter dryness when prestige is not the goal.`,
         ],
       },
       {
@@ -268,8 +225,8 @@ export const valentinesGuides: Guide[] = [
         label: "Valentine's skincare gifts under $30",
       },
       {
-        slug: "valentines-day-skincare-gifts-for-him",
-        label: "Valentine's Day skincare gifts for him",
+        slug: "skincare-gifts-for-him",
+        label: "Skincare gifts for him",
       },
       {
         slug: "best-skincare-gifts-under-50",
@@ -308,107 +265,13 @@ export const valentinesGuides: Guide[] = [
     ],
   },
   {
-    slug: "valentines-day-skincare-gifts-for-him",
-    title: "Valentine's Day skincare gifts for him",
-    description:
-      "Simple Valentine's skincare gifts for him — short routines, fragrance-light cleansers, light moisturizers, and SPF without a ten-step lecture.",
-    eyebrow: "Valentine's Day",
-    intro:
-      "Most guys want fewer steps, not a vanity tray. For Valentine's, gift a cleanser, a light moisturizer, and SPF — or one serum that solves a named problem like oil or dryness. Keep fragrance low. Approximate ranges only. Overlaps our [skincare gifts for him](/guides/skincare-gifts-for-him) holiday list. For acne-leaning picks see [gifts for acne-prone skin](/guides/skincare-gifts-for-acne-prone-skin). Couples sharing products: [couples skincare gift ideas](/guides/couples-skincare-gift-ideas).",
-    quickPicks: himPicks,
-    sections: [
-      {
-        heading: "Keep the Valentine's routine short",
-        paragraphs: [
-          "Three steps beat ten: cleanse, moisturize, sunscreen. Add one treatment only if he asked for it.",
-          "Skip heavy fragrance kits and glitter masks. Boring textures get used.",
-          "Write the order on a card: wash → (optional serum) → cream → SPF in the morning.",
-        ],
-      },
-      {
-        heading: "Valentine's picks he will finish",
-        paragraphs: [
-          `CeraVe Foaming Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_FOAMING})). Why gift it: a no-story wash for oily or combination faces. Suits gym-to-sink habits.`,
-          `CeraVe Hydrating Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_HYDRATING})). Why gift it: a creamier cleanse for dry or tight skin after shaving. Suits sensitive washers.`,
-          `Cetaphil Gentle Skin Cleanser — drugstore pricing usually under $15 ([shop on Amazon](${CETAPHIL})). Why gift it: the classic “just wash your face” bottle. Suits beginners who hate foam.`,
-          `CeraVe PM Facial Moisturizing Lotion — usually around $15–20 ([shop on Amazon](${CERAVE_PM})). Why gift it: light night cream with ceramides so he does not skip moisture. Suits oily or combination skin.`,
-          `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: one serum for oil and the look of pores without a long routine. Suits shiny T-zones.`,
-          `La Roche-Posay Effaclar Purifying Foaming Gel — usually around $15–25 ([shop on Amazon](${LRP_EFFACLAR})). Why gift it: a gel cleanser aimed at oily, blemish-prone skin. Suits breakout-prone teens and adults.`,
-          `Paula's Choice CLEAR Oil-Free Moisturizer — usually around $35–45 ([shop Paula's Choice](${PC_CLEAR_MOIST}); [also on Amazon](${PC_CLEAR_MOIST_AMZ})). Why gift it: moisture without a greasy finish after treatments. Suits acne-aware combination skin.`,
-          `EltaMD UV Clear Broad-Spectrum SPF 46 — usually around $35–45 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})). Why gift it: facial SPF that does not feel like beach lotion. Suits anyone who “forgets” sunscreen.`,
-          `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear SPF that disappears under the day. Suits oily skin and no-white-cast priorities.`,
-        ],
-      },
-      {
-        heading: "Affiliate disclosure",
-        paragraphs: [DISCLOSURE],
-      },
-    ],
-    routines: [
-      {
-        id: "oily-acne-clinical-budget",
-        title: "The Breakout Fighter",
-        blurb: "When oil and breakouts are the real request behind “something for his face.”",
-      },
-      {
-        id: "any-any-budget",
-        title: "The Smart Start",
-        blurb: "A short starter set when he wants the fewest bottles possible.",
-      },
-    ],
-    relatedGuides: [
-      {
-        slug: "skincare-gifts-for-him",
-        label: "Skincare gifts for him",
-      },
-      {
-        slug: "couples-skincare-gift-ideas",
-        label: "Couples skincare gift ideas",
-      },
-      {
-        slug: "valentines-skincare-gifts-under-30",
-        label: "Valentine's skincare gifts under $30",
-      },
-      {
-        slug: "skincare-gifts-for-acne-prone-skin",
-        label: "Skincare gifts for acne-prone skin",
-      },
-      {
-        slug: "best-skincare-gifts-under-25",
-        label: "Best skincare gifts under $25",
-      },
-    ],
-    faqs: [
-      {
-        question: "Will he use more than three products?",
-        answer:
-          "Often no. Lead with cleanser + moisturizer + SPF. Add a serum only if he named a concern.",
-      },
-      {
-        question: "Is sunscreen a weird Valentine's gift for him?",
-        answer:
-          "It is one of the most useful. Pick a facial formula and write “morning, after moisturizer” on the card.",
-      },
-      {
-        question: "What if he has acne?",
-        answer:
-          "Lean oil-free moisturizer, a gentle foaming wash, and skip heavy beard oils until he checks ingredients.",
-      },
-      {
-        question: "Is this medical advice?",
-        answer:
-          "No. Persistent rashes, cystic acne, or shaving wounds that will not heal need a clinician.",
-      },
-    ],
-  },
-  {
     slug: "couples-skincare-gift-ideas",
     title: "Couples skincare gift ideas",
     description:
       "Skincare gifts couples can share — gentle cleansers, barrier creams, facial SPF, and one optional serum without buying two full vanity trays.",
     eyebrow: "Valentine's Day",
     intro:
-      "Couples gifts work when both people can use the same bottle — or when you buy one shared staple plus one personal add-on. Skip matching “his and hers” acid kits. Prefer a cleanser, a cream, and SPF that survive a shared bathroom shelf. Approximate ranges only. Pair with [Valentine's gifts for her](/guides/valentines-day-skincare-gifts-for-her) and [for him](/guides/valentines-day-skincare-gifts-for-him). Holiday lists: [gifts under $50](/guides/best-skincare-gifts-under-50). Prestige SPF context: [Supergoop Unseen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).",
+      "Couples gifts work when both people can use the same bottle — or when you buy one shared staple plus one personal add-on. Skip matching “his and hers” acid kits. Prefer a cleanser, a cream, and SPF that survive a shared bathroom shelf. Approximate ranges only. Pair with [Valentine's gifts for her](/guides/valentines-day-skincare-gifts-for-her) and [gifts for him](/guides/skincare-gifts-for-him). Holiday lists: [gifts under $50](/guides/best-skincare-gifts-under-50). Prestige SPF context: [Supergoop Unseen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).",
     quickPicks: couplesPicks,
     sections: [
       {
@@ -422,14 +285,14 @@ export const valentinesGuides: Guide[] = [
       {
         heading: "Shared Valentine's picks",
         paragraphs: [
-          `CeraVe Hydrating Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_HYDRATING})). Why gift it: gentle enough for mixed dry/normal bathrooms. Suits couples who want one wash.`,
-          `CeraVe Moisturizing Cream — usually around $15–25 ([shop on Amazon](${CERAVE_CREAM})). Why gift it: a tub both of you can finish through winter. Suits dry or heater-season cheeks.`,
-          `CeraVe PM Facial Moisturizing Lotion — usually around $15–20 ([shop on Amazon](${CERAVE_PM})). Why gift it: lighter lotion when one of you hates rich cream. Suits combination shared shelves.`,
-          `EltaMD UV Clear Broad-Spectrum SPF 46 — usually around $35–45 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})). Why gift it: one facial SPF that suits oily and redness-prone days. Suits “we both forget sunscreen” couples.`,
-          `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear SPF that disappears under makeup or a bare face. Suits oily or makeup days.`,
-          `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: a budget oil-control bottle to share or split. Suits shiny T-zones.`,
-          `La Roche-Posay Toleriane Double Repair — usually around $20–30 ([shop on Amazon](${LRP_TOLERIANE})). Why gift it: barrier lotion when one of you is reactive. Suits sensitive-leaning pairs.`,
-          `Vanicream Gentle Facial Cleanser — usually around $8–15 ([shop on Amazon](${VANICREAM})). Why gift it: near-empty of common irritants. Suits very reactive or freshly stripped skin.`,
+          `CeraVe Hydrating Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_HYDRATING})). Why gift it: gentle enough for mixed dry/normal bathrooms. — a solid match for couples who want one wash.`,
+          `CeraVe Moisturizing Cream — usually around $15–25 ([shop on Amazon](${CERAVE_CREAM})). Why gift it: a tub both of you can finish through winter. — a solid match for dry or heater-season cheeks.`,
+          `CeraVe PM Facial Moisturizing Lotion — usually around $15–20 ([shop on Amazon](${CERAVE_PM})). Why gift it: lighter lotion when one of you hates rich cream. — a solid match for combination shared shelves.`,
+          `EltaMD UV Clear Broad-Spectrum SPF 46 — usually around $35–45 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})). Why gift it: one facial SPF that suits oily and redness-prone days. — a solid match for “we both forget sunscreen” couples.`,
+          `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear SPF that disappears under makeup or a bare face. — a solid match for oily or makeup days.`,
+          `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: a budget oil-control bottle to share or split. — a solid match for shiny T-zones.`,
+          `La Roche-Posay Toleriane Double Repair — usually around $20–30 ([shop on Amazon](${LRP_TOLERIANE})). Why gift it: barrier lotion when one of you is reactive. — a solid match for sensitive-leaning pairs.`,
+          `Vanicream Gentle Facial Cleanser — usually around $8–15 ([shop on Amazon](${VANICREAM})). Why gift it: near-empty of common irritants. — a solid match for very reactive or freshly stripped skin.`,
           `Paula's Choice 2% BHA Liquid Exfoliant — usually around $30–40 ([shop Paula's Choice](${PC_BHA}); [also on Amazon](${PC_BHA_AMZ})). Why gift it: optional personal add-on for the partner who already tolerates leave-on acids — not a surprise for both.`,
         ],
       },
@@ -456,8 +319,8 @@ export const valentinesGuides: Guide[] = [
         label: "Valentine's Day skincare gifts for her",
       },
       {
-        slug: "valentines-day-skincare-gifts-for-him",
-        label: "Valentine's Day skincare gifts for him",
+        slug: "skincare-gifts-for-him",
+        label: "Skincare gifts for him",
       },
       {
         slug: "best-skincare-gifts-under-50",
@@ -517,15 +380,15 @@ export const valentinesGuides: Guide[] = [
         heading: "Under-$30 Valentine's picks",
         paragraphs: [
           `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: small, recognizable, and useful for oily or pore-prone skin.`,
-          `The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — usually around $8–12 ([shop on Amazon](${TO_HA})). Why gift it: damp-skin hydration that layers under cream. Suits dry or dehydrated faces.`,
-          `The Ordinary Natural Moisturizing Factors + HA — usually around $8–12 ([shop on Amazon](${TO_NMF})). Why gift it: a no-drama daily cream. Suits minimalists.`,
-          `The Ordinary Squalane Cleanser — usually around $10–15 ([shop on Amazon](${TO_SQUALANE})). Why gift it: a gentle melt-away cleanse. Suits dry or makeup days.`,
-          `The Ordinary Azelaic Acid Suspension 10% — usually around $8–12 ([shop on Amazon](${TO_AZELAIC})). Why gift it: a leave-on for the look of texture and uneven tone. Suits people who already tolerate acids lightly — start slow.`,
-          `CeraVe Hydrating Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_HYDRATING})). Why gift it: the classic non-stripping wash. Suits dry, normal, or sensitive-leaning skin.`,
-          `CeraVe PM Facial Moisturizing Lotion — usually around $15–20 ([shop on Amazon](${CERAVE_PM})). Why gift it: ceramides and niacinamide in a light lotion. Suits combination or oily skin.`,
-          `Neutrogena Hydro Boost Water Gel — usually under $25 at drugstores ([shop on Amazon](${HYDRO_BOOST})). Why gift it: a gel moisturizer that feels like a treat without prestige pricing. Suits oily or combination skin.`,
-          `Vanicream Gentle Facial Cleanser — usually around $8–15 ([shop on Amazon](${VANICREAM})). Why gift it: fragrance-free wash reactive skin already trusts. Suits sensitive faces.`,
-          `CeraVe Hydrating Mineral Sunscreen SPF 30 — drugstore pricing usually under $30 ([shop on Amazon](${CERAVE_MINERAL})). Why gift it: accessible mineral SPF with barrier ingredients. Suits sun-shy sensitive skin — confirm live price at checkout.`,
+          `The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — usually around $8–12 ([shop on Amazon](${TO_HA})). Why gift it: damp-skin hydration that layers under cream. — a solid match for dry or dehydrated faces.`,
+          `The Ordinary Natural Moisturizing Factors + HA — usually around $8–12 ([shop on Amazon](${TO_NMF})). Why gift it: a no-drama daily cream. — a solid match for minimalists.`,
+          `The Ordinary Squalane Cleanser — usually around $10–15 ([shop on Amazon](${TO_SQUALANE})). Why gift it: a gentle melt-away cleanse. — a solid match for dry or makeup days.`,
+          `The Ordinary Azelaic Acid Suspension 10% — usually around $8–12 ([shop on Amazon](${TO_AZELAIC})). Why gift it: a leave-on for uneven texture and tone. — a solid match for people who already tolerate acids lightly — start slow.`,
+          `CeraVe Hydrating Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_HYDRATING})). Why gift it: the classic non-stripping wash. — a solid match for dry, normal, or sensitive-leaning skin.`,
+          `CeraVe PM Facial Moisturizing Lotion — usually around $15–20 ([shop on Amazon](${CERAVE_PM})). Why gift it: ceramides and niacinamide in a light lotion. — a solid match for combination or oily skin.`,
+          `Neutrogena Hydro Boost Water Gel — usually under $25 at drugstores ([shop on Amazon](${HYDRO_BOOST})). Why gift it: a gel moisturizer that feels like a treat without prestige pricing. — a solid match for oily or combination skin.`,
+          `Vanicream Gentle Facial Cleanser — usually around $8–15 ([shop on Amazon](${VANICREAM})). Why gift it: fragrance-free wash reactive skin already trusts. — a solid match for sensitive faces.`,
+          `CeraVe Hydrating Mineral Sunscreen SPF 30 — drugstore pricing usually under $30 ([shop on Amazon](${CERAVE_MINERAL})). Why gift it: accessible mineral SPF with barrier ingredients. — a solid match for sun-shy sensitive skin — confirm live price at checkout.`,
         ],
       },
       {
@@ -554,8 +417,8 @@ export const valentinesGuides: Guide[] = [
         label: "Valentine's Day skincare gifts for her",
       },
       {
-        slug: "valentines-day-skincare-gifts-for-him",
-        label: "Valentine's Day skincare gifts for him",
+        slug: "skincare-gifts-for-him",
+        label: "Skincare gifts for him",
       },
       {
         slug: "drugstore-skincare-routine",

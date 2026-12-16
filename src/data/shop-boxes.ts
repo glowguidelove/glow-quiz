@@ -151,12 +151,6 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
     p("Moisturizer", "Drunk Elephant", "Protini Polypeptide Cream", "Peptide cream jar energy.", PROTINI),
     p("SPF", "Supergoop!", "Unseen Sunscreen SPF 50", "Clear SPF she might not buy herself.", UNSEEN),
   ],
-  "valentines-day-skincare-gifts-for-him": [
-    p("Cleanser", "CeraVe", "Foaming Facial Cleanser", "No-story wash for short routines.", CERAVE_FOAMING),
-    p("Moisturizer", "CeraVe", "PM Facial Moisturizing Lotion", "Light cream so he does not skip moisture.", CERAVE_PM),
-    p("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "One serum for oil and pores.", TO_NIACINAMIDE),
-    p("SPF", "EltaMD", "UV Clear SPF 46", "Facial SPF that does not feel like beach lotion.", ELTAMD),
-  ],
   "couples-skincare-gift-ideas": [
     p("Shared cleanser", "CeraVe", "Hydrating Facial Cleanser", "Gentle enough for mixed bathrooms.", CERAVE_HYDRATING),
     p("Shared cream", "CeraVe", "Moisturizing Cream", "Tub both of you can finish.", CERAVE_CREAM),
@@ -220,14 +214,14 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
   ],
 };
 
-/** Resolve shop-box products: curated map first, then optional guide quickPicks. */
-export function getShopBoxProducts(
-  slug: string,
-  quickPicks?: GuideShopProduct[],
-): GuideShopProduct[] | null {
+/**
+ * Resolve shop-box products from the curated map only.
+ * Guides with quickPicks already show that list once — do not duplicate it
+ * as a second "Shop this routine" box via a quickPicks fallback.
+ */
+export function getShopBoxProducts(slug: string): GuideShopProduct[] | null {
   const fromMap = shopBoxesBySlug[slug];
   if (fromMap?.length) return fromMap;
-  if (quickPicks?.length) return quickPicks;
   return null;
 }
 
