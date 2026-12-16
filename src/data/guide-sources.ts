@@ -176,7 +176,127 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
     },
   ],
 
-"best-the-ordinary-products-for-acne": [
+  "best-cerave-products-for-dry-skin": [
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Ceramides in Skin Health and Disease: An Update",
+      url: "https://pubmed.ncbi.nlm.nih.gov/34283373/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "CeraVe Moisturizing Cream — product page",
+      url: "https://www.cerave.com/skincare/moisturizers/moisturizing-cream",
+      publisher: "CeraVe",
+    },
+    {
+      title: "CeraVe Hydrating Facial Cleanser — product page",
+      url: "https://www.cerave.com/skincare/cleansers/hydrating-facial-cleanser",
+      publisher: "CeraVe",
+    },
+    {
+      title: "CeraVe PM Facial Moisturizing Lotion — product page",
+      url: "https://www.cerave.com/skincare/moisturizers/pm-facial-moisturizing-lotion",
+      publisher: "CeraVe",
+    },
+  ],
+
+  "best-cerave-products-for-oily-acne-prone-skin": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Topical benzoyl peroxide for acne",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32175593/",
+      publisher: "PubMed",
+    },
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+    {
+      title: "CeraVe Foaming Facial Cleanser — product page",
+      url: "https://www.cerave.com/skincare/cleansers/foaming-facial-cleanser",
+      publisher: "CeraVe",
+    },
+    {
+      title: "CeraVe PM Facial Moisturizing Lotion — product page",
+      url: "https://www.cerave.com/skincare/moisturizers/pm-facial-moisturizing-lotion",
+      publisher: "CeraVe",
+    },
+    {
+      title: "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — product page",
+      url: "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
+      publisher: "Paula's Choice",
+    },
+  ],
+
+  "best-drugstore-brands-for-sensitive-skin": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "CeraVe Moisturizing Cream — product page",
+      url: "https://www.cerave.com/skincare/moisturizers/moisturizing-cream",
+      publisher: "CeraVe",
+    },
+    {
+      title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Vanicream Gentle Facial Cleanser — ingredients",
+      url: "https://incidecoder.com/products/vanicream-gentle-facial-cleanser",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "best-the-ordinary-products-for-acne": [
     {
       title: "Acne Resource Center",
       url: "https://www.aad.org/public/diseases/acne",

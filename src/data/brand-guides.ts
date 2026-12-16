@@ -1743,9 +1743,9 @@ export const brandGuides: Guide[] = [
     slug: "best-cerave-products-for-dry-skin",
     title: "Best CeraVe products for dry skin",
     description:
-      "CeraVe picks for dry, tight skin: hydrating cleanser, cream seal, optional PM lotion, and mineral SPF.",
+      "CeraVe shortlist for dry, tight skin: Hydrating Facial Cleanser, Moisturizing Cream, optional PM lotion, mineral SPF, and when vitamin C or retinol can wait — plus how this differs from the oily-acne CeraVe page.",
     eyebrow: "Brand guide",
-    intro: `CeraVe works for dry skin when you prioritize ceramides and a real cream seal. Keep actives secondary until tightness settles. Cross-link with [skin barrier repair](/guides/skin-barrier-repair-routine) and the [quiz](/quiz).`,
+    intro: `Dry skin wants ceramides and a cream that actually seals — not a foaming acne wash borrowed from a congested T-zone. This page is for tightness, flaking, and that squeaky-clean feel that lasts into the afternoon. Lead with ${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING)} and ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}; keep foaming cleanser, resurfacing retinol, and separate BHA on the [oily acne-prone CeraVe guide](/guides/best-cerave-products-for-oily-acne-prone-skin) until oil and breakouts are the real problem. Confirm fit with the [quiz](/quiz), rebuild habits with [skin barrier repair](/guides/skin-barrier-repair-routine), and browse more brand pages on [/brands](/brands).`,
     quickPicks: [
       pick("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Low-foam wash that does not squeak dry cheeks.", CERAVE_HYDRATING),
       pick("Moisturizer", "CeraVe", "Moisturizing Cream", "Ceramide tub for face and dry patches.", CERAVE_CREAM),
@@ -1754,23 +1754,162 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Dry-skin shortlist",
+        heading: "What dry means on this CeraVe page",
         paragraphs: [
-          `${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING)}. Non-foaming cleanse for dry or normal skin.`,
-          `${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}. Rich seal for face and body dry patches.`,
-          `${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)}. Lighter ceramide lotion if the tub feels greasy on your T-zone.`,
-          `${shopLine("CeraVe Hydrating Mineral Sunscreen SPF 30", CERAVE_MINERAL)}. Morning mineral SPF; expect a mild cast on deeper skin tones.`,
-          `${shopLine("CeraVe Skin Renewing Vitamin C Serum", CERAVE_VITC)}. Optional morning brightener after the barrier feels calm.`,
+          "Dry here means cheeks that feel tight after washing, flaky patches around the mouth or brows, and makeup that clings to rough spots by midday. You may still get a shiny nose in humid weather — dryness is about barrier comfort, not a forever oil-free forehead. If sting and fragrance reactivity lead without true thirst, cross-check the [drugstore sensitive brands map](/guides/best-drugstore-brands-for-sensitive-skin) and the [La Roche-Posay sensitive guide](/guides/best-la-roche-posay-products-for-sensitive-skin).",
+          "Barrier-stressed dryness often follows over-exfoliation, retinoid stacking, harsh gels, hard water, or winter air. Watery serums can burn on that skin even when the ingredient list looks “hydrating.” Pause acids and retinoids. Rebuild with a non-foaming cleanse, a real cream seal, and morning SPF until the face feels boring again. Patch test anything new — see [how to patch test skincare](/guides/how-to-patch-test-skincare).",
+          "This is not the oily, clogged-pore CeraVe shortlist. Foaming Facial Cleanser, Resurfacing Retinol, and leave-on BHA belong on the [oily acne-prone CeraVe page](/guides/best-cerave-products-for-oily-acne-prone-skin). Using that stack on a peeling dry face usually makes tightness worse before it helps texture.",
         ],
       },
       {
-        heading: "How to layer",
+        heading: "Comparison: five CeraVe anchors for dry skin",
         paragraphs: [
-          "Cleanse, optional serum on damp skin, cream, then SPF in the morning.",
-          "Compare cream vs lighter lotion in [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).",
-          "Use the [routine builder](/tools/routine-builder) if you add retinol later (" +
-            shopLine("CeraVe Resurfacing Retinol", CERAVE_RET, CERAVE_RET_CA) +
-            ").",
+          "These five cover cleanse, rich seal, lighter night lotion, mineral SPF, and an optional morning vitamin C after the barrier settles. You do not need all five on day one — cleanser, cream, and SPF are the core. Price bands are typical drugstore / Amazon ranges; check the live listing when you buy.",
+        ],
+        table: {
+          caption:
+            "CeraVe dry-skin staples. Read the carton you buy — CeraVe has multiple cleansers and SPFs with different rinses and finishes.",
+          headers: [
+            "Product",
+            "Key ingredient + role",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Hydrating Facial Cleanser",
+              "Ceramides + gentle surfactants; non-foaming wash",
+              "Creamy lotion cleanser",
+              "Daily wash for dry or normal-dry faces",
+              "May feel too rich if you are very oily; rinse fully",
+              "$",
+            ],
+            [
+              "Moisturizing Cream",
+              "Ceramides, HA, cholesterol-supporting cream base",
+              "Thick opaque cream (tub or pump)",
+              "Face and body dry patches; night seal; winter cheeks",
+              "Can feel heavy on oily T-zones; use thinner layer or zone",
+              "$",
+            ],
+            [
+              "PM Facial Moisturizing Lotion",
+              "Ceramides + niacinamide in a lighter lotion",
+              "Oil-free lotion",
+              "Nights when the tub cream feels greasy on the T-zone",
+              "Very dry winter cheeks may still want cream on top",
+              "$",
+            ],
+            [
+              "Hydrating Mineral Sunscreen SPF 30",
+              "Mineral (zinc/titanium) filters; SPF 30",
+              "Tinted-leaning mineral cream (variant-dependent)",
+              "Dry or reactive mornings that prefer mineral UV filters",
+              "Can leave a cast on deeper skin; reapply outdoors",
+              "$$",
+            ],
+            [
+              "Skin Renewing Vitamin C Serum",
+              "Vitamin C derivative for morning tone support",
+              "Serum",
+              "Optional AM add after cleanse + cream feel calm",
+              "Introduce slowly; not a substitute for SPF",
+              "$$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product fits a dry routine",
+        paragraphs: [
+          `${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING)} is the preferred wash on this page. It cleans without the squeaky finish many dry faces get from foaming acne gels. Use lukewarm water, keep contact time short, and follow with moisturizer while skin is slightly damp. If you only cleanse once daily while healing, make night the non-negotiable wash and rinse with water in the morning.`,
+          `${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} is the ceramide tub many dry shoppers finish on face and body from one jar. Worth-it context: [is CeraVe Moisturizing Cream worth it](/guides/is-cerave-moisturizing-cream-worth-it). Apply a thin layer on damp skin; add a second pass on flaky cheeks at night rather than scrubbing flakes off. Side-by-side with a lighter face lotion: [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).`,
+          `${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)} is the lighter night option when the cream feels greasy on your T-zone but cheeks still want ceramides. Many combination-dry faces use cream on cheeks and PM lotion down the center — zoning beats abandoning moisturizer. Do not confuse “oil-free” with “skip moisturizer”; dryness and oil can coexist.`,
+          `${shopLine("CeraVe Hydrating Mineral Sunscreen SPF 30", CERAVE_MINERAL)} covers the morning UV step with a mineral filter option many dry or reactive shoppers prefer. Expect a mild cast on deeper skin tones and give yourself permission to try a different drugstore SPF once the face is calm — ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is a frequent alternative finish. Match texture with the [sunscreen finder](/tools/sunscreen-finder).`,
+          `${shopLine("CeraVe Skin Renewing Vitamin C Serum", CERAVE_VITC)} is optional. Add it only after cleanser + cream + SPF feel uneventful for a steady stretch. Morning use under cream and sunscreen is the usual pattern; it is not a reason to drop moisturizer or skip SPF. Broader vitamin C shopping: [best drugstore vitamin C serum](/guides/best-drugstore-vitamin-c-serum).`,
+        ],
+      },
+      {
+        heading: "Cream seal vs lighter lotion — and when foaming is wrong",
+        paragraphs: [
+          "Moisturizing Cream wins when cheeks crack, makeup catches flakes, or you want one tub for face and body. PM lotion wins when you abandon cream because the T-zone feels greasy — a thinner ceramide lotion is still a seal, not a “skip.” If both feel wrong, Toleriane Double Repair on the [LRP dry](/guides/best-la-roche-posay-products-for-dry-skin) or [LRP sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin) pages is a lighter pharmacy lotion many people prefer under makeup.",
+          "Foaming Facial Cleanser is the wrong default while skin is tight and flaky. Save foam for oilier, breakout-led routines on the [oily acne-prone CeraVe guide](/guides/best-cerave-products-for-oily-acne-prone-skin). Leading with foam because it is popular — then wondering why cheeks sting by noon — is a common dry-skin shopping mistake.",
+          "Ceramide moisturizers support the barrier’s lipid story; they do not replace prescription care for eczema flares, infection, or rapidly worsening rashes. If skin is cracked, oozing, or spreading past the face, that is clinic territory, not a larger tub. More ceramide context: [best ceramide moisturizer for sensitive skin](/guides/best-ceramide-moisturizer-for-sensitive-skin).",
+        ],
+      },
+      {
+        heading: "AM / PM routine for dry CeraVe basics",
+        paragraphs: [
+          "Keep mornings and nights nearly identical until tightness settles. SPF is the major morning-only step. Vitamin C and retinol wait until the base feels quiet. If you wear makeup, simplify primers and fragranced setting sprays while healing so you can tell what helped.",
+        ],
+        table: {
+          caption:
+            "Baseline dry schedule. Add vitamin C or retinol only after this feels uneventful. Zone cream vs PM lotion if the T-zone runs greasy.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night",
+            "How often",
+            "Notes",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Hydrating Facial Cleanser (or water rinse if healing)",
+              "Hydrating Facial Cleanser",
+              "Daily",
+              "Lukewarm water; short contact time",
+            ],
+            [
+              "2. Optional serum",
+              "Vitamin C only after barrier is calm",
+              "— (retinol later, not week one)",
+              "Build slowly",
+              "Skip while flaking or stinging",
+            ],
+            [
+              "3. Moisturizer",
+              "Moisturizing Cream or thin PM lotion",
+              "Moisturizing Cream; PM lotion on oily zones if needed",
+              "Daily",
+              "Apply on slightly damp skin",
+            ],
+            [
+              "4. SPF",
+              "Hydrating Mineral SPF 30 (or preferred face SPF)",
+              "—",
+              "Every morning",
+              "Reapply outdoors; expect possible mineral cast",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "When to add vitamin C or retinol later",
+        paragraphs: [
+          "Vitamin C serum belongs in the morning under cream and SPF once sting and flaking have stopped for a week or two. Start a few mornings a week. If the serum pills under cream, use less product or let it absorb longer — more drops do not equal faster brightness.",
+          `${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} is a later night add for texture goals, not a dry-skin week-one product. Buffer with moisturizer, use a few nights a week, and keep morning SPF non-negotiable. Compare strength and pacing in [CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol). Do not stack retinol with strong acids the same night while the barrier is still recovering.`,
+          "Build order in the [routine builder](/tools/routine-builder) and check overlaps in the [ingredient checker](/tools/ingredient-checker). Full dry-habit shape beyond this brand page: [dry skin routine](/guides/dry-skin-routine).",
+        ],
+      },
+      {
+        heading: "Dry CeraVe vs oily-acne CeraVe — pick the right sibling page",
+        paragraphs: [
+          "Use this page when thirst, tightness, and cream seal lead. Use [best CeraVe for oily acne-prone skin](/guides/best-cerave-products-for-oily-acne-prone-skin) when shine, clogged pores, and breakouts lead — that shortlist centers Foaming Facial Cleanser, PM lotion, Resurfacing Retinol, and a separate BHA, with a clear rule not to skip moisturizer.",
+          "Combination faces can borrow from both: hydrating cleanse and cream on dry cheeks, lighter PM lotion on the T-zone, and only add foam or BHA if congestion is real — not because a viral routine said so. One change per week beats rebuilding the whole shelf after every dry spell.",
+          "Outside CeraVe, La Roche-Posay Toleriane and Cicaplast often show up for dry-reactive shopping; Vanicream stays the minimal cleanser backup when even popular “gentle” washes feel like too much. The [drugstore brands for sensitive skin](/guides/best-drugstore-brands-for-sensitive-skin) map explains when to pick which logo without buying four full lines at once.",
+        ],
+      },
+      {
+        heading: "Common dry-skin CeraVe mistakes",
+        paragraphs: [
+          "Buying Foaming Facial Cleanser because it is a bestseller, then blaming the cream when cheeks still feel tight — the wash step was the mismatch.",
+          "Skipping moisturizer after “oil-free” marketing, then layering watery serums on a stripped face. Cream or PM lotion still belongs in the stack.",
+          "Adding vitamin C, retinol, and a scrub in the same week the cream arrives. Let cleanser + cream + SPF become boring first.",
+          "Using mineral SPF once, hating the cast, and abandoning morning UV protection entirely. Switch finish; do not drop SPF.",
+          "Treating cracked, oozing, or rapidly spreading rashes with a larger Amazon order instead of clinical care. Drugstore cream supports comfort; it does not diagnose infection or severe dermatitis.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1796,17 +1935,44 @@ export const brandGuides: Guide[] = [
         slug: "best-ceramide-moisturizer-for-sensitive-skin",
         label: "Best ceramide moisturizer for sensitive skin",
       },
+      {
+        slug: "best-cerave-products-for-oily-acne-prone-skin",
+        label: "Best CeraVe for oily acne-prone skin",
+      },
+      {
+        slug: "skin-barrier-repair-routine",
+        label: "Skin barrier repair routine",
+      },
+      {
+        slug: "best-drugstore-brands-for-sensitive-skin",
+        label: "Best drugstore brands for sensitive skin",
+      },
     ],
     faqs: [
       {
-        question: "Can I use CeraVe cream on my face?",
+        question: "Can I use CeraVe Moisturizing Cream on my face?",
         answer:
-          "Yes for many dry faces. If it feels heavy, use a thinner layer or switch to CeraVe PM on the T-zone.",
+          "Yes for many dry faces — that is exactly how a lot of people use the tub. Start with a thin layer on damp skin. If the T-zone feels greasy, use a thinner pass or switch the center of the face to CeraVe PM Facial Moisturizing Lotion while keeping cream on dry cheeks. Face-and-body use from one jar is fine when the formula agrees with you; stop if clogged pores worsen and lean lighter on congested zones.",
       },
       {
-        question: "Is CeraVe enough without serums?",
+        question: "Is CeraVe enough without serums for dry skin?",
         answer:
-          "For dry comfort, cleanser + cream + SPF is a complete base. Add serums only for a clear goal.",
+          "For dry comfort, Hydrating Facial Cleanser + Moisturizing Cream (or PM lotion) + morning SPF is a complete base. Serums are optional extras for goals like brightness or texture — not required for the barrier to feel better. Add vitamin C or retinol only after the base feels calm for a steady stretch, and keep SPF every morning either way.",
+      },
+      {
+        question: "Should dry skin use CeraVe Foaming Facial Cleanser?",
+        answer:
+          "Usually no while tightness and flaking lead. Prefer Hydrating Facial Cleanser until the face stops feeling squeaky after washing. Foaming cleanser fits oilier, breakout-led routines on the oily acne-prone CeraVe guide. If you already own the foaming wash and it leaves you tight, switch without finishing the bottle out of stubbornness.",
+      },
+      {
+        question: "CeraVe cream or PM lotion for dry skin?",
+        answer:
+          "Choose Moisturizing Cream when cheeks are truly thirsty, winter air is harsh, or you want one rich seal for face and body. Choose PM lotion when cream feels heavy on the T-zone but you still need a nightly ceramide moisturizer. Many combination-dry faces zone both. Compare lighter pharmacy lotions in the CeraVe vs La Roche-Posay moisturizer guide if neither texture settles under makeup.",
+      },
+      {
+        question: "When should dry skin add CeraVe vitamin C or retinol?",
+        answer:
+          "After cleanser, cream, and SPF feel uneventful for at least a week or two. Vitamin C belongs in the morning under moisturizer and sunscreen a few days a week at first. Resurfacing Retinol is a later night product — buffer with moisturizer, use low frequency, and never treat retinol as a dry-skin emergency fix. If flaking returns, drop the active and keep the cream seal until calm.",
       },
     ],
   },
@@ -1835,7 +2001,7 @@ export const brandGuides: Guide[] = [
       {
         heading: "Comparison: oil-aware CeraVe picks and partners",
         paragraphs: [
-          "Use the table to assemble a short stack: cleanse, one treatment lane at a time, light moisturizer, SPF. PanOxyl is an optional short-contact wash for stubborn spots — not a daily face scrub replacement for everyone. Price bands are typical drugstore / Amazon ranges.",
+          "Use the table to assemble a short stack: cleanse, one treatment at a time, light moisturizer, SPF. PanOxyl is an optional short-contact wash for stubborn spots — not a daily face scrub replacement for everyone. Price bands are typical drugstore / Amazon ranges.",
         ],
         table: {
           caption:
@@ -3888,9 +4054,9 @@ export const brandGuides: Guide[] = [
     slug: "best-drugstore-brands-for-sensitive-skin",
     title: "Best drugstore brands for sensitive skin",
     description:
-      "A practical drugstore map for sensitive skin: CeraVe, La Roche-Posay, Vanicream, and Neutrogena — what each brand is for, with product examples.",
+      "Drugstore map for sensitive skin: when to pick CeraVe, La Roche-Posay, Vanicream, or Neutrogena — with product examples, a comparison table, and how this differs from the deep LRP sensitive guide.",
     eyebrow: "Brand guide",
-    intro: `Sensitive skin usually needs fragrance-free basics from a few reliable drugstore brands — not twelve new serums. Here is how CeraVe, La Roche-Posay, Vanicream, and Neutrogena typically fit, with links to deeper brand pages and the [quiz](/quiz).`,
+    intro: `Sensitive skin usually needs a short fragrance-aware drugstore base — not twelve new serums from four logos in one checkout. This page is a brand map: when CeraVe’s ceramide cream, La Roche-Posay Toleriane, Vanicream’s minimal cleanser, or Neutrogena Hydro Boost is the smarter first buy. It is not a substitute for the deep [La Roche-Posay sensitive guide](/guides/best-la-roche-posay-products-for-sensitive-skin), which walks Toleriane, Cicaplast, and Anthelios step by step. Confirm fit with the [quiz](/quiz), keep actives out until sting stops, and browse more brand pages on [/brands](/brands).`,
     quickPicks: [
       pick("Cleanser", "Vanicream", "Gentle Facial Cleanser", "Ultra-minimal cleanse when everything stings.", VANICREAM),
       pick("Moisturizer", "CeraVe", "Moisturizing Cream", "Ceramide cream for dry sensitive patches.", CERAVE_CREAM),
@@ -3899,21 +4065,145 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Brand map",
+        heading: "How to use this map (vs the LRP sensitive deep-dive)",
         paragraphs: [
-          `**CeraVe** — ceramides and straightforward cleansers. Start with ${shopLine("Hydrating Cleanser", CERAVE_HYDRATING)} and ${shopLine("Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}. See [best CeraVe for dry skin](/guides/best-cerave-products-for-dry-skin).`,
-          `**La Roche-Posay** — Toleriane for lighter face moisture (${shopLine("Double Repair", LRP_TOLERIANE)}) and ${shopLine("Cicaplast Balm B5", LRP_CICAPLAST)} for angry dry patches. See [best LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin), plus shortlists for [rosacea](/guides/best-la-roche-posay-products-for-rosacea), [dry](/guides/best-la-roche-posay-products-for-dry-skin), [oily](/guides/best-la-roche-posay-products-for-oily-skin), and [acne](/guides/best-la-roche-posay-products-for-acne).`,
-          `**Vanicream** — ${shopLine("Gentle Facial Cleanser", VANICREAM)} when you want almost nothing else in the bottle.`,
-          `**Neutrogena** — ${shopLine("Hydro Boost Water Gel", HYDRO_BOOST)} when you need gel texture; see [is Hydro Boost worth it](/guides/is-neutrogena-hydro-boost-worth-it).`,
-          `Morning SPF still matters: ${shopLine("CeraVe Hydrating Mineral SPF 30", CERAVE_MINERAL)} or ${shopLine("EltaMD UV Clear", ELTAMD)}.`,
+          "Start here when you are still choosing a brand family in the aisle. Start on the [LRP sensitive guide](/guides/best-la-roche-posay-products-for-sensitive-skin) when you already know you want Toleriane cleanser, Double Repair, Cicaplast, and Anthelios Mineral — that page owns patch-testing detail, AM/PM Toleriane schedules, and fragrance habits inside one brand.",
+          "“Sensitive” on a carton is marketing, not a personal guarantee. Reactive faces flare with sting, heat, or redness after products, weather, or friction. Barrier-damaged faces feel tight and flaky after over-exfoliation. Rosacea-prone flushing and central redness deserve the [LRP rosacea guide](/guides/best-la-roche-posay-products-for-rosacea) and, when life is disrupted, a clinician — this map does not diagnose rosacea.",
+          "Pick one cleanser and one moisturizer first. Buying CeraVe, LRP, Vanicream, and Neutrogena in the same order makes it impossible to tell what helped. Add SPF as the third habit. Serums wait until those three feel boring.",
         ],
       },
       {
-        heading: "How to choose among them",
+        heading: "Comparison: CeraVe vs LRP vs Vanicream vs Neutrogena",
         paragraphs: [
-          "Very dry and tight → CeraVe cream. Combination sensitive → Toleriane. Everything burns → Vanicream cleanse + plain cream.",
-          "Compare moisturizers in [CeraVe vs La Roche-Posay](/guides/cerave-vs-la-roche-posay-moisturizer).",
-          "Build order with the [routine builder](/tools/routine-builder).",
+          "Use this table to match texture and ingredient philosophy to the problem you have today. Price bands are typical drugstore / Amazon ranges; formulas and regional names vary — read the carton you buy.",
+        ],
+        table: {
+          caption:
+            "Drugstore sensitive brand map. Examples are GlowGuide in-repo products, not a ranking of every SKU each brand sells.",
+          headers: [
+            "Brand",
+            "Best first job",
+            "Hero examples",
+            "Texture bias",
+            "Choose when…",
+            "Skip / caution when…",
+          ],
+          rows: [
+            [
+              "CeraVe",
+              "Ceramide cream seal + simple cleansers",
+              "Hydrating Cleanser; Moisturizing Cream; PM lotion",
+              "Creamy washes; rich cream or lighter PM lotion",
+              "Dry, tight, flaky, or barrier-stressed cheeks",
+              "Foaming cleanser while skin is already stripped; heavy cream on congested T-zones",
+            ],
+            [
+              "La Roche-Posay",
+              "Lighter face lotion + balm + mineral SPF family",
+              "Toleriane Double Repair; Cicaplast; Anthelios Mineral",
+              "Faster-absorbing lotion; rich patch balm; SPF catalog",
+              "Combination-sensitive faces; makeup days; patch soothe needs",
+              "Leading with Effaclar foam while the barrier is angry",
+            ],
+            [
+              "Vanicream",
+              "Ultra-minimal cleanse when lists feel too long",
+              "Gentle Facial Cleanser",
+              "Very simple wash",
+              "Everything else stings; you need fewer variables",
+              "Expecting a full anti-aging or acne system from one cleanser",
+            ],
+            [
+              "Neutrogena",
+              "Gel moisture when creams feel heavy",
+              "Hydro Boost Water Gel",
+              "Water-gel moisturizer",
+              "Oily-sensitive or humid climates that reject rich cream",
+              "Assuming every Neutrogena SKU is fragrance-aware — check the specific bottle",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "CeraVe — ceramides when dryness leads",
+        paragraphs: [
+          `Start with ${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING)} and ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} when tightness and flaking are the main story. The cream is a high-value seal for face and body dry patches; ${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)} is the lighter night option if the tub feels greasy on the T-zone.`,
+          "Deep product pacing, cream-vs-lotion zoning, and why foaming cleanser is usually wrong while dry: [best CeraVe for dry skin](/guides/best-cerave-products-for-dry-skin). Oil and congestion with foam + PM lotion + retinol/BHA live on [best CeraVe for oily acne-prone skin](/guides/best-cerave-products-for-oily-acne-prone-skin) — do not borrow that stack while sting leads.",
+          "Worth-it cream context: [is CeraVe Moisturizing Cream worth it](/guides/is-cerave-moisturizing-cream-worth-it). Side-by-side with Toleriane: [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).",
+        ],
+      },
+      {
+        heading: "La Roche-Posay — lighter lotion, balm, and SPF depth",
+        paragraphs: [
+          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)} is the lighter face lotion many combination-sensitive shoppers finish under makeup. ${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)} covers angry dry patches without needing a second full-face cream. ${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)} is a common mineral morning option once you patch test near the eyes.`,
+          "For cleanser choice, fragrance habits, AM/PM Toleriane schedules, and when Effaclar should wait, use the dedicated [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin) page — that is the deep-dive this map points to, not a page you should duplicate with four more Toleriane paragraphs here.",
+          "Sibling LRP shortlists when the goal shifts: [rosacea](/guides/best-la-roche-posay-products-for-rosacea), [dry](/guides/best-la-roche-posay-products-for-dry-skin), [oily](/guides/best-la-roche-posay-products-for-oily-skin), [acne](/guides/best-la-roche-posay-products-for-acne). Toleriane worth-it notes: [is La Roche-Posay Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it).",
+        ],
+      },
+      {
+        heading: "Vanicream and Neutrogena — minimal wash vs gel moisture",
+        paragraphs: [
+          `${shopLine("Vanicream Gentle Facial Cleanser", VANICREAM)} is the backup when popular “sensitive” cleansers still feel like too many ingredients. Pair it with a plain cream you already tolerate (often CeraVe cream or Toleriane) rather than inventing a five-step Vanicream-only ritual. Cleanser shortlists: [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin).`,
+          `${shopLine("Neutrogena Hydro Boost Water Gel", HYDRO_BOOST)} helps when rich creams feel heavy but the face still needs a moisturizer after cleansing. It is a texture tool, not a universal sensitive badge for the entire Neutrogena shelf — fragranced or acne-focused Neutrogena SKUs can still bother reactive skin. Worth-it context: [is Neutrogena Hydro Boost worth it](/guides/is-neutrogena-hydro-boost-worth-it).`,
+          "If gel moisture pills under sunscreen, use less product or switch back to a lotion seal. Gel is not an excuse to skip moisturizer after actives return later.",
+        ],
+      },
+      {
+        heading: "When to pick which brand",
+        paragraphs: [
+          "Very dry and tight → CeraVe Hydrating Cleanser + Moisturizing Cream. Combination-sensitive with makeup → Toleriane Double Repair (and Cicaplast on patches). Everything burns → Vanicream cleanse + the simplest cream you already know. Creams feel smothering in humidity → Hydro Boost gel, still with daily SPF.",
+          `Morning UV still matters on every path: ${shopLine("CeraVe Hydrating Mineral Sunscreen SPF 30", CERAVE_MINERAL)}, ${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)}, or ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)}. Match finish with the [sunscreen finder](/tools/sunscreen-finder). Mineral cast on deeper skin tones is a reason to try another formula — not a reason to abandon SPF.`,
+          "Build order with the [routine builder](/tools/routine-builder). Fragrance-aware habit shape: [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). Budget constraints: [skincare routine under $25](/guides/skincare-routine-under-25). Canada shopping notes: [best drugstore skincare in Canada](/guides/best-drugstore-skincare-in-canada) and [best sunscreens you can buy in Canada](/guides/best-sunscreens-you-can-buy-in-canada).",
+        ],
+      },
+      {
+        heading: "AM / PM starter stacks by brand choice",
+        paragraphs: [
+          "Keep mornings and nights nearly identical until sting stops. SPF is the morning-only extra. These rows are starter templates — not a mandate to own every brand at once.",
+        ],
+        table: {
+          caption:
+            "Pick one row and stay on it for two calm weeks before swapping brands. Cicaplast and spot balms are as-needed.",
+          headers: [
+            "If you chose…",
+            "Morning",
+            "Night",
+            "Add later only if calm",
+          ],
+          rows: [
+            [
+              "CeraVe dry-sensitive",
+              "Hydrating Cleanser → Cream → Mineral SPF",
+              "Hydrating Cleanser → Cream (or PM lotion on T-zone)",
+              "Vitamin C or retinol from the dry CeraVe guide",
+            ],
+            [
+              "LRP Toleriane-sensitive",
+              "Toleriane cleanse → Double Repair → Anthelios Mineral",
+              "Toleriane cleanse → Double Repair; Cicaplast on patches",
+              "See LRP sensitive deep-dive before actives",
+            ],
+            [
+              "Vanicream minimal",
+              "Vanicream cleanse → plain cream → SPF",
+              "Vanicream cleanse → plain cream",
+              "One new moisturizer texture — not three serums",
+            ],
+            [
+              "Hydro Boost gel",
+              "Gentle cleanse → Hydro Boost → SPF",
+              "Gentle cleanse → Hydro Boost",
+              "Richer cream on dry patches only if gel is not enough",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Patch testing and common map mistakes",
+        paragraphs: [
+          "Patch test on the jaw or inner forearm for a few nights before a full-face debut. Add one SKU per week while the rest of the shelf stays fixed. See [how to patch test skincare](/guides/how-to-patch-test-skincare).",
+          "Common mistakes: buying every “sensitive” logo in one haul; leading with foaming acne cleansers while the barrier is angry; treating Cicaplast as a mandatory full-face step; assuming Hydro Boost makes the entire Neutrogena brand safe; returning to peels the moment redness fades for two days.",
+          "Pregnancy, nursing, and medication changes can shift tolerance — shrink back to cleanse, moisturize, and SPF before adding brightening or anti-aging actives. GlowGuide maps are shopping education, not prenatal medical advice; see [pregnancy-safe skincare routine](/guides/pregnancy-safe-skincare-routine) for a dedicated checklist and ask a clinician about specific ingredients when unsure.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -3955,17 +4245,40 @@ export const brandGuides: Guide[] = [
       { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
       { slug: "pregnancy-safe-skincare-routine", label: "Pregnancy-safe skincare routine" },
       { slug: "is-la-roche-posay-toleriane-worth-it", label: "Is Toleriane worth it?" },
+      {
+        slug: "cerave-vs-la-roche-posay-moisturizer",
+        label: "CeraVe vs La Roche-Posay moisturizer",
+      },
+      {
+        slug: "is-neutrogena-hydro-boost-worth-it",
+        label: "Is Neutrogena Hydro Boost worth it?",
+      },
     ],
     faqs: [
       {
-        question: "Is one drugstore brand enough?",
+        question: "Is one drugstore brand enough for sensitive skin?",
         answer:
-          "Yes. Mixing every sensitive brand at once makes it harder to spot triggers. Stick to one cleanse + one cream + SPF first.",
+          "Yes. Mixing every sensitive brand at once makes it harder to spot triggers. Stick to one cleanser, one moisturizer, and SPF first. Stay on that trio for a calm stretch before you swap logos or add serums. A short stack you can explain beats a shelf of half-used “gentle” bottles.",
       },
       {
-        question: "Are drugstore brands weaker than prestige?",
+        question: "Are drugstore brands weaker than prestige for sensitive skin?",
         answer:
-          "Not by default. For sensitive basics, ceramides, glycerin, and fragrance-free formulas matter more than prestige pricing.",
+          "Not by default. For sensitive basics, ceramides, glycerin, gentle surfactants, and fragrance-aware formulas matter more than prestige pricing. Many people do better on CeraVe cream or Toleriane lotion than on a scented luxury cream. Prestige can still be excellent — it is not automatically kinder to a reactive barrier.",
+      },
+      {
+        question: "CeraVe or La Roche-Posay for sensitive skin?",
+        answer:
+          "Choose CeraVe Moisturizing Cream when you want a richer, usually cheaper-per-ounce seal for very dry or barrier-stressed skin. Choose Toleriane Double Repair when you want a lighter face lotion that settles faster under SPF and makeup. Compare textures on your jaw for a week each rather than buying both full lines. See the CeraVe vs La Roche-Posay moisturizer guide for a focused cream-versus-lotion breakdown, and keep Vanicream in mind if both cleansers still feel like too much.",
+      },
+      {
+        question: "When should I use Vanicream instead of CeraVe or LRP?",
+        answer:
+          "Reach for Vanicream Gentle Facial Cleanser when popular sensitive cleansers still sting or when you want fewer ingredients in the wash step. Pair it with a moisturizer you already tolerate. Vanicream is a minimal tool, not a complete acne or anti-aging system — once the cleanse step is calm, add moisture and SPF before you chase actives.",
+      },
+      {
+        question: "Is Neutrogena Hydro Boost good for sensitive skin?",
+        answer:
+          "Hydro Boost Water Gel can work when you need gel texture and creams feel heavy, including some oily-sensitive faces. It is not a blanket endorsement of every Neutrogena product — always check the specific formula for fragrance and actives. Patch test, introduce alone, and keep a richer cream available for dry patches if gel is not enough in winter.",
       },
     ],
   },
