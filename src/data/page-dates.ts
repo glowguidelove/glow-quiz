@@ -200,21 +200,21 @@ export const GUIDE_DATES: Record<string, PageDates> = {
 };
 
 export const DUPE_DATES: Record<string, PageDates> = {
-  "drunk-elephant-lala-retro-dupe": entry("2026-12-03"),
-  "drunk-elephant-protini-dupe": entry("2026-12-03"),
-  "glossier-futuredew-dupe": entry("2026-12-03"),
-  "glow-recipe-dew-drops-dupe": entry("2026-12-03"),
-  "kiehls-ultra-facial-cream-dupe": entry("2026-12-03"),
-  "la-mer-moisturizing-cream-dupe": entry("2026-12-03"),
-  "laneige-lip-sleeping-mask-dupe": entry("2026-12-03"),
-  "skinceuticals-ce-ferulic-dupe": entry("2026-12-03"),
-  "skinceuticals-phloretin-cf-dupe": entry("2026-12-03"),
-  "sol-de-janeiro-bum-bum-cream-dupe": entry("2026-12-03"),
-  "summer-fridays-jet-lag-mask-dupe": entry("2026-12-03"),
-  "sunday-riley-good-genes-dupe": entry("2026-12-03"),
-  "supergoop-unseen-sunscreen-dupe": entry("2026-12-03"),
-  "tatcha-dewy-skin-cream-dupe": entry("2026-12-03"),
-  "tatcha-water-cream-dupe": entry("2026-12-03"),
+  "drunk-elephant-lala-retro-dupe": entry("2026-12-03", "2026-12-16"),
+  "drunk-elephant-protini-dupe": entry("2026-12-03", "2026-12-16"),
+  "glossier-futuredew-dupe": entry("2026-12-03", "2026-12-16"),
+  "glow-recipe-dew-drops-dupe": entry("2026-12-03", "2026-12-16"),
+  "kiehls-ultra-facial-cream-dupe": entry("2026-12-03", "2026-12-16"),
+  "la-mer-moisturizing-cream-dupe": entry("2026-12-03", "2026-12-16"),
+  "laneige-lip-sleeping-mask-dupe": entry("2026-12-03", "2026-12-16"),
+  "skinceuticals-ce-ferulic-dupe": entry("2026-12-03", "2026-12-16"),
+  "skinceuticals-phloretin-cf-dupe": entry("2026-12-03", "2026-12-16"),
+  "sol-de-janeiro-bum-bum-cream-dupe": entry("2026-12-03", "2026-12-16"),
+  "summer-fridays-jet-lag-mask-dupe": entry("2026-12-03", "2026-12-16"),
+  "sunday-riley-good-genes-dupe": entry("2026-12-03", "2026-12-16"),
+  "supergoop-unseen-sunscreen-dupe": entry("2026-12-03", "2026-12-16"),
+  "tatcha-dewy-skin-cream-dupe": entry("2026-12-03", "2026-12-16"),
+  "tatcha-water-cream-dupe": entry("2026-12-03", "2026-12-16"),
 };
 
 export const ROUTINE_DATES: Record<string, PageDates> = {

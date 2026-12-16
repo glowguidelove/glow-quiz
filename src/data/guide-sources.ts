@@ -1961,7 +1961,351 @@ export function getGuideSources(slug: string): GuideSource[] | undefined {
  * Verified citations for /dupes pages (AAD/PubMed/PMC/brand INCI).
  * Prefer attaching sources here so dupe data files stay product-focused.
  */
-export const DUPE_SOURCES: Record<string, GuideSource[]> = {};
+export const DUPE_SOURCES: Record<string, GuideSource[]> = {
+  "glow-recipe-dew-drops-dupe": [
+    {
+      title:
+        "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Glow Recipe Watermelon Glow Niacinamide Dew Drops — ingredients",
+      url: "https://incidecoder.com/products/glow-recipe-watermelon-glow-niacinamide-dew-drops",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "The Ordinary Niacinamide 10% + Zinc 1% — ingredients",
+      url: "https://incidecoder.com/products/the-ordinary-niacinamide-10-zinc-1",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "CeraVe PM Facial Moisturizing Lotion — ingredients",
+      url: "https://incidecoder.com/products/cerave-pm-facial-moisturizing-lotion",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "supergoop-unseen-sunscreen-dupe": [
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Sunscreen FAQs",
+      url: "https://www.aad.org/media/stats-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Supergoop Unseen Sunscreen SPF 50 — ingredients",
+      url: "https://incidecoder.com/products/supergoop-unseen-sunscreen-spf-50",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "EltaMD UV Clear Broad-Spectrum SPF 46 — ingredients",
+      url: "https://incidecoder.com/products/elta-md-uv-clear-broad-spectrum-spf-46",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "drunk-elephant-protini-dupe": [
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Drunk Elephant Protini Polypeptide Cream — ingredients",
+      url: "https://incidecoder.com/products/drunk-elephant-protini-polypeptide-cream",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "The Ordinary Multi-Peptide + HA Serum — ingredients",
+      url: "https://incidecoder.com/products/the-ordinary-multi-peptide-ha-serum",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "CeraVe Moisturizing Cream — ingredients",
+      url: "https://incidecoder.com/products/cerave-moisturizing-cream",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "la-mer-moisturizing-cream-dupe": [
+    {
+      title: "Dry skin: How to relieve dry skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "La Mer Crème de la Mer — ingredients",
+      url: "https://incidecoder.com/products/la-mer-creme-de-la-mer",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "CeraVe Moisturizing Cream — ingredients",
+      url: "https://incidecoder.com/products/cerave-moisturizing-cream",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "skinceuticals-ce-ferulic-dupe": [
+    {
+      title:
+        "Stability, transdermal penetration, and cutaneous effects of ascorbic acid and its derivatives",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5605218/",
+      publisher: "PMC",
+    },
+    {
+      title: "SkinCeuticals C E Ferulic — ingredients",
+      url: "https://incidecoder.com/products/skinceuticals-c-e-ferulic",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Paula's Choice C15 Super Booster — ingredients",
+      url: "https://incidecoder.com/products/paulas-choice-c15-super-booster",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Melasma: Diagnosis and treatment",
+      url: "https://www.aad.org/public/diseases/a-z/melasma-treatment",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "tatcha-water-cream-dupe": [
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Tatcha The Water Cream — ingredients",
+      url: "https://incidecoder.com/products/tatcha-the-water-cream",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Neutrogena Hydro Boost Water Gel — ingredients",
+      url: "https://incidecoder.com/products/neutrogena-hydro-boost-water-gel",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "sunday-riley-good-genes-dupe": [
+    {
+      title: "Evidence-based treatment for acne scars",
+      url: "https://pubmed.ncbi.nlm.nih.gov/24399761/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Sunday Riley Good Genes All-In-One Lactic Acid Treatment — ingredients",
+      url: "https://incidecoder.com/products/sunday-riley-good-genes-all-in-one-lactic-acid-treatment",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "The Ordinary Lactic Acid 10% + HA — product page",
+      url: "https://theordinary.com/en-us/lactic-acid-10-ha-exfoliator-100420.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "Paula's Choice Skin Perfecting 8% AHA Gel — product page",
+      url: "https://www.paulaschoice.com/skin-perfecting-8pct-aha-gel/190.html",
+      publisher: "Paula's Choice",
+    },
+  ],
+
+  "drunk-elephant-lala-retro-dupe": [
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Dry skin: How to relieve dry skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Drunk Elephant Lala Retro Whipped Cream — ingredients",
+      url: "https://incidecoder.com/products/drunk-elephant-lala-retro-whipped-cream",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "CeraVe Moisturizing Cream — ingredients",
+      url: "https://incidecoder.com/products/cerave-moisturizing-cream",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "sol-de-janeiro-bum-bum-cream-dupe": [
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Dry skin: How to relieve dry skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Sol de Janeiro Brazilian Bum Bum Cream — ingredients",
+      url: "https://incidecoder.com/products/sol-de-janeiro-brazilian-bum-bum-cream",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "CeraVe Moisturizing Cream — ingredients",
+      url: "https://incidecoder.com/products/cerave-moisturizing-cream",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "laneige-lip-sleeping-mask-dupe": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Laneige Lip Sleeping Mask — ingredients",
+      url: "https://incidecoder.com/products/laneige-lip-sleeping-mask",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "The Ordinary 100% Plant-Derived Squalane — ingredients",
+      url: "https://incidecoder.com/products/the-ordinary-100-plant-derived-squalane",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "tatcha-dewy-skin-cream-dupe": [
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Tatcha The Dewy Skin Cream — ingredients",
+      url: "https://incidecoder.com/products/tatcha-the-dewy-skin-cream",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Dry skin: How to relieve dry skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "summer-fridays-jet-lag-mask-dupe": [
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "Summer Fridays Jet Lag Mask — ingredients",
+      url: "https://incidecoder.com/products/summer-fridays-jet-lag-mask",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "CeraVe Moisturizing Cream — ingredients",
+      url: "https://incidecoder.com/products/cerave-moisturizing-cream",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "glossier-futuredew-dupe": [
+    {
+      title:
+        "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Glossier Futuredew — ingredients",
+      url: "https://incidecoder.com/products/glossier-futuredew",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Glow Recipe Watermelon Glow Niacinamide Dew Drops — ingredients",
+      url: "https://incidecoder.com/products/glow-recipe-watermelon-glow-niacinamide-dew-drops",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "The Ordinary 100% Plant-Derived Squalane — ingredients",
+      url: "https://incidecoder.com/products/the-ordinary-100-plant-derived-squalane",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "skinceuticals-phloretin-cf-dupe": [
+    {
+      title:
+        "Stability, transdermal penetration, and cutaneous effects of ascorbic acid and its derivatives",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5605218/",
+      publisher: "PMC",
+    },
+    {
+      title: "SkinCeuticals Phloretin CF Gel — ingredients",
+      url: "https://incidecoder.com/products/skinceuticals-phloretin-cf-gel",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "The Ordinary Ascorbyl Glucoside Solution 12% — ingredients",
+      url: "https://incidecoder.com/products/the-ordinary-ascorbyl-glucoside-solution-12",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Paula's Choice C15 Super Booster — ingredients",
+      url: "https://incidecoder.com/products/paulas-choice-c15-super-booster",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "kiehls-ultra-facial-cream-dupe": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Kiehl's Ultra Facial Cream — ingredients",
+      url: "https://incidecoder.com/products/kiehls-ultra-facial-cream",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "CeraVe PM Facial Moisturizing Lotion — ingredients",
+      url: "https://incidecoder.com/products/cerave-pm-facial-moisturizing-lotion",
+      publisher: "INCIDecoder",
+    },
+  ],
+};
 
 export function getDupeSources(slug: string): GuideSource[] | undefined {
   return DUPE_SOURCES[slug] ?? GUIDE_SOURCES[slug];
