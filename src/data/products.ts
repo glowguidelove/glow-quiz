@@ -38,7 +38,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Paula's Choice BHA Liquid Exfoliant"),
         imageUrl: "/products/paulas-choice-bha.jpg",
         whyThisProduct:
-          "The gold standard for unclogging pores. 2% salicylic acid dissolves oil and dead skin inside your pores without harsh scrubbing.",
+          "A well-studied leave-on BHA many people use for congested pores. 2% salicylic acid helps dissolve oil and dead skin inside pores without harsh scrubbing.",
       },
       {
         step: "Treatment",
@@ -48,7 +48,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-niacinamide.jpg",
         whyThisProduct:
-          "Controls oil production and visibly minimizes pores. At this price, it's the best value active serum on the market.",
+          "Helps control the look of oil and may visibly minimize the look of pores. A budget-friendly active serum many routines start with.",
       },
       {
         step: "Moisturizer",
@@ -72,7 +72,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("EltaMD UV Clear SPF 46"),
         imageUrl: "/products/eltamd-spf.jpg",
         whyThisProduct:
-          "Dermatologist #1 pick for acne-prone skin. Oil-free, won't clog pores, and contains niacinamide to calm breakouts.",
+          "A frequently recommended facial SPF for acne-prone skin. Oil-free, non-comedogenic, and contains niacinamide that may help calm the look of breakouts.",
       },
     ],
   },
@@ -158,7 +158,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Professional-C Serum 15%"),
         imageUrl: "/products/obagi-vitamin-c.jpg",
         whyThisProduct:
-          "Clinical-strength vitamin C that brightens and firms. Apply it in the morning, then moisturizer and sunscreen.",
+          "A clinical-strength vitamin C serum that may help brighten the look of skin. Apply it in the morning, then moisturizer and sunscreen.",
       },
       {
         step: "Treatment",
@@ -169,7 +169,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Retinol 1.0"),
         imageUrl: "/products/obagi-retinol.jpg",
         whyThisProduct:
-          "Prescription-level retinol that accelerates cell turnover to smooth fine lines and even skin tone. Use at night only.",
+          "A high-strength over-the-counter retinol that may help smooth the look of fine lines and uneven tone over time. Use at night only.",
       },
       {
         step: "Moisturizer",
@@ -180,7 +180,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Hydrate Luxe Moisture-Rich Cream"),
         imageUrl: "/products/obagi-hydrate.jpg",
         whyThisProduct:
-          "Ultra-rich cream with shea butter and mango that locks in moisture for 8+ hours. Designed for dry, mature skin.",
+          "Ultra-rich cream with shea butter and mango that helps seal in moisture for dry, mature-feeling skin.",
       },
       {
         step: "SPF",
@@ -221,7 +221,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20",
         imageUrl: "/products/herbivore-bakuchiol.jpg",
         whyThisProduct:
-          "Plant-based retinol alternative that smooths fine lines without irritation. Perfect for sensitive or dry skin.",
+          "Plant-based retinol alternative that may help smooth the look of fine lines with less irritation for some people. Often a fit for sensitive or dry skin — patch-test first.",
       },
       {
         step: "Moisturizer",
@@ -231,7 +231,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B07934S6WK?tag=glowguidelove-20",
         imageUrl: "/products/drunk-elephant-protini.jpg",
         whyThisProduct:
-          "Peptide-packed moisturizer that improves firmness and elasticity. Clean formula, no fragrance or essential oils.",
+          "Peptide-packed moisturizer that may support the look of firmness. Fragrance-free formula without essential oils.",
       },
       {
         step: "SPF",
@@ -295,7 +295,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Paula's Choice C15 Super Booster"),
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
-          "15% vitamin C + vitamin E brightens dark spots and protects against environmental damage. Lightweight for combo skin.",
+          "15% vitamin C + vitamin E may help brighten the look of dark spots and support daytime antioxidant care. Lightweight for combo skin.",
       },
       {
         step: "Moisturizer",
@@ -348,7 +348,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-azelaic.jpg",
         whyThisProduct:
-          "Calms redness and rosacea while gently evening skin tone. One of the few actives safe for very sensitive skin.",
+          "May help calm the look of redness and uneven tone. Often better tolerated than stronger acids on sensitive-feeling skin — patch-test first.",
       },
       {
         step: "Moisturizer",
@@ -471,7 +471,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-arbutin.jpg",
         whyThisProduct:
-          "Targets melanin production at the source. Fades existing dark spots and prevents new ones from forming.",
+          "Helps improve the look of dark spots and uneven tone over time when paired with daily sunscreen.",
       },
       {
         step: "Treatment",
@@ -483,7 +483,7 @@ export const routineProfiles: RoutineProfile[] = [
         amazonUrl: amazonUrl("B00EYVSOKY"),
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
-          "15% L-ascorbic acid brightens dark spots and adds antioxidant protection against UV-triggered pigmentation.",
+          "15% L-ascorbic acid may help brighten the look of dark spots and support antioxidant care under daily sunscreen.",
       },
       {
         step: "Moisturizer",
@@ -540,7 +540,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-niacinamide.jpg",
         whyThisProduct:
-          "The most versatile serum in skincare. Reduces pores, controls oil, brightens, and strengthens your skin barrier.",
+          "A versatile budget serum that may help with the look of pores and oil while supporting a more even-looking complexion.",
       },
       {
         step: "Moisturizer",
@@ -550,7 +550,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B07N74F8NP?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-nmf.jpg",
         whyThisProduct:
-          "Mimics your skin's natural moisture system. No frills, just effective hydration at an unbeatable price.",
+          "Mimics skin’s natural moisturizing factors for simple, no-frills hydration at a budget-friendly price.",
       },
       {
         step: "SPF",
@@ -594,7 +594,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Professional-C Serum 20%"),
         imageUrl: "/products/obagi-vitamin-c-20.jpg",
         whyThisProduct:
-          "Maximum-strength vitamin C serum that helps brighten and even skin tone over time.",
+          "A high-strength vitamin C serum that may help brighten and even the look of skin tone over time.",
       },
       {
         step: "Treatment",
@@ -605,7 +605,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Retinol 1.0"),
         imageUrl: "/products/obagi-retinol.jpg",
         whyThisProduct:
-          "The most effective over-the-counter retinol available. Reduces wrinkle depth by up to 34% in clinical trials.",
+          "A high-strength over-the-counter retinol that may help improve the look of fine lines with consistent night use and daily SPF.",
       },
       {
         step: "Eye Cream",
@@ -616,7 +616,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Elastiderm Eye Cream"),
         imageUrl: "/products/obagi-eye.jpg",
         whyThisProduct:
-          "Targets crow's feet and under-eye crepiness with a patented bi-mineral complex. Visible results in 2 weeks.",
+          "Formulated with a bi-mineral complex many people use around the eyes for the look of crow’s feet and under-eye crepiness. Results vary; patch-test first.",
       },
       {
         step: "Moisturizer",
@@ -627,7 +627,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Hydrate Luxe Moisture-Rich Cream"),
         imageUrl: "/products/obagi-hydrate.jpg",
         whyThisProduct:
-          "Ultra-luxe cream that locks in all your treatment products and provides 8-hour moisture.",
+          "A rich cream that helps seal in treatment products and support lasting moisture for dry, mature-feeling skin.",
       },
       {
         step: "SPF",

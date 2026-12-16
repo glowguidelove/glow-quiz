@@ -3,6 +3,7 @@ import {
   amazonUrl,
   awinGlowRecipeUrl,
   cjPaulasChoiceUrl,
+  dermstoreLink,
   dermstoreSearchLink,
   misshaLink,
   rakutenSupergoopUrl,
@@ -257,8 +258,8 @@ export const dupes: DupePage[] = [
     eyebrow: "Dupe",
     originalName: "Drunk Elephant Protini Polypeptide Cream",
     intro:
-      "Drunk Elephant Protini is a prestige polypeptide moisturizer people buy for firmness marketing and a cushiony cream texture. This page compares ingredient themes — peptides, amino acids, humectants — to cheaper options. None are the same cream. Locate the original via Dermstore search when you want that retailer ([search Dermstore](" +
-      dermstoreSearchLink("Drunk Elephant Protini") +
+      "Drunk Elephant Protini is a prestige polypeptide moisturizer people buy for firmness marketing and a cushiony cream texture. This page compares ingredient themes — peptides, amino acids, humectants — to cheaper options. None are the same cream. Locate the original on Amazon when you want that listing ([shop on Amazon](" +
+      amazonUrl("B07934S6WK") +
       ")). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
@@ -463,8 +464,8 @@ export const dupes: DupePage[] = [
     eyebrow: "Dupe",
     originalName: "SkinCeuticals C E Ferulic",
     intro:
-      "SkinCeuticals C E Ferulic is a prestige vitamin C serum known for a high-strength L-ascorbic acid blend with vitamin E and ferulic acid. This page explains the idea behind that trio and compares more affordable vitamin C directions — none are proven identical copies. Locate the original via Dermstore search ([search Dermstore](" +
-      dermstoreSearchLink("SkinCeuticals CE Ferulic") +
+      "SkinCeuticals C E Ferulic is a prestige vitamin C serum known for a high-strength L-ascorbic acid blend with vitamin E and ferulic acid. This page explains the idea behind that trio and compares more affordable vitamin C directions — none are proven identical copies. Locate the original on Dermstore ([shop on Dermstore](" +
+      dermstoreLink("https://www.dermstore.com/p/skinceuticals-c-e-ferulic-with-15-l-ascorbic-acid-vitamin-c-serum-30ml/11289609/") +
       ")). See [best vitamin C serum for beginners](/guides/best-vitamin-c-serum-for-beginners). It is not medical advice.",
     sections: [
       {
@@ -569,9 +570,7 @@ export const dupes: DupePage[] = [
     eyebrow: "Dupe",
     originalName: "Tatcha The Water Cream",
     intro:
-      "Tatcha The Water Cream is a prestige oil-free gel cream people buy for a watery, pore-blurring moisturizer finish. This page compares lighter gel creams that share a combination-skin job — not the same Japanese botanical complex. Find the original via Dermstore search ([search Dermstore](" +
-      dermstoreSearchLink("Tatcha The Water Cream") +
-      ")). Pair with [best moisturizer for combination skin](/guides/best-moisturizer-for-combination-skin). It is not medical advice.",
+      "Tatcha The Water Cream is a prestige oil-free gel cream people buy for a watery, pore-blurring moisturizer finish. This page compares lighter gel creams that share a combination-skin job — not the same Japanese botanical complex. Pair with [best moisturizer for combination skin](/guides/best-moisturizer-for-combination-skin). It is not medical advice.",
     sections: [
       {
         heading: "What the original is",

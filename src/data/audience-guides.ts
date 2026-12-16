@@ -419,7 +419,7 @@ export const audienceGuides: Guide[] = [
       "In your 50s, comfort and SPF usually beat a crowded shelf. Lean richer moisturizers, a gentle cleanse, and a retinoid only as fast as your barrier allows. Take the [quiz](/quiz). Related: [skincare routine in your 40s](/guides/skincare-routine-in-your-40s) and [winter dry skin](/guides/winter-skincare-routine-for-dry-skin).",
     quickPicks: [
       pick("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Milky wash — no squeaky strip.", CERAVE_HYDRATING),
-      pick("Hydration", "The Ordinary", "Hyaluronic Acid 2% + B5", "Damp-skin layer under cream.", TO_HA),
+      pick("Hydration", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin layer under cream.", TO_HA),
       pick("Treatment", "Herbivore", "Bakuchiol Retinol Alternative Serum", "Gentler overnight option when retinol stings.", BAKUCHIOL),
       pick("Moisturizer", "CeraVe", "Moisturizing Cream", "Ceramide seal for mature dryness.", CERAVE_CREAM),
       pick("SPF", "CeraVe", "Hydrating Mineral SPF 30", "Mineral-friendly facial SPF start.", CERAVE_MINERAL),

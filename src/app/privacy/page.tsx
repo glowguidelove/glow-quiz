@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { siteOrigin } from "@/lib/site";
+
+const SITE = siteOrigin();
 
 export const metadata: Metadata = {
   title: "Privacy Policy — GlowGuide",
   description: "How GlowGuide collects, uses, and protects your personal information.",
+  alternates: {
+    canonical: `${SITE}/privacy`,
+  },
 };
 
 export default function PrivacyPage() {

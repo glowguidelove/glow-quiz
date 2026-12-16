@@ -435,7 +435,7 @@ export const bodyGuides: Guide[] = [
       {
         heading: "Product extras some people use",
         paragraphs: [
-          `Hydrating layer: The Ordinary Hyaluronic Acid 2% + B5 ([Amazon](${TO_HA})) under cream if the area feels tight.`,
+          `Hydrating layer: The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([Amazon](${TO_HA})) under cream if the area feels tight.`,
           `Prescription-strength leave-ons such as adapalene ([Dermstore search for Differin](${DIFFERIN})) belong in a plan your clinician approves — not as a random daily neck scrub.`,
         ],
       },

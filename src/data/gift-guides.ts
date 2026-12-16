@@ -12,7 +12,8 @@ import {
 const TO_NIACINAMIDE = amazonUrl("B01MDTVZTZ");
 const TO_NIACINAMIDE_CA = amazonCaUrl("B01MDTVZTZ");
 const TO_AZELAIC = amazonUrl("B06WD5J8KY");
-const TO_SQUALANE = amazonUrl("B07PSKR85S");
+const TO_SQUALANE_CLEANSER = amazonUrl("B07PSKR85S");
+const TO_SQUALANE_OIL = amazonUrl("B0719WNNK4");
 const TO_NMF = amazonUrl("B07N74F8NP");
 const TO_BHA = amazonUrl("B09NGJ1PRP");
 const CERAVE_PM = amazonUrl("B00365DABC");
@@ -71,7 +72,6 @@ const OBAGI_SPF_DERM = dermstoreSearchLink("Obagi Sun Shield Mineral SPF 50");
 const OBAGI_CLEANSER = amazonUrl("B00F6XZNLM");
 const OBAGI_CLEANSER_DERM = dermstoreSearchLink("Obagi Gentle Cleanser");
 const PROTINI = amazonUrl("B07934S6WK");
-const PROTINI_DERM = dermstoreSearchLink("Drunk Elephant Protini Polypeptide Cream");
 const FRESH_SOY = amazonUrl("B00AU9EBTC");
 const FRESH_SOY_DERM = dermstoreSearchLink("Fresh Soy Makeup Removing Face Wash");
 
@@ -102,7 +102,7 @@ export const giftGuides: Guide[] = [
         paragraphs: [
           `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why it works as a gift: small, recognizable, and useful for oily or pore-prone skin. Suits beginners who want one serum without a long routine.`,
           `The Ordinary Azelaic Acid Suspension 10% — usually around $8–12 ([shop on Amazon](${TO_AZELAIC})). Why it is a good gift: a leave-on that targets the look of texture and uneven tone without a huge bottle. Suits people who already tolerate acids lightly.`,
-          `The Ordinary Squalane Cleanser — usually around $10–15 ([shop on Amazon](${TO_SQUALANE})). Why gift it: a gentle melt-away cleanse that feels nicer than a random foaming tube. Suits dry or makeup days.`,
+          `The Ordinary Squalane Cleanser — usually around $10–15 ([shop on Amazon](${TO_SQUALANE_CLEANSER})). Why gift it: a gentle melt-away cleanse that feels nicer than a random foaming tube. Suits dry or makeup days.`,
           `The Ordinary Natural Moisturizing Factors + HA — usually around $10–15 ([shop on Amazon](${TO_NMF})). Why gift it: a no-drama daily cream that pairs with almost any routine. Suits minimalists and first apartments.`,
           `CeraVe PM Facial Moisturizing Lotion — usually around $15–20 ([shop on Amazon](${CERAVE_PM})). Why gift it: ceramides and niacinamide in a light lotion people refill. Suits combination or oily skin that still needs moisture.`,
           `CeraVe Hydrating Facial Cleanser — usually around $12–18 ([shop on Amazon](${CERAVE_HYDRATING})). Why gift it: the classic non-stripping wash. Suits dry, normal, or sensitive-leaning skin.`,
@@ -320,7 +320,7 @@ export const giftGuides: Guide[] = [
           `EltaMD UV Physical Broad-Spectrum SPF 41 — usually around $40–50 ([shop on Amazon](${ELTAMD_PHYSICAL})). Why gift it: a mineral-forward facial SPF option. Suits those who prefer physical filters.`,
           `La Roche-Posay Toleriane Double Repair — usually around $20–30 ([shop on Amazon](${LRP_TOLERIANE})). Why gift it: clinical barrier lotion with a calm reputation. Suits depleted or reactive skin.`,
           `La Roche-Posay Anthelios Mineral SPF 50 — usually around $30–40 ([shop on Amazon](${LRP_MINERAL})). Why gift it: mineral SPF with a tinted option story for white-cast worries. Suits sensitive outdoor days.`,
-          `The Ordinary Squalane Cleanser — usually around $10–15 ([shop on Amazon](${TO_SQUALANE})). Why gift it: a soft oil-to-milk cleanse without perfume drama. Suits dry sensitive makeup removers.`,
+          `The Ordinary Squalane Cleanser — usually around $10–15 ([shop on Amazon](${TO_SQUALANE_CLEANSER})). Why gift it: a soft oil-to-milk cleanse without perfume drama. Suits dry sensitive makeup removers.`,
           `SKIN1004 Madagascar Centella Ampoule — usually budget-friendly on Amazon ([shop on Amazon](${CENTELLA})). Why gift it: a soothing centella serum many calm-skin shoppers like. Suits redness-prone routines after a patch test.`,
         ],
       },
@@ -506,9 +506,9 @@ export const giftGuides: Guide[] = [
         heading: "Under-$15 stocking picks",
         paragraphs: [
           `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: a cult oil-control serum that fits most stockings. Suits shiny, pore-focused skin.`,
-          `The Ordinary Hyaluronic Acid 2% + B5 — usually around $8–12 ([shop on Amazon](${TO_HA})). Why gift it: a damp-skin hydrator that layers under cream. Suits dry or dehydrated faces.`,
+          `The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — usually around $8–12 ([shop on Amazon](${TO_HA})). Why gift it: a damp-skin hydrator that layers under cream. Suits dry or dehydrated faces.`,
           `The Ordinary Natural Moisturizing Factors + HA — usually around $8–12 ([shop on Amazon](${TO_NMF})). Why gift it: a no-fuss daily cream in a tiny footprint. Suits beginners who need moisture, not drama.`,
-          `The Ordinary 100% Plant-Derived Squalane — usually around $8–12 ([shop on Amazon](${TO_SQUALANE})). Why gift it: a simple oil seal for dry cheeks. Suits people who already moisturize and want a last step.`,
+          `The Ordinary 100% Plant-Derived Squalane — usually around $8–12 ([shop on Amazon](${TO_SQUALANE_OIL})). Why gift it: a simple oil seal for dry cheeks. Suits people who already moisturize and want a last step.`,
           `The Ordinary Azelaic Acid Suspension 10% — usually around $10–15 ([shop on Amazon](${TO_AZELAIC})). Why gift it: a beginner-friendly brightening texture for uneven tone. Suits mild redness or dullness — start slow.`,
           `The Ordinary Alpha Arbutin 2% + HA — usually around $8–12 ([shop on Amazon](${TO_ARBUTIN})). Why gift it: a watery dark-spot serum without a big brand markup. Suits tone-focused beginners.`,
           `The Ordinary Salicylic Acid 2% Anhydrous Solution — usually around $8–12 ([shop on Amazon](${TO_BHA})). Why gift it: a budget leave-on for clogged pores. Suits mild congestion — remind them to start a few nights a week.`,
@@ -603,7 +603,7 @@ export const giftGuides: Guide[] = [
           `Obagi Hydrate Luxe Moisture-Rich Cream — usually premium cream pricing ([shop on Amazon](${OBAGI_HYDRATE}); [search Dermstore](${OBAGI_HYDRATE_DERM})). Why gift it: a rich seal cream for dry, mature skin. Suits winter dryness after actives.`,
           `Obagi Sun Shield Mineral Broad Spectrum SPF 50 — usually mid-to-premium SPF pricing ([shop on Amazon](${OBAGI_SPF}); [search Dermstore](${OBAGI_SPF_DERM})). Why gift it: mineral SPF that pairs with retinol and vitamin C routines. Suits daytime clinical shelves.`,
           `Obagi Gentle Cleanser — usually mid-to-premium wash pricing ([shop on Amazon](${OBAGI_CLEANSER}); [search Dermstore](${OBAGI_CLEANSER_DERM})). Why gift it: a soft professional cleanser that does not strip. Suits dry or mature skin starting an Obagi-leaning kit.`,
-          `Drunk Elephant Protini Polypeptide Cream — usually around the mid-$60s band ([shop on Amazon](${PROTINI}); [search Dermstore](${PROTINI_DERM})). Why gift it: a peptide moisturizer with a clean-leaning reputation. Suits fragrance-avoidant firmness goals.`,
+          `Drunk Elephant Protini Polypeptide Cream — usually around the mid-$60s band ([shop on Amazon](${PROTINI})). Why gift it: a peptide moisturizer with a clean-leaning reputation. Suits fragrance-avoidant firmness goals.`,
           `Fresh Soy Makeup Removing Face Wash — usually around the low-$40s band ([shop on Amazon](${FRESH_SOY}); [search Dermstore](${FRESH_SOY_DERM})). Why gift it: a cult makeup melt-away cleanser that feels like a treat. Suits dry or makeup-heavy evenings.`,
           `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear primer-feel SPF people hesitate to buy themselves. Suits oily or makeup days.`,
           `Glow Recipe Watermelon Glow Niacinamide Dew Drops — usually mid-tier serum pricing ([shop on Glow Recipe](${DEW})). Why gift it: a dewy niacinamide texture for glow-chasers. Suits combination skin that wants shine, not a matte clinical serum.`,
@@ -797,7 +797,7 @@ export const giftGuides: Guide[] = [
         heading: "Amazon Prime picks (US + Canada)",
         paragraphs: [
           "These are GlowGuide staples that usually ship quickly when Prime or Amazon.ca Prime delivery is available to your address. Confirm Prime delivery date at checkout — inventory and cutoffs move. Approximate price bands only.",
-          `**Under about $15 — stocking-safe:** The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})) for oily or pore-focused skin; The Ordinary Hyaluronic Acid 2% + B5 ([shop on Amazon](${TO_HA}); [Amazon.ca](${TO_HA_CA})) for dry or dehydrated faces; The Ordinary Natural Moisturizing Factors + HA ([shop on Amazon](${TO_NMF})) for a no-drama daily cream; The Ordinary Azelaic Acid Suspension 10% ([shop on Amazon](${TO_AZELAIC})) for mild uneven tone when they already tolerate acids lightly.`,
+          `**Under about $15 — stocking-safe:** The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})) for oily or pore-focused skin; The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([shop on Amazon](${TO_HA}); [Amazon.ca](${TO_HA_CA})) for dry or dehydrated faces; The Ordinary Natural Moisturizing Factors + HA ([shop on Amazon](${TO_NMF})) for a no-drama daily cream; The Ordinary Azelaic Acid Suspension 10% ([shop on Amazon](${TO_AZELAIC})) for mild uneven tone when they already tolerate acids lightly.`,
           `**Under about $25 — useful everyday gifts:** CeraVe Hydrating Facial Cleanser ([shop on Amazon](${CERAVE_HYDRATING}); [Amazon.ca](${CERAVE_HYDRATING_CA})) for dry, normal, or sensitive-leaning skin; CeraVe Foaming Facial Cleanser ([shop on Amazon](${CERAVE_FOAMING})) for oily or combination washers; CeraVe PM Facial Moisturizing Lotion ([shop on Amazon](${CERAVE_PM})) for lighter night moisture; Neutrogena Hydro Boost Water Gel ([shop on Amazon](${HYDRO_BOOST})) for oily or combination gel fans; Vanicream Gentle Facial Cleanser ([shop on Amazon](${VANICREAM})) when you need a fragrance-light surprise.`,
           `**Under about $50 — still giftable without luxury pricing:** CeraVe Moisturizing Cream ([shop on Amazon](${CERAVE_CREAM}); [Amazon.ca](${CERAVE_CREAM_CA})) for dry or winter skin; La Roche-Posay Toleriane Double Repair ([shop on Amazon](${LRP_TOLERIANE})) for barrier-minded sensitive skin; EltaMD UV Clear Broad-Spectrum SPF 46 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})) for a facial SPF upgrade; Paula's Choice 2% BHA Liquid Exfoliant ([shop Paula's Choice](${PC_BHA}); [also on Amazon](${PC_BHA_AMZ})) only if they already use leave-on acids; Supergoop Unseen Sunscreen SPF 50 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})) for oily or makeup days.`,
           "Match by skin type when you know it: dry → hydrating cleanser + cream; oily → foaming cleanser, niacinamide, or gel moisturizer; sensitive → Vanicream, CeraVe hydrating, or Toleriane; acne-aware → foaming cleanser, oil-free moisture, or BHA with a start-slow note. Unsure? A gentle cleanser is the safest last-minute bottle.",

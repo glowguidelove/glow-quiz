@@ -40,7 +40,6 @@ const DEW = awinGlowRecipeUrl("/products/watermelon-glow-niacinamide-dew-drops")
 const FRESH_SOY = amazonUrl("B00AU9EBTC");
 const FRESH_SOY_DERM = dermstoreSearchLink("Fresh Soy Makeup Removing Face Wash");
 const PROTINI = amazonUrl("B07934S6WK");
-const PROTINI_DERM = dermstoreSearchLink("Drunk Elephant Protini Polypeptide Cream");
 
 const DISCLOSURE =
   "Affiliate disclosure: product links on this page may earn us a commission through Amazon Associates (tag glowguidelove-20 / CA glowguidelo0a-20), Paula's Choice (CJ), Glow Recipe (Awin), and Supergoop or Dermstore (Rakuten). The price you pay stays the same. Valentine pricing moves — treat ranges as approximate.";
@@ -180,7 +179,7 @@ const under30Picks: GuideShopProduct[] = [
   pick(
     "Hydration",
     "The Ordinary",
-    "Hyaluronic Acid 2% + B5",
+    "Hyaluronic Acid 2% + B5 (with Ceramides)",
     "Damp-skin hydrator that layers under cream.",
     TO_HA,
   ),
@@ -232,7 +231,7 @@ export const valentinesGuides: Guide[] = [
         paragraphs: [
           `Fresh Soy Makeup Removing Face Wash — usually around the low-$40s band ([shop on Amazon](${FRESH_SOY}); [search Dermstore](${FRESH_SOY_DERM})). Why gift it: a cult makeup melt-away that feels like a treat. Suits dry or makeup-heavy evenings.`,
           `Glow Recipe Watermelon Glow Niacinamide Dew Drops — usually mid-tier serum pricing ([shop on Glow Recipe](${DEW})). Why gift it: dewy texture with a recognizable bottle. Suits glow seekers who tolerate light fragrance after a patch test.`,
-          `Drunk Elephant Protini Polypeptide Cream — usually around the mid-$60s band ([shop on Amazon](${PROTINI}); [search Dermstore](${PROTINI_DERM})). Why gift it: a peptide moisturizer with a clean-leaning reputation. Suits fragrance-avoidant firmness goals.`,
+          `Drunk Elephant Protini Polypeptide Cream — usually around the mid-$60s band ([shop on Amazon](${PROTINI})). Why gift it: a peptide moisturizer with a clean-leaning reputation. Suits fragrance-avoidant firmness goals.`,
           `Supergoop Unseen Sunscreen SPF 50 — usually around $35–45 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})). Why gift it: clear primer-feel SPF people hesitate to buy themselves. Suits oily or makeup days.`,
           `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: small, useful, hard to mess up. Suits oily or pore-focused skin when you are budget-aware.`,
           `La Roche-Posay Toleriane Double Repair — usually around $20–30 ([shop on Amazon](${LRP_TOLERIANE})). Why gift it: clinical barrier lotion with a calm reputation. Suits sensitive or depleted skin.`,
@@ -518,7 +517,7 @@ export const valentinesGuides: Guide[] = [
         heading: "Under-$30 Valentine's picks",
         paragraphs: [
           `The Ordinary Niacinamide 10% + Zinc 1% — usually around $6–10 ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})). Why gift it: small, recognizable, and useful for oily or pore-prone skin.`,
-          `The Ordinary Hyaluronic Acid 2% + B5 — usually around $8–12 ([shop on Amazon](${TO_HA})). Why gift it: damp-skin hydration that layers under cream. Suits dry or dehydrated faces.`,
+          `The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — usually around $8–12 ([shop on Amazon](${TO_HA})). Why gift it: damp-skin hydration that layers under cream. Suits dry or dehydrated faces.`,
           `The Ordinary Natural Moisturizing Factors + HA — usually around $8–12 ([shop on Amazon](${TO_NMF})). Why gift it: a no-drama daily cream. Suits minimalists.`,
           `The Ordinary Squalane Cleanser — usually around $10–15 ([shop on Amazon](${TO_SQUALANE})). Why gift it: a gentle melt-away cleanse. Suits dry or makeup days.`,
           `The Ordinary Azelaic Acid Suspension 10% — usually around $8–12 ([shop on Amazon](${TO_AZELAIC})). Why gift it: a leave-on for the look of texture and uneven tone. Suits people who already tolerate acids lightly — start slow.`,

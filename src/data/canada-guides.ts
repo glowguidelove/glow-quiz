@@ -227,7 +227,7 @@ export const canadaGuides: Guide[] = [
         heading: "Treatments and serums",
         paragraphs: [
           `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} — about CAD $6.60 for 30 ml on Amazon.ca as of Dec 2026. Also stocked at Sephora Canada and Shoppers.`,
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)} — damp-skin hydrator before cream.`,
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} — damp-skin hydrator before cream.`,
           `${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} — beginner retinol on Amazon.ca (about CAD $25–$26 as of Dec 2026).`,
           `Paula's Choice 2% BHA Liquid ([Paula's Choice](${PC_BHA})) ships to many Canadian addresses from the brand site when Amazon.ca does not stock a SKU.`,
         ],
@@ -317,7 +317,7 @@ export const canadaGuides: Guide[] = [
       pick(
         "Serum",
         "The Ordinary",
-        "Hyaluronic Acid 2% + B5",
+        "Hyaluronic Acid 2% + B5 (with Ceramides)",
         "Budget hydrator made in Toronto.",
         TO_HA,
         TO_HA_CA,
@@ -328,7 +328,7 @@ export const canadaGuides: Guide[] = [
         heading: "The Ordinary / DECIEM (Toronto)",
         paragraphs: [
           "DECIEM founded The Ordinary in Toronto; formulas are still developed and produced in Toronto labs. Estée Lauder now owns DECIEM, so “Canadian-owned” no longer applies — “made in Canada” still does for many products.",
-          `${shopLine("Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} and ${shopLine("Hyaluronic Acid 2% + B5", TO_HA, TO_HA_CA)} are widely sold at Sephora Canada, Shoppers, and Amazon.ca.`,
+          `${shopLine("Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} and ${shopLine("Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} are widely sold at Sephora Canada, Shoppers, and Amazon.ca.`,
           `Brand sites: [The Ordinary](${ORDINARY}) and [DECIEM](${DECIEM}). For shortlists see [best The Ordinary for beginners](/guides/best-the-ordinary-products-for-beginners) and [for acne](/guides/best-the-ordinary-products-for-acne).`,
         ],
       },

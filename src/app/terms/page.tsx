@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { siteOrigin } from "@/lib/site";
+
+const SITE = siteOrigin();
 
 export const metadata: Metadata = {
   title: "Terms of Use — GlowGuide",
   description: "Terms and conditions for using GlowGuide.",
+  alternates: {
+    canonical: `${SITE}/terms`,
+  },
 };
 
 export default function TermsPage() {

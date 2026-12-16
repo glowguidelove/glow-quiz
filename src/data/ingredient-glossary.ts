@@ -11,7 +11,7 @@ const TO_HA = amazonUrl("B01MYEZPC8");
 const TO_AZELAIC = amazonUrl("B06WD5J8KY");
 const TO_ARBUTIN = amazonUrl("B06XCZFCFZ");
 const TO_BHA = amazonUrl("B09NGJ1PRP");
-const TO_SQUALANE = amazonUrl("B07PSKR85S");
+const TO_SQUALANE = amazonUrl("B0719WNNK4");
 const TO_RETINOL = amazonUrl("B077DWJ4H5");
 const BAKUCHIOL = amazonUrl("B09XN69W4M");
 const CERAVE_CREAM = amazonUrl("B087GNBPXT");
@@ -305,7 +305,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
       },
     ],
     quickPicks: [
-      p("Serum", "The Ordinary", "Hyaluronic Acid 2% + B5", "Budget damp-skin hydration.", TO_HA),
+      p("Serum", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Budget damp-skin hydration.", TO_HA),
       p("Cream", "CeraVe", "Moisturizing Cream", "Seal HA with ceramides.", CERAVE_CREAM),
     ],
     relatedGuides: [
@@ -868,7 +868,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     ],
     quickPicks: [
       p("Essence", "COSRX", "Advanced Snail 96 Mucin Power Essence", "Slippery hydrating essence.", COSRX_SNAIL),
-      p("Alt", "The Ordinary", "Hyaluronic Acid 2% + B5", "Plant-free hydrator alternative.", TO_HA),
+      p("Alt", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Plant-free hydrator alternative.", TO_HA),
     ],
     relatedGuides: [
       { slug: "is-cosrx-snail-mucin-worth-it", label: "Is COSRX Snail Mucin worth it?" },
@@ -1116,7 +1116,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
       },
     ],
     quickPicks: [
-      p("Serum", "The Ordinary", "Hyaluronic Acid 2% + B5", "HA plus panthenol-style B5 support.", TO_HA),
+      p("Serum", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "HA plus panthenol-style B5 support.", TO_HA),
       p("Cream", "CeraVe", "Moisturizing Cream", "Barrier cream for dry days.", CERAVE_CREAM),
     ],
     relatedGuides: [
