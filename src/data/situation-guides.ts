@@ -42,32 +42,86 @@ export const situationGuides: Guide[] = [
       "How hard water affects skin, what to change in your cleanser and moisturizer, and simple habits that reduce mineral film without a ten-step routine.",
     eyebrow: "By situation",
     intro:
-      "Hard water leaves a mineral film that can make cleansers feel squeaky, moisturizers pill, and sensitive skin sting more than usual. You do not need a spa filter overnight — you need a gentler cleanse, thorough but short rinsing, and a moisturizer that reseals the barrier. Use the [routine builder](/tools/routine-builder) to keep order simple, and see [skin barrier repair](/guides/skin-barrier-repair-routine) if products already burn.",
+      "Hard water is water with a high load of dissolved minerals — mainly calcium and magnesium. On skin, those minerals can leave a faint film after you rinse, so a cleanser that felt fine in a soft-water city suddenly feels squeaky, a lotion pills into white rolls, or cheeks sting when you never changed the bottle. GlowGuide’s take is practical: diagnose the water problem first, then adjust rinse habits and product textures before you rebuild a long active stack. Map order in the [routine builder](/tools/routine-builder). If leave-ons already burn, park actives and follow [skin barrier repair](/guides/skin-barrier-repair-routine) until the face feels boring again.",
     sections: [
       {
-        heading: "What hard water does to skin",
+        heading: "How to tell hard water is part of the story",
         paragraphs: [
-          "Calcium and magnesium in hard water bind with cleanser residue. That film can feel tight even when you did not over-exfoliate.",
-          "Soapier cleansers often feel worse; cream or non-foaming washes usually rinse cleaner on mineral-heavy water.",
-          "If your face feels coated after washing, the water — not only the brand — may be part of the story.",
+          "Look outside the bathroom mirror. White crust on a kettle, spotted glassware, and shampoo that never quite lathers are household clues. Many municipal water reports list hardness in grains per gallon or mg/L — “moderately hard” and above is enough to change how surfactants behave on your face.",
+          "On skin, the pattern is often sudden tightness after moving, traveling, or a building plumbing change — not a slow “I aged overnight” story. Makeup may cling in a dusty film by midday. Moisturizer can ball up even when you apply the same amount you always did.",
+          "Hard water is not a diagnosis of eczema or rosacea. It is a rinse environment that can aggravate those conditions. If you have open cracks, honey-colored crust, or spreading rash, that is clinic care — not a stronger scrub.",
         ],
       },
       {
-        heading: "Routine adjustments",
+        heading: "What the minerals actually do at the sink",
         paragraphs: [
-          `Switch to a gentle, low-foam cleanser: CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) or Vanicream Gentle Facial Cleanser ([Amazon](${VANICREAM})).`,
-          "Keep showers lukewarm and short on the face. Hot water plus hard water is a fast path to tightness.",
-          `Moisturize on damp skin within a minute. CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) or CeraVe PM ([Amazon](${CERAVE_PM})) are straightforward sealers.`,
-          `A hydrating serum on damp skin can help before cream — The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([Amazon](${TO_HA})).`,
-          "Pause strong acids and retinoids until the tight feeling settles, then reintroduce with the [ingredient checker](/tools/ingredient-checker).",
+          "Calcium and magnesium bind with leftover cleanser and soap scum. The mix can sit on the stratum corneum as a dull film that feels tight even when you did not over-exfoliate. Soap-heavy bars and high-foam gels often feel worst because they leave more residue for minerals to grab.",
+          "Creamy or low-foam washes tend to rinse cleaner on mineral-heavy taps. That is why the same foaming acne cleanser can feel fine in one apartment and stripping in another — the water chemistry changed, not your willpower.",
+          "Hot water accelerates the tight feel. Mineral film plus heat dehydrates the surface faster, so lukewarm face rinses matter more in hard-water homes than in soft-water ones.",
         ],
       },
       {
-        heading: "Optional extras that actually help",
+        heading: "Swap textures before you swap your whole shelf",
         paragraphs: [
-          "A shower filter is optional. It can help some households; it is not a cure-all and quality varies.",
-          "Micellar water or a wipe-off first cleanse can reduce how long foaming surfactants sit on hard-water skin — rinse afterward if your skin allows.",
-          "Humidifiers help indoor air; they do not soften tap water. See [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments).",
+          `Lead with a gentle, low-foam cleanser: CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) or Vanicream Gentle Facial Cleanser ([Amazon](${VANICREAM})). Massage briefly, rinse thoroughly but without a marathon scrub, and stop when the face no longer feels soapy — do not chase a squeak.`,
+          "Pat until slightly damp, then moisturize within about a minute. Waiting until skin is bone-dry lets mineral film sit longer before you seal.",
+          `Straightforward sealers: CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) when cheeks feel chalky, or CeraVe PM ([Amazon](${CERAVE_PM})) when you want a lighter lotion that still cushions.`,
+          `If you like a watery step first, The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([Amazon](${TO_HA})) on damp skin can help hold water under cream — press it in; do not let it evaporate on a dry face in a heated room.`,
+          "Pause strong acids and retinoids while the tight, coated feeling dominates. Reintroduce one lane at a time with the [ingredient checker](/tools/ingredient-checker) once rinse-and-seal feels uneventful for a week or more.",
+        ],
+      },
+      {
+        heading: "Hard-water AM / PM cheat sheet",
+        paragraphs: [
+          "Keep the order watery to creamy. The goal is short contact with foaming surfactants, a complete rinse, and a leave-on seal before mineral film has time to feel like a mask. SPF still finishes every morning — hard water does not block UV.",
+        ],
+        table: {
+          caption:
+            "Sample hard-water day. Shorten cleanser contact if the face still feels coated after rinsing.",
+          headers: ["Step", "Morning", "Night", "Hard-water note"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Low-foam cleanser or water rinse if dry",
+              "Low-foam cleanser; optional micellar first pass",
+              "Avoid long foaming massages",
+            ],
+            [
+              "2. Treat (optional)",
+              "Skip until calm; then one thin serum max",
+              "Pause acids/retinoids while tight",
+              "Irritation often reads as “need more exfoliation” — resist",
+            ],
+            [
+              "3. Moisturize",
+              "Lotion or cream on damp skin",
+              "Richer cream on damp skin",
+              "Apply within ~1 minute of rinsing",
+            ],
+            [
+              "4. SPF / seal",
+              "Broad-spectrum SPF 30+",
+              "Optional thin oil only on driest patches",
+              "SPF every morning even indoors near windows",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Filters, micellar passes, and what does not soften water",
+        paragraphs: [
+          "A shower filter is optional. Some households notice kinder rinse feel; others notice nothing. Filters vary by cartridge type, age, and flow rate — treat them as a comfort experiment, not a medical device, and replace cartridges on schedule.",
+          "A micellar or wipe-off first pass can shorten how long foaming surfactants sit on hard-water skin. If you use micellar water, rinse afterward when your skin allows so residue does not mix with minerals overnight.",
+          "Bottled water for a final splash is a travel hack some people like; it is not required for a working routine at home if cleanser texture and damp-skin sealing are solid.",
+          "Humidifiers raise indoor air moisture; they do not soften tap water. Pair room humidity tips with [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments) when heaters and hard water hit at once.",
+        ],
+      },
+      {
+        heading: "Body, hair runoff, and when to get help",
+        paragraphs: [
+          "Arms and legs can feel ashy after hard-water showers even when the face is your main complaint. The same lukewarm, short-wash, damp-skin lotion logic applies — see [keratosis pilaris routine](/guides/keratosis-pilaris-routine) if bumps plus dryness stack on the same limbs.",
+          "Conditioner and hard water on the hairline can leave a film that migrates onto the forehead. Rinse hair hanging forward when you can, and keep facial cleansers face-appropriate — clarifying shampoos are the wrong pH and surfactant load for skin.",
+          "See a clinician if tightness comes with swelling, oozing, fever, or a rash that spreads past rinse zones. Product shopping cannot replace that visit.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -109,17 +163,32 @@ export const situationGuides: Guide[] = [
       {
         question: "Can hard water cause acne?",
         answer:
-          "It more often causes tightness and irritation that disrupt the barrier. Congestion can follow if you compensate with heavy occlusives or harsh scrubs.",
+          "It more often causes tightness and irritation that disrupt how skin handles oil and leave-ons. Congestion can follow if you compensate with heavy occlusives, harsh scrubs, or constant product hopping. Treat true comedones with your usual acne plan only after rinse-and-seal feels calm.",
       },
       {
         question: "Should I use a clarifying shampoo on my face?",
         answer:
-          "No. Keep facial cleansers face-appropriate. Clarifying hair products are the wrong pH and surfactants for skin.",
+          "No. Clarifying hair products are built for scalp oil and product buildup, not facial pH. Stick to face cleansers and shorter rinse times.",
       },
       {
         question: "Do I need a whole new routine?",
         answer:
-          "Usually not. Swap cleanser texture, shorten rinse time with hot water, and moisturize on damp skin before you rebuild actives.",
+          "Usually not. Change cleanser texture, keep water lukewarm, moisturize on damp skin, and delay actives until the coated feeling settles. Rebuild one step at a time instead of replacing every bottle.",
+      },
+      {
+        question: "Will a shower filter fix my skin?",
+        answer:
+          "Maybe a little, maybe not. Filters are optional comfort tools with uneven results. Texture swaps and damp-skin moisturizing usually matter more than waiting on a perfect cartridge.",
+      },
+      {
+        question: "Why does my moisturizer pill only at this house?",
+        answer:
+          "Mineral film and leftover cleanser residue change how lotions spread. Switch to a low-foam wash, rinse thoroughly, apply cream on damp skin, and simplify layers under SPF until pilling stops.",
+      },
+      {
+        question: "Is distilled water better for washing my face?",
+        answer:
+          "Some people splash a final rinse with bottled or distilled water when traveling. At home, a gentler cleanser and quick seal usually beat buying jugs for every wash — unless you enjoy the ritual and your skin clearly prefers it.",
       },
     ],
   },
@@ -130,29 +199,91 @@ export const situationGuides: Guide[] = [
       "A lighter morning and night routine for humid climates — gel textures, smart SPF, and how to keep actives without feeling coated.",
     eyebrow: "By situation",
     intro:
-      "Humidity can make rich creams feel like a mask and sunscreen pill on sweat. The fix is lighter textures and the same order — not skipping moisturizer entirely. Build the stack in the [routine builder](/tools/routine-builder), and keep SPF every morning even when the sky looks soft.",
+      "Sticky air changes how products sit, not whether skin still needs water and a seal. In humidity, rich creams can feel like cling wrap, SPF can pill along sweat lines, and oil can pool in the T-zone while cheeks still feel oddly tight. GlowGuide’s humid-weather plan keeps the same AM/PM order — cleanse, treat, moisturize, SPF — and swaps textures so you do not quit moisturizer or sunscreen. Build the stack in the [routine builder](/tools/routine-builder). For destination trips that jump between sticky outdoors and hotel AC, pair this page with [skincare routine for travel](/guides/skincare-routine-for-travel).",
     sections: [
       {
-        heading: "Morning in humidity",
+        heading: "What humidity changes (and what it does not)",
         paragraphs: [
-          `Gel or foaming cleanser if you wake oily — CeraVe Foaming Facial Cleanser ([Amazon](${CERAVE_FOAMING})) — or rinse only if you are dry-dehydrated.`,
-          `Thin serum if you use one (niacinamide is a common humid-climate pick): The Ordinary Niacinamide 10% + Zinc 1% ([Amazon](${TO_NIACINAMIDE})).`,
-          `Light lotion moisturizer — CeraVe PM ([Amazon](${CERAVE_PM})) — then a non-greasy SPF such as Supergoop Unseen ([Supergoop](${UNSEEN}); [Amazon](${UNSEEN_AMZ})).`,
+          "High ambient moisture slows how fast water evaporates from the skin surface, so heavy occlusives feel greasier sooner. That does not mean the skin’s lipids are “done” for the day — many people still get dehydrated under sweat and frequent blotting.",
+          "Humidity also does not equal UV protection. Hazy or cloudy humid days still warrant morning SPF, especially near water, reflective pavement, or long outdoor commutes.",
+          "Expect more product transfer onto phone screens, mask fabric, and pillowcases. That is a texture and layering problem more often than a reason to strip the face with a second harsh wash at noon.",
         ],
       },
       {
-        heading: "Night in humidity",
+        heading: "Morning stack that survives sweat",
         paragraphs: [
-          "Double cleanse only if sunscreen or makeup remains. Otherwise one gentle cleanse is enough.",
-          `Congestion-prone? A few nights of leave-on BHA can help — Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA})) — not a daily scrub.`,
-          "Keep moisturizer. Skipping it often increases oil rebound. Use a lighter lotion and save heavy balms for AC rooms.",
+          `If you wake shiny, a gel or foaming cleanse can reset overnight oil — CeraVe Foaming Facial Cleanser ([Amazon](${CERAVE_FOAMING})). If you wake tight despite humid air, rinse with water or use a cream cleanser instead; humidity and dehydration can coexist.`,
+          `Keep treatments thin. Niacinamide is a common humid-climate pick for oil feel and uneven tone: The Ordinary Niacinamide 10% + Zinc 1% ([Amazon](${TO_NIACINAMIDE})). Use a pea-sized amount; more serum under SPF is a classic pilling setup.`,
+          `Seal with a light lotion — CeraVe PM ([Amazon](${CERAVE_PM})) — then a non-greasy SPF such as Supergoop Unseen ([Supergoop](${UNSEEN}); [Amazon](${UNSEEN_AMZ})). Wait a minute between lotion and SPF if you usually get white rolls along the jaw.`,
+          "Blot midday with a tissue or blotting paper if needed. Reapply SPF after heavy swimming or towel drying — blotting alone is not a full sunscreen refresh.",
         ],
       },
       {
-        heading: "What to pause",
+        heading: "Night: clean enough without stripping",
         paragraphs: [
-          "Thick face oils under humid daytime heat.",
-          "Stacking AHA, BHA, and retinoid in the same week while you are also sweating in SPF — introduce one active lane at a time.",
+          "Double cleanse only when sunscreen, insect repellent, or makeup remains. On bare-skin days, one gentle cleanse is enough and often kinder when you already washed after workouts.",
+          `Congestion along the nose and chin responds better to a few nights of leave-on BHA than to daily scrubs — Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA})). Start two to three nights a week while humidity and sweat are high.`,
+          "Keep a moisturizer. Skipping cream “because it is muggy” often pushes oil production up the next day. Use a lotion outdoors and save richer balms for air-conditioned hotel rooms or flights.",
+          "If you use a retinoid, keep frequency steady rather than adding an acid the same night you also sweat through SPF all day. One active lane at a time is the humid-weather rule.",
+        ],
+      },
+      {
+        heading: "Humid-weather texture swap table",
+        paragraphs: [
+          "Use this as a shopping and packing guide when summer air or tropical travel makes your winter cream feel wrong. Price bands are typical drugstore or specialty ranges — check live listings the day you buy.",
+        ],
+        table: {
+          caption:
+            "Texture swaps for sticky climates. Keep order the same; change feel.",
+          headers: ["Step", "Often too heavy", "Lighter swap", "Watch-out"],
+          rows: [
+            [
+              "Cleanser",
+              "Rich cream wash every morning",
+              "Foam/gel if oily; rinse-only if dry-dehydrated",
+              "Do not scrub to “erase” humidity",
+            ],
+            [
+              "Serum",
+              "Multiple silicone-heavy layers",
+              "One thin water-based serum",
+              "Extra layers pill under SPF",
+            ],
+            [
+              "Moisturizer",
+              "Thick balm or face oil AM",
+              "Light lotion (e.g. CeraVe PM)",
+              "Skipping moisture can rebound oil",
+            ],
+            [
+              "SPF",
+              "Greasy cream SPF under makeup",
+              "Unseen-style fluid or other non-greasy SPF 30+",
+              "Reapply after swimming / towel dry",
+            ],
+            [
+              "Night active",
+              "AHA + BHA + retinoid same week",
+              "BHA a few nights or retinoid — pick one lane",
+              "Sweat + stacked peels = sting",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "AC rooms, workouts, and combo zones",
+        paragraphs: [
+          "Air conditioning can dry the surface even when the outdoor forecast says 90% humidity. Pack a slightly richer night cream for hotel AC and still wear light lotion outside — see travel notes in [skincare routine for travel](/guides/skincare-routine-for-travel).",
+          "Post-workout: rinse sweat promptly when you can. Salt and fabric friction on damp skin mimic “maskne” along the hairline and jaw — related reading in [scarf and mask irritation](/guides/scarf-and-mask-irritation).",
+          "Combination skin often needs two moisturizers in humid months: lotion on the T-zone, a touch more cream on cheeks. That is zoning, not a ten-step routine. More T-zone tactics: [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone).",
+        ],
+      },
+      {
+        heading: "What to pause until the weather breaks",
+        paragraphs: [
+          "Thick face oils under daytime heat, occlusive sleeping masks every night, and multi-acid kits marketed for “summer glass skin.”",
+          "Physical scrubs on already sweaty, inflamed follicles. Leave-on BHA or a known retinoid schedule beats sanding the face after a humid commute.",
+          "Brand-new strong actives you have never patch-tested — sticky vacations are a poor lab for first-time peels.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -197,17 +328,27 @@ export const situationGuides: Guide[] = [
       {
         question: "Can I skip moisturizer in humidity?",
         answer:
-          "Most people should not. Use a lighter lotion. Skipping often increases oil and barrier stress.",
+          "Most people should not. Switch to a lighter lotion instead. Skipping often increases oil rebound and leaves the barrier less resilient under sweat and SPF.",
       },
       {
         question: "Does humidity replace drinking water for skin?",
         answer:
-          "No. Humidity changes how products feel; it does not replace barrier care or SPF.",
+          "No. Outdoor moisture changes how products feel on contact. It does not replace leave-on moisturizers, a steady diet and fluids you already need, or morning SPF.",
       },
       {
         question: "Why does my sunscreen pill when I sweat?",
         answer:
-          "Heavy cream under SPF, or too many layered silicones, often pills. Simplify to serum → light lotion → SPF.",
+          "Heavy cream under SPF, too many silicone layers, or applying SPF before lotion sets are common causes. Simplify to one thin serum → light lotion → SPF, and give each step a short set time.",
+      },
+      {
+        question: "Should I wash my face after every workout?",
+        answer:
+          "Rinse sweat when you can, especially along the hairline and jaw. Use a gentle cleanser once; avoid stacking foaming washes all day or you may chase oil with more oil.",
+      },
+      {
+        question: "Is gel moisturizer enough at night in the tropics?",
+        answer:
+          "Often yes outdoors. If you sleep in strong AC and wake tight, add a creamier night seal in the room and keep the gel or lotion for daytime heat.",
       },
     ],
   },
@@ -218,29 +359,91 @@ export const situationGuides: Guide[] = [
       "Indoor heating dries skin fast — humidifier tips, richer night cream, and a short routine that stops the tight-awake cycle.",
     eyebrow: "By situation",
     intro:
-      "Radiators and forced air pull water from skin overnight — including the dry, itchy feel many people blame on “winter skin.” If you wake tight in a heated apartment, fix the room and the last step of your routine before you buy another acid. Pair with [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin) and [winter skin barrier repair](/guides/winter-skin-barrier-repair) when stinging has already started. Zone problems that show up in the same season: [chapped lips](/guides/how-to-heal-chapped-lips-in-winter), [cracked hands](/guides/cracked-dry-hands-in-winter), [flaky skin around the nose](/guides/flaky-skin-around-the-nose), and [windburn and red cheeks](/guides/windburn-and-red-cheeks).",
+      "Forced air and radiators drop indoor humidity while you sleep, so water leaves the outer skin faster than a thin daytime lotion can replace. That tight, itchy “winter skin” feeling is often an apartment problem as much as a weather problem. GlowGuide’s order of operations: fix airflow and bedroom moisture, then seal at night with cream — buy another acid last. Pair with [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin) and [winter skin barrier repair](/guides/winter-skin-barrier-repair) when sting has already started. Same-season zone guides: [chapped lips](/guides/how-to-heal-chapped-lips-in-winter), [cracked hands](/guides/cracked-dry-hands-in-winter), [flaky skin around the nose](/guides/flaky-skin-around-the-nose), and [windburn and red cheeks](/guides/windburn-and-red-cheeks).",
     sections: [
       {
-        heading: "Fix the air, then the cream",
+        heading: "Why heated rooms wake you up tight",
         paragraphs: [
-          "A cool-mist humidifier in the bedroom (clean it often) raises overnight comfort more than a fifth serum.",
-          "Aim the vent away from your pillow if you can. Direct heat on the face overnight is a tightness machine.",
-          "Keep showers lukewarm. Hot water plus dry air strips the barrier twice.",
+          "Warm air holds more moisture in absolute terms outdoors, but heated indoor air in winter is often very dry relative to skin. Overnight, that gradient pulls water from the face, lips, and hands — especially if a vent blows across the pillow.",
+          "Hot showers before bed feel comforting and then accelerate the same loss once you step into dry air. Lukewarm water and a shorter face wash leave more of your own lipids in place for cream to lock down.",
+          "Static cling on hair, cracked knuckles, and nose-crease flakes are sibling symptoms. Treat the room and the leave-on seal together instead of rotating serums every week.",
         ],
       },
       {
-        heading: "Night routine for heated rooms",
+        heading: "Room fixes that beat a fifth serum",
         paragraphs: [
-          `Gentle cleanse: CeraVe Hydrating ([Amazon](${CERAVE_HYDRATING})) or Vanicream ([Amazon](${VANICREAM})).`,
-          `Hydrating serum on damp skin ([HA serum on Amazon](${TO_HA})), then a richer cream — CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})).`,
-          `Optional occlusive finish on the driest patches: squalane ([Amazon](${TO_SQUALANE})) after cream, not under daytime SPF.`,
-          "Pause retinoids and acids until tightness fades, then rebuild with the [routine builder](/tools/routine-builder).",
+          "Place a cool-mist humidifier in the bedroom and clean it on the manufacturer’s schedule. A dirty tank trades dryness for musty air and irritated airways — that is not a skincare win.",
+          "Redirect vents away from the bed when the building allows. A thin scarf or breathable layer between face and wool blankets also cuts overnight friction — see [scarf and mask irritation](/guides/scarf-and-mask-irritation) if cheeks look rubbed raw.",
+          "Crack a window briefly when outdoor air quality and safety allow, or use plants only as décor — they are not a substitute for measured humidity and cream.",
+          "If tap water is also mineral-heavy, rinse habits from [skincare for hard water](/guides/skincare-for-hard-water) stack with dry-air sealing; humidifiers still do not soften the tap.",
         ],
       },
       {
-        heading: "Morning still needs SPF",
+        heading: "Night routine built for radiators",
         paragraphs: [
-          `Even at a desk by a window: lotion + SPF. EltaMD UV Clear ([Amazon](${ELTAMD}); [Dermstore](${ELTAMD_DERM})) or CeraVe mineral if you prefer that texture ([Amazon](${CERAVE_MINERAL})).`,
+          `Cleanse gently: CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) or Vanicream Gentle Facial Cleanser ([Amazon](${VANICREAM})). Skip foaming “squeaky” washes on heater nights.`,
+          `On damp skin, press in The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([Amazon](${TO_HA})), then seal with CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})). The cream is doing the overnight work; the serum only helps if the room and cream follow.`,
+          `Driest patches (nose wings, cheeks): a thin layer of The Ordinary 100% Plant-Derived Squalane ([Amazon](${TO_SQUALANE})) after cream. Keep occlusives off the morning SPF sandwich unless you know your formula plays nice.`,
+          "Park retinoids and leave-on acids until tightness and sting fade for several days. Rebuild order in the [routine builder](/tools/routine-builder) instead of jumping back to every active at once.",
+        ],
+      },
+      {
+        heading: "Heated-apartment overnight checklist",
+        paragraphs: [
+          "Use this table as a Sunday reset when the heat kicks on. Adjust frequency down if anything stings — dry air makes actives feel stronger, not weaker.",
+        ],
+        table: {
+          caption:
+            "Bedroom and routine checklist for dry heated apartments.",
+          headers: ["Focus", "Do this", "Skip this", "Why it matters"],
+          rows: [
+            [
+              "Air",
+              "Clean cool-mist humidifier near bed",
+              "Running a filthy tank for weeks",
+              "Moisture without moldy mist",
+            ],
+            [
+              "Vent",
+              "Aim heat away from pillow",
+              "Face in the direct blast all night",
+              "Cuts overnight water loss",
+            ],
+            [
+              "Cleanse",
+              "Lukewarm, low-foam, short",
+              "Hot shower + foaming scrub",
+              "Heat + dry air strips twice",
+            ],
+            [
+              "Seal",
+              "HA on damp skin + rich cream",
+              "Thin gel only, then sleep",
+              "Leave-on lipids lock water in",
+            ],
+            [
+              "Actives",
+              "Pause until face feels calm",
+              "New peel “for dull winter skin”",
+              "Sting reads as dryness; peels worsen it",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Morning still needs lotion and SPF",
+        paragraphs: [
+          `Desk days by a window still count. Use a lotion you will finish, then SPF — EltaMD UV Clear ([Amazon](${ELTAMD}); [Dermstore](${ELTAMD_DERM})) or CeraVe Hydrating Mineral sunscreen if you prefer that texture ([Amazon](${CERAVE_MINERAL})).`,
+          "Reapply cream to hands after every wash; kitchen and bathroom soap cycles undo overnight healing on knuckles — details in [cracked dry hands in winter](/guides/cracked-dry-hands-in-winter).",
+          "Lip edges and nose creases often flake first in heated rooms. Seal those micro-zones at night and keep flavored lip balms from becoming a lick-and-sting loop — [how to heal chapped lips in winter](/guides/how-to-heal-chapped-lips-in-winter) and [flaky skin around the nose](/guides/flaky-skin-around-the-nose).",
+        ],
+      },
+      {
+        heading: "When dryness is not “just the heater”",
+        paragraphs: [
+          "Sudden swelling, oozing, fever, or a rash that spreads past typical dry patches needs clinical care.",
+          "If humidifier plus cream for two weeks still leaves you raw, you may have dermatitis that needs a clinician’s plan — not a cart of new actives.",
+          "GlowGuide pages are routine and shopping education. They are not a diagnosis or a prescription.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -300,17 +503,27 @@ export const situationGuides: Guide[] = [
       {
         question: "What humidity level should I aim for?",
         answer:
-          "Many people feel better around the mid-range indoor humidity your comfort and local guidelines allow — clean the unit so you are not trading dryness for musty air.",
+          "Many people feel better in a mid-range indoor humidity that stays comfortable without condensation on windows. Follow local guidance for your climate, and clean the unit so you are not trading dryness for musty air.",
       },
       {
         question: "Is petroleum jelly okay on dry patches?",
         answer:
-          "As a short-term occlusive on intact skin at night, yes for many people. Keep it off active dermatitis you have not had checked, and off the daytime SPF sandwich.",
+          "As a short-term occlusive on intact skin at night, yes for many people. Keep it off unchecked weeping rashes and off the daytime SPF sandwich unless you already know the combo does not pill.",
       },
       {
         question: "Why do I still flake with a humidifier?",
         answer:
-          "You may still need a richer leave-on cream, a gentler cleanse, or a pause on actives. Humidifiers help air; they do not replace moisturizer. For face flakes around the nose, see [flaky skin around the nose](/guides/flaky-skin-around-the-nose).",
+          "Air moisture helps; it does not replace a richer leave-on cream, a gentler cleanse, or a pause on actives. Nose-crease flakes have their own pattern — see [flaky skin around the nose](/guides/flaky-skin-around-the-nose).",
+      },
+      {
+        question: "Should I run the humidifier all day?",
+        answer:
+          "Bedroom overnight use is the highest-yield habit for face tightness. Daytime use can help if the apartment stays desert-dry, as long as you clean the tank and watch for window condensation or musty smells.",
+      },
+      {
+        question: "Can I keep my retinoid while the heat is on?",
+        answer:
+          "If the face already stings or flakes, pause until nights feel calm, then return slowly. If you are fully comfortable, many people keep a reduced frequency rather than stopping forever — listen to tightness, not the calendar.",
       },
     ],
   },
@@ -321,38 +534,93 @@ export const situationGuides: Guide[] = [
       "A mini travel skincare routine that survives TSA and hotel water — cleanser, moisturizer, SPF, and one active max.",
     eyebrow: "By situation",
     intro:
-      "Travel routines fail when you pack your whole shelf. Take a cleanse, moisturize, SPF core, plus at most one active you already tolerate. Rebuild order anytime in the [routine builder](/tools/routine-builder), and log open minis in the [expiry checker](/tools/expiry-checker) — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last) for sealed travel backups. This page also covers the first day after a long flight.",
+      "Travel skincare fails when the suitcase becomes a second bathroom shelf. GlowGuide’s rule: pack a cleanse–moisturize–SPF core, add at most one active you already tolerate, and plan the flight and first hotel night as their own mini routines. Rebuild order anytime in the [routine builder](/tools/routine-builder). Log open minis in the [expiry checker](/tools/expiry-checker), and read [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last) before you rely on sealed backups that have sat in a drawer for years.",
     sections: [
       {
-        heading: "The carry-on core",
+        heading: "Packing list that fits a quart bag",
         paragraphs: [
-          `Cleanser mini or solid: CeraVe Hydrating ([Amazon](${CERAVE_HYDRATING})) or Vanicream ([Amazon](${VANICREAM})).`,
-          `Moisturizer you finish: CeraVe PM ([Amazon](${CERAVE_PM})) for lighter bags, cream if you run dry.`,
-          `SPF every morning of the trip — Unseen ([Supergoop](${UNSEEN}); [Amazon](${UNSEEN_AMZ})) or EltaMD ([Amazon](${ELTAMD})).`,
-          "One active max (retinoid or acid), not both. Hotel stress is a bad time to stack new peels.",
+          `Cleanser mini or solid bar backup: CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) or Vanicream Gentle Facial Cleanser ([Amazon](${VANICREAM})). Solids dodge liquid limits; cream cleansers still need labeled bottles under 100 ml / 3.4 oz in carry-on.`,
+          `Moisturizer you will actually finish: CeraVe PM ([Amazon](${CERAVE_PM})) for lighter climates and oily skin, or CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) when cabins, mountains, or heaters run dry.`,
+          `SPF every morning of the trip — Supergoop Unseen ([Supergoop](${UNSEEN}); [Amazon](${UNSEEN_AMZ})) or EltaMD UV Clear ([Amazon](${ELTAMD}); [Dermstore](${ELTAMD_DERM})). Pack enough for reapplication on outdoor days; a postage-stamp smear is not a beach day.`,
+          "One active max — retinoid or acid, not both — and only if your skin already knows it. Hotel sinks are a bad place to debut a peel.",
+          "Optional: lip balm, a pea-sized balm for raw nose-bridge mask rub, and adhesive bandage strips for leaking bottles. Skip the ten sheet masks you will not open.",
         ],
       },
       {
-        heading: "TSA and hotel tips",
+        heading: "Carry-on packing matrix",
         paragraphs: [
-          "Decant into clear bottles under 100 ml / 3.4 oz for carry-on liquids. Label them so security and you can tell SPF from lotion.",
-          "Hard hotel water? Keep cleanse short and moisturize on damp skin — see [skincare for hard water](/guides/skincare-for-hard-water).",
-          "Skip sharing jars. Travel pots pick up sink-edge bacteria fast.",
+          "Use this table while you pack, not at the security bin. Label every decant so you do not put SPF on as night cream in a dark hotel bathroom.",
+        ],
+        table: {
+          caption:
+            "Travel kit by bag type. Adjust volumes to current TSA and airline rules where you fly.",
+          headers: ["Item", "Carry-on", "Checked", "Notes"],
+          rows: [
+            [
+              "Cleanser",
+              "≤100 ml labeled bottle or solid",
+              "Full size OK",
+              "Solid bars skip liquid limits",
+            ],
+            [
+              "Moisturizer",
+              "Mini lotion or cream",
+              "Backup tub",
+              "Match climate: lotion vs cream",
+            ],
+            [
+              "SPF",
+              "Must-have in liquids bag",
+              "Extra bottle",
+              "Keep one on you for outdoor days",
+            ],
+            [
+              "Retinoid / acid",
+              "One known active only",
+              "Optional backup",
+              "Cap tight; bag against leaks",
+            ],
+            [
+              "Devices / multi-acids",
+              "Leave home",
+              "Usually leave home",
+              "Poor ROI for short trips",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "In the air: cabin dryness without a sheet-mask show",
+        paragraphs: [
+          "Cabin air is low humidity. Drink water as you normally would on a long day, and avoid blasting the overhead vent directly onto damp, freshly moisturized skin for hours.",
+          "Before boarding, apply moisturizer and SPF as usual if you will have a daytime flight with window light. A thin cream on damp hands and cheeks beats a dripping sheet mask in a middle seat — optional masks are entertainment, not a requirement.",
+          "Skip retinoids and acids the night before a red-eye if your skin is already reactive. Friction from recycled air, masks, and dry vents is enough stress for one day — related comfort tips in [scarf and mask irritation](/guides/scarf-and-mask-irritation).",
+          "Keep products capped. Pressure changes coax leaks; double-bag anything with a pump or dropper.",
         ],
       },
       {
-        heading: "What to leave at home",
+        heading: "Hotel water, AC, and the first 24 hours",
         paragraphs: [
-          "Multi-acid kits, sheet-mask hauls you will not finish, and brand-new retinoids you have never patch-tested.",
-          "Devices that need perfect water quality or long charge times.",
+          "Hard hotel water makes foaming cleansers feel squeaky. Keep contact short and moisturize on damp skin — full playbook in [skincare for hard water](/guides/skincare-for-hard-water).",
+          "Hotel AC can mimic a dry heated apartment overnight even in a humid city. Use cream at night and a lighter lotion outside if the destination is sticky — see [skincare routine for humid weather](/guides/skincare-routine-for-humid-weather) and [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments).",
+          "Right after a long flight: gentle cleanse, hydrating serum only if you already use one, then cream. Wait until the next morning — or until skin feels normal — before restarting retinoids or leave-on exfoliants.",
+          "Do not share jars with travel companions. Sink-edge travel pots pick up bacteria fast; pump or squeeze bottles travel cleaner.",
         ],
       },
       {
-        heading: "Right after a long flight",
+        heading: "Climate switches and delayed breakouts",
         paragraphs: [
-          "Cabin air is dry. After landing, prioritize water and a bland moisturizer seal — not a peel or a new acid the same night.",
-          "Cleanse gently, apply a hydrating serum if you already use one, then a cream. Wait until the next morning (or until skin feels normal) before restarting retinoids or leave-on exfoliants.",
-          "If breakouts show up two to four days later, treat them like normal congestion: keep SPF, skip stacking new actives, and see the [acne skincare routine](/guides/acne-skincare-routine) if painful cysts appear.",
+          "Flying dry-cabin → tropical humidity or desert heat in one day is a texture problem. Pack both a lotion and a small cream if your itinerary swings wildly, and switch by room climate rather than by mood.",
+          "Breakouts two to four days after landing are often delayed congestion from sweat, new pillowcases, and interrupted routines — not proof you “need” a new acid. Keep SPF, return to your known cleanse-and-moisturize baseline, and see the [acne skincare routine](/guides/acne-skincare-routine) if painful cysts appear.",
+          "Sunscreen bought abroad may look unfamiliar; check expiry and how long opened bottles last in [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before finishing a mystery tube.",
+        ],
+      },
+      {
+        heading: "What stays home",
+        paragraphs: [
+          "Multi-acid kits, LED masks that need perfect charge timing, and brand-new retinoids you have never patch-tested.",
+          "Full fragrance wardrobes of essences you will not finish. Travel is for repeating what already works.",
+          "Anything you would mourn if security confiscated it — keep irreplaceable full sizes at home and travel with replacements you can repurchase.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -391,17 +659,32 @@ export const situationGuides: Guide[] = [
       {
         question: "Can I bring retinoid on a plane?",
         answer:
-          "Yes in your liquids bag if the bottle is under the carry-on limit, or in checked luggage. Keep the cap tight — cabin pressure can coax leaks.",
+          "Yes in your liquids bag if the bottle is under the carry-on limit, or in checked luggage. Keep the cap tight and bagged — cabin pressure can coax leaks onto clothes.",
       },
       {
         question: "Should I use sheet masks on every flight?",
         answer:
-          "Optional. A cream on damp skin usually travels better than a dripping mask in a middle seat.",
+          "Optional. A cream on damp skin usually travels better than a dripping mask in a middle seat. If you enjoy the ritual, choose a well-sealed sheet and dispose of it before landing chaos.",
       },
       {
         question: "How many products do I really need?",
         answer:
-          "Three to five: cleanse, moisturize, SPF, optional active, optional lip balm. Everything else is optional weight.",
+          "Three to five: cleanse, moisturize, SPF, optional known active, optional lip balm. Everything else is optional weight and decision fatigue.",
+      },
+      {
+        question: "Should I use actives the night I land?",
+        answer:
+          "Usually wait. Prioritize gentle cleanse and a bland moisturizer seal after long flights. Restart retinoids or acids the next day if skin feels normal.",
+      },
+      {
+        question: "What if hotel water feels terrible?",
+        answer:
+          "Shorten cleanser contact, rinse lukewarm, and moisturize on damp skin. A micellar first pass plus rinse can help some travelers — details in [skincare for hard water](/guides/skincare-for-hard-water).",
+      },
+      {
+        question: "Do I need separate day and night moisturizers to travel?",
+        answer:
+          "Not always. One cream can cover both if you run dry. Pack a lotion plus cream only when your itinerary swings between humid outdoors and blasting hotel AC.",
       },
     ],
   },
@@ -412,30 +695,92 @@ export const situationGuides: Guide[] = [
       "How to calm winter scarf friction and mask rub — fabric tips, barrier-first skincare, and when to pause actives.",
     eyebrow: "By situation",
     intro:
-      "Wool scarves and tight masks rub the same zones every day — chin, cheeks, nose bridge. Friction plus cold air looks like acne or allergy when it is often irritant dermatitis. Soften fabric contact, simplify leave-ons, and repair the barrier. See also [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin) and [winter barrier repair](/guides/winter-skin-barrier-repair).",
+      "Wool scarves, knit gaiters, and snug masks drag across the same few centimeters of skin every commute — chin, cheeks, nose bridge, and behind the ears. Friction plus trapped warm air can look like acne or an allergy when the main driver is irritant dermatitis from rub and heat. GlowGuide’s fix starts with fabric and fit, then a short fragrance-free leave-on plan until sting fades. Neighboring calm-down reads: [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin), [winter skin barrier repair](/guides/winter-skin-barrier-repair), and [windburn and red cheeks](/guides/windburn-and-red-cheeks) when cold wind is also in the mix.",
     sections: [
       {
-        heading: "Fabric fixes that matter",
+        heading: "Friction vs breakouts vs allergy — quick sorting",
         paragraphs: [
-          "Wear a soft cotton or silk layer against skin under wool scarves.",
-          "Wash new masks and scarf liners before the first wear. Sizing dye and starch irritate as much as friction.",
-          "Loosen ear loops or switch to head-tie styles if the nose bridge is raw.",
+          "Friction irritation is often a band or patch that matches where fabric sits: nose-bridge crease from a mask, jawline from a scarf knot, cheek where wool scratches. It stings, looks red, and may flake. Picking makes it last longer.",
+          "True comedones along a friction line can still happen — trapped sweat and oil under fabric play a role. Those need your known acne tools after the surface calms, not a scrub on day one. See [acne skincare routine](/guides/acne-skincare-routine) once sting is gone.",
+          "Allergic contact patterns may itch intensely, spread past the fabric edge, or show up after a new detergent or mask brand. Spreading rash, swelling of lips or eyes, or breathing trouble is urgent care — not a moisturizer swap.",
         ],
       },
       {
-        heading: "Skincare while the zone heals",
+        heading: "Fabric and fit changes that actually help",
         paragraphs: [
-          `Fragrance-free cleanse: Vanicream ([Amazon](${VANICREAM})) or CeraVe Hydrating ([Amazon](${CERAVE_HYDRATING})).`,
-          `Barrier cream on the rub zones — CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) or Toleriane-style moisturizer ([Amazon](${LRP_TOLERIANE})).`,
-          "Pause retinoids, acids, and benzoyl peroxide on the rubbed areas until sting fades.",
-          "SPF on exposed skin when outdoors — mineral formulas are often more comfortable on compromised spots ([CeraVe mineral SPF](${CERAVE_MINERAL})).",
+          "Put a soft cotton or silk layer against skin under wool scarves and scratchy knit neck gaiters. The outer wool can stay for warmth; the liner takes the rub.",
+          "Wash new masks and scarf liners before first wear. Sizing dye, starch, and warehouse dust irritate as much as friction for some people. Use a fragrance-free detergent if you already react to perfume in laundry.",
+          "Loosen ear loops, try a head-tie or adjustable mask, or add soft loop covers if the nose bridge and ears are raw. A mask that digs in will keep reopening the same line no matter which cream you buy.",
+          "Swap damp masks and sweaty scarf liners during long days. Wet fabric plus salt from sweat is a ready-made irritant pack on the jaw.",
+        ],
+      },
+      {
+        heading: "Skincare while the rub zone heals",
+        paragraphs: [
+          `Fragrance-free cleanse only: Vanicream Gentle Facial Cleanser ([Amazon](${VANICREAM})) or CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})). Keep water lukewarm and contact short — you are removing sweat and SPF, not sanding the day off.`,
+          `Seal the rubbed map with CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) or a Toleriane-style moisturizer ([Amazon](${LRP_TOLERIANE})). Spot-treat the worst edges with La Roche-Posay Cicaplast Balm B5 ([Amazon](${LRP_CICAPLAST})) if you already tolerate it — it is a comfort balm, not a steroid.`,
+          "Pause retinoids, acids, and benzoyl peroxide on the rubbed areas until sting and rawness fade. You can often keep a gentle routine on untouched forehead or neck if those zones are quiet.",
+          `SPF on exposed skin outdoors — mineral textures are often more comfortable on compromised spots ([CeraVe Hydrating Mineral SPF](${CERAVE_MINERAL})). Let cream set before fabric goes back on so you do not wipe the seal straight onto the scarf.`,
+        ],
+      },
+      {
+        heading: "Rub-zone triage table",
+        paragraphs: [
+          "Match what you see to the first move. When two patterns overlap, treat sting and broken skin first, then congestion.",
+        ],
+        table: {
+          caption:
+            "Sorting scarf and mask skin issues. This is shopping and routine guidance, not a diagnosis.",
+          headers: ["What you see", "Likely driver", "First move", "Avoid for now"],
+          rows: [
+            [
+              "Red band matching fabric edge",
+              "Friction / heat",
+              "Softer liner + cream seal",
+              "Acids, scrubs, new fragrance",
+            ],
+            [
+              "Stinging nose bridge",
+              "Mask pressure",
+              "Adjust fit; balm on intact skin",
+              "Retinoid on the crease",
+            ],
+            [
+              "True blackheads / whiteheads on jaw",
+              "Congestion under fabric",
+              "Calm surface, then known acne plan",
+              "Picking under the mask",
+            ],
+            [
+              "Itchy spread past fabric line",
+              "Possible contact allergy",
+              "Stop new fabric/detergent; seek care if severe",
+              "Layering more actives",
+            ],
+            [
+              "Honey crust, fever, rapid spread",
+              "Needs clinical exam",
+              "See a clinician",
+              "Home peeling kits",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Commute habits and makeup under fabric",
+        paragraphs: [
+          "Apply moisturizer and let it set before the scarf or mask goes on. Sliding fabric across wet cream just moves product into the knit and leaves the face half-sealed.",
+          "Heavy foundation under daily masks often increases both friction and clogged feel. If you need coverage, keep it light on the rub zones or use a mineral SPF that already evens tone slightly.",
+          "Hydrocolloid patches can shield a single spot under a mask for some people. Skip them when the whole zone is open, weeping, or infected-looking.",
+          "Outdoor cold plus indoor heat makes the same cheeks flake — coordinate with [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments) and [flaky skin around the nose](/guides/flaky-skin-around-the-nose) when the crease keeps cracking.",
         ],
       },
       {
         heading: "When to get help",
         paragraphs: [
-          "Spreading rash, honey-colored crust, fever, or pain that worsens needs clinical care — not another serum.",
-          "If “maskne” is true comedones along the friction line, return to your known acne routine after the barrier calms — see [acne skincare routine](/guides/acne-skincare-routine).",
+          "Spreading rash, honey-colored crust, fever, swelling of the face, or pain that worsens needs clinical care — not another serum.",
+          "Rosacea-prone flush that fabric keeps triggering deserves a gentler long-term plan — see [skincare routine for rosacea-prone skin](/guides/skincare-routine-for-rosacea-prone-skin) and a clinician when symptoms disrupt daily life.",
+          "GlowGuide is routine and product education for matching textures to friction problems. It is not a diagnosis or prescription.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -482,17 +827,27 @@ export const situationGuides: Guide[] = [
       {
         question: "Is scarf rash the same as acne?",
         answer:
-          "Not always. Friction and heat can look bumpy. If lesions are true comedones, treat acne after the barrier settles; if it is raw and stingy, prioritize repair first.",
+          "Not always. Friction and heat can look bumpy. If lesions are true comedones, treat acne after the surface settles; if the area is raw and stingy, prioritize fabric changes and repair first.",
       },
       {
         question: "Can I use acne patches under a mask?",
         answer:
-          "Hydrocolloid patches can reduce friction on a single spot for some people. Skip if the whole zone is open and weeping.",
+          "Hydrocolloid patches can reduce friction on a single spot for some people. Skip them if the whole zone is open, weeping, or looks infected.",
       },
       {
         question: "Should I exfoliate the rubbed area?",
         answer:
-          "No while it stings. Exfoliation on friction dermatitis usually worsens it.",
+          "No while it stings. Exfoliation on friction dermatitis usually worsens redness and delays healing.",
+      },
+      {
+        question: "Do I need a new scarf every winter?",
+        answer:
+          "Not if you add a soft washable liner against skin and wash liners regularly. Replace fabrics that stay scratchy, smell of detergent you react to, or never fully dry between wears.",
+      },
+      {
+        question: "Can I wear makeup with mask irritation?",
+        answer:
+          "Keep coverage light or skip it on raw zones until sting fades. Heavy base under daily fabric often increases both rub and clogged feel.",
       },
     ],
   },

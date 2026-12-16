@@ -779,6 +779,512 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       publisher: "American Academy of Dermatology",
     },
   ],
+
+  "rough-elbows-and-knees": [
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Lactic acid as a moisturizer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/8647995/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "perioral-dermatitis-routine": [
+    {
+      title: "Perioral dermatitis",
+      url: "https://www.aad.org/public/diseases/a-z/perioral-dermatitis",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "how-to-get-rid-of-milia": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "The versatility of azelaic acid in dermatology",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32730109/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "ingrown-hairs-and-razor-bumps": [
+    {
+      title: "How to shave",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-shave",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "body-and-back-acne-routine": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to treat different types of acne",
+      url: "https://www.aad.org/public/diseases/acne/diy/types-breakouts",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Topical benzoyl peroxide for acne",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32175593/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "keratosis-pilaris-routine": [
+    {
+      title: "Keratosis pilaris: Overview",
+      url: "https://www.aad.org/public/diseases/a-z/keratosis-pilaris-overview",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Keratosis pilaris: Diagnosis and treatment",
+      url: "https://www.aad.org/public/diseases/a-z/keratosis-pilaris-treatment",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Lactic acid as a moisturizer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/8647995/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "skincare-routine-in-your-40s": [
+    {
+      title: "How to create an anti-aging skin care plan",
+      url: "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/reduce-premature-aging-skin",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "skincare-routine-in-your-50s": [
+    {
+      title: "How to create an anti-aging skin care plan",
+      url: "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/reduce-premature-aging-skin",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+  ],
+
+  "teen-skincare-routine": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to treat different types of acne",
+      url: "https://www.aad.org/public/diseases/acne/diy/types-breakouts",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "skincare-routine-for-men": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to shave",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-shave",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "pregnancy-safe-skincare-routine": [
+    {
+      title: "Pregnancy: How to care for your skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "skincare-routine-for-humid-weather": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to control oily skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "skincare-routine-for-travel": [
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "scarf-and-mask-irritation": [
+    {
+      title: "How to prevent and treat maskne",
+      url: "https://www.aad.org/public/everyday-care/skin-care-secrets/face/prevent-face-mask-skin-problems",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "skincare-for-dry-heated-apartments": [
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+  ],
+
+  "skincare-for-hard-water": [
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "how-long-does-hyaluronic-acid-serum-last": [
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "The Ordinary Hyaluronic Acid 2% + B5 — product page",
+      url: "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "how-long-does-face-oil-last": [
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "The Ordinary 100% Plant-Derived Squalane — product page",
+      url: "https://theordinary.com/en-us/100-plant-derived-squalane-100436.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "how-long-does-cleanser-last": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "how-long-does-moisturizer-last": [
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "how-long-does-exfoliating-acids-last": [
+    {
+      title: "Glycolic acid peel therapy — a current review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/24399880/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "how-long-does-eye-cream-last": [
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "how-long-does-retinol-last": [
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+    {
+      title: "The Ordinary Retinol 0.2% in Squalane — product page",
+      url: "https://theordinary.com/en-us/retinol-02-in-squalane-serum-100439.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "how-long-does-vitamin-c-serum-last": [
+    {
+      title:
+        "Topical Vitamin C and the Skin: Mechanisms of Action and Clinical Applications",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5605218/",
+      publisher: "PMC",
+    },
+    {
+      title: "The Ordinary Ascorbyl Glucoside Solution 12% — product page",
+      url: "https://theordinary.com/en-us/ascorbyl-glucoside-solution-12-vitamin-c-100405.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "best-skincare-products-2026-sensitive-skin": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "best-skincare-products-2026-acne-prone-skin": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Topical benzoyl peroxide for acne",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32175593/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "best-skincare-products-2026-combination-skin": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to control oily skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "best-skincare-products-2026-oily-skin": [
+    {
+      title: "How to control oily skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      publisher: "PubMed",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "best-skincare-products-2026-dry-skin": [
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+  ],
+
+  "canadian-skincare-brands": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "The Ordinary — brand site",
+      url: "https://theordinary.com/en-us/",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "best-drugstore-skincare-in-canada": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Dry skin relief tips",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "skincare-routine-under-50": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
 };
 
 export function getGuideSources(slug: string): GuideSource[] | undefined {

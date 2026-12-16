@@ -185,9 +185,9 @@ export const budgetGuides: Guide[] = [
     slug: "skincare-routine-under-50",
     title: "Skincare routine under $50",
     description:
-      "A four-step under-$50 routine with acne-prone, dry, oily, and sensitive variants — real drugstore products, honest budget math, links to the quiz and routine builder.",
+      "A full drugstore under-$50 routine with priced roles, AM/PM order, and acne-prone, dry, oily, and sensitive variants — real CeraVe and The Ordinary products, honest cart math.",
     eyebrow: "Budget",
-    intro: `Around $50 you can usually cover cleanser, one treatment, moisturizer, and a basic SPF if you stay at The Ordinary / CeraVe price tier. Use the [routine builder](/tools/routine-builder) for AM/PM order, the [routine cost calculator](/tools/routine-cost-calculator) to sanity-check the cart, and the [quiz](/quiz) for a matched profile. Tighter budget? Start with [skincare routine under $25](/guides/skincare-routine-under-25).`,
+    intro: `Fifty dollars is enough for a complete drugstore routine — cleanser, one treatment, moisturizer, and a basic SPF — if you stay in The Ordinary and CeraVe price band and resist prestige sunscreen. This GlowGuide page is the merged under-$50 / drugstore plan: priced roles first, then an AM/PM table, then skin-type swaps so you are not hunting a separate “drugstore routine” article. Dollar figures below are approximate US shelf or Amazon ranges as of Dec 2026 (CAD notes called out where Amazon.ca helps); always total your live cart. Use the [routine builder](/tools/routine-builder) for order, the [routine cost calculator](/tools/routine-cost-calculator) to sanity-check spend, and the [quiz](/quiz) for a matched profile. Tighter first paycheck? Start with [skincare routine under $25](/guides/skincare-routine-under-25) and add SPF next.`,
     quickPicks: [
       pick(
         "Cleanser",
@@ -222,49 +222,125 @@ export const budgetGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "The core under-$50 stack",
+        heading: "Priced roles: where the $50 should go",
         paragraphs: [
-          "Aim for four steps: cleanser → treatment → moisturizer → SPF. Skipping moisturizer to “save” usually backfires.",
-          `${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)}, ${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}, ${shopLine("CeraVe PM lotion", CERAVE_PM)}, and ${shopLine("CeraVe Hydrating Mineral SPF 30", CERAVE_MINERAL)} is a sample stack in the drugstore price band — check live totals before you buy.`,
-          "This is the drugstore under-$50 plan with skin-type variants — spend on sunscreen and one treatment, and keep cleanser and moisturizer simple.",
+          `Spend first on sunscreen and a moisturizer you will finish — skipping cream to “afford” a fifth serum usually means irritation and repurchase. Keep cleanser boring and pick one leave-on treatment, not three. The sample core stack is ${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)} + ${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} + ${shopLine("CeraVe PM lotion", CERAVE_PM)} + ${shopLine("CeraVe Hydrating Mineral SPF 30", CERAVE_MINERAL)}. On sale weeks that cart often lands near or under $50 before tax; on full-price weeks SPF is the item that blows the ceiling, so size-down SPF before you upgrade serum.`,
         ],
+        table: {
+          caption:
+            "Role-based budget map for a drugstore under-$50 routine. USD ballparks as of Dec 2026 — confirm live prices before you buy.",
+          headers: [
+            "Role",
+            "Job in the routine",
+            "Sample product",
+            "Approx. USD",
+            "Budget tip",
+          ],
+          rows: [
+            [
+              "Cleanser",
+              "Remove SPF, oil, and day’s buildup without stripping",
+              "CeraVe Hydrating or Foaming",
+              "$12–$16",
+              "Larger bottle = lower cost per wash",
+            ],
+            [
+              "Treatment",
+              "One leave-on goal (oil look, marks, or texture)",
+              "Ordinary Niacinamide 10% + Zinc 1%",
+              "$6–$8",
+              "Cheapest useful active for many faces",
+            ],
+            [
+              "Moisturizer",
+              "Seal water and buffer actives",
+              "CeraVe PM or Moisturizing Cream",
+              "$12–$18",
+              "Do not skip to “save” for a second serum",
+            ],
+            [
+              "SPF",
+              "Morning UV protection — non-negotiable",
+              "CeraVe Hydrating Mineral SPF 30",
+              "$12–$18",
+              "If over budget, keep drugstore mineral; skip prestige SPF",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "AM / PM order for the core stack",
+        paragraphs: [
+          "Thin to thick: cleanse, treatment, moisturizer, sunscreen last in the morning. At night, drop SPF and keep one treatment — niacinamide most nights is enough in month one. Retinol or BHA waits until the barrier feels boring.",
+        ],
+        table: {
+          caption:
+            "Sample under-$50 AM/PM using the core drugstore stack. Lower frequency if you sting, peel, or flush.",
+          headers: ["Step", "Morning", "Night", "Notes"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Water rinse or CeraVe Hydrating",
+              "CeraVe Hydrating or Foaming",
+              "Foam if oily; hydrating if dry/sensitive",
+            ],
+            [
+              "2. Treatment",
+              "Optional: Ordinary niacinamide",
+              "Ordinary niacinamide (most nights)",
+              "One active only in week one",
+            ],
+            [
+              "3. Moisturizer",
+              "CeraVe PM (light) or cream",
+              "CeraVe PM or Moisturizing Cream",
+              "Cream on dry cheeks; lotion if makeup follows",
+            ],
+            [
+              "4. SPF",
+              "CeraVe mineral SPF 30 (or other drugstore SPF 30+)",
+              "—",
+              "Every morning, including cloudy commute days",
+            ],
+          ],
+        },
       },
       {
         heading: "Acne-prone variant",
         paragraphs: [
-          `Swap the treatment to ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} a few nights a week, or ${shopLine("Azelaic Acid Suspension 10%", TO_AZE)} if marks and texture bother you more than clogged pores.`,
-          `Keep ${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)} and a light lotion (${shopLine("CeraVe PM", CERAVE_PM)}).`,
-          `Optional step-up later: Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA})) — often above a strict $50 total if you add it too early.`,
-          "Read more: [acne skincare routine](/guides/acne-skincare-routine), [best CeraVe for oily acne-prone skin](/guides/best-cerave-products-for-oily-acne-prone-skin).",
+          `Swap the nightly treatment to ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} a few nights a week, or ${shopLine("Azelaic Acid Suspension 10%", TO_AZE)} when flat marks and leftover bumps bother you more than clogged pores. Do not run BHA and azelaic at full strength on the same night in week one.`,
+          `Keep ${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)} and a light lotion (${shopLine("CeraVe PM", CERAVE_PM)}) so the acid has a buffer. Optional later step-up: Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA})) — that bottle alone can push a strict $50 total if you add it before SPF is covered.`,
+          "More depth: [acne skincare routine](/guides/acne-skincare-routine), [best CeraVe for oily acne-prone skin](/guides/best-cerave-products-for-oily-acne-prone-skin), [best The Ordinary for acne](/guides/best-the-ordinary-products-for-acne).",
         ],
       },
       {
         heading: "Dry skin variant",
         paragraphs: [
-          `${shopLine("CeraVe Hydrating Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)} → optional ${shopLine("Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} → ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} → mineral SPF.`,
-          `If you have room for one night treatment, ${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} a few nights a week (about CAD $25–$26 on Amazon.ca as of Dec 2026).`,
+          `${shopLine("CeraVe Hydrating Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)} → optional ${shopLine("Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} on damp skin → ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} → mineral SPF. The cream tub often replaces CeraVe PM entirely in winter.`,
+          `If the cart still has room after cleanser, cream, and SPF, ${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} a few nights a week is the drugstore night step-up (about CAD $25–$26 on Amazon.ca as of Dec 2026 — that CAD price can exceed a strict USD $50 plan if you also buy full-size SPF the same day, so sequence purchases).`,
           "See [dry skin routine](/guides/dry-skin-routine) and [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin).",
         ],
       },
       {
         heading: "Oily skin variant",
         paragraphs: [
-          `Foam cleanse → niacinamide → light lotion → mineral or fluid SPF. Avoid stacking BHA every night on day one.`,
-          "Depth: [oily skin routine](/guides/oily-skin-routine) and [niacinamide for oily skin](/guides/niacinamide-for-oily-skin-and-pores).",
+          "Foam cleanse → Ordinary niacinamide → light lotion → mineral or fluid drugstore SPF. The goal is oil control without stripping: squeaky-clean twice a day often means more shine by afternoon.",
+          "Avoid stacking BHA every night on day one. If pores are the main complaint, niacinamide first for two weeks, then add salicylic a few nights — not both at once. Depth: [oily skin routine](/guides/oily-skin-routine) and [niacinamide for oily skin](/guides/niacinamide-for-oily-skin-and-pores).",
         ],
       },
       {
         heading: "Sensitive skin variant",
         paragraphs: [
-          `${shopLine("Vanicream cleanser", VANICREAM)} or CeraVe Hydrating → no new acids → ${shopLine("Toleriane Double Repair", LRP_TOLERIANE)} or CeraVe cream → mineral SPF.`,
-          "Pause retinoids until the face feels calm for two weeks. More: [fragrance-free sensitive routine](/guides/fragrance-free-skincare-routine-for-sensitive-skin), [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin).",
+          `${shopLine("Vanicream cleanser", VANICREAM)} or CeraVe Hydrating → no new acids in week one → ${shopLine("Toleriane Double Repair", LRP_TOLERIANE)} or CeraVe cream → mineral SPF. Fragrance-free and short ingredient lists beat “soothing” scented kits that sit beside them on the drugstore end-cap.`,
+          "Pause retinoids until the face feels calm for two unbroken weeks. More: [fragrance-free sensitive routine](/guides/fragrance-free-skincare-routine-for-sensitive-skin), [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin), [drugstore brands for sensitive skin](/guides/best-drugstore-brands-for-sensitive-skin).",
         ],
       },
       {
-        heading: "Stretch the budget further",
+        heading: "Stretch the same bottles further",
         paragraphs: [
-          "Finish bottles before opening backups. Sales calendars: [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026) and [after-Christmas sales](/guides/after-christmas-skincare-sales-2026).",
-          "Brand shortlists that stay drugstore-friendly: [best The Ordinary for beginners](/guides/best-the-ordinary-products-for-beginners), [Canadian drugstore map](/guides/best-drugstore-skincare-in-canada).",
+          "Finish what you open before buying backups. A half-used niacinamide plus a new “better” serum is how under-$50 turns into under-$80 with nothing finished. Log open dates in the [expiry checker](/tools/expiry-checker) so you are not tossing cream you could still use.",
+          "Sales calendars that actually move drugstore prices: [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026) and [after-Christmas sales](/guides/after-christmas-skincare-sales-2026). Canadian shoppers can cross-check the same CeraVe / Ordinary SKUs on [best drugstore skincare in Canada](/guides/best-drugstore-skincare-in-canada).",
+          "Brand shortlists that stay in this price lane: [best The Ordinary for beginners](/guides/best-the-ordinary-products-for-beginners), [minimalist 3-step routine](/guides/minimalist-3-step-skincare-routine) if four steps still feels like too many bottles on the sink.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -287,10 +363,6 @@ export const budgetGuides: Guide[] = [
         label: "Skincare routine under $25",
       },
       {
-        slug: "skincare-routine-under-50",
-        label: "Classic drugstore under-$50 overview",
-      },
-      {
         slug: "minimalist-3-step-skincare-routine",
         label: "Minimalist 3-step skincare routine",
       },
@@ -302,22 +374,41 @@ export const budgetGuides: Guide[] = [
         slug: "best-the-ordinary-products-for-beginners",
         label: "Best The Ordinary products for beginners",
       },
+      {
+        slug: "best-drugstore-brands-for-sensitive-skin",
+        label: "Best drugstore brands for sensitive skin",
+      },
     ],
     faqs: [
       {
-        question: "How is this different from the older under-$50 guide?",
+        question: "Is this the drugstore routine page too?",
         answer:
-          "This page is the drugstore under-$50 overview with acne, dry, oily, and sensitive variants and product links.",
+          "Yes. GlowGuide keeps the full drugstore under-$50 plan here — priced roles, AM/PM table, and skin-type variants — instead of splitting a separate drugstore-routine URL. Canadian shelf hunting still lives on [best drugstore skincare in Canada](/guides/best-drugstore-skincare-in-canada).",
       },
       {
         question: "Will my cart really stay under $50?",
         answer:
-          "Only if you stick to drugstore sizes and skip prestige SPF. Add up your cart at checkout — shelf prices move.",
+          "Only if you stick to drugstore sizes, one treatment, and skip prestige SPF. Add tax and shipping in your head, then total the live cart — sale prices and bottle sizes move every week.",
       },
       {
         question: "Should I buy retinol on a tight budget?",
         answer:
-          "Only after cleanser, moisturizer, and SPF are covered. Irritation from a cheap retinoid you abandon wastes money.",
+          "Only after cleanser, moisturizer, and SPF are covered. A cheap retinoid you abandon after one irritated week wastes more money than waiting a paycheck.",
+      },
+      {
+        question: "Can I use The Ordinary NMF instead of CeraVe PM?",
+        answer:
+          "Yes if you already own it or find it cheaper. The role is a light cream seal — brand loyalty matters less than finishing the bottle and wearing SPF.",
+      },
+      {
+        question: "What if $50 only covers three products right now?",
+        answer:
+          "Buy cleanser + moisturizer + SPF first. Add niacinamide on the next shopping trip. Three consistent steps beat four half-used actives — see [under $25](/guides/skincare-routine-under-25) for a two-product start.",
+      },
+      {
+        question: "Do I need different products for morning and night?",
+        answer:
+          "Not on this budget. Same cleanser and moisturizer both times; treatment optional in the morning; SPF morning only. Night is when you add BHA or retinol later — not a second full kit.",
       },
     ],
   },
