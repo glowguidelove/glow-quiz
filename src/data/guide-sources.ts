@@ -277,8 +277,24 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       publisher: "American Academy of Dermatology",
     },
     {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
       title: "Topical benzoyl peroxide for acne",
       url: "https://pubmed.ncbi.nlm.nih.gov/32175593/",
+      publisher: "PubMed",
+    },
+    {
+      title:
+        "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26336512/",
       publisher: "PubMed",
     },
     {
@@ -286,9 +302,29 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       url: "https://incidecoder.com/products/la-roche-posay-effaclar-medicated-gel-cleanser",
       publisher: "INCIDecoder",
     },
+    {
+      title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "La Roche-Posay Cicaplast Baume B5 — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-cicaplast-baume-b5",
+      publisher: "INCIDecoder",
+    },
   ],
 
   "best-la-roche-posay-products-for-dry-skin": [
+    {
+      title: "Dry skin: Diagnosis and treatment",
+      url: "https://www.aad.org/public/diseases/a-z/dry-skin-treatment",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
     {
       title: "Ceramides and skin function",
       url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
@@ -300,6 +336,11 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       publisher: "PubMed",
     },
     {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
       title: "La Roche-Posay Cicaplast Baume B5 — ingredients",
       url: "https://incidecoder.com/products/la-roche-posay-cicaplast-baume-b5",
       publisher: "INCIDecoder",
@@ -307,6 +348,11 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
     {
       title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
       url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "La Roche-Posay Toleriane Hydrating Gentle Cleanser — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-hydrating-gentle-cleanser",
       publisher: "INCIDecoder",
     },
   ],
@@ -318,9 +364,9 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       publisher: "American Academy of Dermatology",
     },
     {
-      title: "The effect of 2% niacinamide on facial sebum production",
-      url: "https://pubmed.ncbi.nlm.nih.gov/16766489/",
-      publisher: "PubMed",
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
     },
     {
       title: "How to select a sunscreen",
@@ -328,8 +374,24 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       publisher: "American Academy of Dermatology",
     },
     {
+      title: "The effect of 2% niacinamide on facial sebum production",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+      publisher: "PubMed",
+    },
+    {
+      title:
+        "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26336512/",
+      publisher: "PubMed",
+    },
+    {
       title: "La Roche-Posay Effaclar Medicated Gel Cleanser — ingredients",
       url: "https://incidecoder.com/products/la-roche-posay-effaclar-medicated-gel-cleanser",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
       publisher: "INCIDecoder",
     },
   ],

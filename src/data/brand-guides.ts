@@ -1013,9 +1013,9 @@ export const brandGuides: Guide[] = [
     slug: "best-cerave-products-for-oily-acne-prone-skin",
     title: "Best CeraVe products for oily, acne-prone skin",
     description:
-      "CeraVe options that respect oil and congestion: foaming cleanser, PM lotion, resurfacing retinol, and when to add a separate BHA.",
+      "CeraVe shortlist for oily, congested skin: Foaming Facial Cleanser, PM lotion, Resurfacing Retinol, separate BHA, and why skipping moisturizer backfires — plus how this differs from the dry-skin CeraVe page.",
     eyebrow: "Brand guide",
-    intro: `Oily, acne-prone skin still needs a barrier. CeraVe's lighter textures help when you refuse heavy cream. Pair with a leave-on BHA if congestion is the main issue — see [Paula's Choice 2% BHA](/guides/is-paulas-choice-2-bha-worth-it).`,
+    intro: `Oily, acne-prone skin still needs a barrier — shine is not permission to wash with foam and walk away bare. This page centers ${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)}, ${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)}, and paced ${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)}, with a separate leave-on BHA when clogged pores lead. Keep the rich Moisturizing Cream tub and Hydrating Cleanser on the [dry-skin CeraVe guide](/guides/best-cerave-products-for-dry-skin) unless cheeks are truly thirsty. Confirm fit with the [quiz](/quiz), check mixes in the [ingredient checker](/tools/ingredient-checker), and see the fuller habit shape in [acne skincare routine](/guides/acne-skincare-routine).`,
     quickPicks: [
       pick("Cleanser", "CeraVe", "Foaming Facial Cleanser", "Oil-aware wash with ceramides.", CERAVE_FOAMING),
       pick("Moisturizer", "CeraVe", "PM Facial Moisturizing Lotion", "Lightweight night seal.", CERAVE_PM),
@@ -1024,24 +1024,171 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Oil-aware CeraVe picks",
+        heading: "What oily acne-prone means here",
         paragraphs: [
-          `${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)}. Morning and night wash that rinses clean without a ten-ingredient acid cocktail.`,
-          `${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)}. Oil-free lotion so you do not skip moisturizer after treatments.`,
-          `${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)}. A few nights a week after cleanser, before lotion — not with strong acids the same night at first.`,
-          "For clogged pores, add a separate BHA such as Paula's Choice 2% Liquid ([Paula's Choice](" +
-            PC_BHA +
-            "); [Amazon](" +
-            PC_BHA_AMZ +
-            ")).",
-          `${shopLine("PanOxyl Acne Foaming Wash", PANOXYL)}. Optional short-contact BP wash for stubborn spots — note fabric bleaching.`,
+          "This shortlist is for faces that shine by midday, clog along the nose and chin, and break out when heavy creams sit for hours. You may still have dry patches from past over-exfoliation — treat those as a warning to keep moisturizer in the routine, not as a reason to abandon oil-aware cleansing. If tightness and flaking lead without active breakouts, switch to [best CeraVe for dry skin](/guides/best-cerave-products-for-dry-skin).",
+          "Acne-prone does not mean “use every acid every night.” Congestion responds better to one leave-on treatment you finish than to foam + BHA + retinol + benzoyl peroxide in week one. Irritation can look like more breakouts and can deepen dark marks after pimples. Pace matters as much as the brand logo on the bottle.",
+          "CeraVe’s foaming cleanser and PM lotion are the drugstore base. Resurfacing Retinol is optional texture support. A separate BHA (Paula's Choice 2% Liquid is the leave-on called out here) handles clogged pores more directly than hoping the cleanser alone clears them. None of these replace a clinician when acne is cystic, scarring, or disrupting sleep.",
         ],
       },
       {
-        heading: "Keep the stack short",
+        heading: "Comparison: oil-aware CeraVe picks and partners",
         paragraphs: [
-          "Foaming cleanse → one treatment → PM lotion → SPF is enough.",
-          "Check mixes in the [ingredient checker](/tools/ingredient-checker) and order in the [routine builder](/tools/routine-builder).",
+          "Use the table to assemble a short stack: cleanse, one treatment lane at a time, light moisturizer, SPF. PanOxyl is an optional short-contact wash for stubborn spots — not a daily face scrub replacement for everyone. Price bands are typical drugstore / Amazon ranges.",
+        ],
+        table: {
+          caption:
+            "CeraVe oily / acne-prone staples plus common partners. BHA and BP are separate products — introduce one change at a time.",
+          headers: [
+            "Product",
+            "Key ingredient + role",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Foaming Facial Cleanser",
+              "Gentle foaming surfactants + ceramides",
+              "Gel-foam wash",
+              "Oily or combination faces that want a clean rinse",
+              "Can feel tight on dry or barrier-stressed cheeks",
+              "$",
+            ],
+            [
+              "PM Facial Moisturizing Lotion",
+              "Ceramides + niacinamide; oil-free lotion",
+              "Lightweight lotion",
+              "Daily seal so treatments do not sit on a stripped face",
+              "Very dry cheeks may want cream on patches only",
+              "$",
+            ],
+            [
+              "Resurfacing Retinol Serum",
+              "Encapsulated retinol with supporting exfoliating helpers (as labeled)",
+              "Serum",
+              "Night texture support a few times a week",
+              "Sun sensitivity; do not stack with strong acids at first",
+              "$$",
+            ],
+            [
+              "Hydrating Mineral Sunscreen SPF 30",
+              "Mineral filters; SPF 30",
+              "Mineral cream",
+              "Mornings when chemical filters bother you",
+              "Possible cast; some oily faces prefer a different finish",
+              "$$",
+            ],
+            [
+              "Paula's Choice 2% BHA (partner)",
+              "Salicylic acid 2% leave-on",
+              "Watery liquid",
+              "Clogged pores and blackheads on intact skin",
+              "Alternate with retinol nights until tolerance is clear",
+              "$$",
+            ],
+            [
+              "PanOxyl Acne Foaming Wash (optional)",
+              "Benzoyl peroxide (strength as labeled on carton)",
+              "Foaming wash; short contact",
+              "Stubborn inflammatory spots on body or face when tolerated",
+              "Bleaches fabric; can dry skin; not a leave-on moisturizer",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each step earns a place",
+        paragraphs: [
+          `${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)} is the morning-and-night wash on this page. It rinses cleaner than the hydrating cream cleanser many dry faces prefer, without turning the cleanse step into a ten-ingredient acid cocktail. Keep water lukewarm and contact time short. Cleanser comparison context: [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin).`,
+          `${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)} is the non-negotiable lightweight seal. Oil-free does not mean optional. Skipping moisturizer after treatments is one of the fastest ways to get rebound shine and a cranky barrier. Use a thin layer on damp skin; add a dab of richer cream only on dry patches if needed — full-face Moisturizing Cream is usually the wrong default while congestion leads.`,
+          `${shopLine("CeraVe Resurfacing Retinol Serum", CERAVE_RET, CERAVE_RET_CA)} belongs a few nights a week after cleanser and before lotion once the wash + moisturizer habit is steady. Start every third night. Morning SPF is mandatory on retinol plans. Strength and pacing versus a stronger drugstore retinol: [CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol).`,
+          `For clogged pores, add a separate leave-on BHA such as Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant ([Paula's Choice](${PC_BHA}); [Amazon](${PC_BHA_AMZ})). Worth-it context: [is Paula's Choice 2% BHA worth it](/guides/is-paulas-choice-2-bha-worth-it). Use BHA on nights you are not pushing retinol until you know your tolerance — same-night stacking is a common irritation trap.`,
+          `${shopLine("PanOxyl Acne Foaming Wash", PANOXYL)} is optional short-contact benzoyl peroxide for stubborn spots (face or body). Rinse thoroughly, moisturize after, and keep it away from colored towels and pillowcases — BP bleaches fabric. It does not replace PM lotion.`,
+          `${shopLine("CeraVe Hydrating Mineral Sunscreen SPF 30", CERAVE_MINERAL)} covers mornings when you prefer mineral filters. If the finish feels heavy or chalky on oily skin, try a lighter drugstore face SPF such as ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} once you patch test. Match finish with the [sunscreen finder](/tools/sunscreen-finder).`,
+        ],
+      },
+      {
+        heading: "Never skip moisturizer on oily acne-prone skin",
+        paragraphs: [
+          "Stripping the face with foam and acids, then skipping lotion “because oily,” often increases oil rebound and makes retinoids harder to tolerate. PM lotion is the compromise texture: ceramides and niacinamide in a finish most congested faces will actually use. If makeup pills, use less lotion or wait longer between steps — do not delete the step.",
+          "Hydrating Facial Cleanser and the thick Moisturizing Cream tub are still excellent products; they simply solve a different problem. When cheeks crack from winter or over-exfoliation, borrow cream on patches from the [dry CeraVe guide](/guides/best-cerave-products-for-dry-skin) without converting the whole routine into a rich-cream plan while pores are clogging.",
+          "Fragrance-heavy “oil control” gels and physical scrubs can inflame acne-prone skin. If a product burns on unbroken skin, stop. Burning that worsens over hours is a reason to rinse, moisturize, and pause experimentation rather than adding another active.",
+        ],
+      },
+      {
+        heading: "AM / PM routine with foam, BHA, and retinol pacing",
+        paragraphs: [
+          "Keep the order simple: cleanse → one treatment → moisturizer → SPF in the morning. Alternate BHA and retinol nights at first. PanOxyl, if used, is a wash step — not a leave-on layered under retinol the same night while you are still learning tolerance.",
+        ],
+        table: {
+          caption:
+            "Sample oily / acne-prone schedule. Drop frequency if you sting or peel. SPF every morning on retinol weeks.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (BHA nights)",
+            "Night (retinol nights)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Foaming Facial Cleanser",
+              "Foaming Facial Cleanser",
+              "Foaming Facial Cleanser",
+              "Daily",
+            ],
+            [
+              "2. Treatment",
+              "— (optional niacinamide later; not required)",
+              "Paula's Choice 2% BHA",
+              "Resurfacing Retinol Serum",
+              "BHA or retinol; alternate at first",
+            ],
+            [
+              "3. Moisturizer",
+              "Thin PM lotion",
+              "PM lotion",
+              "PM lotion (buffer before retinol if needed)",
+              "Daily — do not skip",
+            ],
+            [
+              "4. SPF",
+              "Mineral SPF 30 or preferred face SPF",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "BHA, retinol, and benzoyl peroxide without a meltdown",
+        paragraphs: [
+          "Week one: foaming cleanser, PM lotion, SPF only. Prove the base does not sting. Week two: add BHA or retinol — not both. Week three or four: bring in the second active on opposite nights if skin stays quiet. The [routine builder](/tools/routine-builder) helps you see order; the [ingredient checker](/tools/ingredient-checker) flags overlap before you stack.",
+          "Benzoyl peroxide wash nights are easiest when they replace a normal cleanse on stubborn areas rather than sitting under every serum. Moisturize after. If fabric bleaching or dryness shows up, shorten contact time or reduce frequency before quitting moisturizer.",
+          "Sibling pages when the goal shifts: [dry CeraVe](/guides/best-cerave-products-for-dry-skin) for thirst-first routines, [LRP for acne](/guides/best-la-roche-posay-products-for-acne) and [LRP for oily skin](/guides/best-la-roche-posay-products-for-oily-skin) for Effaclar-led pharmacy stacks, and [Paula's Choice for beginners](/guides/best-paulas-choice-products-for-beginners) when BHA is the center of the plan.",
+        ],
+      },
+      {
+        heading: "Oily-acne CeraVe vs dry CeraVe",
+        paragraphs: [
+          "Foaming cleanser + PM lotion + optional retinol/BHA is this page. Hydrating cleanser + Moisturizing Cream + optional vitamin C later is the dry page. Mixing both full lines at once makes it impossible to tell whether foam or cream caused the next breakout or flake.",
+          "Combination skin can zone: foam on the T-zone if needed, hydrating cleanse on dry cheeks, PM lotion everywhere, cream only on cracked patches. One variable per week still beats a total shelf reset after every hormonal breakout.",
+          "Outside CeraVe, Vanicream remains a minimal cleanser backup when even “gentle foam” stings, and Neutrogena Hydro Boost is a gel moisture option some oily faces prefer under SPF — see the [drugstore sensitive brands map](/guides/best-drugstore-brands-for-sensitive-skin) for when those logos fit better than another CeraVe bottle.",
+        ],
+      },
+      {
+        heading: "Common oily-acne CeraVe mistakes",
+        paragraphs: [
+          "Skipping PM lotion after foaming cleanse and BHA, then blaming “CeraVe” when the face gets shinier and more reactive.",
+          "Using Resurfacing Retinol and 2% BHA every night from day one, plus a BP wash, then calling the purge “just how retinol works” when the barrier is actually burned.",
+          "Spreading thick Moisturizing Cream full-face under makeup on a congested T-zone because the tub was on sale — zone richer textures instead.",
+          "Treating Foaming Facial Cleanser as a leave-on treatment by washing for minutes with hot water. Short contact, lukewarm rinse, moisturizer after.",
+          "Ignoring scarring, cysts, or painful nodules while collecting drugstore actives. Persistent inflammatory acne deserves a clinician, not only a longer Amazon cart.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1067,17 +1214,44 @@ export const brandGuides: Guide[] = [
         slug: "best-cerave-products-for-dry-skin",
         label: "Best CeraVe products for dry skin",
       },
+      {
+        slug: "is-paulas-choice-2-bha-worth-it",
+        label: "Is Paula's Choice 2% BHA worth it?",
+      },
+      {
+        slug: "best-la-roche-posay-products-for-acne",
+        label: "Best La Roche-Posay for acne",
+      },
+      {
+        slug: "best-drugstore-brands-for-sensitive-skin",
+        label: "Best drugstore brands for sensitive skin",
+      },
     ],
     faqs: [
       {
         question: "Should oily skin skip CeraVe moisturizer?",
         answer:
-          "No. Skipping lotion often increases oil rebound. Use a thin layer of PM lotion instead.",
+          "No. Skipping lotion after foaming cleansers and actives often increases oil rebound and makes retinol harder to tolerate. Use a thin layer of CeraVe PM Facial Moisturizing Lotion on damp skin every day. If the T-zone still feels greasy, use less product or wait longer before makeup — do not delete the moisturizing step. Reserve the richer Moisturizing Cream for dry patches rather than as a full-face default while congestion leads.",
       },
       {
-        question: "Can I use CeraVe retinol with BHA?",
+        question: "Can I use CeraVe Resurfacing Retinol with BHA?",
         answer:
-          "Alternate nights until you know your tolerance. Same-night stacking is a common irritation trap.",
+          "Alternate nights until you know your tolerance. Same-night stacking of retinol and a 2% BHA liquid is a common irritation trap, especially in the first month. Keep foaming cleanser, PM lotion, and SPF steady while you test one active at a time. If you sting or peel, drop back to moisturizer and sunscreen for several days before retrying at a lower frequency.",
+      },
+      {
+        question: "Is CeraVe Foaming Facial Cleanser good for acne?",
+        answer:
+          "It is a solid oil-aware wash with ceramides for many congested faces, and it keeps the cleanse step simple. It is not a leave-on acne treatment — clogged pores usually need a separate BHA, and inflammatory spots may need benzoyl peroxide or clinician care. If foam leaves you tight or flaky, switch to Hydrating Facial Cleanser until the barrier settles, then revisit oil-aware cleansing.",
+      },
+      {
+        question: "Do I need PanOxyl if I already use CeraVe retinol?",
+        answer:
+          "Not automatically. Resurfacing Retinol and a leave-on BHA already cover texture and congestion for many routines. PanOxyl Acne Foaming Wash is an optional short-contact benzoyl peroxide step for stubborn inflammatory spots. Introduce it only after your base is calm, moisturize after rinsing, and remember it can bleach towels and pillowcases.",
+      },
+      {
+        question: "CeraVe oily acne page or dry page — which should I follow?",
+        answer:
+          "Follow this oily acne-prone page when shine, clogged pores, and breakouts lead. Follow the dry-skin CeraVe page when tightness, flaking, and cream seal lead. Combination faces can zone products, but should still change one variable at a time. Buying both full shortlists in one order makes it harder to tell what helped.",
       },
     ],
   },
@@ -1368,9 +1542,9 @@ export const brandGuides: Guide[] = [
     slug: "best-la-roche-posay-products-for-acne",
     title: "Best La Roche-Posay products for acne",
     description:
-      "La Roche-Posay for breakout-prone skin: Effaclar gel cleanse, Toleriane moisture, Anthelios SPF, Cicaplast for treatment dryness, and one leave-on BHA partner.",
+      "La Roche-Posay for breakout-prone skin: Effaclar gel cleanse, Toleriane moisture, Anthelios SPF, Cicaplast for treatment dryness, and one leave-on BHA partner — plus pacing, AM/PM, and how this differs from oily or sensitive LRP pages.",
     eyebrow: "Brand guide",
-    intro: `Breakouts need a steady pharmacy base — cleanse, moisturize, SPF — before you pile on acids. This page is for blemish-prone routines that start with Effaclar and Toleriane, then add one leave-on BHA. If shine without acne is the issue, see [LRP for oily skin](/guides/best-la-roche-posay-products-for-oily-skin). Full leave-on detail lives on [Ordinary for acne](/guides/best-the-ordinary-products-for-acne).`,
+    intro: `Breakouts need a steady pharmacy base — cleanse, moisturize, SPF — before you pile on acids. This page is for blemish-prone routines that start with Effaclar Purifying Foaming Gel and Toleriane Double Repair, then add one leave-on BHA once that trio feels predictable. Midday shine without active pimples belongs on [LRP for oily skin](/guides/best-la-roche-posay-products-for-oily-skin). Reactive, stinging faces that cannot tolerate a foaming gel yet belong on [LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin) until the wash step stops being painful. Full leave-on detail for Ordinary acids lives on [Ordinary for acne](/guides/best-the-ordinary-products-for-acne). Confirm mixes in the [ingredient checker](/tools/ingredient-checker), shape the day with the [routine builder](/tools/routine-builder), and take the [quiz](/quiz) if you want a matched shelf beyond La Roche-Posay.`,
     quickPicks: [
       pick("Cleanser", "La Roche-Posay", "Effaclar Purifying Foaming Gel", "Lead gel cleanse for oily, blemish-prone mornings.", LRP_EFFACLAR),
       pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Ceramide lotion under leave-on treatments.", LRP_TOLERIANE),
@@ -1379,20 +1553,174 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Editor's picks for breakouts",
+        heading: "What this acne page covers — and what it does not",
         paragraphs: [
-          `${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}. Gel cleanse for oily, congested skin — switch to a cream cleanser if you feel stripped.`,
-          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. Light ceramide lotion under treatments; see [is Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it).`,
-          `${shopLine("La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50", LRP_ANTHELIOS)}. Daily face SPF with lotion slip — acne routines still need morning sunscreen.`,
-          `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)}. Spot-soothe dry, irritated patches; not a spot treatment for deep cysts.`,
-          `Add one leave-on when cleanse + moisture are steady: ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} or Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA})). Full Ordinary acne picks: [best The Ordinary for acne](/guides/best-the-ordinary-products-for-acne).`,
+          "Acne here means clogged pores, whiteheads, blackheads, and inflammatory bumps you can see and feel. The La Roche-Posay job on this page is the base: a gel cleanse that matches oily, congested skin, a light moisturizer so treatments do not strip you, morning SPF, and a balm for dry patches. The treatment that actually targets comedones is a leave-on BHA you add later — not the cleanser alone. Painful cysts, sudden adult hormonal flares that cover the jaw in weeks, or scarring that is already pitted deserve a clinician, not a longer Amazon cart.",
+          "This is not the shine-only page. If your T-zone looks shiny by lunch but you rarely get true breakouts, shop [LRP for oily skin](/guides/best-la-roche-posay-products-for-oily-skin) first — same Effaclar and Toleriane family, different goal (texture and oil, not active blemish treatment). It is also not the sensitive lead. Foaming Effaclar is intentional here for oily, breakout-prone faces; if the gel leaves you tight, red, or stinging, switch to Toleriane Hydrating Gentle Facial Cleanser and rebuild on the [sensitive LRP guide](/guides/best-la-roche-posay-products-for-sensitive-skin) before you force an acne wash.",
+          "Post-breakout dark marks are color left after inflammation, not the same shopping list as active pimples. Calm congestion first, then consider tone support on [Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation) once the barrier is quiet. Full habit shape beyond this brand page: [acne skincare routine](/guides/acne-skincare-routine).",
         ],
       },
       {
-        heading: "Acne pacing",
+        heading: "Comparison: LRP anchors plus one leave-on BHA",
         paragraphs: [
-          "Do not stack Effaclar wash, a strong BHA, and a retinoid on night one.",
-          "See [acne skincare routine](/guides/acne-skincare-routine) for the full shape, and sibling LRP pages for [oily](/guides/best-la-roche-posay-products-for-oily-skin), [dry](/guides/best-la-roche-posay-products-for-dry-skin), [rosacea](/guides/best-la-roche-posay-products-for-rosacea), and [sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin).",
+          "Use the table to lock the pharmacy base before you buy a second acid. Effaclar cleans; it does not replace a leave-on. Toleriane keeps the face comfortable under treatment. Anthelios protects morning skin while marks and actives are in play. Cicaplast is as-needed on dry zones. Price bands are drugstore / Amazon ranges — check the live listing the day you buy.",
+        ],
+        table: {
+          caption:
+            "Breakout-prone LRP staples plus one leave-on partner. Read cartons carefully — Effaclar and Anthelios include multiple formulas.",
+          headers: [
+            "Product",
+            "Key ingredient + role",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Effaclar Purifying Foaming Gel",
+              "Foaming gel surfactants for oily, congested cleanse",
+              "Clear foaming gel",
+              "Oily, blemish-prone wash step",
+              "Can strip dry or reactive faces; not a leave-on treatment",
+              "$$",
+            ],
+            [
+              "Toleriane Double Repair Face Moisturizer",
+              "Ceramide-3, niacinamide, glycerin",
+              "Light cream-lotion",
+              "Daily seal under BHA and SPF",
+              "Very dry cheeks may need a richer cream on top",
+              "$$",
+            ],
+            [
+              "Anthelios UV Hydra Sunscreen SPF 50",
+              "Broad-spectrum face SPF with lotion slip",
+              "Fluid lotion SPF",
+              "Every morning on an acne plan",
+              "Finish varies by variant; patch test near eyes",
+              "$$",
+            ],
+            [
+              "Cicaplast Balm B5",
+              "Panthenol (B5), madecassoside, shea balm base",
+              "Rich opaque balm",
+              "Dry, irritated patches from wash or acid nights",
+              "Heavy for full-face oily skin; not a cyst treatment",
+              "$$",
+            ],
+            [
+              "Leave-on BHA (Ordinary or Paula's Choice)",
+              "Salicylic acid 2% leave-on",
+              "Oil-like or liquid exfoliant",
+              "Blackheads and congestion after the base is steady",
+              "Start a few nights a week; do not stack with strong acids night one",
+              "$–$$$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product fits a breakout routine",
+        paragraphs: [
+          `${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)} is the lead cleanser on this page for oily, congested skin. Work a small amount on damp face, rinse thoroughly, and follow with moisturizer while skin is still slightly damp. If you feel squeaky-tight or red after washing, that is a signal to shorten contact time or switch to ${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)} — a harsh wash will not clear acne faster. Cleanser removes oil and debris; it is not the leave-on treatment.`,
+          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)} is the daily ceramide lotion under treatments and SPF. Skipping moisturizer after gel cleanses and BHA is a common reason faces feel both oily and irritated by afternoon. Worth-it context: [is La Roche-Posay Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it). Use a pea-size layer for the face; add more on cheeks if treatments leave dry patches.`,
+          `${shopLine("La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50", LRP_ANTHELIOS)} covers the morning UV step with lotion slip many acne routines finish without chalk. Mineral preference while the barrier is angry: ${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)}. Acne plans still need SPF every morning — cloudy days and short errands included — because picking and inflammation already raise the risk of leftover marks.`,
+          `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)} is for dry, irritated patches from washes, weather, or early acid nights — not a spot cure for deep cysts. Thin layer on hotspots; keep away from the eyes. If painful nodules persist, see a clinician rather than layering balm on untreated cysts.`,
+        ],
+      },
+      {
+        heading: "Add one leave-on BHA — after the base is boring",
+        paragraphs: [
+          `Once Effaclar (or your gentler wash), Toleriane, and SPF feel uneventful for a stretch, add one leave-on salicylic acid. ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} is an oil-like option many people start a few nights a week. Paula's Choice 2% BHA Liquid ([Paula's Choice](${PC_BHA}); also [Amazon](${PC_BHA_AMZ})) is a watery classic for congestion. Pick one — not both on night one. Full Ordinary acne shortlist: [best The Ordinary for acne](/guides/best-the-ordinary-products-for-acne).`,
+          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} can sit in the morning as shine and pore support beside a night BHA habit, but it is optional on this page. Do not stack niacinamide, BHA, and a retinoid in the same week while you are still learning tolerance. Confirm conflicts in the [ingredient checker](/tools/ingredient-checker).`,
+          "Benzoyl peroxide washes (for example, short-contact options outside LRP) bleach fabric and can irritate if you also run nightly BHA. If you use BP, keep BHA nights separate at first and moisturize generously. Pharmacy CeraVe oily-acne context: [best CeraVe for oily acne-prone skin](/guides/best-cerave-products-for-oily-acne-prone-skin).",
+        ],
+      },
+      {
+        heading: "AM / PM routine for breakout-prone skin",
+        paragraphs: [
+          "Mornings stay simple: cleanse if needed, moisturizer, SPF. Nights carry the leave-on once you earn it. Cicaplast is as-needed, not a fourth mandatory step on calm skin. If makeup is part of your day, remove it gently at night so Effaclar is not fighting leftover SPF and foundation for ten minutes.",
+        ],
+        table: {
+          caption:
+            "Sample breakout schedule. BHA nights replace stacking other strong acids — do not add retinoid the same night at first.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (base only)",
+            "Night (BHA nights)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Effaclar (or water rinse if mornings feel stripped)",
+              "Effaclar Purifying Foaming Gel",
+              "Effaclar Purifying Foaming Gel",
+              "Daily; soften if tight",
+            ],
+            [
+              "2. Treatment",
+              "Optional niacinamide if already tolerated",
+              "—",
+              "One leave-on BHA (Ordinary or Paula's Choice)",
+              "BHA 2–4 nights/week at first",
+            ],
+            [
+              "3. Moisturizer",
+              "Toleriane Double Repair",
+              "Toleriane Double Repair",
+              "Toleriane Double Repair",
+              "Daily",
+            ],
+            [
+              "4. Patch balm",
+              "Cicaplast on dry spots if needed",
+              "Cicaplast on dry spots if needed",
+              "Cicaplast on dry spots if needed",
+              "As needed",
+            ],
+            [
+              "5. SPF",
+              "Anthelios UV Hydra SPF 50",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Pacing: why night-one stacking fails",
+        paragraphs: [
+          "Do not stack Effaclar wash, a strong BHA, benzoyl peroxide, and a retinoid on night one. Each step that increases dryness raises the chance you quit the only product that might have helped. Get cleanse + moisturizer + SPF steady first. Add BHA a few nights a week. Only later consider a retinoid on opposite nights — and only if the face is not already peeling.",
+          "If skin becomes shiny-red, tight, or flaky, drop the leave-on and keep Toleriane + SPF until calm. Resume BHA at a lower frequency rather than switching brands every three days. Irritation can leave new marks that look like the problem you were trying to clear.",
+          "See [acne skincare routine](/guides/acne-skincare-routine) for the wider shape. Sibling LRP pages when the goal shifts: [oily](/guides/best-la-roche-posay-products-for-oily-skin) for shine without active breakouts, [dry](/guides/best-la-roche-posay-products-for-dry-skin) when thirst leads, [sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin) when sting leads, [rosacea](/guides/best-la-roche-posay-products-for-rosacea) for flushing patterns that are not classic acne.",
+        ],
+      },
+      {
+        heading: "Acne vs oily vs sensitive — pick the right LRP page",
+        paragraphs: [
+          "Acne page: active blemishes and congestion; Effaclar can lead; one leave-on BHA is the treatment step; moisturizer is required under that treatment. Oily page: shine and texture without making breakout treatment the headline; same gel cleanse family, but optional leave-ons for pores rather than a mandatory acid plan. Sensitive page: no foaming Effaclar lead; Toleriane cleanser first until the barrier is boring.",
+          "Combination faces often split: gel cleanse on the T-zone habit, creamier wash if cheeks sting, Toleriane everywhere, BHA only where blackheads live. That is still one routine story — not three full product lines bought the same week. Patch test new leave-ons on the jaw before a full-face debut — see [how to patch test skincare](/guides/how-to-patch-test-skincare).",
+        ],
+      },
+      {
+        heading: "Common acne shopping mistakes with La Roche-Posay",
+        paragraphs: [
+          "Treating Effaclar as a full acne treatment and never adding a leave-on, then deciding the brand “does nothing.” Cleansers rinse off; comedones need contact time from a leave-on acid, BP, or a clinician plan.",
+          "Skipping Toleriane because oily skin “should not moisturize,” then blaming the BHA for tightness that was really a missing cream seal.",
+          "Starting Effaclar, Ordinary BHA, and a retinoid the same week because the shelf looked complete at checkout.",
+          "Using Cicaplast as a spot treatment on cystic nodules and delaying a dermatology visit when pain, scarring, or sudden widespread acne needs prescription care.",
+          "Staying on foaming gel after the barrier is clearly angry instead of switching to Toleriane cleanser for a recovery stretch on the sensitive page.",
+        ],
+      },
+      {
+        heading: "When to see a clinician",
+        paragraphs: [
+          "Painful cysts, scarring acne, sudden adult flares, or breakouts that leave pigment that keeps darkening after careful SPF are reasons for an in-person exam. GlowGuide pages help you shop a drugstore base and pace one leave-on; they are not a diagnosis or a prescription.",
+          "If over-the-counter BHA and a calm base only sting for months without clearing inflammatory lesions, stop escalating acids and get advice. Infection signs — honey-colored crusts, rapidly spreading redness, fever — are urgent care territory, not another moisturizer experiment.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1434,22 +1762,40 @@ export const brandGuides: Guide[] = [
         slug: "best-cerave-products-for-oily-acne-prone-skin",
         label: "Best CeraVe for oily acne-prone skin",
       },
+      {
+        slug: "is-la-roche-posay-toleriane-worth-it",
+        label: "Is La Roche-Posay Toleriane worth it?",
+      },
+      {
+        slug: "how-to-patch-test-skincare",
+        label: "How to patch test skincare",
+      },
     ],
     faqs: [
       {
         question: "Is Effaclar a full acne treatment?",
         answer:
-          "It is a cleanser. Most breakout routines still need a leave-on treatment (BHA, benzoyl peroxide, or a clinician plan) plus moisturizer and SPF.",
+          "No. Effaclar Purifying Foaming Gel is a cleanser. It removes oil and debris, then rinses off. Most breakout routines still need a leave-on treatment such as salicylic acid, benzoyl peroxide, or a clinician plan, plus moisturizer and morning SPF. Using only a foaming wash and expecting comedones to clear is the most common gap on this shopping list.",
       },
       {
         question: "Can I moisturize if I have acne?",
         answer:
-          "Yes. Skipping lotion often worsens irritation from cleansers and treatments. Toleriane is a common light seal.",
+          "Yes. Skipping lotion often worsens irritation from gel cleansers and leave-on acids, which can make the face feel both oily and tight by afternoon. Toleriane Double Repair is a common light seal under BHA and Anthelios. Use a thin layer; add more on dry cheeks rather than abandoning moisturizer entirely.",
       },
       {
         question: "Should I use Cicaplast on active pimples?",
         answer:
-          "Use it on dry, irritated patches — not as a cure for cystic acne. Persistent painful cysts belong with a clinician.",
+          "Use Cicaplast Balm B5 on dry, irritated patches from washing, weather, or early treatment nights — not as a cure for cystic acne. Persistent painful cysts, scarring, or sudden widespread flares belong with a clinician. A rich balm can comfort the barrier around a lesion; it does not replace prescription care when nodules keep returning.",
+      },
+      {
+        question: "How is this different from the LRP oily-skin page?",
+        answer:
+          "This acne page assumes active blemishes and builds toward one leave-on BHA after Effaclar, Toleriane, and SPF are steady. The oily-skin page is shine and texture first — gel cleanse and thin lotion without making breakout treatment the headline. If you are shiny without true pimples, start on the oily guide; if blackheads and inflammatory bumps lead, stay here.",
+      },
+      {
+        question: "What if Effaclar leaves my face tight or red?",
+        answer:
+          "Switch to Toleriane Hydrating Gentle Facial Cleanser and pause strong leave-ons until the wash step is calm. Foaming gels are a poor fit while the barrier is stinging. Rebuild on the sensitive La Roche-Posay guide, then return to acne pacing once you can cleanse without tightness. Forcing Effaclar through a compromised barrier usually delays clearing rather than speeding it up.",
       },
     ],
   },
@@ -1457,9 +1803,9 @@ export const brandGuides: Guide[] = [
     slug: "best-la-roche-posay-products-for-dry-skin",
     title: "Best La Roche-Posay products for dry skin",
     description:
-      "La Roche-Posay for dry, thirsty skin: Toleriane cream cleanse and lotion, Cicaplast for rough patches, and Anthelios with lotion slip — not a foaming Effaclar habit.",
+      "La Roche-Posay for dry, thirsty skin: Toleriane cream cleanse and lotion, Cicaplast for rough patches, and Anthelios with lotion slip — not a foaming Effaclar habit — plus AM/PM pacing and how thirst differs from sensitive reactivity.",
     eyebrow: "Brand guide",
-    intro: `Dry, tight skin wants creamy cleanse and a lotion you will reapply — not a foaming Effaclar habit. This page is thirst and flaking first; if sting and fragrance reactivity lead instead, use [LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Cicaplast covers rough patches; Anthelios UV Hydra is the wear-it-daily SPF when matte gels feel chalky.`,
+    intro: `Dry, tight skin wants creamy cleanse and a lotion you will reapply — not a foaming Effaclar habit. This page is thirst and flaking first: Toleriane Hydrating Gentle Cleanser, Toleriane Double Repair, Cicaplast on rough patches, and Anthelios UV Hydra when matte gels feel chalky. If sting, fragrance flares, and barrier burn lead instead of simple dryness, use [LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin) — overlapping products, different priority (reactivity versus thirst). Shine and oil control live on [LRP for oily skin](/guides/best-la-roche-posay-products-for-oily-skin); breakout treatment on [LRP for acne](/guides/best-la-roche-posay-products-for-acne). Ordinary dry picks: [best The Ordinary for dry skin](/guides/best-the-ordinary-products-for-dry-skin). Confirm layering in the [routine builder](/tools/routine-builder) and take the [quiz](/quiz) for a matched shelf.`,
     quickPicks: [
       pick("Cleanser", "La Roche-Posay", "Toleriane Hydrating Gentle Facial Cleanser", "Creamy wash for tight, thirsty mornings.", LRP_TOLERIANE_CLEANSER),
       pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Daily ceramide lotion for depleted cheeks.", LRP_TOLERIANE),
@@ -1468,20 +1814,166 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Dry-skin picks",
+        heading: "Thirst versus reactivity — which LRP page fits",
         paragraphs: [
-          `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)}. Cream cleanser with a soft finish — better default than foaming gels on tight cheeks.`,
-          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. Daily ceramide lotion; compare with CeraVe in [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).`,
-          `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)}. Rich balm for dry, irritated patches — not a steroid.`,
-          `${shopLine("La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50", LRP_ANTHELIOS)}. Lotion slip for dry-leaning mornings; mineral alternative: ${shopLine("Anthelios Mineral SPF 50", LRP_ANTH_MIN)}.`,
-          `If Toleriane feels too light, seal with ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} — see [best CeraVe for dry skin](/guides/best-cerave-products-for-dry-skin).`,
+          "Thirsty dry skin feels tight after washing, looks dull or ashy, flakes on cheeks or around the mouth, and drinks moisturizer without stinging on unbroken skin. The fix is creamy cleanse, a lotion you finish, patch balm where roughness lives, and SPF with slip. You are replacing water loss and cushion — not chasing every fragrance trigger on day one.",
+          "Reactive sensitive skin overlaps with dryness, but sting, heat, and product rejection after normal washes are the headline. That story belongs on [LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin), where Effaclar stays off the lead and actives stay paused longer. This dry page still prefers Toleriane cleanser and never leads with Effaclar Purifying Foaming Gel — foaming acne washes strip already-tight faces — but the framing is moisture first, not flare detective work.",
+          "If flushing, persistent central redness, or rosacea triggers dominate, use [LRP for rosacea](/guides/best-la-roche-posay-products-for-rosacea). If oil and shine dominate with soft cheeks, you may be combination — gel on the T-zone is optional later, not the opener while cheeks crack. Barrier repair context: [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
         ],
       },
       {
-        heading: "Dry-skin rules",
+        heading: "Comparison: four LRP anchors for dry routines",
         paragraphs: [
-          "Pause strong acids and retinoids while skin flakes or stings — see [skin barrier repair](/guides/skin-barrier-repair-routine).",
-          "Sibling LRP pages: [sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin), [oily](/guides/best-la-roche-posay-products-for-oily-skin), [acne](/guides/best-la-roche-posay-products-for-acne), [rosacea](/guides/best-la-roche-posay-products-for-rosacea). For Ordinary dry picks, see [best The Ordinary for dry skin](/guides/best-the-ordinary-products-for-dry-skin).",
+          "These four cover creamy cleanse, daily lotion, patch balm, and morning SPF. Effaclar is intentionally absent as a lead — save foaming gels for oilier, breakout-led pages once cheeks are no longer tight. Price bands are drugstore / Amazon ranges; check live listings when you buy.",
+        ],
+        table: {
+          caption:
+            "Dry-leaning La Roche-Posay staples. Anthelios and Toleriane have multiple formulas — read the carton you purchase.",
+          headers: [
+            "Product",
+            "Key ingredient + role",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Toleriane Hydrating Gentle Facial Cleanser",
+              "Gentle surfactants; ceramide-3; niacinamide (formula-dependent)",
+              "Creamy cleanser",
+              "Daily wash for tight, thirsty skin",
+              "May feel rich on very oily T-zones; rinse fully",
+              "$$",
+            ],
+            [
+              "Toleriane Double Repair Face Moisturizer",
+              "Ceramide-3, niacinamide, glycerin, thermal water",
+              "Light cream-lotion",
+              "Morning and night seal under SPF",
+              "Winter cheeks may want a richer cream on top",
+              "$$",
+            ],
+            [
+              "Cicaplast Balm B5",
+              "Panthenol (B5), madecassoside, shea balm base",
+              "Rich opaque balm",
+              "Rough, chapped, or flaky patches",
+              "Heavy as a full-face default for some; avoid eyes",
+              "$$",
+            ],
+            [
+              "Anthelios UV Hydra Sunscreen SPF 50",
+              "Broad-spectrum face SPF with lotion slip",
+              "Fluid lotion SPF",
+              "Dry-leaning mornings that reject matte gels",
+              "Finish varies; mineral option if you prefer zinc/titanium",
+              "$$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product fits a thirsty routine",
+        paragraphs: [
+          `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)} is the preferred wash on this page. It cleans without the squeaky finish foaming acne gels leave on depleted cheeks. Use lukewarm water, keep contact time short, and moisturize while skin is still damp. If you only cleanse once daily, make night the non-negotiable wash and rinse with water in the morning while flaking settles.`,
+          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)} is the daily ceramide lotion many dry and combination faces wear morning and night. It absorbs faster than a heavy tub cream, which helps under sunscreen. Worth-it context: [is La Roche-Posay Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it). Compare with richer drugstore creams in [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer).`,
+          `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)} is the patch product for rough, chapped, or flaky zones — lips, cheeks, corners of the mouth. It is not a steroid and not a full-face default if you only have a few dry islands. Thin layer on hotspots; stop if redness worsens after application.`,
+          `${shopLine("La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50", LRP_ANTHELIOS)} covers mornings with lotion slip when matte or clear gels feel chalky on dry skin. Mineral preference: ${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)}. Dry plans still need SPF every morning — UV worsens the dull, uneven look thirsty skin already shows.`,
+        ],
+      },
+      {
+        heading: "When Toleriane needs a richer seal",
+        paragraphs: [
+          `If Double Repair feels too light on winter cheeks or after flights, seal with ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} on dry zones at night — or use the tub as the main cream and keep Toleriane for mornings under SPF. CeraVe dry shortlist: [best CeraVe for dry skin](/guides/best-cerave-products-for-dry-skin).`,
+          `Hydration under cream can help when skin feels tight but not inflamed — ${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} on damp skin, then moisturizer, is a simple add. Skip watery serums that sting on a cracked barrier; heal first, then layer. Ordinary dry context: [best The Ordinary for dry skin](/guides/best-the-ordinary-products-for-dry-skin).`,
+          "Do not lead with Effaclar Purifying Foaming Gel on this page. If a past oily-skin habit left you attached to foaming washes, park that bottle until cheeks stop feeling tight after a normal cleanse. Returning to gel too early is a common reason dry routines stall.",
+        ],
+      },
+      {
+        heading: "AM / PM routine for dry, thirsty skin",
+        paragraphs: [
+          "Keep mornings and nights nearly identical until flaking settles. SPF is the major morning-only step. Cicaplast stays as-needed on patches. Pause strong acids and retinoids while skin flakes or stings — see [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
+        ],
+        table: {
+          caption:
+            "Baseline dry schedule. Add actives only after cleanse + lotion + SPF feel uneventful. Cicaplast is patch-only unless a clinician directs otherwise.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night",
+            "How often",
+            "Notes",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Toleriane Hydrating Gentle Cleanser (or water rinse)",
+              "Toleriane Hydrating Gentle Cleanser",
+              "Daily (once at night is enough for some)",
+              "Lukewarm water; short contact time",
+            ],
+            [
+              "2. Optional hydration",
+              "HA serum on damp skin if tolerated",
+              "HA serum on damp skin if tolerated",
+              "Optional",
+              "Skip if it stings on cracked skin",
+            ],
+            [
+              "3. Moisturizer",
+              "Toleriane Double Repair",
+              "Toleriane Double Repair (± richer cream on cheeks)",
+              "Daily",
+              "Apply on slightly damp skin",
+            ],
+            [
+              "4. Patch balm",
+              "Cicaplast on rough spots if needed",
+              "Cicaplast on rough spots if needed",
+              "As needed",
+              "Thin layer; avoid eyes",
+            ],
+            [
+              "5. SPF",
+              "Anthelios UV Hydra SPF 50",
+              "—",
+              "Every morning",
+              "Mineral Anthelios if you prefer zinc/titanium",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Habits that keep dry skin dry",
+        paragraphs: [
+          "Hot showers, harsh soaps, wool friction, and airplane air undo a careful Toleriane stack. Rinse with lukewarm water, pat dry, and moisturize within a minute so damp skin does not sit bare. Pack travel sizes of cleanser, Double Repair, SPF, and Cicaplast instead of sampling hotel bottles.",
+          "Exfoliating “glow” liquids and nightly retinoids feel tempting when skin looks dull, but flaking often means the barrier wants cream, not more turnover. Pause acids until the face feels boring for a steady stretch, then reintroduce one active at low frequency. Confirm mixes in the [ingredient checker](/tools/ingredient-checker).",
+          "Makeup removers matter. Fragranced balms and long double-cleanses can strip what Toleriane just restored. If evenings feel tight, simplify removal, then cream. Full dry-skin habit shape: [dry skin routine](/guides/dry-skin-routine).",
+        ],
+      },
+      {
+        heading: "Sibling pages when the goal shifts",
+        paragraphs: [
+          "Sensitive: sting and fragrance reactivity lead — same Toleriane family, longer pause on actives, mineral SPF often preferred. Oily: shine leads — Effaclar may return once cheeks are comfortable. Acne: breakouts lead — gel cleanse and one leave-on BHA after moisture is steady. Rosacea: flushing patterns lead — dedicated [rosacea LRP guide](/guides/best-la-roche-posay-products-for-rosacea).",
+          "Tone support after thirst settles: [Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). Do not stack brightening acids while cheeks are still flaking.",
+        ],
+      },
+      {
+        heading: "Common dry-skin shopping mistakes with La Roche-Posay",
+        paragraphs: [
+          "Leading with Effaclar because it is a popular LRP cleanser, then wondering why cheeks feel tighter by noon.",
+          "Buying Cicaplast, Double Repair, a face oil, and a rich night cream in one order “just in case.” Start with cleanser + lotion + SPF; add the balm where patches demand it.",
+          "Using Cicaplast as the only full-face moisturizer when a lighter daily lotion plus patch balm would feel better under makeup.",
+          "Judging SPF by Instagram matte finishes and refusing lotion SPF that dry skin actually finishes — Anthelios UV Hydra exists for slip.",
+          "Returning to glycolic and retinoid stacking the moment flaking pauses for two days.",
+        ],
+      },
+      {
+        heading: "When dryness needs clinical care",
+        paragraphs: [
+          "Cracked, oozing, or rapidly spreading rashes need a clinician, not a richer Amazon cream. Eczema flares, suspected infection, and pain that wakes you up are outside a brand shopping guide. Moisturizer and SPF can support comfort while you wait for an appointment.",
+          "GlowGuide dry pages help you pick pharmacy textures for thirst. They are not a diagnosis. Bring ingredient lists to appointments when products repeatedly fail so you are not guessing in the aisle alone.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1523,22 +2015,40 @@ export const brandGuides: Guide[] = [
         label: "Best CeraVe products for dry skin",
       },
       { slug: "dry-skin-routine", label: "Dry skin routine" },
+      {
+        slug: "skin-barrier-repair-routine",
+        label: "Skin barrier repair routine",
+      },
+      {
+        slug: "cerave-vs-la-roche-posay-moisturizer",
+        label: "CeraVe vs La Roche-Posay moisturizer",
+      },
     ],
     faqs: [
       {
         question: "Is Toleriane rich enough for very dry skin?",
         answer:
-          "Many dry faces like it as a daily lotion. Very tight cheeks may need a richer cream on top or at night — CeraVe Moisturizing Cream is a common add.",
+          "Many dry faces like Toleriane Double Repair as a daily lotion under SPF and makeup. Very tight winter cheeks may need a richer cream on top at night — CeraVe Moisturizing Cream is a common add on dry zones. Start with Double Repair alone for a week so you can tell whether you need the richer seal or simply more consistent reapplication.",
       },
       {
         question: "Can I use Cicaplast as my only moisturizer?",
         answer:
-          "It can work on small dry patches. All-over face use feels heavy for some people; Toleriane is usually the daily lotion and Cicaplast the spot balm.",
+          "Cicaplast Balm B5 can work on small dry patches and chapped areas. All-over face use feels heavy for some people and can sit poorly under sunscreen. Toleriane is usually the daily lotion and Cicaplast the spot balm where roughness lives. If you prefer one jar only, choose based on climate and makeup — and patch test either way.",
       },
       {
         question: "Should dry skin use Effaclar cleanser?",
         answer:
-          "Usually no. Prefer Toleriane Hydrating Gentle Cleanser or another non-foaming wash while skin is tight.",
+          "Usually no. Prefer Toleriane Hydrating Gentle Facial Cleanser or another non-foaming wash while skin is tight. Effaclar Purifying Foaming Gel is built for oilier, congested routines on the acne and oily LRP pages. Returning to a foaming gel too early is a common reason dry cheeks stay flaky.",
+      },
+      {
+        question: "How is dry LRP different from sensitive LRP?",
+        answer:
+          "Dry focuses on thirst and flaking: creamy cleanse, lotion you finish, Cicaplast on rough patches, lotion-feel SPF. Sensitive focuses on reactivity and barrier sting: longer pause on actives, fragrance-aware habits, and often mineral SPF while the face is angry. Products overlap (Toleriane, Cicaplast), but the priority and pacing differ — pick the page that matches what bothers you most this month.",
+      },
+      {
+        question: "Do I need to pause acids if my skin is only dry, not stinging?",
+        answer:
+          "If the barrier is flaking, peeling, or feels raw after washing, pause strong acids and retinoids until cream and SPF feel uneventful. Mild tightness that resolves after moisturizer is different from an angry barrier — still introduce actives slowly. When in doubt, heal first; dullness from dryness often improves with moisture before another exfoliant bottle helps.",
       },
     ],
   },
@@ -1546,9 +2056,9 @@ export const brandGuides: Guide[] = [
     slug: "best-la-roche-posay-products-for-oily-skin",
     title: "Best La Roche-Posay products for oily skin",
     description:
-      "La Roche-Posay for oily, shiny skin: Effaclar gel cleanse, light Toleriane lotion, Anthelios UV Hydra SPF, and when to soften the wash — shine first, not breakout treatment.",
+      "La Roche-Posay for oily, shiny skin: Effaclar gel cleanse, light Toleriane lotion, Anthelios UV Hydra SPF, and when to soften the wash — shine first, not breakout treatment — plus AM/PM pacing and optional leave-ons.",
     eyebrow: "Brand guide",
-    intro: `Oil and midday shine call for a gel cleanse and a thin lotion — skipping moisturizer usually backfires by afternoon. This page is texture and shine control with La Roche-Posay base products; active breakout treatment lives on [LRP for acne](/guides/best-la-roche-posay-products-for-acne). Keep one optional leave-on if pores stay clogged, and swap to Toleriane cleanser if foaming gels leave you tight.`,
+    intro: `Oil and midday shine call for a gel cleanse and a thin lotion — skipping moisturizer usually backfires by afternoon. This page is texture and shine control with La Roche-Posay base products: Effaclar Purifying Foaming Gel, Toleriane Double Repair, Anthelios UV Hydra, and a Toleriane cleanser swap if foaming gels leave you tight. Active breakout treatment — the paced leave-on BHA plan — lives on [LRP for acne](/guides/best-la-roche-posay-products-for-acne). Reactive faces that sting after any foam belong on [LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin) first. Ordinary oily picks: [best The Ordinary for oily skin](/guides/best-the-ordinary-products-for-oily-skin). Match finish in the [sunscreen finder](/tools/sunscreen-finder), confirm mixes in the [ingredient checker](/tools/ingredient-checker), and take the [quiz](/quiz) for a full matched routine.`,
     quickPicks: [
       pick("Cleanser", "La Roche-Posay", "Effaclar Purifying Foaming Gel", "Gel cleanse for oily, shiny mornings.", LRP_EFFACLAR),
       pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Thin ceramide lotion so gel cleanses do not strip.", LRP_TOLERIANE),
@@ -1557,20 +2067,158 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Oily-skin picks",
+        heading: "Shine versus breakouts — pick the right LRP page",
         paragraphs: [
-          `${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}. Morning gel cleanse for oil — rinse well and stop if you feel squeaky-tight.`,
-          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. Thin lotion seal so you do not skip moisturizer after gel cleanses.`,
-          `${shopLine("La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50", LRP_ANTHELIOS)}. Daily SPF; blot midday if needed. Compare finishes in [Supergoop Unseen vs Anthelios](/guides/supergoop-unseen-vs-la-roche-posay-anthelios).`,
-          `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)}. Backup if foaming gels strip a combination-oily face.`,
-          `Leave-on partners when pores stay clogged: ${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} first for shine, or ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} if congestion leads. See [best The Ordinary for oily skin](/guides/best-the-ordinary-products-for-oily-skin).`,
+          "Oily skin here means midday shine, enlarged-looking pores, makeup that slides, and a face that feels coated by afternoon even when pimples are rare. The La Roche-Posay job is gel cleanse, a thin lotion you will not skip, and SPF that does not chalk. Optional leave-ons for pores come later — they are not required on day one of a shine plan.",
+          "Acne is different. If blackheads, inflammatory bumps, and active blemishes lead the story, use [LRP for acne](/guides/best-la-roche-posay-products-for-acne), where the same Effaclar and Toleriane base builds toward one leave-on BHA as treatment. This oily page shares products with that guide on purpose; the difference is goal and pacing. Shine-first shoppers who force nightly acids “just in case” often end up tight, shiny, and confused about which bottle failed.",
+          "Sensitive and dry pages do not lead with Effaclar. If foaming gel leaves you red or squeaky, swap to Toleriane cleanser immediately — oil on the surface does not mean the barrier wants a harsh wash. Thirsty cheeks with an oily T-zone are combination: treat the gel as a tool, not a personality test.",
         ],
       },
       {
-        heading: "Oily-skin pacing",
+        heading: "Comparison: LRP anchors for oily, shiny routines",
         paragraphs: [
-          "Get cleanse + lotion + SPF steady before adding a leave-on. One treatment at a time.",
-          "Sibling LRP pages: [acne](/guides/best-la-roche-posay-products-for-acne), [sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin), [dry](/guides/best-la-roche-posay-products-for-dry-skin), [rosacea](/guides/best-la-roche-posay-products-for-rosacea).",
+          "Lock cleanse, thin lotion, and SPF before you buy a leave-on. Moisturizer is required on this page even when the face looks shiny — stripped barriers often overproduce oil by afternoon. Price bands are drugstore / Amazon ranges; check live listings when you buy.",
+        ],
+        table: {
+          caption:
+            "Shine-focused La Roche-Posay staples. Effaclar and Anthelios include multiple formulas — read the carton.",
+          headers: [
+            "Product",
+            "Key ingredient + role",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Effaclar Purifying Foaming Gel",
+              "Foaming gel surfactants for oily cleanse",
+              "Clear foaming gel",
+              "Shiny, oil-prone wash step",
+              "Can strip combination cheeks; not a leave-on treatment",
+              "$$",
+            ],
+            [
+              "Toleriane Double Repair Face Moisturizer",
+              "Ceramide-3, niacinamide, glycerin",
+              "Light cream-lotion",
+              "Thin daily seal after gel cleanses",
+              "Use a pea-size layer; adjust if shine increases",
+              "$$",
+            ],
+            [
+              "Anthelios UV Hydra Sunscreen SPF 50",
+              "Broad-spectrum face SPF with lotion slip",
+              "Fluid lotion SPF",
+              "Morning UV on oily routines",
+              "Blot midday if needed; try clearer gel SPF if it pills",
+              "$$",
+            ],
+            [
+              "Toleriane Hydrating Gentle Facial Cleanser",
+              "Creamy gentle surfactants",
+              "Creamy cleanser",
+              "Backup when Effaclar feels tight or red",
+              "May feel rich on very oily full-face days",
+              "$$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product fits a shine routine",
+        paragraphs: [
+          `${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)} is the lead cleanser for oily, shiny mornings. Work a small amount on damp skin, rinse well, and stop if you feel squeaky-tight. Some people foam cleanse in the morning and use a milder wash at night — that split is allowed. Cleanser manages surface oil; it does not replace moisturizer or SPF.`,
+          `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)} is the thin ceramide lotion that keeps gel cleanses from stripping you. Skipping moisturizer is the classic oily-skin mistake: the face looks greasy by lunch and feels tight under makeup. Worth-it context: [is La Roche-Posay Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it). Start with a pea-size layer for the whole face.`,
+          `${shopLine("La Roche-Posay Anthelios UV Hydra Sunscreen SPF 50", LRP_ANTHELIOS)} is a drugstore face SPF many oily users finish without heavy chalk. Blot midday if needed. Compare finishes in [Supergoop Unseen vs Anthelios](/guides/supergoop-unseen-vs-la-roche-posay-anthelios). Mineral option: ${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)}. More oily SPF context: [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin).`,
+          `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)} is the backup if foaming gels strip a combination-oily face. Swap without finishing the Effaclar bottle out of stubbornness — a gentle wash plus thin lotion beats a harsh gel you dread using.`,
+        ],
+      },
+      {
+        heading: "Optional leave-ons when pores stay clogged",
+        paragraphs: [
+          `Once cleanse + lotion + SPF feel boring, add one leave-on if pores stay congested. ${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} is a common first add for shine and pore appearance. ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} fits when blackheads lead — start a few nights a week. Pick one first. Ordinary oily shortlist: [best The Ordinary for oily skin](/guides/best-the-ordinary-products-for-oily-skin).`,
+          "If inflammatory breakouts become the main complaint, move to the [LRP acne guide](/guides/best-la-roche-posay-products-for-acne) and treat BHA as a paced treatment step, not an optional shine extra. Do not stack niacinamide, BHA, and a retinoid in the same week while learning tolerance. Confirm conflicts in the [ingredient checker](/tools/ingredient-checker).",
+          `Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA}); [Amazon](${PC_BHA_AMZ})) is another leave-on option if you prefer a watery liquid. Still: one acid habit at a time after the LRP base is steady.`,
+        ],
+      },
+      {
+        heading: "AM / PM routine for oily, shiny skin",
+        paragraphs: [
+          "Mornings: gel cleanse (or water rinse if evenings already washed well), thin lotion, SPF. Nights: cleanse, optional leave-on once earned, lotion. Blotting papers beat a second harsh wash at lunch. Full habit shape: [oily skin routine](/guides/oily-skin-routine).",
+        ],
+        table: {
+          caption:
+            "Sample shine schedule. Leave-on nights are optional — skip them until the base feels uneventful. Soften Effaclar if cheeks sting.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (base)",
+            "Night (optional leave-on)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Effaclar Purifying Foaming Gel",
+              "Effaclar (or Toleriane cleanser if stripped)",
+              "Same as base night",
+              "Daily; split AM foam / PM gentle if needed",
+            ],
+            [
+              "2. Treatment",
+              "Optional niacinamide if already tolerated",
+              "—",
+              "Niacinamide or one BHA (not both night one)",
+              "Build slowly after base is calm",
+            ],
+            [
+              "3. Moisturizer",
+              "Toleriane Double Repair (pea-size)",
+              "Toleriane Double Repair",
+              "Toleriane Double Repair",
+              "Daily — do not skip",
+            ],
+            [
+              "4. SPF",
+              "Anthelios UV Hydra SPF 50",
+              "—",
+              "—",
+              "Every morning; blot midday outdoors",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Why oily skin still needs moisturizer",
+        paragraphs: [
+          "Surface oil is not the same as a healthy barrier. Gel cleansers and midday blotting remove shine; without a thin lotion, many faces rebound oilier by afternoon and sting under SPF. Toleriane Double Repair is built as a light seal — not a heavy occlusive tub cream. If a pea-size layer still feels greasy after a week, reduce amount or try applying only on cheeks while the T-zone gets a lighter pass.",
+          "Dehydrated oily skin can look shiny and feel tight at once. That pattern often improves when you stop stripping washes and add lotion, not when you add a fifth mattifying product. If cheeks crack while the T-zone shines, you are combination — keep Effaclar if it helps the center, but protect dry edges with Toleriane and consider the dry page for cheek-focused care.",
+        ],
+      },
+      {
+        heading: "Sibling pages and when to switch",
+        paragraphs: [
+          "Acne: active blemishes lead — same base, stronger leave-on pacing. Sensitive: sting leads — drop Effaclar, use Toleriane cleanser, pause actives. Dry: thirst leads — creamy cleanse, never Effaclar as opener. Rosacea: flushing patterns — [LRP rosacea guide](/guides/best-la-roche-posay-products-for-rosacea).",
+          "Tone support after shine and congestion calm: [Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). Sibling LRP index: [acne](/guides/best-la-roche-posay-products-for-acne), [sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin), [dry](/guides/best-la-roche-posay-products-for-dry-skin).",
+        ],
+      },
+      {
+        heading: "Common oily-skin shopping mistakes with La Roche-Posay",
+        paragraphs: [
+          "Skipping Toleriane because “oil is moisturizer,” then blaming SPF for slip that was really a stripped barrier.",
+          "Using Effaclar three times a day and mistaking tightness for cleanliness.",
+          "Buying niacinamide, BHA, and a retinoid the same week as a new gel cleanser so you cannot tell what helped shine.",
+          "Staying on foaming gel after cheeks are red instead of swapping to Toleriane cleanser for evenings.",
+          "Treating this shine page like the acne page and escalating acids when the real gap was blotting, SPF finish, or a thinner cream seal.",
+        ],
+      },
+      {
+        heading: "When shine is not the whole story",
+        paragraphs: [
+          "Sudden oily changes with painful cysts, scarring, or hormonal jawline flares deserve a clinician — drugstore gel cleansers will not replace that plan. Infection signs and rapidly spreading redness are urgent care territory.",
+          "GlowGuide oily pages help you shop pharmacy textures for shine control. They are not a diagnosis. If leave-ons only sting and oil never settles after a patient base routine, get in-person advice rather than adding another mattifier.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1612,22 +2260,40 @@ export const brandGuides: Guide[] = [
         slug: "best-sunscreen-for-oily-skin",
         label: "Best sunscreen for oily skin",
       },
+      {
+        slug: "supergoop-unseen-vs-la-roche-posay-anthelios",
+        label: "Supergoop Unseen vs La Roche-Posay Anthelios",
+      },
+      {
+        slug: "is-la-roche-posay-toleriane-worth-it",
+        label: "Is La Roche-Posay Toleriane worth it?",
+      },
     ],
     faqs: [
       {
         question: "Will Toleriane make oily skin greasier?",
         answer:
-          "Most oily faces do better with a thin lotion than with no moisturizer. Use a pea-size layer and adjust if shine increases.",
+          "Most oily faces do better with a thin lotion than with no moisturizer. Toleriane Double Repair is a light cream-lotion — use a pea-size layer and adjust after a week if shine increases. Skipping moisturizer after Effaclar often worsens afternoon oil and tightness under SPF. If the full-face amount feels heavy, apply less on the T-zone and more on cheeks.",
       },
       {
         question: "Is Anthelios UV Hydra too heavy for oily skin?",
         answer:
-          "Many oily users wear it fine. If it pills or feels greasy, try a clearer gel SPF such as Supergoop Unseen and keep blotting papers handy.",
+          "Many oily users wear Anthelios UV Hydra without chalk. If it pills or feels greasy, try a clearer gel SPF such as Supergoop Unseen, keep blotting papers handy, and compare finishes in the Unseen vs Anthelios guide. Mineral Anthelios is another fork if you prefer zinc and titanium filters — patch test near the eyes either way.",
       },
       {
         question: "Do I need Effaclar every night?",
         answer:
-          "Not if evenings feel stripped. Some people foam cleanse in the morning and use a milder wash at night.",
+          "Not if evenings feel stripped. Some people foam cleanse in the morning and use Toleriane Hydrating Gentle Facial Cleanser at night. Oil control fails when the wash step damages the barrier. Soften frequency before you add another leave-on to “fix” rebound shine.",
+      },
+      {
+        question: "How is this different from the LRP acne page?",
+        answer:
+          "This oily page is shine and texture first: gel cleanse, thin lotion, SPF, optional leave-ons later. The acne page assumes active blemishes and builds toward one leave-on BHA as treatment after the same pharmacy base. Shared products, different goal — start here if you are shiny without true breakouts; switch to acne when inflammatory bumps and blackheads lead.",
+      },
+      {
+        question: "Can I skip moisturizer if I use niacinamide?",
+        answer:
+          "No. Niacinamide is not a moisturizer substitute. Keep Toleriane (or another light lotion) after cleanse and under SPF. Add niacinamide only after the base is calm, and do not stack it with strong BHA the same night while you are still learning tolerance.",
       },
     ],
   },
