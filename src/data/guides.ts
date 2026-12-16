@@ -5,7 +5,9 @@ import { brandGuides } from "@/data/brand-guides";
 import { budgetGuides } from "@/data/budget-guides";
 import { canadaGuides } from "@/data/canada-guides";
 import { giftGuides } from "@/data/gift-guides";
+import { getGuideSources } from "@/data/guide-sources";
 import { newYearGuides } from "@/data/newyear-guides";
+import { getGuideDates } from "@/data/page-dates";
 import { salesGuides } from "@/data/sales-guides";
 import { shelfLifeGuides } from "@/data/shelf-life-guides";
 import { situationGuides } from "@/data/situation-guides";
@@ -44,6 +46,13 @@ export interface GuideShopProduct {
   canadaAffiliateUrl?: string;
 }
 
+/** Verifiable citation shown in the Sources block and Article JSON-LD. */
+export interface GuideSource {
+  title: string;
+  url: string;
+  publisher?: string;
+}
+
 export interface Guide {
   slug: string;
   title: string;
@@ -58,9 +67,15 @@ export interface Guide {
   faqs?: GuideFaq[];
   /** Editor quick picks — rendered as a summary table near the top when present. */
   quickPicks?: GuideShopProduct[];
+  /** Verifiable citations (PubMed/PMC, AAD, brand product/INCI pages). */
+  sources?: GuideSource[];
+  /** ISO date when this guide entry was first published. */
+  published?: string;
+  /** ISO date of the latest honest editorial review — omit if never reviewed separately. */
+  reviewed?: string;
 }
 
-export const guides: Guide[] = [
+const guidesRaw: Guide[] = [
   {
     slug: "skincare-routine-order",
     title: "What order to apply skincare",
@@ -11889,6 +11904,22 @@ export const guides: Guide[] = [
   ...budgetGuides,
   ...shelfLifeGuides,
 ];
+
+/** Merge additive sources + dates without editing every guide object in place. */
+function withMeta(guide: Guide): Guide {
+  const dates = getGuideDates(guide.slug);
+  const sources = guide.sources ?? getGuideSources(guide.slug);
+  return {
+    ...guide,
+    ...(sources?.length ? { sources } : {}),
+    ...(dates?.published ? { published: guide.published ?? dates.published } : {}),
+    ...(dates?.reviewed || guide.reviewed
+      ? { reviewed: guide.reviewed ?? dates?.reviewed }
+      : {}),
+  };
+}
+
+export const guides: Guide[] = guidesRaw.map(withMeta);
 
 export function getGuide(slug: string): Guide | undefined {
   return guides.find((guide) => guide.slug === slug);

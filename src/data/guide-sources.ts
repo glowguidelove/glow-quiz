@@ -1,0 +1,559 @@
+import type { GuideSource } from "@/data/guides";
+
+/**
+ * Verified citations for brand-cluster and comparison guides.
+ * Only URLs that load and support the page claims — PubMed/PMC, AAD, brand product/INCI pages.
+ */
+export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
+  "best-the-ordinary-products-for-hyperpigmentation": [
+    {
+      title: "Melasma: Diagnosis and treatment",
+      url: "https://www.aad.org/public/diseases/a-z/melasma-treatment",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title:
+        "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The versatility of azelaic acid in dermatology",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32730109/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The Ordinary Alpha Arbutin 2% + HA — product page",
+      url: "https://theordinary.com/en-us/alpha-arbutin-2-ha-serum-100401.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Ascorbyl Glucoside Solution 12% — product page",
+      url: "https://theordinary.com/en-us/ascorbyl-glucoside-solution-12-vitamin-c-100405.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "best-la-roche-posay-products-for-sensitive-skin": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "best-the-ordinary-products-for-dry-skin": [
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "Ceramides in Skin Health and Disease: An Update",
+      url: "https://pubmed.ncbi.nlm.nih.gov/34283373/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The Ordinary Natural Moisturizing Factors + HA — product page",
+      url: "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — product page",
+      url: "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "best-the-ordinary-products-for-oily-skin": [
+    {
+      title: "The effect of 2% niacinamide on facial sebum production",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The Ordinary Niacinamide 10% + Zinc 1% — product page",
+      url: "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Salicylic Acid 2% Anhydrous Solution — product page",
+      url: "https://theordinary.com/en-us/salicylic-acid-2-anhydrous-solution-exfoliator-100442.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "best-the-ordinary-products-for-sensitive-skin": [
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "The Ordinary Natural Moisturizing Factors + HA — product page",
+      url: "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Squalane Cleanser — product page",
+      url: "https://theordinary.com/en-us/squalane-face-cleanser-100446.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "best-the-ordinary-products-for-anti-aging": [
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+    {
+      title:
+        "Topical Vitamin C and the Skin: Mechanisms of Action and Clinical Applications",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5605218/",
+      publisher: "PMC",
+    },
+    {
+      title: "The Ordinary Retinol 0.2% in Squalane — product page",
+      url: "https://theordinary.com/en-us/retinol-02-in-squalane-serum-100439.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "best-la-roche-posay-products-for-acne": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Topical benzoyl peroxide for acne",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32175593/",
+      publisher: "PubMed",
+    },
+    {
+      title: "La Roche-Posay Effaclar Medicated Gel Cleanser — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-effaclar-medicated-gel-cleanser",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "best-la-roche-posay-products-for-dry-skin": [
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The Skin Barrier and Moisturization: Function, Disruption, and Mechanisms of Repair",
+      url: "https://pubmed.ncbi.nlm.nih.gov/37717558/",
+      publisher: "PubMed",
+    },
+    {
+      title: "La Roche-Posay Cicaplast Baume B5 — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-cicaplast-baume-b5",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "best-la-roche-posay-products-for-oily-skin": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "The effect of 2% niacinamide on facial sebum production",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+      publisher: "PubMed",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "La Roche-Posay Effaclar Medicated Gel Cleanser — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-effaclar-medicated-gel-cleanser",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "best-la-roche-posay-products-for-rosacea": [
+    {
+      title: "Rosacea Resource Center",
+      url: "https://www.aad.org/public/diseases/rosacea",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "The versatility of azelaic acid in dermatology",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32730109/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "La Roche-Posay Toleriane Hydrating Gentle Cleanser — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-hydrating-gentle-cleanser",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "retinol-vs-bakuchiol": [
+    {
+      title:
+        "Prospective, randomized, double-blind assessment of topical bakuchiol and retinol for facial photoageing",
+      url: "https://pubmed.ncbi.nlm.nih.gov/29947134/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Applications of bakuchiol in dermatology: Systematic review of the literature",
+      url: "https://pubmed.ncbi.nlm.nih.gov/36176207/",
+      publisher: "PubMed",
+    },
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+  ],
+
+  "cerave-vs-la-roche-posay-moisturizer": [
+    {
+      title: "CeraVe Moisturizing Cream — product page",
+      url: "https://www.cerave.com/skincare/moisturizers/moisturizing-cream",
+      publisher: "CeraVe",
+    },
+    {
+      title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "salicylic-acid-vs-benzoyl-peroxide-for-acne": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Topical benzoyl peroxide for acne",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32175593/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "paulas-choice-bha-vs-ordinary-salicylic-acid": [
+    {
+      title: "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — product page",
+      url: "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
+      publisher: "Paula's Choice",
+    },
+    {
+      title: "The Ordinary Salicylic Acid 2% Anhydrous Solution — product page",
+      url: "https://theordinary.com/en-us/salicylic-acid-2-anhydrous-solution-exfoliator-100442.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "supergoop-unseen-vs-la-roche-posay-anthelios": [
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Sunscreen FAQs",
+      url: "https://www.aad.org/media/stats-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "A review of inorganic UV filters zinc oxide and titanium dioxide",
+      url: "https://pubmed.ncbi.nlm.nih.gov/30444533/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "glow-recipe-dew-drops-vs-ordinary-niacinamide": [
+    {
+      title:
+        "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The Ordinary Niacinamide 10% + Zinc 1% — product page",
+      url: "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Niacinamide 10% + Zinc 1% — ingredients",
+      url: "https://incidecoder.com/products/the-ordinary-niacinamide-10-zinc-1",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "azelaic-acid-vs-niacinamide-for-redness": [
+    {
+      title: "The versatility of azelaic acid in dermatology",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32730109/",
+      publisher: "PubMed",
+    },
+    {
+      title:
+        "Topical niacinamide reduces yellowing, wrinkling, red blotchiness, and hyperpigmented spots in aging facial skin",
+      url: "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Rosacea Resource Center",
+      url: "https://www.aad.org/public/diseases/rosacea",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "cerave-vs-cetaphil-cleanser": [
+    {
+      title: "CeraVe Hydrating Facial Cleanser — product page",
+      url: "https://www.cerave.com/skincare/cleansers/hydrating-facial-cleanser",
+      publisher: "CeraVe",
+    },
+    {
+      title: "Cetaphil Gentle Skin Cleanser — product page",
+      url: "https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-gentle-skin-cleanser/302990110227.html",
+      publisher: "Cetaphil",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "tranexamic-acid-vs-alpha-arbutin": [
+    {
+      title: "Optimizing Melasma Management With Topical Tranexamic Acid: An Expert Consensus",
+      url: "https://pubmed.ncbi.nlm.nih.gov/37026889/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Melasma: Diagnosis and treatment",
+      url: "https://www.aad.org/public/diseases/a-z/melasma-treatment",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "The Ordinary Alpha Arbutin 2% + HA — product page",
+      url: "https://theordinary.com/en-us/alpha-arbutin-2-ha-serum-100401.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid": [
+    {
+      title: "Paula's Choice 10% Azelaic Acid Booster — product page",
+      url: "https://www.paulaschoice.com/10pct-azelaic-acid-booster/775.html",
+      publisher: "Paula's Choice",
+    },
+    {
+      title: "The Ordinary Azelaic Acid Suspension 10% — product page",
+      url: "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The versatility of azelaic acid in dermatology",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32730109/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol": [
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+    {
+      title: "Paula's Choice CLINICAL 1% Retinol Treatment — product page",
+      url: "https://www.paulaschoice.com/clinical-1pct-retinol-treatment/801.html",
+      publisher: "Paula's Choice",
+    },
+    {
+      title: "CeraVe PM Facial Moisturizing Lotion — product page",
+      url: "https://www.cerave.com/skincare/moisturizers/pm-facial-moisturizing-lotion",
+      publisher: "CeraVe",
+    },
+  ],
+
+  "mineral-vs-chemical-sunscreen-for-sensitive-skin": [
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "A review of inorganic UV filters zinc oxide and titanium dioxide",
+      url: "https://pubmed.ncbi.nlm.nih.gov/30444533/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Sunscreen FAQs",
+      url: "https://www.aad.org/media/stats-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "centella-vs-niacinamide-for-redness": [
+    {
+      title: "Centella asiatica in dermatology: an overview",
+      url: "https://pubmed.ncbi.nlm.nih.gov/24399761/",
+      publisher: "PubMed",
+    },
+    {
+      title:
+        "Topical niacinamide reduces yellowing, wrinkling, red blotchiness, and hyperpigmented spots in aging facial skin",
+      url: "https://pubmed.ncbi.nlm.nih.gov/18492135/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Rosacea Resource Center",
+      url: "https://www.aad.org/public/diseases/rosacea",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "vitamin-c-vs-niacinamide-for-dull-skin": [
+    {
+      title:
+        "Topical Vitamin C and the Skin: Mechanisms of Action and Clinical Applications",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5605218/",
+      publisher: "PMC",
+    },
+    {
+      title:
+        "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      publisher: "PubMed",
+    },
+    {
+      title: "How much do we really know about our favorite cosmeceutical ingredients?",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2921764/",
+      publisher: "PMC",
+    },
+  ],
+
+  "aha-vs-bha-for-dull-skin": [
+    {
+      title: "Glycolic acid peel therapy — a current review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/24399880/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The Ordinary Glycolic Acid 7% Exfoliating Toner — product page",
+      url: "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "purging-vs-breakout": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+    {
+      title: "Topical benzoyl peroxide for acne",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32175593/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "pitted-acne-scars-vs-dark-marks": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Melasma: Diagnosis and treatment",
+      url: "https://www.aad.org/public/diseases/a-z/melasma-treatment",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "The versatility of azelaic acid in dermatology",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32730109/",
+      publisher: "PubMed",
+    },
+  ],
+};
+
+export function getGuideSources(slug: string): GuideSource[] | undefined {
+  return GUIDE_SOURCES[slug];
+}

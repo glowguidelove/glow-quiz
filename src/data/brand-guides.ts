@@ -74,7 +74,7 @@ const SUPERGOOP_PROTECTINT = rakutenSupergoopUrl(
 const SUPERGOOP_PLAY = rakutenSupergoopUrl("/products/everyday-sunscreen");
 
 const DISCLOSURE =
-  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked), Paula's Choice (CJ), Supergoop (Rakuten), and Dermstore (Rakuten). The price you pay stays the same. Check the retailer for live prices and availability.";
+  "Affiliate disclosure: product links may earn us a commission through Amazon Associates (US tag glowguidelove-20; CA tag glowguidelo0a-20 where linked), Paula's Choice (CJ), Supergoop (Rakuten), and Dermstore (Rakuten). The price you pay stays the same. Affiliate links do not change our picks — see [how we pick](/how-we-pick). Check the retailer for live prices and availability.";
 
 function pick(
   category: string,

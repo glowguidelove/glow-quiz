@@ -60,6 +60,12 @@ export function websiteSchema(): JsonLd {
   };
 }
 
+export type ArticleCitation = {
+  title: string;
+  url: string;
+  publisher?: string;
+};
+
 export function articleSchema(params: {
   headline: string;
   description: string;
@@ -67,6 +73,8 @@ export function articleSchema(params: {
   imagePath: string;
   datePublished?: string;
   dateModified?: string;
+  /** Maps to schema.org citation (ScholarlyArticle when the URL is a paper). */
+  citations?: ArticleCitation[];
 }): JsonLd {
   const site = SITE();
   const url = absoluteUrl(params.path);
@@ -77,6 +85,19 @@ export function articleSchema(params: {
     url: site,
     logo: absoluteUrl("/brand/glowguide-avatar-1024.png"),
   };
+
+  const citationNodes = (params.citations ?? []).map((cite) => {
+    const scholarly =
+      /pubmed\.ncbi\.nlm\.nih\.gov|ncbi\.nlm\.nih\.gov\/pmc|pubmed\.ncbi/i.test(
+        cite.url,
+      );
+    return {
+      "@type": scholarly ? "ScholarlyArticle" : "CreativeWork",
+      name: cite.title,
+      url: cite.url,
+      ...(cite.publisher ? { publisher: cite.publisher } : {}),
+    };
+  });
 
   return {
     "@context": "https://schema.org",
@@ -96,6 +117,7 @@ export function articleSchema(params: {
       : params.datePublished
         ? { dateModified: params.datePublished }
         : {}),
+    ...(citationNodes.length ? { citation: citationNodes } : {}),
   };
 }
 
