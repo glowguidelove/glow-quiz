@@ -12,6 +12,11 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       publisher: "American Academy of Dermatology",
     },
     {
+      title: "Acne scars: Diagnosis and treatment",
+      url: "https://www.aad.org/public/diseases/acne/derm-treat/scars",
+      publisher: "American Academy of Dermatology",
+    },
+    {
       title:
         "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
       url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
@@ -32,12 +37,27 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       url: "https://theordinary.com/en-us/ascorbyl-glucoside-solution-12-vitamin-c-100405.html",
       publisher: "The Ordinary",
     },
+    {
+      title: "The Ordinary Azelaic Acid Suspension 10% — product page",
+      url: "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Glycolic Acid 7% Exfoliating Toner — product page",
+      url: "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
+      publisher: "The Ordinary",
+    },
   ],
 
   "best-la-roche-posay-products-for-sensitive-skin": [
     {
       title: "Face washing 101",
       url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
       publisher: "American Academy of Dermatology",
     },
     {

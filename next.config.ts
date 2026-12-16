@@ -26,6 +26,12 @@ const nextConfig: NextConfig = {
         destination: "https://www.glowguide.love/:path*",
         permanent: true, // 308 redirect
       },
+      // Near-duplicate gifts-for-him pages: keep the year-round guide.
+      {
+        source: "/guides/valentines-day-skincare-gifts-for-him",
+        destination: "/guides/skincare-gifts-for-him",
+        permanent: true,
+      },
     ];
   },
 };

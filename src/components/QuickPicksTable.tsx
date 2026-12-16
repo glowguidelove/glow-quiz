@@ -17,7 +17,7 @@ export default function QuickPicksTable({ picks }: QuickPicksTableProps) {
         Quick picks
       </h2>
       <p className="mt-2 text-sm text-muted">
-        Editor&apos;s shortlist for this skin type — not awards or lab scores.
+        Editor&apos;s shortlist for this concern — shoppable starting points, not rankings.
       </p>
       <div className="mt-4 overflow-x-auto rounded-2xl border border-border">
         <table className="w-full min-w-[28rem] text-left text-sm">

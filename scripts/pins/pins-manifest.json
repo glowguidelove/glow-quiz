@@ -32,7 +32,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "What order to apply skincare",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "acne-skincare-routine",
@@ -45,7 +45,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "A simple skincare routine for acne-prone skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "dry-skin-routine",
@@ -58,7 +58,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "A skincare routine for dry, tight skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "sensitive-skin-routine",
@@ -71,7 +71,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "A skincare routine for skin that reacts easily",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "dark-spots-routine",
@@ -84,7 +84,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "A skincare routine for dark spots",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "drugstore-skincare-routine",
@@ -97,7 +97,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "A skincare routine under $50",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "oily-skin-routine",
@@ -110,7 +110,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "A skincare routine for oily skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "combination-skin-routine",
@@ -123,7 +123,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "A skincare routine for combination skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "retinol-routine-for-beginners",
@@ -136,7 +136,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to start a retinol routine",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "niacinamide-routine",
@@ -149,7 +149,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "A simple niacinamide skincare routine",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "sunscreen-for-acne-prone-skin",
@@ -162,7 +162,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Sunscreen for acne-prone skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "anti-aging-skincare-routine",
@@ -175,7 +175,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "An anti-aging skincare routine that stays short",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-to-use-paulas-choice-2-percent-bha",
@@ -188,7 +188,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to use Paula's Choice 2% BHA liquid",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "skin-barrier-repair-routine",
@@ -201,7 +201,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skin barrier repair routine",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-moisturizer-for-acne-prone-skin",
@@ -214,7 +214,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best moisturizer for acne-prone skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "azelaic-acid-routine-for-beginners",
@@ -227,7 +227,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Azelaic acid routine for beginners",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "how-to-get-rid-of-closed-comedones",
@@ -240,7 +240,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How to get rid of closed comedones",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-drugstore-vitamin-c-serum",
@@ -253,7 +253,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best drugstore vitamin C serum",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "dehydrated-oily-skin-routine",
@@ -266,7 +266,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Skincare routine for dehydrated oily skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "fungal-acne-safe-routine",
@@ -279,7 +279,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Fungal acne safe routine",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "benzoyl-peroxide-and-retinol",
@@ -292,7 +292,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use benzoyl peroxide and retinol together",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "best-ceramide-moisturizer-for-sensitive-skin",
@@ -305,7 +305,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best ceramide moisturizer for sensitive skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-mineral-sunscreen-for-sensitive-skin",
@@ -318,7 +318,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best mineral sunscreen for sensitive skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-cleanser-for-oily-acne-prone-skin",
@@ -331,7 +331,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best cleanser for oily acne prone skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "minimalist-3-step-skincare-routine",
@@ -344,7 +344,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Minimalist 3 step skincare routine",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-to-use-hyaluronic-acid-on-dry-skin",
@@ -357,7 +357,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "How to use hyaluronic acid on dry skin",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "skincare-routine-in-your-20s-drugstore",
@@ -370,7 +370,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Skincare routine in your 20s drugstore",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "korean-skincare-routine-for-beginners",
@@ -383,7 +383,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Korean skincare routine for beginners",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-korean-sunscreen-for-daily-wear",
@@ -396,7 +396,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best Korean sunscreen for daily wear",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "how-to-patch-test-skincare",
@@ -409,7 +409,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How to patch test skincare",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-to-layer-niacinamide-and-vitamin-c",
@@ -422,7 +422,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How to layer niacinamide and vitamin C",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "skincare-routine-for-rosacea-prone-skin",
@@ -435,7 +435,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Skincare routine for rosacea-prone skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "glow-recipe-watermelon-niacinamide-routine",
@@ -448,7 +448,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Glow Recipe watermelon niacinamide routine",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "supergoop-unseen-sunscreen-for-oily-skin",
@@ -461,7 +461,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Supergoop Unseen Sunscreen for oily skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "winter-skincare-routine-for-dry-skin",
@@ -474,7 +474,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Winter skincare routine for dry skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-moisturizer-for-combination-skin",
@@ -487,7 +487,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best moisturizer for combination skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "how-to-fade-acne-dark-spots",
@@ -500,7 +500,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How to fade acne dark spots",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "salicylic-acid-vs-benzoyl-peroxide-for-acne",
@@ -513,7 +513,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Salicylic acid vs benzoyl peroxide for acne",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "how-to-use-missha-first-essence",
@@ -526,7 +526,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to use MISSHA First Essence",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "cerave-vs-la-roche-posay-moisturizer",
@@ -539,7 +539,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "CeraVe vs La Roche-Posay moisturizer",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "paulas-choice-bha-vs-ordinary-salicylic-acid",
@@ -552,7 +552,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Paula's Choice BHA vs Ordinary salicylic acid",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "supergoop-unseen-vs-la-roche-posay-anthelios",
@@ -565,7 +565,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Supergoop Unseen vs La Roche-Posay Anthelios",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "glow-recipe-dew-drops-vs-ordinary-niacinamide",
@@ -578,7 +578,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Glow Recipe Dew Drops vs Ordinary niacinamide",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "best-vitamin-c-serum-for-beginners",
@@ -591,7 +591,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best vitamin C serum for beginners",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "how-to-build-anti-aging-routine-in-your-30s",
@@ -604,7 +604,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to build an anti-aging routine in your 30s",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "bakuchiol-skincare-routine-for-beginners",
@@ -617,7 +617,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Bakuchiol skincare routine for beginners",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "azelaic-acid-vs-niacinamide-for-redness",
@@ -630,7 +630,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Azelaic acid vs niacinamide for redness",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "retinol-vs-bakuchiol",
@@ -643,7 +643,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Retinol vs bakuchiol",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "cerave-vs-cetaphil-cleanser",
@@ -656,7 +656,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "CeraVe vs Cetaphil cleanser",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "best-sunscreen-for-dark-spots",
@@ -669,7 +669,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best sunscreen for dark spots",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "tranexamic-acid-vs-alpha-arbutin",
@@ -682,7 +682,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Tranexamic acid vs alpha arbutin",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "how-to-get-rid-of-melasma-at-home",
@@ -695,7 +695,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to get rid of melasma at home",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-retinol-for-beginners-over-40",
@@ -708,7 +708,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best retinol for beginners over 40",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid",
@@ -721,7 +721,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Paula's Choice azelaic acid vs The Ordinary azelaic acid",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol",
@@ -734,7 +734,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "best-moisturizer-for-rosacea-prone-skin",
@@ -747,7 +747,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best moisturizer for rosacea-prone skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "how-to-use-azelaic-acid-for-redness",
@@ -760,7 +760,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to use azelaic acid for redness",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "mineral-vs-chemical-sunscreen-for-sensitive-skin",
@@ -773,7 +773,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Mineral vs chemical sunscreen for sensitive skin",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "how-to-calm-irritated-red-skin",
@@ -786,7 +786,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to calm irritated red skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "centella-vs-niacinamide-for-redness",
@@ -799,7 +799,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Centella vs niacinamide for redness",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "fragrance-free-skincare-routine-for-sensitive-skin",
@@ -812,7 +812,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Fragrance-free skincare routine for sensitive skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-lightweight-moisturizer-for-oily-skin",
@@ -825,7 +825,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best lightweight moisturizer for oily skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "niacinamide-for-oily-skin-and-pores",
@@ -838,7 +838,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Niacinamide for oily skin and pores",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "how-to-fix-dull-skin",
@@ -851,7 +851,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to fix dull skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "vitamin-c-vs-niacinamide-for-dull-skin",
@@ -864,7 +864,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Vitamin C vs niacinamide for dull skin",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "aha-vs-bha-for-dull-skin",
@@ -877,7 +877,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "AHA vs BHA for dull skin",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "how-to-control-an-oily-t-zone",
@@ -890,7 +890,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to control an oily T-zone",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-bha-exfoliant-for-beginners",
@@ -903,7 +903,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best BHA exfoliant for beginners",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-sunscreen-for-acne-prone-skin",
@@ -916,7 +916,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best sunscreen for acne-prone skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-gentle-cleanser-for-sensitive-skin",
@@ -929,7 +929,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best gentle cleanser for sensitive skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-moisturizer-for-dry-skin",
@@ -942,7 +942,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best moisturizer for dry skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-niacinamide-serum-for-beginners",
@@ -955,7 +955,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best niacinamide serum for beginners",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-retinol-for-beginners",
@@ -968,7 +968,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best retinol for beginners",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-azelaic-acid-for-beginners",
@@ -981,7 +981,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best azelaic acid for beginners",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-moisturizer-for-oily-skin",
@@ -994,7 +994,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best moisturizer for oily skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-tinted-sunscreen",
@@ -1007,7 +1007,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best tinted sunscreen",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-acne-spot-treatment",
@@ -1020,7 +1020,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best acne spot treatment",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-hydrating-toner-for-dry-skin",
@@ -1033,7 +1033,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best hydrating toner for dry skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-eye-cream-for-dark-circles",
@@ -1046,7 +1046,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best eye cream for dark circles",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-hyaluronic-acid-serum",
@@ -1059,7 +1059,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best hyaluronic acid serum",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-cleanser-for-dry-skin",
@@ -1072,7 +1072,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best cleanser for dry skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-glycolic-acid-toner-for-beginners",
@@ -1085,7 +1085,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best glycolic acid toner for beginners",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-benzoyl-peroxide-cleanser-for-beginners",
@@ -1098,7 +1098,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best benzoyl peroxide cleanser for beginners",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "purging-vs-breakout",
@@ -1111,7 +1111,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Purging vs breakout: how to tell the difference",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "pitted-acne-scars-vs-dark-marks",
@@ -1124,7 +1124,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Pitted acne scars vs dark marks",
-      "cta": "See who wins →"
+      "cta": "See who wins \u2192"
     },
     {
       "slug": "makeup-over-red-dry-skin",
@@ -1137,7 +1137,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Makeup over red, dry skin",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "azelaic-acid-and-vitamin-c",
@@ -1150,7 +1150,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Azelaic acid and vitamin C: can you use them together?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "can-you-use-niacinamide-with-retinol",
@@ -1163,7 +1163,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Can you use niacinamide with retinol?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "how-long-does-it-take-for-skincare-to-work",
@@ -1176,7 +1176,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "How long does it take for skincare to work?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "why-is-my-skin-peeling-after-retinol",
@@ -1189,7 +1189,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Why is my skin peeling after retinol?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "do-you-need-toner",
@@ -1202,7 +1202,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Do you need toner?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "how-to-layer-serums",
@@ -1215,7 +1215,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "How to layer serums",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-sunscreen-for-oily-skin",
@@ -1228,7 +1228,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best sunscreen for oily skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-sunscreen-for-dry-skin",
@@ -1241,7 +1241,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best sunscreen for dry skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-serum-for-dark-spots",
@@ -1254,7 +1254,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best serum for dark spots",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-cleanser-for-combination-skin",
@@ -1267,7 +1267,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best cleanser for combination skin",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "how-to-double-cleanse",
@@ -1280,7 +1280,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "How to double cleanse",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "skin-cycling-routine-for-beginners",
@@ -1293,7 +1293,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skin cycling routine for beginners",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-skincare-gifts-under-25",
@@ -1306,7 +1306,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best skincare gifts under $25",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "best-skincare-gifts-under-50",
@@ -1319,7 +1319,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Best skincare gifts under $50",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "skincare-gift-ideas-for-sensitive-skin",
@@ -1332,7 +1332,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Skincare gift ideas for sensitive skin",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "skincare-gifts-for-acne-prone-skin",
@@ -1345,7 +1345,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Skincare gifts for acne-prone skin",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "skincare-stocking-stuffers-under-15",
@@ -1358,7 +1358,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skincare stocking stuffers under $15",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "luxury-skincare-gifts",
@@ -1371,7 +1371,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Luxury skincare gifts",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "skincare-gifts-for-him",
@@ -1384,7 +1384,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skincare gifts for him",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "last-minute-skincare-gifts",
@@ -1397,7 +1397,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Last-minute skincare gifts",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "valentines-day-skincare-gifts-for-her",
@@ -1410,20 +1410,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Valentine's Day skincare gifts for her",
-      "cta": "See the gifts →"
-    },
-    {
-      "slug": "valentines-day-skincare-gifts-for-him",
-      "image": "valentines-day-skincare-gifts-for-him.png",
-      "url": "https://www.glowguide.love/guides/valentines-day-skincare-gifts-for-him",
-      "source": "guide",
-      "kind": "gift",
-      "layout": "bold",
-      "theme": "rose",
-      "override": false,
-      "content_quality": "basic",
-      "title": "Valentine's Day skincare gifts for him",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "couples-skincare-gift-ideas",
@@ -1436,7 +1423,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Couples skincare gift ideas",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "valentines-skincare-gifts-under-30",
@@ -1449,7 +1436,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Valentine's skincare gifts under $30",
-      "cta": "See the gifts →"
+      "cta": "See the gifts \u2192"
     },
     {
       "slug": "is-cerave-moisturizing-cream-worth-it",
@@ -1462,7 +1449,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is CeraVe Moisturizing Cream worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-cosrx-snail-mucin-worth-it",
@@ -1475,7 +1462,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is COSRX Snail Mucin worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-the-ordinary-niacinamide-worth-it",
@@ -1488,7 +1475,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is The Ordinary Niacinamide worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-paulas-choice-2-bha-worth-it",
@@ -1501,7 +1488,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is Paula's Choice 2% BHA worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-drunk-elephant-protini-worth-it",
@@ -1514,7 +1501,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is Drunk Elephant Protini worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-glow-recipe-dew-drops-worth-it",
@@ -1527,7 +1514,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is Glow Recipe Dew Drops worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-laneige-lip-sleeping-mask-worth-it",
@@ -1540,7 +1527,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is Laneige Lip Sleeping Mask worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-tatcha-dewy-skin-cream-worth-it",
@@ -1553,7 +1540,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is Tatcha The Dewy Skin Cream worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-skin1004-centella-ampoule-worth-it",
@@ -1566,7 +1553,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is SKIN1004 Centella Ampoule worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-la-roche-posay-toleriane-worth-it",
@@ -1579,7 +1566,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is La Roche-Posay Toleriane Double Repair worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-supergoop-unseen-sunscreen-worth-it",
@@ -1592,7 +1579,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is Supergoop Unseen Sunscreen worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "is-neutrogena-hydro-boost-worth-it",
@@ -1605,7 +1592,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Is Neutrogena Hydro Boost worth it?",
-      "cta": "Get the full answer →"
+      "cta": "Get the full answer \u2192"
     },
     {
       "slug": "skincare-routine-for-men",
@@ -1618,7 +1605,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Skincare routine for men",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "simple-skincare-routine-for-men-beginners",
@@ -1631,7 +1618,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Simple skincare routine for men beginners",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "teen-skincare-routine",
@@ -1644,7 +1631,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Teen skincare routine",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "skincare-routine-in-your-40s",
@@ -1657,7 +1644,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Skincare routine in your 40s",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "skincare-routine-in-your-50s",
@@ -1670,7 +1657,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Skincare routine in your 50s",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "pregnancy-safe-skincare-routine",
@@ -1683,7 +1670,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Pregnancy-safe skincare routine",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "new-year-skincare-reset",
@@ -1696,7 +1683,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "New year skincare reset",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "post-holiday-skin-recovery",
@@ -1709,7 +1696,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Post-holiday skin recovery",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "winter-skin-barrier-repair",
@@ -1722,7 +1709,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Winter skin barrier repair",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-skincare-products-2026-dry-skin",
@@ -1735,7 +1722,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best skincare products for dry skin (2026 editor's picks)",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-skincare-products-2026-oily-skin",
@@ -1748,7 +1735,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best skincare products for oily skin (2026 editor's picks)",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-skincare-products-2026-combination-skin",
@@ -1761,7 +1748,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best skincare products for combination skin (2026 editor's picks)",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-skincare-products-2026-sensitive-skin",
@@ -1774,7 +1761,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best skincare products for sensitive skin (2026 editor's picks)",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "best-skincare-products-2026-acne-prone-skin",
@@ -1787,7 +1774,7 @@
       "override": false,
       "content_quality": "basic",
       "title": "Best skincare products for acne-prone skin (2026 editor's picks)",
-      "cta": "See our picks →"
+      "cta": "See our picks \u2192"
     },
     {
       "slug": "boxing-day-skincare-sales-2026",
@@ -1800,7 +1787,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Boxing Day skincare sales",
-      "cta": "Read the planner →"
+      "cta": "Read the planner \u2192"
     },
     {
       "slug": "after-christmas-skincare-sales-2026",
@@ -1813,7 +1800,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "After-Christmas skincare sales",
-      "cta": "Read the planner →"
+      "cta": "Read the planner \u2192"
     },
     {
       "slug": "skincare-for-hard-water",
@@ -1826,7 +1813,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skincare for hard water",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "skincare-routine-for-humid-weather",
@@ -1839,7 +1826,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Skincare for humid weather",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "skincare-for-dry-heated-apartments",
@@ -1852,7 +1839,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Skincare for dry heated apartments",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "skincare-routine-for-travel",
@@ -1865,7 +1852,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skincare routine for travel",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "skin-after-a-flight",
@@ -1878,7 +1865,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skin after a flight",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "scarf-and-mask-irritation",
@@ -1891,7 +1878,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Scarf and mask irritation",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-to-heal-chapped-lips-in-winter",
@@ -1904,7 +1891,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How to heal chapped lips in winter",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "cracked-dry-hands-in-winter",
@@ -1917,7 +1904,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Cracked, dry hands in winter",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "flaky-skin-around-the-nose",
@@ -1930,7 +1917,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Flaky skin around the nose",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "windburn-and-red-cheeks",
@@ -1943,7 +1930,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Windburn and red cheeks",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-the-ordinary-products-for-acne",
@@ -1956,7 +1943,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best The Ordinary products for acne",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-the-ordinary-products-for-beginners",
@@ -1969,7 +1956,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best The Ordinary products for beginners",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-the-ordinary-products-for-hyperpigmentation",
@@ -1982,7 +1969,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best The Ordinary products for hyperpigmentation",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-the-ordinary-products-for-dry-skin",
@@ -1995,7 +1982,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best The Ordinary products for dry skin",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-the-ordinary-products-for-oily-skin",
@@ -2008,7 +1995,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best The Ordinary products for oily skin",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-the-ordinary-products-for-sensitive-skin",
@@ -2021,7 +2008,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best The Ordinary products for sensitive skin",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-the-ordinary-products-for-anti-aging",
@@ -2034,7 +2021,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best The Ordinary products for anti-aging",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-cerave-products-for-dry-skin",
@@ -2047,7 +2034,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best CeraVe products for dry skin",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-cerave-products-for-oily-acne-prone-skin",
@@ -2060,7 +2047,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best CeraVe products for oily acne-prone skin",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-la-roche-posay-products-for-sensitive-skin",
@@ -2073,7 +2060,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best La Roche-Posay products for sensitive skin",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-la-roche-posay-products-for-acne",
@@ -2086,7 +2073,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best La Roche-Posay products for acne",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-la-roche-posay-products-for-dry-skin",
@@ -2099,7 +2086,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best La Roche-Posay products for dry skin",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-la-roche-posay-products-for-oily-skin",
@@ -2112,7 +2099,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best La Roche-Posay products for oily skin",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-la-roche-posay-products-for-rosacea",
@@ -2125,7 +2112,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best La Roche-Posay products for rosacea",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-paulas-choice-products-for-beginners",
@@ -2138,7 +2125,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best Paula's Choice products for beginners",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-cosrx-products-for-acne",
@@ -2151,7 +2138,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best COSRX products for acne",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-inkey-list-products-for-beginners",
@@ -2164,7 +2151,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best Inkey List products for beginners",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-drugstore-brands-for-sensitive-skin",
@@ -2177,7 +2164,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Best drugstore brands for sensitive skin",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-supergoop-sunscreens-by-skin-type",
@@ -2190,7 +2177,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Best Supergoop sunscreens by skin type",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "keratosis-pilaris-routine",
@@ -2203,7 +2190,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Keratosis pilaris routine",
-      "cta": "Read the routine →"
+      "cta": "Read the routine \u2192"
     },
     {
       "slug": "body-and-back-acne-routine",
@@ -2216,7 +2203,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Body and back acne routine",
-      "cta": "Read the routine →"
+      "cta": "Read the routine \u2192"
     },
     {
       "slug": "how-to-get-rid-of-milia",
@@ -2229,7 +2216,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How to get rid of milia",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "perioral-dermatitis-routine",
@@ -2242,7 +2229,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Perioral dermatitis routine",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "rough-elbows-and-knees",
@@ -2255,7 +2242,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Rough elbows and knees",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "ingrown-hairs-and-razor-bumps",
@@ -2268,7 +2255,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Ingrown hairs and razor bumps",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "best-sunscreens-you-can-buy-in-canada",
@@ -2281,7 +2268,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best sunscreens you can buy in Canada",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "best-drugstore-skincare-in-canada",
@@ -2294,7 +2281,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Best drugstore skincare in Canada",
-      "cta": "See the picks →"
+      "cta": "See the picks \u2192"
     },
     {
       "slug": "canadian-skincare-brands",
@@ -2307,7 +2294,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Canadian skincare brands",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "skincare-routine-under-25",
@@ -2320,7 +2307,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skincare routine under $25",
-      "cta": "See the plan →"
+      "cta": "See the plan \u2192"
     },
     {
       "slug": "skincare-routine-under-50",
@@ -2333,7 +2320,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skincare routine under $50",
-      "cta": "See the plan →"
+      "cta": "See the plan \u2192"
     },
     {
       "slug": "how-long-does-sunscreen-last",
@@ -2346,7 +2333,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long does sunscreen last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-long-does-vitamin-c-serum-last",
@@ -2359,7 +2346,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long does vitamin C serum last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-long-does-retinol-last",
@@ -2372,7 +2359,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long does retinol last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-long-does-moisturizer-last",
@@ -2385,7 +2372,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long does moisturizer last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-long-does-cleanser-last",
@@ -2398,7 +2385,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long does cleanser last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-long-does-face-oil-last",
@@ -2411,7 +2398,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long does face oil last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-long-does-eye-cream-last",
@@ -2424,7 +2411,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long does eye cream last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-long-does-hyaluronic-acid-serum-last",
@@ -2437,7 +2424,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long does HA serum last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-long-does-exfoliating-acids-last",
@@ -2450,7 +2437,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long do exfoliating acids last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "how-long-does-unopened-skincare-last",
@@ -2463,7 +2450,7 @@
       "override": true,
       "content_quality": "curated",
       "title": "How long does unopened skincare last",
-      "cta": "Read the guide →"
+      "cta": "Read the guide \u2192"
     },
     {
       "slug": "glow-recipe-dew-drops-dupe",
@@ -2476,7 +2463,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Glow Recipe Dew Drops dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "supergoop-unseen-sunscreen-dupe",
@@ -2489,7 +2476,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Supergoop Unseen sunscreen dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "drunk-elephant-protini-dupe",
@@ -2502,7 +2489,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Drunk Elephant Protini dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "la-mer-moisturizing-cream-dupe",
@@ -2515,7 +2502,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "La Mer Moisturizing Cream dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "skinceuticals-ce-ferulic-dupe",
@@ -2528,7 +2515,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "SkinCeuticals C E Ferulic dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "tatcha-water-cream-dupe",
@@ -2541,7 +2528,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Tatcha Water Cream dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "sunday-riley-good-genes-dupe",
@@ -2554,7 +2541,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Sunday Riley Good Genes dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "drunk-elephant-lala-retro-dupe",
@@ -2567,7 +2554,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Drunk Elephant Lala Retro dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "sol-de-janeiro-bum-bum-cream-dupe",
@@ -2580,7 +2567,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Sol de Janeiro Bum Bum Cream dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "laneige-lip-sleeping-mask-dupe",
@@ -2593,7 +2580,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Laneige Lip Sleeping Mask dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "tatcha-dewy-skin-cream-dupe",
@@ -2606,7 +2593,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Tatcha Dewy Skin Cream dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "summer-fridays-jet-lag-mask-dupe",
@@ -2619,7 +2606,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Can Jet Lag Mask replace moisturizer?",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "glossier-futuredew-dupe",
@@ -2632,7 +2619,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Glossier Futuredew dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "skinceuticals-phloretin-cf-dupe",
@@ -2645,7 +2632,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "SkinCeuticals Phloretin CF dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "kiehls-ultra-facial-cream-dupe",
@@ -2658,7 +2645,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Kiehl's Ultra Facial Cream dupe",
-      "cta": "See the swaps →"
+      "cta": "See the swaps \u2192"
     },
     {
       "slug": "dupes",
@@ -2671,7 +2658,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Prestige products, honest cheaper comparisons",
-      "cta": "Browse all dupes →"
+      "cta": "Browse all dupes \u2192"
     },
     {
       "slug": "brands",
@@ -2684,7 +2671,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Brand guides without the hype stack",
-      "cta": "Open Brands →"
+      "cta": "Open Brands \u2192"
     },
     {
       "slug": "oily-acne-clinical-budget",
@@ -2697,7 +2684,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Breakout Fighter",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "oily-acne-clean-budget",
@@ -2710,7 +2697,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Gentle Clarifier",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "dry-aging-clinical-premium",
@@ -2723,7 +2710,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Age-Defying Ritual",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "dry-aging-clean-mid",
@@ -2736,7 +2723,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Nourishing Glow",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "combo-dullness-clinical",
@@ -2749,7 +2736,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Radiance Booster",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "sensitive-redness-clean",
@@ -2762,7 +2749,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Calm Restore",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "normal-maintenance-any",
@@ -2775,7 +2762,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Everyday Glow",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "any-darkspots-clinical",
@@ -2788,7 +2775,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Spot Eraser",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "any-any-budget",
@@ -2801,7 +2788,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Smart Start",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "any-aging-premium-luxury",
@@ -2814,7 +2801,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "The Luxury Reset",
-      "cta": "Get this routine →"
+      "cta": "Get this routine \u2192"
     },
     {
       "slug": "niacinamide",
@@ -2827,7 +2814,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is niacinamide in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "retinol",
@@ -2840,7 +2827,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is retinol in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "vitamin-c",
@@ -2853,7 +2840,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is vitamin c in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "hyaluronic-acid",
@@ -2866,7 +2853,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is hyaluronic acid in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "salicylic-acid",
@@ -2879,7 +2866,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is salicylic acid in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "glycolic-acid",
@@ -2892,7 +2879,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is glycolic acid in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "lactic-acid",
@@ -2905,7 +2892,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is lactic acid in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "mandelic-acid",
@@ -2918,7 +2905,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is mandelic acid in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "azelaic-acid",
@@ -2931,7 +2918,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is azelaic acid in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "benzoyl-peroxide",
@@ -2944,7 +2931,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is benzoyl peroxide in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "ceramides",
@@ -2957,7 +2944,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is ceramides in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "peptides",
@@ -2970,7 +2957,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is peptides in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "bakuchiol",
@@ -2983,7 +2970,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is bakuchiol in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "centella-asiatica",
@@ -2996,7 +2983,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is centella asiatica in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "snail-mucin",
@@ -3009,7 +2996,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is snail mucin in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "squalane",
@@ -3022,7 +3009,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is squalane in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "tranexamic-acid",
@@ -3035,7 +3022,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is tranexamic acid in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "alpha-arbutin",
@@ -3048,7 +3035,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is alpha arbutin in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "zinc-oxide",
@@ -3061,7 +3048,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is zinc oxide in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "panthenol",
@@ -3074,7 +3061,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is panthenol in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "urea",
@@ -3087,7 +3074,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is urea in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "adapalene",
@@ -3100,7 +3087,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is adapalene in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "kojic-acid",
@@ -3113,7 +3100,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is kojic acid in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "allantoin",
@@ -3126,7 +3113,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is allantoin in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "retinal",
@@ -3139,7 +3126,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "What is retinal in skincare?",
-      "cta": "Learn how to use it →"
+      "cta": "Learn how to use it \u2192"
     },
     {
       "slug": "pore-clogging-checker",
@@ -3152,7 +3139,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Pore-Clogging Ingredient Checker",
-      "cta": "Check a label →"
+      "cta": "Check a label \u2192"
     },
     {
       "slug": "routine-builder",
@@ -3165,7 +3152,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Skincare routine builder",
-      "cta": "Build your order →"
+      "cta": "Build your order \u2192"
     },
     {
       "slug": "expiry-checker",
@@ -3178,7 +3165,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Skincare expiry checker",
-      "cta": "Check a bottle →"
+      "cta": "Check a bottle \u2192"
     },
     {
       "slug": "sunscreen-finder",
@@ -3191,7 +3178,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Sunscreen finder",
-      "cta": "Find your SPF →"
+      "cta": "Find your SPF \u2192"
     },
     {
       "slug": "routine-cost-calculator",
@@ -3204,7 +3191,7 @@
       "override": true,
       "content_quality": "rich",
       "title": "Routine cost calculator",
-      "cta": "Calculate cost →"
+      "cta": "Calculate cost \u2192"
     },
     {
       "slug": "tool-retinol-and-vitamin-c",
@@ -3217,7 +3204,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use retinol and Vitamin C together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-niacinamide-and-vitamin-c",
@@ -3230,7 +3217,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use niacinamide and Vitamin C together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-retinol-and-aha",
@@ -3243,7 +3230,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use retinol and AHA together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-retinol-and-niacinamide",
@@ -3256,7 +3243,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use retinol and niacinamide together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-benzoyl-peroxide-and-retinol",
@@ -3269,7 +3256,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use benzoyl peroxide and retinol together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-salicylic-acid-and-niacinamide",
@@ -3282,7 +3269,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use salicylic acid and niacinamide together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-azelaic-acid-and-niacinamide",
@@ -3295,7 +3282,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use azelaic acid and niacinamide together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-vitamin-c-and-aha",
@@ -3308,7 +3295,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use Vitamin C and AHA together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-retinol-and-salicylic-acid",
@@ -3321,7 +3308,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use retinol and salicylic acid together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-hyaluronic-acid-and-retinol",
@@ -3334,7 +3321,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use hyaluronic acid and retinol together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-adapalene-and-benzoyl-peroxide",
@@ -3347,7 +3334,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use adapalene and benzoyl peroxide together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-azelaic-acid-and-retinol",
@@ -3360,7 +3347,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use azelaic acid and retinol together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-copper-peptides-and-vitamin-c",
@@ -3373,7 +3360,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use copper peptides and Vitamin C together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-retinol-and-bakuchiol",
@@ -3386,7 +3373,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use retinol and bakuchiol together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-benzoyl-peroxide-and-vitamin-c",
@@ -3399,7 +3386,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use benzoyl peroxide and Vitamin C together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-aha-and-salicylic-acid",
@@ -3412,7 +3399,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use AHA and salicylic acid together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-tretinoin-and-niacinamide",
@@ -3425,7 +3412,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use tretinoin and niacinamide together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-azelaic-acid-and-vitamin-c",
@@ -3438,7 +3425,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use azelaic acid and Vitamin C together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-peptides-and-retinol",
@@ -3451,7 +3438,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use peptides and retinol together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     },
     {
       "slug": "tool-retinol-and-spf",
@@ -3464,7 +3451,7 @@
       "override": false,
       "content_quality": "rich",
       "title": "Can you use retinol and SPF together?",
-      "cta": "Check your mix →"
+      "cta": "Check your mix \u2192"
     }
   ]
 }
