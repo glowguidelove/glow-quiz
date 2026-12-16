@@ -24,7 +24,11 @@ const PC_BHA = cjPaulasChoiceUrl(
   "/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
 );
 const LRP_TOLERIANE = amazonUrl("B01N9SPQHQ");
+const LRP_CICAPLAST = amazonUrl("B0060OUV5Y");
 const CERAVE_MINERAL = amazonUrl("B07KL5K96X");
+const CERAVE_SA = amazonUrl("B07WL7WV52");
+const AMLACTIN = amazonUrl("B07BRQC5XZ");
+const LANEIGE_LIP = dermstoreSearchLink("Laneige Lip Sleeping Mask");
 
 const DISCLOSURE =
   "Affiliate disclosure: product links may earn us a commission through Amazon Associates (tag glowguidelove-20), Paula's Choice (CJ), and Supergoop or Dermstore (Rakuten). The price you pay stays the same.";
@@ -214,7 +218,7 @@ export const situationGuides: Guide[] = [
       "Indoor heating dries skin fast — humidifier tips, richer night cream, and a short routine that stops the tight-awake cycle.",
     eyebrow: "By situation",
     intro:
-      "Radiators and forced air pull water from skin overnight. If you wake tight in a heated apartment, fix the room and the last step of your routine before you buy another acid. Pair with [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin) and [winter skin barrier repair](/guides/winter-skin-barrier-repair) when stinging has already started.",
+      "Radiators and forced air pull water from skin overnight — including the dry, itchy feel many people blame on “winter skin.” If you wake tight in a heated apartment, fix the room and the last step of your routine before you buy another acid. Pair with [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin) and [winter skin barrier repair](/guides/winter-skin-barrier-repair) when stinging has already started. Zone problems that show up in the same season: [chapped lips](/guides/how-to-heal-chapped-lips-in-winter), [cracked hands](/guides/cracked-dry-hands-in-winter), [flaky skin around the nose](/guides/flaky-skin-around-the-nose), and [windburn and red cheeks](/guides/windburn-and-red-cheeks).",
     sections: [
       {
         heading: "Fix the air, then the cream",
@@ -263,6 +267,22 @@ export const situationGuides: Guide[] = [
         label: "Winter skin barrier repair",
       },
       {
+        slug: "how-to-heal-chapped-lips-in-winter",
+        label: "How to heal chapped lips in winter",
+      },
+      {
+        slug: "cracked-dry-hands-in-winter",
+        label: "Cracked dry hands in winter",
+      },
+      {
+        slug: "flaky-skin-around-the-nose",
+        label: "Flaky skin around the nose",
+      },
+      {
+        slug: "windburn-and-red-cheeks",
+        label: "Windburn and red cheeks",
+      },
+      {
         slug: "best-moisturizer-for-dry-skin",
         label: "Best moisturizer for dry skin",
       },
@@ -290,7 +310,7 @@ export const situationGuides: Guide[] = [
       {
         question: "Why do I still flake with a humidifier?",
         answer:
-          "You may still need a richer leave-on cream, a gentler cleanse, or a pause on actives. Humidifiers help air; they do not replace moisturizer.",
+          "You may still need a richer leave-on cream, a gentler cleanse, or a pause on actives. Humidifiers help air; they do not replace moisturizer. For face flakes around the nose, see [flaky skin around the nose](/guides/flaky-skin-around-the-nose).",
       },
     ],
   },
@@ -522,6 +542,14 @@ export const situationGuides: Guide[] = [
         label: "Winter skin barrier repair",
       },
       {
+        slug: "windburn-and-red-cheeks",
+        label: "Windburn and red cheeks",
+      },
+      {
+        slug: "flaky-skin-around-the-nose",
+        label: "Flaky skin around the nose",
+      },
+      {
         slug: "skincare-routine-for-rosacea-prone-skin",
         label: "Skincare for rosacea-prone skin",
       },
@@ -545,6 +573,461 @@ export const situationGuides: Guide[] = [
         question: "Should I exfoliate the rubbed area?",
         answer:
           "No while it stings. Exfoliation on friction dermatitis usually worsens it.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-heal-chapped-lips-in-winter",
+    title: "How to heal chapped lips in winter",
+    description:
+      "How to heal chapped lips in winter: stop licking, use a plain occlusive seal, pick a gentler daytime balm, and know when cracked corners need a clinician.",
+    eyebrow: "By situation",
+    intro:
+      "Chapped winter lips are usually water loss plus habit — cold air, indoor heat, and licking that strips the seal as soon as you make one. Heal with a boring occlusive routine, not a minty tingle stick. Pair with [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin), [winter skin barrier repair](/guides/winter-skin-barrier-repair), and [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments) when the rest of your face feels tight too. Take the [quiz](/quiz) if you want a matched face routine once lips calm down.",
+    sections: [
+      {
+        heading: "Why lips crack in winter",
+        paragraphs: [
+          "Lips have a thinner barrier and almost no oil glands, so cold outdoor air and heated indoor air dry them faster than cheeks.",
+          "Licking feels soothing for a second and then evaporates, leaving lips drier. Flavored or menthol balms can keep a sting-and-reapply loop going.",
+          "Actives that drift onto the lip line (retinoids, strong acids) make peeling worse. Keep them off the vermilion border while you heal.",
+        ],
+      },
+      {
+        heading: "A simple heal-and-seal routine",
+        paragraphs: [
+          "Day: blot, do not scrub. Apply a plain seal after every wash and before you go outside. Reapply after coffee or meals.",
+          `Night: a thicker occlusive layer. Laneige Lip Sleeping Mask is a jelly overnight option if you like a dedicated lip mask ([search Dermstore](${LANEIGE_LIP})). Prefer fragrance-free? Use The Ordinary 100% Plant-Derived Squalane as a thin oil seal ([Amazon](${TO_SQUALANE})) or dab La Roche-Posay Cicaplast Balm B5 on dry lip edges ([Amazon](${LRP_CICAPLAST})).`,
+          `If the skin around the mouth is also flaky, seal that zone with CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) — same idea as the [Laneige Lip Sleeping Mask dupe](/dupes/laneige-lip-sleeping-mask-dupe) page.`,
+          "Skip peeling lip masks, toothbrushes, and sugar scrubs on cracked skin. Dead flakes fall off when the barrier is sealed — they do not need sanding.",
+        ],
+      },
+      {
+        heading: "Habits that keep lips cracked",
+        paragraphs: [
+          "Breathing through your mouth on walks, flights, or while sleeping — reapply balm before you head out and keep a tube by the bed.",
+          "Matte long-wear lip color on already cracked lips. Wait until the surface is comfortable, or wear balm underneath and blot.",
+          "Borrowing harsh hand soap near the mouth, then wondering why the lip line stings. Wash with lukewarm water and re-seal.",
+        ],
+      },
+      {
+        heading: "See a doctor if…",
+        paragraphs: [
+          "Lips bleed, crust with honey-colored scabs, or stay cracked for weeks despite a plain occlusive routine.",
+          "Painful cracks at the corners of the mouth that will not heal — that pattern can need clinical care, not another balm.",
+          "Swelling, spreading rash, or sores that look infected. This guide is general skincare information, not a diagnosis.",
+        ],
+      },
+      { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "Dry-skin path",
+        blurb: "When winter dryness hits lips and face together.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "Sensitive path",
+        blurb: "When the lip line stings and flushes easily.",
+      },
+    ],
+    relatedGuides: [
+      {
+        slug: "cracked-dry-hands-in-winter",
+        label: "Cracked dry hands in winter",
+      },
+      {
+        slug: "flaky-skin-around-the-nose",
+        label: "Flaky skin around the nose",
+      },
+      {
+        slug: "windburn-and-red-cheeks",
+        label: "Windburn and red cheeks",
+      },
+      {
+        slug: "skincare-for-dry-heated-apartments",
+        label: "Skincare for dry heated apartments",
+      },
+      {
+        slug: "winter-skincare-routine-for-dry-skin",
+        label: "Winter skincare for dry skin",
+      },
+      {
+        slug: "winter-skin-barrier-repair",
+        label: "Winter skin barrier repair",
+      },
+      {
+        slug: "is-laneige-lip-sleeping-mask-worth-it",
+        label: "Is Laneige Lip Sleeping Mask worth it?",
+      },
+      {
+        slug: "best-cerave-products-for-dry-skin",
+        label: "Best CeraVe for dry skin",
+      },
+      {
+        slug: "best-la-roche-posay-products-for-dry-skin",
+        label: "Best La Roche-Posay for dry skin",
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I exfoliate chapped lips?",
+        answer:
+          "Not while they are cracked or bleeding. Seal first. Gentle flakes can be wiped with a damp cloth after a few days of occlusion — skip sugar scrubs.",
+      },
+      {
+        question: "Is a tingling balm healing my lips?",
+        answer:
+          "Usually no. Menthol and strong flavor can feel “working” while they keep irritation going. Prefer bland seals until comfortable.",
+      },
+      {
+        question: "Can I use face moisturizer on my lips?",
+        answer:
+          "A plain cream can help the lip edges. Very thin lip skin often still wants an oil or balm seal on top so the cream does not evaporate in dry air.",
+      },
+    ],
+  },
+  {
+    slug: "cracked-dry-hands-in-winter",
+    title: "Cracked, dry hands in winter",
+    description:
+      "How to heal cracked, dry hands in winter: lukewarm washing, cream-on-damp-skin, overnight occlusive gloves, and when bleeding cracks need a clinician.",
+    eyebrow: "By situation",
+    intro:
+      "Winter hand cracks come from cold air, indoor heat, and repeated soap-and-water cycles that strip the barrier faster than a thin lotion can replace it. Fix wash habits and seal on damp skin before you buy a tenth “repair” cream. Neighboring guides: [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin), [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments), and [rough elbows and knees](/guides/rough-elbows-and-knees) for the same soak-and-seal logic on thicker skin. Take the [quiz](/quiz) for a face routine once hands are not stealing all your cream.",
+    sections: [
+      {
+        heading: "What makes winter hands crack",
+        paragraphs: [
+          "Frequent hand washing and alcohol sanitizer remove lipids. Cold wind and heaters finish the job.",
+          "Hot water feels nice and then leaves knuckles chalky. Lukewarm rinses plus cream within a minute work better.",
+          "Skipping cream after every wash — not only at bedtime — is the usual reason overnight ointments never catch up.",
+        ],
+      },
+      {
+        heading: "Daytime hand repair",
+        paragraphs: [
+          "Wash with a gentle, fragrance-light cleanser when you can. Face-friendly options like Vanicream Gentle Facial Cleanser ([Amazon](${VANICREAM})) or CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) work at the sink if bar soap leaves you tight.",
+          `Pat damp, then apply CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) or La Roche-Posay Cicaplast Balm B5 on the worst knuckles ([Amazon](${LRP_CICAPLAST})).`,
+          `If texture on the backs of hands is sandpaper-rough (not open and bleeding), a leave-on lactic or SA body cream a few nights a week can help — AmLactin Daily Moisturizing Lotion ([Amazon](${AMLACTIN})) or CeraVe SA Smoothing Cream ([Amazon](${CERAVE_SA})) — then seal with plain cream. Stop if stinging lasts.`,
+          "Keep a tube at every sink you use. One tube by the bed is not enough in January.",
+        ],
+      },
+      {
+        heading: "Overnight occlusion that actually works",
+        paragraphs: [
+          "Apply a thicker layer of cream or Cicaplast before sleep. Cotton gloves over cream lock moisture in better than cream alone.",
+          `Optional thin squalane on top of cream for very dry cuticles ([Amazon](${TO_SQUALANE})).`,
+          "Gloves outdoors matter as much as cream. Bare knuckles in wind undo an hour of repair.",
+        ],
+      },
+      {
+        heading: "See a doctor if…",
+        paragraphs: [
+          "Cracks bleed, weep, or show honey-colored crust — possible infection or deeper dermatitis, not just dry skin.",
+          "Itchy, scaly patches that spread up the wrists or do not improve after two weeks of gentle sealing may be eczema that needs clinical care.",
+          "Painful fissures that keep reopening despite overnight occlusion. This is general information, not a treatment plan.",
+        ],
+      },
+      { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
+    ],
+    routines: [
+      {
+        id: "dry-aging-clean-mid",
+        title: "Dry-skin path",
+        blurb: "When hands and face both need richer winter seals.",
+      },
+    ],
+    relatedGuides: [
+      {
+        slug: "how-to-heal-chapped-lips-in-winter",
+        label: "How to heal chapped lips in winter",
+      },
+      {
+        slug: "flaky-skin-around-the-nose",
+        label: "Flaky skin around the nose",
+      },
+      {
+        slug: "windburn-and-red-cheeks",
+        label: "Windburn and red cheeks",
+      },
+      {
+        slug: "skincare-for-dry-heated-apartments",
+        label: "Skincare for dry heated apartments",
+      },
+      {
+        slug: "winter-skincare-routine-for-dry-skin",
+        label: "Winter skincare for dry skin",
+      },
+      {
+        slug: "winter-skin-barrier-repair",
+        label: "Winter skin barrier repair",
+      },
+      {
+        slug: "rough-elbows-and-knees",
+        label: "Rough elbows and knees",
+      },
+      {
+        slug: "best-cerave-products-for-dry-skin",
+        label: "Best CeraVe for dry skin",
+      },
+      {
+        slug: "best-la-roche-posay-products-for-dry-skin",
+        label: "Best La Roche-Posay for dry skin",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is hand sanitizer always bad in winter?",
+        answer:
+          "It is useful when you need it. Follow with cream when you can, and prefer gentle washing plus moisturizer when soap and water are available.",
+      },
+      {
+        question: "Can I use face cream on my hands?",
+        answer:
+          "Yes. A ceramide cream you already own is better than nothing. Keep a larger body-size tub by the sink so you do not ration a face jar.",
+      },
+      {
+        question: "Do I need a special cracked-hand ointment?",
+        answer:
+          "A thick cream plus overnight occlusion helps most people. If fissures still bleed after consistent sealing, see a clinician instead of collecting more jars.",
+      },
+    ],
+  },
+  {
+    slug: "flaky-skin-around-the-nose",
+    title: "Flaky skin around the nose",
+    description:
+      "How to calm flaky skin around the nose in winter: gentler cleanse, richer cream on the creases, pause acids, and when persistent flakes need a clinician.",
+    eyebrow: "By situation",
+    intro:
+      "Flakes beside the nostrils are a classic dry-air and over-exfoliation zone — the skin is thin, moves when you smile, and catches leftover cleanser. Fix the crease with seal and fewer actives before you assume you need a stronger peel. See also [winter skin barrier repair](/guides/winter-skin-barrier-repair), [scarf and mask irritation](/guides/scarf-and-mask-irritation), and [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments). Take the [quiz](/quiz) when you want a calm full-face match.",
+    sections: [
+      {
+        heading: "Why the nose area flakes first",
+        paragraphs: [
+          "The sides of the nose trap cleanser residue and then dry in heated rooms. Rubbing with tissues when you have a cold makes it worse.",
+          "Retinoids and leave-on acids often show peeling at the nasolabial folds first. That is usually overuse, not proof you need a stronger product.",
+          "Mask and scarf friction across the nose bridge adds irritant dermatitis on top of dryness — soften fabric contact while you heal.",
+        ],
+      },
+      {
+        heading: "Calm the crease without a peel",
+        paragraphs: [
+          `Switch to a gentle cleanse: CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) or Vanicream ([Amazon](${VANICREAM})). Rinse thoroughly around the nostrils.`,
+          `On damp skin, press a richer cream into the flaky zone — CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) or La Roche-Posay Toleriane Double Repair ([Amazon](${LRP_TOLERIANE})). Spot-seal angry patches with Cicaplast Balm B5 ([Amazon](${LRP_CICAPLAST})).`,
+          `Optional hydrating serum on damp skin before cream once stinging eases: The Ordinary Hyaluronic Acid 2% + B5 ([Amazon](${TO_HA})).`,
+          "Pause retinoids, BHA, and glycolic on the flaky zone until the skin feels smooth for several days. Congestion can wait; cracks cannot.",
+        ],
+      },
+      {
+        heading: "What not to do",
+        paragraphs: [
+          "Do not scrub flakes off with a brush or washcloth every morning. You are removing barrier you still need.",
+          "Do not stack a new “soothing” acid toner because the flakes look dull. Moisture and a pause usually move the needle more.",
+          "Do not assume every nose flake is fungal or seborrheic disease from a photo — but do get checked if grease-scale flakes keep returning with redness.",
+        ],
+      },
+      {
+        heading: "See a doctor if…",
+        paragraphs: [
+          "Flaking comes with stubborn greasy scale, yellow crust, or spreading redness that cream does not calm in a week or two.",
+          "You suspect eczema, perioral dermatitis, or a rash that worsens with thick occlusives — those patterns need clinical care. See also [perioral dermatitis routine](/guides/perioral-dermatitis-routine) for a related zone guide.",
+          "Bleeding cracks, swelling, or pain. This page is general dry-skin care, not a diagnosis.",
+        ],
+      },
+      { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "Sensitive path",
+        blurb: "When the nose crease stings and flakes together.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "Dry-skin path",
+        blurb: "When winter dryness shows up as nasal folds first.",
+      },
+    ],
+    relatedGuides: [
+      {
+        slug: "how-to-heal-chapped-lips-in-winter",
+        label: "How to heal chapped lips in winter",
+      },
+      {
+        slug: "cracked-dry-hands-in-winter",
+        label: "Cracked dry hands in winter",
+      },
+      {
+        slug: "windburn-and-red-cheeks",
+        label: "Windburn and red cheeks",
+      },
+      {
+        slug: "winter-skin-barrier-repair",
+        label: "Winter skin barrier repair",
+      },
+      {
+        slug: "winter-skincare-routine-for-dry-skin",
+        label: "Winter skincare for dry skin",
+      },
+      {
+        slug: "scarf-and-mask-irritation",
+        label: "Scarf and mask irritation",
+      },
+      {
+        slug: "skincare-for-dry-heated-apartments",
+        label: "Skincare for dry heated apartments",
+      },
+      {
+        slug: "best-cerave-products-for-dry-skin",
+        label: "Best CeraVe for dry skin",
+      },
+      {
+        slug: "best-la-roche-posay-products-for-dry-skin",
+        label: "Best La Roche-Posay for dry skin",
+      },
+      {
+        slug: "perioral-dermatitis-routine",
+        label: "Perioral dermatitis routine",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is flaky skin around the nose always dry skin?",
+        answer:
+          "Often in winter, yes — especially with heaters and strong actives. Persistent greasy scale with redness can be a different pattern that needs a clinician.",
+      },
+      {
+        question: "Can I keep using retinol if only my nose peels?",
+        answer:
+          "Use less product and keep it off the crease, or drop frequency until the zone is comfortable. Peeling at the folds is a common overuse signal.",
+      },
+      {
+        question: "Should I put oil only on the flakes?",
+        answer:
+          "A cream seal on damp skin is enough for many people. A thin oil or balm on top of cream at night can help stubborn patches — avoid heavy oils if that zone congests easily.",
+      },
+    ],
+  },
+  {
+    slug: "windburn-and-red-cheeks",
+    title: "Windburn and red cheeks from the cold",
+    description:
+      "How to calm windburn and red cheeks from cold weather: barrier cream, mineral SPF, fewer actives, fabric tips, and when lasting redness needs a clinician.",
+    eyebrow: "By situation",
+    intro:
+      "Windburn is irritated, dehydrated skin after cold wind and low humidity — cheeks look flushed, tight, and sometimes hot to the touch. Treat it like a barrier flare, not a reason to peel. Pair with [winter skin barrier repair](/guides/winter-skin-barrier-repair), [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin), and [scarf and mask irritation](/guides/scarf-and-mask-irritation). For indoor heat that keeps cheeks tight overnight, see [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments). Take the [quiz](/quiz) for a gentle matched set when the flush settles.",
+    sections: [
+      {
+        heading: "What windburn feels like",
+        paragraphs: [
+          "Cheeks feel tight, look blotchy red, and sting when you apply products that usually feel fine.",
+          "It often shows up after outdoor cold plus indoor heat the same day. UV still counts on bright snow days even when the air is freezing.",
+          "Rosacea-prone skin can look similar. If redness is a long-term pattern with triggers beyond weather, use the rosacea-prone guides and see a clinician for persistent facial redness.",
+        ],
+      },
+      {
+        heading: "Calm routine after cold wind",
+        paragraphs: [
+          `Gentle cleanse only — Vanicream ([Amazon](${VANICREAM})) or CeraVe Hydrating ([Amazon](${CERAVE_HYDRATING})). Skip foaming gels and scrubs until the sting fades.`,
+          `Ceramide cream on damp skin: CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) or Toleriane Double Repair ([Amazon](${LRP_TOLERIANE})). Spot-soothe with Cicaplast Balm B5 ([Amazon](${LRP_CICAPLAST})).`,
+          `Daytime outdoors: mineral or comfortable SPF on exposed cheeks — CeraVe Hydrating Mineral Sunscreen SPF 30 ([Amazon](${CERAVE_MINERAL})) or EltaMD UV Clear if you already tolerate it ([Amazon](${ELTAMD}); [Dermstore](${ELTAMD_DERM})).`,
+          "Pause retinoids, vitamin C, and leave-on acids on red zones for several days. Restart one familiar product when cream alone feels soothing.",
+        ],
+      },
+      {
+        heading: "Prevention for the next cold walk",
+        paragraphs: [
+          "Apply cream (and SPF if it is daytime) before you go out. Wind on bare, damp-washed cheeks is a flush machine.",
+          "Wear a soft scarf layer that does not rub freshly moisturized cheeks raw — see [scarf and mask irritation](/guides/scarf-and-mask-irritation).",
+          "Come inside, avoid a blasting hot shower on the face, and re-seal with cream. Heat plus windburn keeps the barrier stressed.",
+        ],
+      },
+      {
+        heading: "See a doctor if…",
+        paragraphs: [
+          "Redness, pain, or swelling worsens after 48 hours of gentle care, or skin blisters.",
+          "You get recurrent facial flushing with bumps that may be rosacea — weather care helps comfort but does not replace medical evaluation.",
+          "Open cracks bleed or look infected. This guide is supportive skincare, not emergency or dermatology care.",
+        ],
+      },
+      { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
+    ],
+    routines: [
+      {
+        id: "sensitive-redness-clean",
+        title: "Sensitive / redness path",
+        blurb: "When cold wind leaves cheeks stingy and flushed.",
+      },
+      {
+        id: "dry-aging-clean-mid",
+        title: "Dry-skin path",
+        blurb: "When windburn shows up with tight, flaky dryness.",
+      },
+    ],
+    relatedGuides: [
+      {
+        slug: "how-to-heal-chapped-lips-in-winter",
+        label: "How to heal chapped lips in winter",
+      },
+      {
+        slug: "cracked-dry-hands-in-winter",
+        label: "Cracked dry hands in winter",
+      },
+      {
+        slug: "flaky-skin-around-the-nose",
+        label: "Flaky skin around the nose",
+      },
+      {
+        slug: "winter-skin-barrier-repair",
+        label: "Winter skin barrier repair",
+      },
+      {
+        slug: "winter-skincare-routine-for-dry-skin",
+        label: "Winter skincare for dry skin",
+      },
+      {
+        slug: "how-to-calm-irritated-red-skin",
+        label: "How to calm irritated red skin",
+      },
+      {
+        slug: "scarf-and-mask-irritation",
+        label: "Scarf and mask irritation",
+      },
+      {
+        slug: "skincare-for-dry-heated-apartments",
+        label: "Skincare for dry heated apartments",
+      },
+      {
+        slug: "best-la-roche-posay-products-for-sensitive-skin",
+        label: "Best La Roche-Posay for sensitive skin",
+      },
+      {
+        slug: "best-cerave-products-for-dry-skin",
+        label: "Best CeraVe for dry skin",
+      },
+      {
+        slug: "skincare-routine-for-rosacea-prone-skin",
+        label: "Skincare for rosacea-prone skin",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is windburn the same as sunburn?",
+        answer:
+          "Not exactly. Windburn is mostly irritation and barrier stress from cold, dry air and wind. Bright snow days still add UV, so SPF on exposed skin still matters.",
+      },
+      {
+        question: "Can I use niacinamide on windburned cheeks?",
+        answer:
+          "Only if it does not sting. When cheeks are hot and tight, stick to cleanser, cream, and SPF until comfortable again.",
+      },
+      {
+        question: "Should I exfoliate the flaky redness away?",
+        answer:
+          "No. Exfoliation on wind-irritated skin usually prolongs redness. Seal and wait.",
       },
     ],
   },

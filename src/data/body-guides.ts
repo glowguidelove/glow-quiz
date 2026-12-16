@@ -385,6 +385,10 @@ export const bodyGuides: Guide[] = [
         label: "Keratosis pilaris routine",
       },
       {
+        slug: "cracked-dry-hands-in-winter",
+        label: "Cracked dry hands in winter",
+      },
+      {
         slug: "best-cerave-products-for-dry-skin",
         label: "Best CeraVe products for dry skin",
       },

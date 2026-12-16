@@ -3107,7 +3107,7 @@ export const guides: Guide[] = [
         paragraphs: [
           "A bedroom humidifier reduces how hard your cream has to work overnight. Clean it so you are not breathing mineral dust or mold.",
           "Swap rough pillowcases and wool scarves that rub freshly moisturized cheeks. Friction looks like flaking even when the cream is fine.",
-          "Hands and lips often crack in the same weather. A plain ointment in your bag prevents the habit of borrowing harsh soaps all day and then wondering why your face feels worse at night.",
+          "Hands and lips often crack in the same weather. A plain ointment in your bag prevents the habit of borrowing harsh soaps all day and then wondering why your face feels worse at night. Dedicated walkthroughs: [how to heal chapped lips in winter](/guides/how-to-heal-chapped-lips-in-winter) and [cracked dry hands in winter](/guides/cracked-dry-hands-in-winter).",
           "If you work near heaters or under airplane vents, reapply a thin cream midday on cheeks only. That is maintenance, not vanity.",
           "Layer clothing that does not drop lint onto damp sunscreen. Winter accessories can pill product just like a bad primer stack.",
         ],
@@ -3176,6 +3176,10 @@ export const guides: Guide[] = [
     relatedGuides: [
       { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
       { slug: "skincare-for-dry-heated-apartments", label: "Skincare for dry heated apartments" },
+      { slug: "how-to-heal-chapped-lips-in-winter", label: "How to heal chapped lips in winter" },
+      { slug: "cracked-dry-hands-in-winter", label: "Cracked dry hands in winter" },
+      { slug: "flaky-skin-around-the-nose", label: "Flaky skin around the nose" },
+      { slug: "windburn-and-red-cheeks", label: "Windburn and red cheeks" },
       { slug: "skincare-for-hard-water", label: "Skincare for hard water" },
       { slug: "post-holiday-skin-recovery", label: "Post-holiday skin recovery" },
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },

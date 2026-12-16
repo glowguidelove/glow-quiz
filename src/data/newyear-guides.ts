@@ -325,6 +325,22 @@ export const newYearGuides: Guide[] = [
         label: "Scarf and mask irritation",
       },
       {
+        slug: "how-to-heal-chapped-lips-in-winter",
+        label: "How to heal chapped lips in winter",
+      },
+      {
+        slug: "cracked-dry-hands-in-winter",
+        label: "Cracked dry hands in winter",
+      },
+      {
+        slug: "flaky-skin-around-the-nose",
+        label: "Flaky skin around the nose",
+      },
+      {
+        slug: "windburn-and-red-cheeks",
+        label: "Windburn and red cheeks",
+      },
+      {
         slug: "winter-skincare-routine-for-dry-skin",
         label: "Winter skincare routine for dry skin",
       },
