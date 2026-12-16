@@ -46,11 +46,11 @@ export async function generateMetadata({
   const entry = getIngredientGlossary(slug);
   if (!entry) return { title: "Ingredient — GlowGuide" };
 
-  const title = `${entry.name}: benefits, how to use, and what not to mix`;
+  const title = `${entry.name}: benefits, use & pairings | GlowGuide`;
   const description = entry.summary;
 
   return {
-    title: `${title} — GlowGuide`,
+    title,
     description,
     alternates: { canonical: `${SITE}${glossaryPath(entry.slug)}` },
     openGraph: {
@@ -86,7 +86,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
   const pairLinks = getGlossaryPairLinks(entry);
   const relatedGuides = getGlossaryRelatedGuides(entry);
   const relatedDupes = getGlossaryRelatedDupes(entry);
-  const headline = `${entry.name}: benefits, how to use, and what not to mix`;
+  const headline = `${entry.name}: benefits, use & pairings`;
   const dates = getIngredientDates(entry.slug);
   const published = dates?.published ?? SITE_CONTENT_UPDATED;
   const reviewed = dates?.reviewed;
