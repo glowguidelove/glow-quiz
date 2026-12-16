@@ -369,9 +369,10 @@ export default function GuidesPage() {
             Skincare for real-life conditions
           </h2>
           <p className="mt-2 text-sm text-muted leading-relaxed">
-            Hard water, humidity, heated apartments, travel, flights, and scarf
-            or mask friction — short routines that cross-link with our winter
-            and barrier guides.
+            Hard water, humidity, heated apartments, travel, flights, scarf or
+            mask friction, plus winter problem guides for chapped lips, cracked
+            hands, flaky nose skin, and windburn — short routines that
+            cross-link with our winter and barrier guides.
           </p>
           <ul className="mt-4 flex flex-col gap-2">
             {guides

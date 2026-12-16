@@ -354,6 +354,42 @@ export const quickAnswers: Record<string, QuickAnswer> = {
       "Keep the routine short and consistent",
     ],
   },
+  "how-to-heal-chapped-lips-in-winter": {
+    summary:
+      "Heal chapped winter lips with a plain occlusive seal, not minty tingles or sugar scrubs. Stop licking, reapply after meals and outdoor time, and use a thicker overnight layer. See a clinician if lips bleed, corner cracks will not heal, or sores look infected.",
+    takeaways: [
+      "Bland balm or oil seal beats flavored tingles",
+      "Skip scrubs while lips are cracked",
+      "Corner cracks that will not heal need clinical care",
+    ],
+  },
+  "cracked-dry-hands-in-winter": {
+    summary:
+      "Cracked winter hands need lukewarm washing, cream on damp skin after every wash, and overnight occlusion — not a tenth thin lotion. Gloves outdoors matter as much as cream. Bleeding fissures or spreading itchy patches may be eczema that needs a clinician.",
+    takeaways: [
+      "Moisturize after every wash, not only at night",
+      "Overnight cream under cotton gloves helps fissures",
+      "Bleeding or spreading rash → see a clinician",
+    ],
+  },
+  "flaky-skin-around-the-nose": {
+    summary:
+      "Flaky skin around the nose in winter is usually dryness, residue, or over-exfoliation in a thin crease — not a reason to peel harder. Use a gentle cleanser, richer cream on the folds, and pause retinoids or acids there until smooth. Persistent greasy scale with redness deserves a clinician’s eye.",
+    takeaways: [
+      "Seal the crease; do not scrub flakes off",
+      "Pause actives on the nasolabial folds while healing",
+      "Stubborn greasy scale may need clinical evaluation",
+    ],
+  },
+  "windburn-and-red-cheeks": {
+    summary:
+      "Windburned red cheeks need barrier triage: gentle cleanse, ceramide cream, comfortable SPF outdoors, and a pause on acids and retinoids. Soft scarves and cream before cold walks prevent the next flush. Lasting facial redness or blistering needs clinical care, not another peel.",
+    takeaways: [
+      "Cream + pause actives until sting fades",
+      "SPF still matters on bright cold days",
+      "Recurrent flushing may need a clinician’s eye",
+    ],
+  },
 };
 
 export function getQuickAnswer(slug: string): QuickAnswer | undefined {
