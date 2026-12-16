@@ -20,9 +20,18 @@ export interface GuideRoutineLink {
   blurb: string;
 }
 
+/** Optional HTML comparison / routine table rendered under a section. */
+export interface GuideTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface GuideSection {
   heading: string;
   paragraphs: string[];
+  /** Real HTML table (comparison, AM/PM routine, etc.). */
+  table?: GuideTable;
 }
 
 export interface GuideRelatedLink {
