@@ -176,7 +176,89 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
     },
   ],
 
+"best-the-ordinary-products-for-acne": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Acne scars: Diagnosis and treatment",
+      url: "https://www.aad.org/public/diseases/acne/derm-treat/scars",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The versatility of azelaic acid in dermatology",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32730109/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The Ordinary Salicylic Acid 2% Anhydrous Solution — product page",
+      url: "https://theordinary.com/en-us/salicylic-acid-2-anhydrous-solution-exfoliator-100442.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Niacinamide 10% + Zinc 1% — product page",
+      url: "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Azelaic Acid Suspension 10% — product page",
+      url: "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
+  "best-the-ordinary-products-for-beginners": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — product page",
+      url: "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Natural Moisturizing Factors + HA — product page",
+      url: "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Niacinamide 10% + Zinc 1% — product page",
+      url: "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+      publisher: "The Ordinary",
+    },
+  ],
+
   "best-the-ordinary-products-for-dry-skin": [
+    {
+      title: "Dry skin: Diagnosis and treatment",
+      url: "https://www.aad.org/public/diseases/a-z/dry-skin-treatment",
+      publisher: "American Academy of Dermatology",
+    },
     {
       title: "Hyaluronic acid: A key molecule in skin aging",
       url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
@@ -185,6 +267,11 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
     {
       title: "Ceramides in Skin Health and Disease: An Update",
       url: "https://pubmed.ncbi.nlm.nih.gov/34283373/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
       publisher: "PubMed",
     },
     {
@@ -197,9 +284,24 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       url: "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
       publisher: "The Ordinary",
     },
+    {
+      title: "The Ordinary Squalane Cleanser — product page",
+      url: "https://theordinary.com/en-us/squalane-face-cleanser-100446.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary 100% Plant-Derived Squalane — product page",
+      url: "https://theordinary.com/en-us/100-plant-derived-squalane-facial-oil-100398.html",
+      publisher: "The Ordinary",
+    },
   ],
 
   "best-the-ordinary-products-for-oily-skin": [
+    {
+      title: "How to control oily skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+      publisher: "American Academy of Dermatology",
+    },
     {
       title: "The effect of 2% niacinamide on facial sebum production",
       url: "https://pubmed.ncbi.nlm.nih.gov/16766489/",
@@ -211,6 +313,12 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       publisher: "PubMed",
     },
     {
+      title:
+        "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      publisher: "PubMed",
+    },
+    {
       title: "The Ordinary Niacinamide 10% + Zinc 1% — product page",
       url: "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
       publisher: "The Ordinary",
@@ -218,6 +326,11 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
     {
       title: "The Ordinary Salicylic Acid 2% Anhydrous Solution — product page",
       url: "https://theordinary.com/en-us/salicylic-acid-2-anhydrous-solution-exfoliator-100442.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Natural Moisturizing Factors + HA — product page",
+      url: "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html",
       publisher: "The Ordinary",
     },
   ],
@@ -234,8 +347,28 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       publisher: "American Academy of Dermatology",
     },
     {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The versatility of azelaic acid in dermatology",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32730109/",
+      publisher: "PubMed",
+    },
+    {
       title: "The Ordinary Natural Moisturizing Factors + HA — product page",
       url: "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — product page",
+      url: "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
       publisher: "The Ordinary",
     },
     {
@@ -259,14 +392,34 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
       publisher: "PMC",
     },
     {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
       title: "The Ordinary Retinol 0.2% in Squalane — product page",
       url: "https://theordinary.com/en-us/retinol-02-in-squalane-serum-100439.html",
       publisher: "The Ordinary",
     },
     {
-      title: "How to select a sunscreen",
-      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
-      publisher: "American Academy of Dermatology",
+      title: "The Ordinary Ascorbyl Glucoside Solution 12% — product page",
+      url: "https://theordinary.com/en-us/ascorbyl-glucoside-solution-12-vitamin-c-100405.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Natural Moisturizing Factors + HA — product page",
+      url: "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) — product page",
+      url: "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
+      publisher: "The Ordinary",
     },
   ],
 

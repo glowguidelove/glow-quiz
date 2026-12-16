@@ -97,13 +97,13 @@ function shopSupergoop(label: string, url: string): string {
 
 /** Brand best-products guides + drugstore sensitive overview. */
 export const brandGuides: Guide[] = [
-  {
+{
     slug: "best-the-ordinary-products-for-acne",
     title: "Best The Ordinary products for acne",
     description:
       "The Ordinary for clogged pores and breakouts: leave-on BHA, niacinamide, optional azelaic, and a plain cream — plus what to pause while skin is angry.",
     eyebrow: "Brand guide",
-    intro: `Active breakouts and blackheads need a leave-on plan, not a full Ordinary wall. This page is for congestion and blemishes — if midday shine without acne is the main issue, start with [Ordinary for oily skin](/guides/best-the-ordinary-products-for-oily-skin) instead. Pick one acid or azelaic, seal with a light cream, wear SPF, and confirm mixes in the [ingredient checker](/tools/ingredient-checker) before you add a retinoid.`,
+    intro: `Active breakouts, blackheads, and congested pores need a leave-on plan, not a wall of The Ordinary bottles. This page is for blemishes you can still see and feel — whiteheads, blackheads, and the bumpy texture that follows picking — not for midday shine with a clear forehead. If oil and enlarged-looking pores are the whole complaint without angry spots, start with [Ordinary for oily skin](/guides/best-the-ordinary-products-for-oily-skin) instead. Pick one acid or azelaic, seal with a light cream, wear SPF, and confirm mixes in the [ingredient checker](/tools/ingredient-checker) before you add a retinoid. Full habit shape outside this brand shortlist lives in [acne skincare routine](/guides/acne-skincare-routine).`,
     quickPicks: [
       pick("Treatment", "The Ordinary", "Salicylic Acid 2% Anhydrous Solution", "Primary leave-on for blackheads and congestion.", TO_BHA),
       pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Daytime support beside a night BHA habit.", TO_NIAC),
@@ -112,29 +112,144 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Editor's picks for breakouts",
+        heading: "What this acne shortlist is for",
         paragraphs: [
-          `${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)}. Oil-like leave-on for blackheads and congestion. Patch test; start a few nights a week.`,
-          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}. Morning or night support beside BHA — do not stack with strong acids the same night while you are learning tolerance.`,
-          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Thick texture; useful when bumps and leftover marks overlap. Some faces sting — stop if burning lasts.`,
-          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free cream so BHA nights do not leave you tight.`,
+          "Congestion and closed comedones sit under the surface as rough patches and blackheads that keep returning along the nose, chin, and hairline. Leave-on salicylic acid is the usual Ordinary entry because it can sit in oil and help clear the pore lining when used consistently, not because a single application empties every blackhead overnight. Pair it with a cream you will actually finish so the barrier does not crack into more oil and more irritation.",
+          "Inflamed bumps and leftover flat marks often show up together after a breakout week. Azelaic Acid Suspension 10% can cover that overlap on nights you are not using BHA — texture and residual color in one thick layer — while niacinamide supports daytime oil and unevenness for many people. None of these bottles replace prescription care for cystic, scarring, or hormonally driven acne that keeps scarring despite a calm shelf.",
+          "This is not the oily-skin page. Shine without spots is a different shopping list: niacinamide-first, thinner cream, BHA only if pores stay clogged. Mixing both goals into one crowded shelf is how people strip the barrier, then blame “Ordinary” when the face looks worse. Keep breakout actives here; send pure shine control to [oily](/guides/best-the-ordinary-products-for-oily-skin).",
         ],
       },
       {
-        heading: "How to use them without overdoing it",
+        heading: "Comparison: four Ordinary picks for breakouts",
         paragraphs: [
-          "Use one leave-on treatment at a time: BHA nights or azelaic nights, not both plus a retinoid in week one.",
-          "Pair with a gentle cleanser you already tolerate — CeraVe Foaming is a common drugstore partner ([Amazon](" +
-            CERAVE_FOAMING +
-            ")).",
-          "Morning SPF still matters on treatment days. Compare watery vs oil-like BHA in [Paula's Choice BHA vs The Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid).",
+          "Choose one primary leave-on first. Adding BHA, azelaic, niacinamide, and a retinoid in the same week makes it impossible to tell what helped and easy to create new irritation marks. Price bands are drugstore / Amazon ranges — check the live listing on the day you buy.",
+        ],
+        table: {
+          caption:
+            "The Ordinary options for congestion and blemishes. Strengths are as labeled on packaging; fit notes are shopping guidance, not clinical rankings.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Salicylic Acid 2% Anhydrous Solution",
+              "Salicylic acid 2%",
+              "Oil-like leave-on liquid",
+              "Blackheads, congestion, oily breakout zones",
+              "Start a few nights/week; can dry cheeks; not a benzoyl peroxide swap",
+              "$",
+            ],
+            [
+              "Niacinamide 10% + Zinc 1%",
+              "Niacinamide 10%, zinc PCA 1%",
+              "Watery serum",
+              "Daytime oil and pore appearance beside a night acid",
+              "Can flush reactive barriers; introduce slowly if you sting easily",
+              "$",
+            ],
+            [
+              "Azelaic Acid Suspension 10%",
+              "Azelaic acid 10%",
+              "Opaque cream-gel / suspension",
+              "Bumps plus leftover flat marks",
+              "May tingle or pill; thick feel under makeup",
+              "$",
+            ],
+            [
+              "Natural Moisturizing Factors + HA",
+              "Amino acids, fatty acids, HA",
+              "Light cream",
+              "Daily seal so treatment nights stay comfortable",
+              "Very dry winter cheeks may want a richer cream on top",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product earns a place",
+        paragraphs: [
+          `${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} is the primary leave-on for blackheads and congestion on this page. It feels oil-like, not watery. Patch test along the jaw, then use a thin layer a few nights a week on intact skin. Do not scrub it in. If cheeks feel chalky, apply moisturizer first as a buffer, or cut frequency. Compare watery vs oil-like BHA textures in [Paula's Choice BHA vs The Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid).`,
+          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} is daytime support for shine and uneven texture beside a night BHA habit — not a second acid. Many people use a few drops under cream in the morning. If you flush or sting, drop to every other day or pause while the barrier settles. Worth-it context for a single bottle: [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it).`,
+          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)} is the alternate-night option when bumps and leftover marks overlap. A pea-sized amount for the face is usually enough. Some faces tingle on first uses; stop if burning lasts or the skin looks raw. Do not run azelaic and BHA on the same night while you are still learning tolerance.`,
+          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)} is the plain cream that keeps treatment nights from stripping. Fragrance-free and boring on purpose. If winter air still leaves cheeks tight, layer ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} on dry zones rather than adding a fifth Ordinary active.`,
         ],
       },
       {
-        heading: "What to skip for now",
+        heading: "AM / PM leave-on plan",
         paragraphs: [
-          "Do not add glycolic peels, strong retinoids, and BHA in the same week if your barrier already stings.",
-          "Heavy oils and rich cream layers can sit over active breakouts — keep moisture light until skin calms.",
+          "Keep the order watery to creamy. One primary treatment at night is enough in month one. Morning SPF still matters on treatment days — UV and picking both deepen leftover marks. Build the schedule in the [routine builder](/tools/routine-builder) if you want a checklist view.",
+        ],
+        table: {
+          caption:
+            "Sample congestion schedule. Drop frequency if you sting or peel. Azelaic nights replace BHA nights — do not stack both.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (BHA nights)",
+            "Night (azelaic nights)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle gel or cream cleanser",
+              "Gentle cleanser",
+              "Gentle cleanser",
+              "Daily",
+            ],
+            [
+              "2. Treatment",
+              "Niacinamide (optional)",
+              "Salicylic acid 2% anhydrous",
+              "Azelaic acid 10%",
+              "BHA 3–4 nights/week at first; azelaic on alternate nights only",
+            ],
+            [
+              "3. Moisturizer",
+              "Light cream (NMF)",
+              "Cream after treatment absorbs",
+              "Cream after treatment absorbs",
+              "Daily",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How to introduce actives without a setback",
+        paragraphs: [
+          "Week one: patch test BHA on the jaw for a few nights while the rest of the face stays on cleanser, moisturizer, and SPF. If the patch site stays quiet, expand to the T-zone or full face every other night — not nightly on day one.",
+          "Week two: keep moisturizer generous if you feel tight. Add morning niacinamide only if the barrier still feels uneventful. Photograph your face once in the same light so you are not judging progress by bathroom bulbs alone.",
+          "Weeks three and four: move BHA toward more nights only if calm. Then consider azelaic on opposite nights, or keep BHA as the single leave-on if congestion is already improving. Retinoids wait until this pattern is boring — check conflicts in the [ingredient checker](/tools/ingredient-checker) first.",
+          "If you peel, sting, or look shiny-red, strip back to cleanse, NMF, and SPF for several days. A setback week is normal; quitting moisturizer or adding glycolic “to speed results” is not.",
+        ],
+      },
+      {
+        heading: "Cleanser and SPF partners",
+        paragraphs: [
+          `Many breakout-prone faces pair Ordinary leave-ons with a drugstore gel wash such as ${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)} or ${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}. If foaming leaves you tight, switch to a cream cleanser even while treating acne — a stripped barrier often looks oilier by noon and breaks out more.`,
+          `Morning sunscreen is part of the plan, not optional aftercare. ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is a frequent face SPF for oily or breakout-prone shoppers. Match finish with the [sunscreen finder](/tools/sunscreen-finder). Pharmacy acne bases outside Ordinary: [best La Roche-Posay for acne](/guides/best-la-roche-posay-products-for-acne).`,
+        ],
+      },
+      {
+        heading: "What to skip while skin is angry",
+        paragraphs: [
+          "Do not add glycolic peels, strong retinoids, and BHA in the same week if your barrier already stings. Irritation can deepen post-inflammatory marks, especially on deeper skin tones.",
+          "Heavy oils and rich cream layers can sit over active breakouts. Keep moisture light until congestion calms; add squalane oil later only on dry patches that are not actively inflamed.",
+          "Picking, harsh scrubs, and “purge challenge” stacking are common setbacks. Flat leftover marks after acne belong on [Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation) once active spots settle — not under nightly glycolic while you still have open bumps.",
+          "Sibling Ordinary pages when the goal shifts: [oily](/guides/best-the-ordinary-products-for-oily-skin), [beginners](/guides/best-the-ordinary-products-for-beginners), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [dry](/guides/best-the-ordinary-products-for-dry-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging). Body breakouts: [body and back acne routine](/guides/body-and-back-acne-routine).",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -192,27 +307,37 @@ export const brandGuides: Guide[] = [
       {
         question: "Can I use Ordinary niacinamide with BHA?",
         answer:
-          "Many people do on alternate times of day. If you are new to either, separate them until your barrier feels steady.",
+          "Many people do at different times of day — niacinamide in the morning, BHA at night. If you are new to either, separate them until your barrier feels steady. Same-night stacking is a common way to sting and quit. Keep moisturizer in the mix either way.",
       },
       {
         question: "Is azelaic acid an acne cure?",
         answer:
-          "It can help with leftover marks and bumpy texture for some people. Persistent cystic acne still belongs with a clinician.",
+          "No. It can help with leftover marks and bumpy texture for some people when used consistently with a gentle base routine. Persistent cystic acne, scarring, or sudden adult breakouts still belong with a clinician. Do not treat azelaic as a reason to skip SPF or to pick at marks.",
       },
       {
         question: "Do I need every Ordinary bottle for acne?",
         answer:
-          "No. One treatment, moisturizer, cleanser, and SPF beat a crowded shelf.",
+          "No. One leave-on treatment, moisturizer, cleanser, and SPF beat a crowded shelf. Cheap prices make it easy to buy four actives at once; finish or abandon one before the next so you can tell what changed.",
+      },
+      {
+        question: "Should I use Ordinary BHA if I only have shiny skin?",
+        answer:
+          "Not first. Midday shine without breakouts is the oily-skin shortlist — niacinamide and a light cream, with BHA only if pores stay clogged. Save this acne page for active congestion and blemishes.",
+      },
+      {
+        question: "When should I see a dermatologist for acne?",
+        answer:
+          "See a clinician for painful cysts, scarring, sudden widespread breakouts, or acne that does not settle after months of patient over-the-counter care. GlowGuide pages are shopping and routine education — not a diagnosis or a prescription plan.",
       },
     ],
   },
-  {
+{
     slug: "best-the-ordinary-products-for-beginners",
     title: "Best The Ordinary products for beginners",
     description:
       "First The Ordinary bottles for a new shelf: hyaluronic acid, niacinamide, NMF cream, and optional low-strength retinol — introduced one at a time.",
     eyebrow: "Brand guide",
-    intro: `New to The Ordinary? Buy for a four-step shape — cleanse, one optional serum, moisturizer, SPF — before you chase every acid on the wall. This starter set is about order and pacing, not fixing acne or fading marks yet. When a specific concern takes over, jump to the matching Ordinary guide. Check combinations in the [ingredient checker](/tools/ingredient-checker) before acids meet retinoids.`,
+    intro: `New to The Ordinary? Buy for a four-step shape — cleanse, one optional serum, moisturizer, SPF — before you chase every acid on the wall. This starter set is about order and pacing, not fixing acne, fading marks, or anti-aging yet. When a specific concern takes over, jump to the matching Ordinary guide. Check combinations in the [ingredient checker](/tools/ingredient-checker) before acids meet retinoids, and use the [routine builder](/tools/routine-builder) if you want a visual AM/PM checklist. Minimal shape outside this brand: [minimalist 3-step skincare routine](/guides/minimalist-3-step-skincare-routine).`,
     quickPicks: [
       pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "First damp-skin step under cream.", TO_HA),
       pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Common first leave-on when oil or uneven texture is the worry.", TO_NIAC),
@@ -221,21 +346,144 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Starter picks",
+        heading: "What “beginner” means on this page",
         paragraphs: [
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream.`,
-          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}. A common first leave-on if oil or uneven tone is the concern.`,
-          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free seal for morning and night.`,
-          `${shopLine("The Ordinary 100% Plant-Derived Squalane", TO_SQUALANE_OIL)}. Optional last step when cheeks feel tight — not required for oily faces.`,
-          `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}. Only after moisturizer and SPF habits are steady; a few nights a week to start.`,
+          "A beginner shelf is a cleanse, one optional watery step, a cream, and sunscreen you will reapply — not a concern-specific clinic plan. The Ordinary wall makes it easy to shop like you already know which acid matches which problem. Resist that. Finish a boring base for two to four weeks so you know what your skin does with water, cream, and SPF alone.",
+          "This is not the acne, dry, oily, sensitive, anti-aging, or hyperpigmentation shortlist. Those pages assume you already have a reason to buy a leave-on treatment. Here the job is sequencing: introduce one product at a time, learn the watery-to-creamy order, and only then specialize. Jumping straight to glycolic plus retinol because a video said so is the fastest way to sting and swear off the brand.",
+          "If your skin already burns after a normal wash, skip the “first serum” impulse and use the [sensitive Ordinary guide](/guides/best-the-ordinary-products-for-sensitive-skin) until sting stops. Beginners with intact, calm skin can start lighter; reactive beginners should shrink first.",
         ],
       },
       {
-        heading: "Beginner rules",
+        heading: "Comparison: first Ordinary bottles",
         paragraphs: [
-          "Introduce one new product every one to two weeks.",
-          "Check conflicts in the [ingredient checker](/tools/ingredient-checker) before mixing acids and retinoids.",
-          "See [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it) for an honest single-bottle take.",
+          "Use this table to build a short cart. Retinol is optional and late. Price bands are drugstore / Amazon ranges — check live listings when you buy.",
+        ],
+        table: {
+          caption:
+            "Starter The Ordinary options. Introduce one new product every one to two weeks.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Hyaluronic Acid 2% + B5 (with Ceramides)",
+              "HA 2%, B5, ceramides",
+              "Watery serum",
+              "Damp-skin hydration under cream",
+              "Needs a cream seal; can feel tight in dry air alone",
+              "$",
+            ],
+            [
+              "Niacinamide 10% + Zinc 1%",
+              "Niacinamide 10%, zinc PCA 1%",
+              "Watery serum",
+              "First leave-on for oil or uneven texture",
+              "Can flush reactive faces; every-other-day start if needed",
+              "$",
+            ],
+            [
+              "Natural Moisturizing Factors + HA",
+              "Amino acids, fatty acids, HA",
+              "Light cream",
+              "Daily morning and night seal",
+              "Very dry cheeks may want a richer cream later",
+              "$",
+            ],
+            [
+              "Retinol 0.2% in Squalane",
+              "Retinol 0.2% in squalane",
+              "Oil-serum",
+              "Optional night add after basics feel boring",
+              "Needs morning SPF; start a few nights/week; store cool",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each starter product fits",
+        paragraphs: [
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} is the first damp-skin step for many beginners. Mist or leave the face slightly wet after cleansing, apply a few drops, then cream within a minute. HA alone on a dry face in arid air can feel tighter, not plumper.`,
+          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} is a common first leave-on when oil or uneven texture is the mild worry — still optional. Start every other day if you flush easily. Single-bottle honesty: [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it).`,
+          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)} is the fragrance-free cream seal for morning and night. Buy this before any retinol. If cheeks still feel tight after two weeks, add ${shopLine("The Ordinary 100% Plant-Derived Squalane", TO_SQUALANE_OIL)} as a last step on dry zones — not required for oily faces.`,
+          `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)} waits until moisturizer and SPF habits are automatic. A few nights a week, pea-sized amount, morning SPF non-negotiable. Full pacing lives on [Ordinary for anti-aging](/guides/best-the-ordinary-products-for-anti-aging) and [retinol routine for beginners](/guides/retinol-routine-for-beginners).`,
+        ],
+      },
+      {
+        heading: "Suggested order of introduction",
+        paragraphs: [
+          "Week 0–1: cleanser you already tolerate (or a simple drugstore wash), NMF cream, and morning SPF. No new Ordinary serum yet. The point is a calm baseline you can compare against.",
+          "Week 2: add hyaluronic acid on damp skin under cream if you want more cushion. Keep everything else fixed so you can tell if HA helps or feels odd.",
+          "Week 3–4: add niacinamide if oil or texture is still the mild complaint. If your real problem is breakouts, stop “beginner shopping” and move to [Ordinary for acne](/guides/best-the-ordinary-products-for-acne) rather than stacking random acids.",
+          "Month two or later: consider retinol 0.2% only if the face stays quiet and fine lines or texture are the next goal. Confirm mixes in the [ingredient checker](/tools/ingredient-checker) before acids and retinoids share a week.",
+        ],
+      },
+      {
+        heading: "AM / PM starter schedule",
+        paragraphs: [
+          "Keep mornings and nights nearly identical at first. SPF is the major morning-only step. Retinol, when it arrives, is night-only.",
+        ],
+        table: {
+          caption:
+            "Beginner schedule. Add one new row item at a time. Retinol nights replace “optional serum” nights — do not stack with strong acids.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (most days)",
+            "Night (retinol nights)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cleanser",
+              "Gentle cleanser",
+              "Gentle cleanser",
+              "Daily",
+            ],
+            [
+              "2. Optional serum",
+              "HA and/or niacinamide (once introduced)",
+              "HA and/or niacinamide",
+              "Skip strong serums; moisturizer then retinol",
+              "Build slowly after cream habit sticks",
+            ],
+            [
+              "3. Moisturizer",
+              "NMF cream",
+              "NMF cream",
+              "NMF; buffer retinol over cream if needed",
+              "Daily",
+            ],
+            [
+              "4. SPF / treatment",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "Retinol 0.2% (pea-sized)",
+              "SPF every morning; retinol 2–3 nights/week at first",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Beginner rules that prevent setbacks",
+        paragraphs: [
+          "Introduce one new product every one to two weeks. Write the open date on the bottle so you are not guessing later. Cheap Ordinary prices tempt multipacks — a hydrator, moisturizer, and one optional serum is enough to start.",
+          "Watery steps go on first; creams last; sunscreen finishes the morning. Toner is optional and not required for beginners. If something stings on unbroken skin, stop that product and return to cream and SPF until calm.",
+          "Kit sets only help if you will use each bottle. Unused acids in a drawer do not count as a routine. When a concern becomes clear — dryness, shine, breakouts, sting — switch to the matching Ordinary guide instead of buying every “brightening” SKU on the shelf.",
+        ],
+      },
+      {
+        heading: "Where to go when a concern takes over",
+        paragraphs: [
+          "Breakouts and blackheads: [Ordinary for acne](/guides/best-the-ordinary-products-for-acne). Midday shine without spots: [oily](/guides/best-the-ordinary-products-for-oily-skin). Tight, flaky cheeks: [dry](/guides/best-the-ordinary-products-for-dry-skin). Burning and flushing: [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin).",
+          "Fine lines with a retinol focus: [anti-aging](/guides/best-the-ordinary-products-for-anti-aging). Uneven tone and dark marks: [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). Pharmacy sensitive bases outside Ordinary: [La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin).",
+          `Morning SPF still matters on a starter shelf. ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is a frequent face pick once you want a dedicated sunscreen. Match finish with the [sunscreen finder](/tools/sunscreen-finder).`,
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -280,17 +528,36 @@ export const brandGuides: Guide[] = [
         slug: "minimalist-3-step-skincare-routine",
         label: "Minimalist 3-step skincare routine",
       },
+      {
+        slug: "retinol-routine-for-beginners",
+        label: "Retinol routine for beginners",
+      },
     ],
     faqs: [
       {
         question: "Should beginners buy The Ordinary set kits?",
         answer:
-          "Only if you will use each bottle. A hydrator, moisturizer, and one active is enough to start.",
+          "Only if you will use each bottle. A hydrator, moisturizer, and one optional serum is enough to start. Unused acids in a gift set still expire and still tempt over-exfoliation. Prefer a short cart you can introduce one product at a time.",
       },
       {
         question: "Is 10% niacinamide too strong for beginners?",
         answer:
-          "Many tolerate it, but start every other day if you flush easily. Buffer with moisturizer if needed.",
+          "Many tolerate it, but start every other day if you flush easily. Buffer with moisturizer if needed, or skip niacinamide entirely until cream and SPF feel boring. It is optional on a beginner shelf, not a required first active.",
+      },
+      {
+        question: "What order should I apply Ordinary products?",
+        answer:
+          "Cleanse, watery serums (HA, then niacinamide if you use both), cream, then sunscreen in the morning. At night, cream last unless you are buffering retinol over moisturizer. When in doubt, watery to creamy.",
+      },
+      {
+        question: "When should a beginner add retinol?",
+        answer:
+          "After moisturizer and morning SPF are automatic and the face stays calm for a few weeks. Start Retinol 0.2% in Squalane a few nights a week — not the same week you debut niacinamide and an acid. See the anti-aging Ordinary guide for pacing detail.",
+      },
+      {
+        question: "Do beginners need a toner?",
+        answer:
+          "No. Toner is optional. Many beginner routines work with cleanse, one serum, moisturizer, and SPF. Hydrating toners can feel nice; exfoliating toners are easy to overdo when you are still learning tolerance.",
       },
     ],
   },
@@ -541,13 +808,13 @@ export const brandGuides: Guide[] = [
       },
     ],
   },
-  {
+{
     slug: "best-the-ordinary-products-for-dry-skin",
     title: "Best The Ordinary products for dry skin",
     description:
       "The Ordinary for tight, flaky skin: squalane cleanse, hyaluronic acid on damp skin, NMF cream, and optional low-strength retinol only after dryness settles.",
     eyebrow: "Brand guide",
-    intro: `Tight, flaky cheeks ask for water-plus-cream sealing before any retinoid or toner. This page is moisture-first Ordinary — not the reactive-sting plan on [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin) and not the oil-control stack. Apply hyaluronic acid on damp skin, lock it with NMF, and pause glycolic or strong BHA until tightness eases. Barrier rebuild habits also live in [skin barrier repair](/guides/skin-barrier-repair-routine).`,
+    intro: `Tight, flaky cheeks ask for water-plus-cream sealing before any retinoid or toner. This page is moisture-first Ordinary — not the reactive-sting recovery plan on [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin) and not the oil-control stack for midday shine. Apply hyaluronic acid on damp skin, lock it with NMF, and pause glycolic or strong BHA until tightness eases. Barrier rebuild habits also live in [skin barrier repair](/guides/skin-barrier-repair-routine) and the wider [dry skin routine](/guides/dry-skin-routine). Cross-check new mixes in the [ingredient checker](/tools/ingredient-checker).`,
     quickPicks: [
       pick("Cleanser", "The Ordinary", "Squalane Cleanser", "Non-foaming cleanse that does not squeak dry cheeks.", TO_SQUALANE_CLEANSER),
       pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin water step that needs a cream seal.", TO_HA),
@@ -556,22 +823,144 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Editor's picks for dry skin",
+        heading: "What dry means here — thirst, not sting",
         paragraphs: [
-          `${shopLine("The Ordinary Squalane Cleanser", TO_SQUALANE_CLEANSER)}. Melty cleanse for makeup and SPF nights without a stripped afterfeel.`,
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream — HA alone on a dry face can feel tight.`,
-          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free cream that seals hydration morning and night.`,
-          `${shopLine("The Ordinary 100% Plant-Derived Squalane", TO_SQUALANE_OIL)}. Optional last step on cheeks when cream alone is not enough.`,
-          `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}. Only after tightness settles; a few nights a week with morning SPF. Skip while skin is flaking or stinging.`,
-          `If NMF is not enough on cheeks, layer a richer drugstore cream such as ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}.`,
+          "Dry on this page means tightness, flaking, and a face that feels thirsty within hours of washing — often worse in winter air, after hot showers, or when foaming cleansers leave a squeaky finish. The fix is water on damp skin plus a cream (and sometimes oil) seal, not another exfoliating toner to “glow.”",
+          "Sensitive is different. If products burn, flush, or leave you red after a normal wash, you need a recovery pause on actives — see [Ordinary for sensitive skin](/guides/best-the-ordinary-products-for-sensitive-skin) — even if the skin also feels dry. Thirst without sting can still use HA and NMF boldly; sting-first faces should shrink first.",
+          "Oily T-zones with dry cheeks are common. Treat the dry zones with cream and optional squalane oil while keeping gel cleanses mild. Do not punish dry cheeks with the full oily-skin acid stack just because the nose gets shiny by lunch.",
         ],
       },
       {
-        heading: "Dry-skin rules",
+        heading: "Comparison: Ordinary moisture stack",
         paragraphs: [
-          "Pause glycolic toners and strong BHA while the barrier feels raw — see [skin barrier repair](/guides/skin-barrier-repair-routine).",
-          "Use the [ingredient checker](/tools/ingredient-checker) before combining retinol with acids.",
-          "Sibling Ordinary pages: [oily](/guides/best-the-ordinary-products-for-oily-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [beginners](/guides/best-the-ordinary-products-for-beginners).",
+          "Build cleanse → damp HA → cream → optional oil. Retinol waits until tightness settles. Price bands are drugstore / Amazon ranges.",
+        ],
+        table: {
+          caption:
+            "Moisture-first The Ordinary options. HA needs a cream seal — especially in dry air.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Squalane Cleanser",
+              "Squalane-based cleanse",
+              "Melty balm-to-oil cleanser",
+              "Makeup/SPF nights without a stripped afterfeel",
+              "Rinse well; may feel rich for very oily T-zones",
+              "$",
+            ],
+            [
+              "Hyaluronic Acid 2% + B5 (with Ceramides)",
+              "HA 2%, B5, ceramides",
+              "Watery serum",
+              "Damp-skin hydration under cream",
+              "Can feel tight if used alone on dry face in arid air",
+              "$",
+            ],
+            [
+              "Natural Moisturizing Factors + HA",
+              "Amino acids, fatty acids, HA",
+              "Light cream",
+              "Daily morning and night seal",
+              "Very dry winter cheeks may need richer cream or oil on top",
+              "$",
+            ],
+            [
+              "100% Plant-Derived Squalane",
+              "Squalane oil",
+              "Thin clear oil",
+              "Last step on tight cheeks after cream",
+              "Optional; skip on actively congested zones if it sits heavily",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product seals moisture",
+        paragraphs: [
+          `${shopLine("The Ordinary Squalane Cleanser", TO_SQUALANE_CLEANSER)} is a melty cleanse for makeup and SPF nights without the squeaky finish many dry faces get from foaming gels. Use lukewarm water, massage, rinse fully, and follow with HA while skin is still damp.`,
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} is the water step. Apply on damp skin, then cream within a minute. HA attracts water — without a seal in dry rooms, it can leave cheeks feeling tighter. This is the most common dry-skin mistake with Ordinary hydrators.`,
+          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)} is the fragrance-free cream lock morning and night. If NMF alone is not enough on cheeks, layer ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} on dry zones or see [best CeraVe for dry skin](/guides/best-cerave-products-for-dry-skin).`,
+          `${shopLine("The Ordinary 100% Plant-Derived Squalane", TO_SQUALANE_OIL)} is the optional last step when cream still leaves cheeks tight. Two to three drops after NMF on dry patches. ${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)} only after tightness settles — a few nights a week with morning SPF. Skip while flaking or stinging.`,
+        ],
+      },
+      {
+        heading: "AM / PM moisture-first schedule",
+        paragraphs: [
+          "Mornings and nights look similar until dryness eases. SPF finishes the morning. Retinol, when added, is night-only and buffered with cream.",
+        ],
+        table: {
+          caption:
+            "Dry-skin schedule. Keep glycolic and strong BHA paused until tightness eases. Oil is as-needed on cheeks.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night",
+            "How often",
+            "Notes",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Squalane cleanser or gentle cream wash",
+              "Squalane cleanser",
+              "Daily (once at night is enough for some)",
+              "Lukewarm water; no hot showers on the face",
+            ],
+            [
+              "2. Hydrator",
+              "HA on damp skin",
+              "HA on damp skin",
+              "Daily",
+              "Cream within a minute",
+            ],
+            [
+              "3. Moisturizer",
+              "NMF cream",
+              "NMF; richer cream on cheeks if needed",
+              "Daily",
+              "Seal is non-negotiable",
+            ],
+            [
+              "4. Oil / SPF",
+              "Broad-spectrum SPF 30+",
+              "Optional squalane oil on tight zones",
+              "SPF every morning; oil as needed",
+              "Retinol only after calm weeks",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Dry-skin rules that protect the barrier",
+        paragraphs: [
+          "Pause glycolic toners and strong leave-on BHA while the barrier feels raw. Exfoliation on flaking skin often creates more flakes and sting, not glow. Rebuild first — see [skin barrier repair](/guides/skin-barrier-repair-routine).",
+          "Use the [ingredient checker](/tools/ingredient-checker) before combining retinol with acids. When you reintroduce retinol, buffer over moisturizer and keep morning SPF non-negotiable.",
+          "Hot water, long showers, and skipping cream after HA are quiet saboteurs. Pat dry, leave skin damp, apply HA, then cream. Reapply cream midday on cheeks if indoor heat strips you by afternoon.",
+        ],
+      },
+      {
+        heading: "Pharmacy partners and sibling pages",
+        paragraphs: [
+          `If you want a pharmacy dry stack outside Ordinary, see [best La Roche-Posay for dry skin](/guides/best-la-roche-posay-products-for-dry-skin). For reactive sting that outweighs thirst, prefer [Ordinary sensitive](/guides/best-the-ordinary-products-for-sensitive-skin) or [LRP sensitive](/guides/best-la-roche-posay-products-for-sensitive-skin).`,
+          `Morning sunscreen still matters when skin is dry — mineral or hydrating lotion textures often feel better than matte gels. ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is one frequent face option; match finish with the [sunscreen finder](/tools/sunscreen-finder).`,
+          "Sibling Ordinary pages: [oily](/guides/best-the-ordinary-products-for-oily-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [beginners](/guides/best-the-ordinary-products-for-beginners), [acne](/guides/best-the-ordinary-products-for-acne).",
+        ],
+      },
+      {
+        heading: "Common dry-skin shopping mistakes",
+        paragraphs: [
+          "Using HA serum and skipping moisturizer because the serum felt “enough” in the bathroom. An hour later in dry air, cheeks feel tighter. Always seal.",
+          "Foaming acne cleansers on a dry, non-breakout face because they are popular. Match the wash to thirst, not to a routine you used in humid summer weather.",
+          "Adding retinol and glycolic the same week dryness finally improves for two days. Give the calm stretch a real chance before you celebrate with peels.",
+          "Buying every Ordinary oil and cream in one order. Start with cleanser, HA, and NMF; add squalane oil only where patches demand it.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -621,32 +1010,46 @@ export const brandGuides: Guide[] = [
         slug: "best-cerave-products-for-dry-skin",
         label: "Best CeraVe products for dry skin",
       },
+      {
+        slug: "skin-barrier-repair-routine",
+        label: "Skin barrier repair routine",
+      },
     ],
     faqs: [
       {
         question: "Can dry skin use The Ordinary niacinamide?",
         answer:
-          "Some dry faces tolerate it, but start slow if you flush easily. Hydration and cream come first — niacinamide is optional, not required for dryness.",
+          "Some dry faces tolerate it, but start slow if you flush easily. Hydration and cream come first — niacinamide is optional, not required for dryness. If you mainly feel tight and flaky, fix the seal before adding a 10% serum.",
       },
       {
         question: "Should I skip moisturizer if I use HA serum?",
         answer:
-          "No. Hyaluronic acid needs a cream or oil seal, especially in dry air, or it can leave skin feeling tighter.",
+          "No. Hyaluronic acid needs a cream or oil seal, especially in dry air, or it can leave skin feeling tighter. Apply HA on damp skin, then NMF (and optional squalane) within a minute.",
       },
       {
         question: "Is retinol okay on dry skin?",
         answer:
-          "Low-strength retinol can fit after the barrier feels calm. Buffer with moisturizer and keep morning SPF non-negotiable.",
+          "Low-strength retinol can fit after the barrier feels calm. Buffer with moisturizer, start a few nights a week, and keep morning SPF non-negotiable. Skip while you are still flaking or stinging from over-cleansing.",
+      },
+      {
+        question: "Why does my HA serum make dry skin feel worse?",
+        answer:
+          "Often because it went on a dry face without a cream seal, or because indoor heat pulled moisture away. Remoisten the skin, reapply HA, seal immediately, and consider a richer cream on cheeks.",
+      },
+      {
+        question: "Is dry skin the same as sensitive skin?",
+        answer:
+          "Not always. Dry is thirst and flaking; sensitive is sting, flush, and reactivity. You can have both. If burning leads, use the sensitive Ordinary recovery list first. If tightness leads without sting, stay on this moisture-first page.",
       },
     ],
   },
-  {
+{
     slug: "best-the-ordinary-products-for-oily-skin",
     title: "Best The Ordinary products for oily skin",
     description:
       "The Ordinary for shiny, oil-prone skin: niacinamide first, light NMF cream, optional leave-on BHA, and gel-cleanse partners — without stacking every acid on day one.",
     eyebrow: "Brand guide",
-    intro: `Midday shine and enlarged-looking pores are the focus here — not active cystic acne. Lead with niacinamide and a thin cream so you do not strip the barrier into making more oil. Add leave-on BHA only if pores stay clogged; for angry breakouts as the main story, use [Ordinary for acne](/guides/best-the-ordinary-products-for-acne). Cross-check new mixes in the [ingredient checker](/tools/ingredient-checker).`,
+    intro: `Midday shine and enlarged-looking pores are the focus here — not active cystic acne. Lead with niacinamide and a thin cream so you do not strip the barrier into making more oil. Add leave-on BHA only if pores stay clogged; for angry breakouts as the main story, use [Ordinary for acne](/guides/best-the-ordinary-products-for-acne). Cross-check new mixes in the [ingredient checker](/tools/ingredient-checker), and see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores) for ingredient context beyond this brand page. Full habit shape: [oily skin routine](/guides/oily-skin-routine).`,
     quickPicks: [
       pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Lead pick for shine and pore appearance at a refill price.", TO_NIAC),
       pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Thin cream so you do not skip moisture after gel cleanses.", TO_NMF),
@@ -655,23 +1058,144 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Editor's picks for oily skin",
+        heading: "Shine and pores — not the acne page",
         paragraphs: [
-          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}. Morning or night support for shine and pores. See [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it).`,
-          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Thin cream seal — skipping moisturizer often worsens midday shine.`,
-          `${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)}. Oil-like leave-on for congestion; start a few nights a week once the cream habit sticks.`,
-          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Optional on nights you are not using BHA, when bumps linger — not a day-one add for shine alone.`,
-          `Gel cleanse partners many oily faces like: ${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)} or ${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}.`,
+          "Oily on this page means a T-zone that looks shiny by midday, makeup that slides, and pores that look larger on the nose and cheeks — with clear or mostly clear skin. The first job is oil balance with niacinamide and a cream you will not skip, not a leave-on acid on night one.",
+          "Active breakouts change the shortlist. Blackheads, inflamed bumps, and congestion that dominate the mirror belong on [Ordinary for acne](/guides/best-the-ordinary-products-for-acne), where BHA or azelaic leads. Using this oily page as a soft acne plan is fine only when shine is primary and spots are rare. When spots are primary, switch guides instead of doubling acids.",
+          "Stripping with harsh gels and no moisturizer often backfires: the face looks tighter at 9 a.m. and oilier by 2 p.m. A thin cream after niacinamide is part of shine control, not a betrayal of “oily skin rules.”",
         ],
       },
       {
-        heading: "Oily-skin pacing",
+        heading: "Comparison: Ordinary picks for oil-prone skin",
         paragraphs: [
-          "Niacinamide + cream first. Add BHA or azelaic on separate nights — not both plus a retinoid in week one.",
-          "Morning SPF still matters; EltaMD UV Clear is a frequent oily-skin pick ([Amazon](" +
-            ELTAMD +
-            ")).",
-          "Sibling Ordinary pages: [acne](/guides/best-the-ordinary-products-for-acne), [dry](/guides/best-the-ordinary-products-for-dry-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation).",
+          "Start with niacinamide and NMF. BHA and azelaic are optional later and on separate nights. Price bands are drugstore / Amazon ranges.",
+        ],
+        table: {
+          caption:
+            "Shine-first The Ordinary options. Congestion treatments wait until cream habits stick.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Niacinamide 10% + Zinc 1%",
+              "Niacinamide 10%, zinc PCA 1%",
+              "Watery serum",
+              "Lead daytime or night support for shine and pores",
+              "Can flush reactive barriers; introduce slowly if needed",
+              "$",
+            ],
+            [
+              "Natural Moisturizing Factors + HA",
+              "Amino acids, fatty acids, HA",
+              "Light cream",
+              "Thin daily seal after gel cleanses",
+              "Very dry cheeks may want richer cream on zones",
+              "$",
+            ],
+            [
+              "Salicylic Acid 2% Anhydrous Solution",
+              "Salicylic acid 2%",
+              "Oil-like leave-on",
+              "Optional when pores stay clogged after niacinamide + cream",
+              "Start a few nights/week; not day-one with multiple acids",
+              "$",
+            ],
+            [
+              "Azelaic Acid Suspension 10%",
+              "Azelaic acid 10%",
+              "Opaque cream-gel",
+              "Optional bumps/marks on non-BHA nights",
+              "May tingle; thick feel; skip if shine is the only complaint",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product earns a place",
+        paragraphs: [
+          `${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)} is the lead pick for shine and pore appearance on this page. Morning or night under cream. See [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it) for a single-bottle take. If you flush, try every other day before quitting the whole category.`,
+          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)} is the thin cream seal. Skipping moisturizer after a foaming cleanse often worsens midday shine. Use a pea-to-nickel amount — enough to seal, not a heavy winter layer on the whole face.`,
+          `${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)} is the congestion add only after niacinamide and cream stick for a couple of weeks. Start a few nights a week. If angry breakouts take over, move to the [acne Ordinary guide](/guides/best-the-ordinary-products-for-acne) rather than guessing with more bottles.`,
+          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)} is optional on nights you are not using BHA when bumps linger — not a day-one add for shine alone. Gel cleanse partners many oily faces like: ${shopLine("CeraVe Foaming Facial Cleanser", CERAVE_FOAMING)} or ${shopLine("La Roche-Posay Effaclar Purifying Foaming Gel", LRP_EFFACLAR)}. Swap if either leaves you tight.`,
+        ],
+      },
+      {
+        heading: "AM / PM shine-control schedule",
+        paragraphs: [
+          "Niacinamide and cream daily. BHA on select nights only. Morning SPF still matters — UV and oil are separate problems, and skipping SPF does not make you less shiny.",
+        ],
+        table: {
+          caption:
+            "Oily-skin schedule. Add BHA only after niacinamide + cream feel uneventful. Do not stack BHA and azelaic the same night at first.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (most days)",
+            "Night (BHA nights)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gel cleanser (if tolerated)",
+              "Gel or gentle cleanser",
+              "Gel or gentle cleanser",
+              "Daily",
+            ],
+            [
+              "2. Serum / treatment",
+              "Niacinamide",
+              "Niacinamide",
+              "Salicylic acid 2% anhydrous",
+              "Niacinamide daily once tolerated; BHA 2–4 nights/week",
+            ],
+            [
+              "3. Moisturizer",
+              "Light NMF cream",
+              "Light NMF cream",
+              "Cream after BHA absorbs",
+              "Daily — do not skip",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+ (matte or fluid)",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Oily-skin pacing without stripping",
+        paragraphs: [
+          "Niacinamide + cream first for at least one to two weeks. Add BHA or azelaic on separate nights — not both plus a retinoid in week one. Confirm conflicts in the [ingredient checker](/tools/ingredient-checker).",
+          `Morning SPF still matters; ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is a frequent oily-skin face pick. Match finish with the [sunscreen finder](/tools/sunscreen-finder). Matte sunscreens help some people; chalky mineral filters bother others — patch test near the hairline.`,
+          "Blotting papers and a midday rinse-with-water habit beat a second harsh cleanse at lunch. Over-washing often signals the barrier to produce more oil by evening.",
+        ],
+      },
+      {
+        heading: "When to switch guides",
+        paragraphs: [
+          "Inflamed breakouts, painful cysts, or blackheads that dominate: [Ordinary for acne](/guides/best-the-ordinary-products-for-acne). Pharmacy oily bases: [La Roche-Posay for oily skin](/guides/best-la-roche-posay-products-for-oily-skin).",
+          "Tight cheeks with an oily nose: zone care — cream on cheeks, lighter layers on the T-zone — rather than one extreme product for the whole face. True dryness overall belongs on [Ordinary for dry skin](/guides/best-the-ordinary-products-for-dry-skin).",
+          "Sibling Ordinary pages: [acne](/guides/best-the-ordinary-products-for-acne), [dry](/guides/best-the-ordinary-products-for-dry-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [beginners](/guides/best-the-ordinary-products-for-beginners).",
+        ],
+      },
+      {
+        heading: "Common oily-skin mistakes",
+        paragraphs: [
+          "Skipping moisturizer because skin feels oily after cleansing. A stripped barrier often looks shinier by afternoon.",
+          "Stacking niacinamide, BHA, glycolic, and retinol in week one because prices are low. Finish one leave-on story before the next.",
+          "Using this page for cystic acne and wondering why shine serums do not clear painful bumps. Move to the acne shortlist or a clinician.",
+          "Judging pore size in bathroom magnifying mirrors under harsh light every night. Monthly photos in the same light are kinder and more useful.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -721,32 +1245,46 @@ export const brandGuides: Guide[] = [
         slug: "niacinamide-for-oily-skin-and-pores",
         label: "Niacinamide for oily skin and pores",
       },
+      {
+        slug: "is-the-ordinary-niacinamide-worth-it",
+        label: "Is The Ordinary Niacinamide worth it?",
+      },
     ],
     faqs: [
       {
         question: "Should oily skin skip moisturizer?",
         answer:
-          "No. A light cream after treatments usually looks less shiny by midday than a stripped barrier that overproduces oil.",
+          "No. A light cream after treatments usually looks less shiny by midday than a stripped barrier that overproduces oil. Use a thin layer of NMF — you are sealing, not masking with a heavy winter cream.",
       },
       {
         question: "Can I use niacinamide and BHA the same day?",
         answer:
-          "Many people do at different times of day. If you are new to either, separate them until your skin stays calm.",
+          "Many people do at different times of day — niacinamide in the morning, BHA at night. If you are new to either, separate them until your skin stays calm. Same-night stacking is optional later, not a week-one flex.",
       },
       {
         question: "Is glycolic toner good for oily skin?",
         answer:
-          "Optional later — not a day-one add while you are still learning BHA tolerance. Skip if you sting or peel.",
+          "Optional later — not a day-one add while you are still learning BHA tolerance. Skip if you sting or peel. Shine control here starts with niacinamide and cream, not nightly AHA.",
+      },
+      {
+        question: "What is the difference between Ordinary oily and acne guides?",
+        answer:
+          "Oily focuses on midday shine and pore appearance with niacinamide first. Acne focuses on active breakouts and congestion with leave-on BHA or azelaic as the primary treatment. Choose based on which problem dominates the mirror.",
+      },
+      {
+        question: "Do I need azelaic acid for oily skin?",
+        answer:
+          "Not for shine alone. Azelaic is optional when bumps or leftover marks linger on nights you are not using BHA. If your only complaint is oil, niacinamide, light cream, cleanser, and SPF are enough to start.",
       },
     ],
   },
-  {
+{
     slug: "best-the-ordinary-products-for-sensitive-skin",
     title: "Best The Ordinary products for sensitive skin",
     description:
       "The Ordinary when skin stings: hyaluronic acid, plain NMF cream, a minimal cleanser partner, and cautious azelaic only after calm weeks.",
     eyebrow: "Brand guide",
-    intro: `If products burn, flush, or leave you red after a normal wash, shrink the Ordinary shelf to hydration and a boring cream. Pause BHA, glycolic, and retinol until stinging stops for two calm weeks — this is a recovery list, not an anti-aging or acne plan. For pharmacy fragrance-aware bases outside Ordinary, see [La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Patch-test anything new before it goes on the whole face.`,
+    intro: `If products burn, flush, or leave you red after a normal wash, shrink the Ordinary shelf to hydration and a boring cream. Pause BHA, glycolic, and retinol until stinging stops for two calm weeks — this is a recovery list, not an anti-aging or acne plan. Thirst without sting belongs on [Ordinary for dry skin](/guides/best-the-ordinary-products-for-dry-skin); pharmacy fragrance-aware bases outside Ordinary live on [La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Patch-test anything new before it goes on the whole face, and browse fragrance-aware habits in [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin).`,
     quickPicks: [
       pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Damp-skin hydration without fragrance extras.", TO_HA),
       pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "Boring cream seal while the barrier recovers.", TO_NMF),
@@ -755,21 +1293,143 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Sensitive-skin picks",
+        heading: "Sting and recovery — what this page covers",
         paragraphs: [
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Apply on damp skin, then cream. Stop if it stings on a compromised barrier.`,
-          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free daily seal — keep this boring while you heal.`,
-          `Ultra-gentle wash partner: ${shopLine("Vanicream Gentle Facial Cleanser", VANICREAM)}.`,
-          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)}. Optional later for leftover marks and uneven texture; patch test and start a few nights a week. Some faces sting — stop if burning lasts.`,
-          `For a pharmacy sensitive stack outside Ordinary, see [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Persistent flushing and rosacea triggers belong on [LRP for rosacea](/guides/best-la-roche-posay-products-for-rosacea), not this recovery list alone.`,
+          "Sensitive here means burn, heat, flush, or redness after products, weather, or friction — even when the formula is marketed as gentle. You may tolerate a serum one month and reject it the next after travel, hard water, or a stressful week. The win is a boring face: cleanse, hydrate, cream, SPF, and patience.",
+          "Dry thirst without sting is a different shortlist. Flaking and tightness that improve with HA-on-damp-skin plus cream belong on [Ordinary for dry skin](/guides/best-the-ordinary-products-for-dry-skin). If burning leads, stay here and pause actives even if cheeks also feel dry.",
+          "La Roche-Posay’s sensitive page is the pharmacy fragrance-aware stack (Toleriane, Cicaplast, mineral Anthelios). This Ordinary page is the budget recovery shelf when you already own or prefer The Ordinary hydrators. Use both as complementary shopping maps, not as competing “winners.” Persistent flushing and rosacea triggers belong on [LRP for rosacea](/guides/best-la-roche-posay-products-for-rosacea).",
         ],
+      },
+      {
+        heading: "Comparison: calm Ordinary options",
+        paragraphs: [
+          "Keep the cart short while recovering. Azelaic waits. Price bands are drugstore / Amazon ranges.",
+        ],
+        table: {
+          caption:
+            "Recovery-focused options. Pause BHA, glycolic, and retinol until sting stops for two calm weeks.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Hyaluronic Acid 2% + B5 (with Ceramides)",
+              "HA 2%, B5, ceramides",
+              "Watery serum",
+              "Damp-skin hydration during recovery",
+              "Stop if it stings on a compromised barrier; always seal with cream",
+              "$",
+            ],
+            [
+              "Natural Moisturizing Factors + HA",
+              "Amino acids, fatty acids, HA",
+              "Light cream",
+              "Daily boring seal morning and night",
+              "Very dry patches may need a richer cream on top",
+              "$",
+            ],
+            [
+              "Vanicream Gentle Facial Cleanser (partner)",
+              "Minimal surfactant cleanse",
+              "Creamy wash",
+              "When even “mild” cleansers sting",
+              "Not an Ordinary product — a common partner wash",
+              "$",
+            ],
+            [
+              "Azelaic Acid Suspension 10%",
+              "Azelaic acid 10%",
+              "Opaque cream-gel",
+              "Optional later for marks/texture after calm weeks",
+              "Can tingle; patch test; not a rosacea cure",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product fits a calm shelf",
+        paragraphs: [
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} is damp-skin hydration without fragrance extras. Apply on damp skin, then cream. Stop if it stings on a compromised barrier — watery serums can burn when the barrier is cracked.`,
+          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)} is the fragrance-free daily seal. Keep this boring while you heal. If cheeks need more cushion, layer ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} on dry patches rather than adding an acid.`,
+          `Ultra-gentle wash partner: ${shopLine("Vanicream Gentle Facial Cleanser", VANICREAM)}. Ordinary’s own ${shopLine("Squalane Cleanser", TO_SQUALANE_CLEANSER)} can also work for some faces when foaming gels sting — patch test either wash.`,
+          `${shopLine("The Ordinary Azelaic Acid Suspension 10%", TO_AZE)} is optional later for leftover marks and uneven texture after two calm weeks. Patch test, start a few nights a week, stop if burning lasts. It is not a rosacea cure and not a reason to restart glycolic the same week.`,
+        ],
+      },
+      {
+        heading: "Two-week pause — then reintroduce carefully",
+        paragraphs: [
+          "Weeks one and two: cleanser, HA (if tolerated), NMF, and morning SPF only. No BHA, no glycolic, no retinol, no “just a little” peel. If sting continues, simplify further — cream and SPF alone — and consider a clinician if skin is oozing, swelling, or spreading.",
+          "After two calm weeks: add one product at a low frequency. Azelaic is a common first return for marks; niacinamide can wait if 10% flushed you before. Retinol and strong acids wait longer. Use the [ingredient checker](/tools/ingredient-checker) before mixes return.",
+          "Pharmacy rebuild outside Ordinary: [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Wider drugstore map: [best drugstore brands for sensitive skin](/guides/best-drugstore-brands-for-sensitive-skin).",
+        ],
+      },
+      {
+        heading: "AM / PM recovery schedule",
+        paragraphs: [
+          "Mornings and nights stay nearly identical until sting stops. SPF is the major morning-only step. Azelaic appears only after the calm stretch.",
+        ],
+        table: {
+          caption:
+            "Sensitive recovery schedule. Actives return only after two calm weeks. Patch test before full-face use.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (recovery)",
+            "Night (later, optional)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Vanicream or gentle cream cleanser",
+              "Same gentle cleanser",
+              "Same gentle cleanser",
+              "Daily (once at night is enough for some)",
+            ],
+            [
+              "2. Hydrator",
+              "HA on damp skin if tolerated",
+              "HA on damp skin if tolerated",
+              "HA if still calm",
+              "Daily or pause if it stings",
+            ],
+            [
+              "3. Moisturizer",
+              "NMF cream",
+              "NMF cream",
+              "NMF; then thin azelaic if reintroduced",
+              "Cream daily; azelaic 2–3 nights/week at first",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
       },
       {
         heading: "What to skip for now",
         paragraphs: [
-          "Skip glycolic toners, leave-on BHA, and retinol until stinging stops for at least two calm weeks.",
-          "10% niacinamide can flush reactive barriers — buffer or pause if you turn red quickly.",
-          "Sibling Ordinary pages: [dry](/guides/best-the-ordinary-products-for-dry-skin), [oily](/guides/best-the-ordinary-products-for-oily-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [beginners](/guides/best-the-ordinary-products-for-beginners).",
+          "Skip glycolic toners, leave-on BHA, and retinol until stinging stops for at least two calm weeks. Irritation from “anti-aging” stacking is a common reason people land on this page.",
+          "10% niacinamide can flush reactive barriers — buffer or pause if you turn red quickly. Cheap Ordinary prices make it easy to buy five actives; recovery is the opposite of that cart.",
+          "Essential-oil “natural” brighteners and peel-every-night challenges are frequent setbacks. Fragrance-free on a label still needs a personal patch test — preservatives and surfactants can bother some faces too.",
+        ],
+      },
+      {
+        heading: "Sibling pages and when to get help",
+        paragraphs: [
+          "Sibling Ordinary pages once calm returns: [dry](/guides/best-the-ordinary-products-for-dry-skin), [oily](/guides/best-the-ordinary-products-for-oily-skin), [anti-aging](/guides/best-the-ordinary-products-for-anti-aging), [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [beginners](/guides/best-the-ordinary-products-for-beginners), [acne](/guides/best-the-ordinary-products-for-acne).",
+          `Morning SPF still matters while recovering. ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is one frequent face option; mineral preferences often show up on the LRP sensitive guide. Match finish with the [sunscreen finder](/tools/sunscreen-finder).`,
+          "See a clinician for swelling, oozing, spreading rash, pain that wakes you, or sensitivity that never settles after a careful bland routine. GlowGuide pages help you shop calm textures — they are not a diagnosis or a substitute for medical care.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -827,27 +1487,37 @@ export const brandGuides: Guide[] = [
       {
         question: "Is The Ordinary good for sensitive skin?",
         answer:
-          "The simple hydrators and NMF cream can fit. Many Ordinary acids and retinoids are poor first picks while skin is reactive.",
+          "The simple hydrators and NMF cream can fit. Many Ordinary acids and retinoids are poor first picks while skin is reactive. Treat the brand as a menu: choose the boring bottles first, and leave the wall of actives for after two calm weeks.",
       },
       {
         question: "Can sensitive skin use azelaic acid?",
         answer:
-          "Some people do after the barrier calms. Patch test, start slowly, and stop if burning lasts. It is not a rosacea cure.",
+          "Some people do after the barrier calms. Patch test, start slowly, and stop if burning lasts. It is not a rosacea cure and should not share week one with glycolic or retinol while you are still recovering.",
       },
       {
         question: "What Ordinary products should sensitive skin avoid first?",
         answer:
-          "Strong exfoliating toners, leave-on BHA, and retinoids until cleanse + moisturizer + SPF feel boring for two weeks.",
+          "Strong exfoliating toners, leave-on BHA, and retinoids until cleanse + moisturizer + SPF feel boring for two weeks. 10% niacinamide can also flush reactive barriers — pause it if you turn red quickly.",
+      },
+      {
+        question: "How is this different from Ordinary for dry skin?",
+        answer:
+          "Dry focuses on thirst and sealing HA with cream when sting is not the main problem. Sensitive focuses on burn, flush, and a two-week active pause. If both apply, lead with recovery until sting stops, then rebuild moisture.",
+      },
+      {
+        question: "Should I use La Roche-Posay or The Ordinary for sensitive skin?",
+        answer:
+          "Either can work as a bland base. LRP Toleriane and Cicaplast are pharmacy staples; Ordinary HA and NMF are budget hydrators. Pick one short stack and patch test — buying both brands’ entire lines at once makes it impossible to tell what helped.",
       },
     ],
   },
-  {
+{
     slug: "best-the-ordinary-products-for-anti-aging",
     title: "Best The Ordinary products for anti-aging",
     description:
       "The Ordinary for fine lines and firmness habits: low-strength retinol, hydration, NMF cream, optional ascorbyl glucoside, and morning SPF.",
     eyebrow: "Brand guide",
-    intro: `Fine lines respond better to a retinoid you finish than to a ten-serum shelf. This page paces Retinol 0.2% in Squalane with moisturizer and non-negotiable morning SPF — vitamin C is optional, not required on day one. Uneven tone and dark marks have their own Ordinary plan on [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). Confirm acid-and-retinoid conflicts in the [ingredient checker](/tools/ingredient-checker).`,
+    intro: `Fine lines respond better to a retinoid you finish than to a ten-serum shelf. This page paces Retinol 0.2% in Squalane with moisturizer and non-negotiable morning SPF — vitamin C is optional, not required on day one. Uneven tone and dark marks have their own Ordinary plan on [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation); do not treat this page as a brightening substitute. Confirm acid-and-retinoid conflicts in the [ingredient checker](/tools/ingredient-checker), and see [retinol routine for beginners](/guides/retinol-routine-for-beginners) for habit shape beyond the brand shortlist. Wider routine context: [anti-aging skincare routine](/guides/anti-aging-skincare-routine).`,
     quickPicks: [
       pick("Treatment", "The Ordinary", "Retinol 0.2% in Squalane", "Lead night retinoid in a conditioning base.", TO_RET_02),
       pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Comfort support under cream on retinol nights.", TO_HA),
@@ -856,23 +1526,144 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Editor's anti-aging picks",
+        heading: "Fine lines and firmness — not a pigment plan",
         paragraphs: [
-          `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)}. Start a few nights a week; refrigerate after opening; pair with morning SPF. See [retinol routine for beginners](/guides/retinol-routine-for-beginners).`,
-          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)}. Damp-skin hydration that supports a comfortable retinol month.`,
-          `${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)}. Fragrance-free cream — buffer retinol over moisturizer if you peel easily.`,
-          `${shopLine("The Ordinary Ascorbyl Glucoside Solution 12%", TO_ASCORBYL_GLUC)}. Optional morning brightener; a water-based vitamin C derivative that is often gentler than high-strength L-ascorbic acid.`,
-          `${shopLine("The Ordinary Glycolic Acid 7% Toning Solution", TO_GLYCOLIC)}. Optional texture nights only after retinol tolerance is boring — never the same night as retinol.`,
+          "Anti-aging on this page means fine lines, crepey texture, and the long habit of a retinoid plus sunscreen. The lead product is Retinol 0.2% in Squalane — low enough for many beginners, still an active that needs pacing and morning SPF. Consistency over months beats jumping to the strongest Ordinary retinoid on night one.",
+          "Hyperpigmentation is a different goal. Dark marks, sun spots, and blotchiness belong on [Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), where arbutin, azelaic, and ascorbyl glucoside lead. You can eventually use vitamin C in the morning and retinol at night, but do not buy every brightening bottle because you also want fewer fine lines. Pick the dominant goal for month one.",
+          "If skin currently stings or peels from over-exfoliation, pause retinoids and use [Ordinary for sensitive skin](/guides/best-the-ordinary-products-for-sensitive-skin) until calm. Retinol on a broken barrier creates setbacks that look like “aging” in the mirror but are irritation.",
         ],
       },
       {
-        heading: "Anti-aging non-negotiables",
+        heading: "Comparison: Ordinary anti-aging options",
         paragraphs: [
-          "Daily broad-spectrum SPF matters more than stacking peptide bottles. EltaMD UV Clear is a frequent pick ([Amazon](" +
-            ELTAMD +
-            ")).",
-          "Check conflicts in the [ingredient checker](/tools/ingredient-checker) before mixing acids and retinoids.",
-          "Sibling Ordinary pages: [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [dry](/guides/best-the-ordinary-products-for-dry-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [beginners](/guides/best-the-ordinary-products-for-beginners).",
+          "Retinol is the core. HA and NMF support comfort. Ascorbyl glucoside and glycolic are optional and later. Price bands are drugstore / Amazon ranges.",
+        ],
+        table: {
+          caption:
+            "Retinol-paced The Ordinary options. Glycolic never shares a night with retinol at first.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "Retinol 0.2% in Squalane",
+              "Retinol 0.2% in squalane",
+              "Oil-serum",
+              "Lead night retinoid for fine lines",
+              "Needs morning SPF; start a few nights/week; store cool after opening",
+              "$",
+            ],
+            [
+              "Hyaluronic Acid 2% + B5 (with Ceramides)",
+              "HA 2%, B5, ceramides",
+              "Watery serum",
+              "Comfort under cream on retinol nights",
+              "Seal with cream; can feel tight alone in dry air",
+              "$",
+            ],
+            [
+              "Natural Moisturizing Factors + HA",
+              "Amino acids, fatty acids, HA",
+              "Light cream",
+              "Daily seal; buffer under or over retinol",
+              "Very dry cheeks may want richer cream",
+              "$",
+            ],
+            [
+              "Ascorbyl Glucoside Solution 12%",
+              "Ascorbyl glucoside 12%",
+              "Watery serum",
+              "Optional morning support under SPF",
+              "Introduce after retinol nights feel boring; not L-ascorbic acid",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product earns a place",
+        paragraphs: [
+          `${shopLine("The Ordinary Retinol 0.2% in Squalane", TO_RET_02)} is the lead night treatment. Start a few nights a week with a pea-sized amount. Refrigerate after opening if the carton suggests cool storage; finish bottles within a reasonable window. Pair with morning SPF every day you use it — and every day you do not. Beginner retinol shopping outside Ordinary: [best retinol for beginners](/guides/best-retinol-for-beginners).`,
+          `${shopLine("The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)", TO_HA, TO_HA_CA)} supports comfort on retinol nights. Apply on damp skin, then cream. ${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)} is the fragrance-free cream — buffer retinol over moisturizer if you peel easily, or moisturize after if your skin prefers that order.`,
+          `${shopLine("The Ordinary Ascorbyl Glucoside Solution 12%", TO_ASCORBYL_GLUC)} is an optional morning vitamin C derivative once retinol nights feel boring. It is usually gentler-feeling than high-strength L-ascorbic acid, still an active — patch test, then a few mornings a week. Drugstore vitamin C context: [best drugstore vitamin C serum](/guides/best-drugstore-vitamin-c-serum).`,
+          `${shopLine("The Ordinary Glycolic Acid 7% Toning Solution", TO_GLYCOLIC)} is optional texture support only after retinol tolerance is predictable — never the same night as retinol. If you want pigment fading more than firmness, switch goals to the [hyperpigmentation Ordinary guide](/guides/best-the-ordinary-products-for-hyperpigmentation).`,
+        ],
+      },
+      {
+        heading: "Retinol pacing without a setback",
+        paragraphs: [
+          "Week one: patch test retinol on the jaw. Use cleanser, moisturizer, and SPF on the rest of the face. If the patch stays quiet, expand to full face two nights that week with a day off between.",
+          "Weeks two and three: build toward three nights a week if calm. Keep moisturizer generous. Mild dryness can happen; burning, angry redness, or cracked skin means you drop frequency or pause.",
+          "Month two: consider daily retinol only if the face stays quiet, or stay at a few nights forever if that is what you finish. Then — and only then — consider morning ascorbyl glucoside. Check conflicts in the [ingredient checker](/tools/ingredient-checker) before acids join the week.",
+          "Buffering (moisturizer, then retinol) helps many beginners. Sandwiching (moisturizer, retinol, moisturizer) helps others. Neither replaces sunscreen the next morning.",
+        ],
+      },
+      {
+        heading: "AM / PM retinol schedule",
+        paragraphs: [
+          "Retinol is night-only. Vitamin C, when added, is morning-only under cream and SPF. Glycolic nights replace retinol nights — do not stack them.",
+        ],
+        table: {
+          caption:
+            "Sample anti-aging schedule. Reduce retinol nights if you peel or sting. SPF every morning is non-negotiable.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (retinol)",
+            "Night (rest / glycolic later)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cleanser",
+              "Gentle cleanser",
+              "Gentle cleanser",
+              "Daily",
+            ],
+            [
+              "2. Treatment",
+              "Optional ascorbyl glucoside (once introduced)",
+              "Retinol 0.2% (pea-sized)",
+              "Moisturizer only — or glycolic only after retinol is boring",
+              "Retinol 2–4 nights/week at first",
+            ],
+            [
+              "3. Moisturizer",
+              "NMF cream",
+              "NMF; buffer as needed",
+              "NMF cream",
+              "Daily",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "SPF and comfort partners",
+        paragraphs: [
+          `Daily broad-spectrum SPF matters more than stacking peptide bottles. ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is a frequent face pick. Match finish with the [sunscreen finder](/tools/sunscreen-finder). Skipping SPF while using retinol is the fastest way to undo the habit and worsen uneven tone.`,
+          `If cheeks run dry on retinol, lean on HA + NMF and optional ${shopLine("The Ordinary 100% Plant-Derived Squalane", TO_SQUALANE_OIL)} on tight zones, or a richer drugstore cream such as ${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)}. See [Ordinary for dry skin](/guides/best-the-ordinary-products-for-dry-skin) if thirst dominates.`,
+          "Sibling Ordinary pages: [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation), [dry](/guides/best-the-ordinary-products-for-dry-skin), [sensitive](/guides/best-the-ordinary-products-for-sensitive-skin), [beginners](/guides/best-the-ordinary-products-for-beginners), [oily](/guides/best-the-ordinary-products-for-oily-skin), [acne](/guides/best-the-ordinary-products-for-acne).",
+        ],
+      },
+      {
+        heading: "Realistic expectations",
+        paragraphs: [
+          "Fine lines soften slowly over months of consistent retinoid use plus sunscreen — not over a weekend. Texture and makeup sit can improve before deep lines change. Monthly photos in the same light beat daily mirror checks.",
+          "Prescription retinoids and in-office procedures are clinician decisions when drugstore retinol is not enough or when skin cannot tolerate leave-ons. GlowGuide pages are shopping and routine education, not a promise of a facelift in a bottle.",
+          "Common traps: stacking glycolic with retinol in week one; buying every Ordinary “anti-aging” serum at once; judging progress without SPF; treating melasma and dark marks as if retinol alone will erase them — use the pigment guide when tone is the real goal.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -924,17 +1715,27 @@ export const brandGuides: Guide[] = [
       {
         question: "Is 0.2% retinol strong enough for anti-aging?",
         answer:
-          "It is a sensible starting strength for many beginners. Consistency plus SPF usually beats jumping to the strongest bottle on night one.",
+          "It is a sensible starting strength for many beginners. Consistency plus SPF usually beats jumping to the strongest bottle on night one. You can stay at 0.2% for a long time if that is what your skin finishes without peeling.",
       },
       {
         question: "Can I use Ordinary vitamin C with retinol?",
         answer:
-          "A common pattern is vitamin C in the morning and retinol at night. Introduce one at a time if your barrier is reactive.",
+          "A common pattern is ascorbyl glucoside in the morning and retinol at night. Introduce one at a time if your barrier is reactive. Do not debut both in the same week as glycolic toner.",
       },
       {
         question: "Do I need peptides if I use retinol?",
         answer:
-          "Not required. Retinol, moisturizer, and daily SPF are the core. Extra bottles only help if you will actually finish them.",
+          "Not required. Retinol, moisturizer, and daily SPF are the core. Extra peptide bottles only help if you will actually finish them and if your barrier stays calm.",
+      },
+      {
+        question: "Should I use Ordinary anti-aging products for dark spots?",
+        answer:
+          "Not as the primary plan. Dark marks and uneven tone belong on the hyperpigmentation Ordinary guide (arbutin, azelaic, ascorbyl glucoside, SPF). Retinol can support texture over time, but pigment goals need that dedicated shortlist and strict sunscreen.",
+      },
+      {
+        question: "Can I use glycolic acid with Ordinary retinol?",
+        answer:
+          "Not on the same night while you are learning tolerance. If you add Glycolic Acid 7% later, use it on rest nights only after retinol feels boring. Same-night stacking is a common peeling trigger.",
       },
     ],
   },
