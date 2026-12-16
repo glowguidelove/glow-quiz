@@ -65,7 +65,7 @@ export const guideVideos: Record<string, GuideVideo> = {
       "How to start retinol as a beginner — slow frequency, moisturizer buffer, and a short GlowGuide routine that reduces peel and panic.",
     uploadDate: "2026-12-07T17:00:21+00:00",
   }),
-  "sunscreen-for-acne-prone-skin": shortVideo({
+  "best-sunscreen-for-acne-prone-skin": shortVideo({
     videoId: "YDVPv_8mcpw",
     title: "Sunscreen Myths for Breakout-Prone Skin",
     description:

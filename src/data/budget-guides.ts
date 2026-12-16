@@ -307,7 +307,7 @@ export const budgetGuides: Guide[] = [
       {
         question: "How is this different from the older under-$50 guide?",
         answer:
-          "The classic drugstore-skincare-routine page stays as a short overview. This page adds acne, dry, oily, and sensitive variants with product links.",
+          "This page is the drugstore under-$50 overview with acne, dry, oily, and sensitive variants and product links.",
       },
       {
         question: "Will my cart really stay under $50?",
