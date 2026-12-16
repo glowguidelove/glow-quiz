@@ -983,7 +983,7 @@ export const situationGuides: Guide[] = [
       {
         heading: "Daytime hand repair",
         paragraphs: [
-          "Wash with a gentle, fragrance-light cleanser when you can. Face-friendly options like Vanicream Gentle Facial Cleanser ([Amazon](${VANICREAM})) or CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) work at the sink if bar soap leaves you tight.",
+          `Wash with a gentle, fragrance-light cleanser when you can. Face-friendly options like Vanicream Gentle Facial Cleanser ([Amazon](${VANICREAM})) or CeraVe Hydrating Facial Cleanser ([Amazon](${CERAVE_HYDRATING})) work at the sink if bar soap leaves you tight.`,
           `Pat damp, then apply CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) or La Roche-Posay Cicaplast Balm B5 on the worst knuckles ([Amazon](${LRP_CICAPLAST})).`,
           `If texture on the backs of hands is sandpaper-rough (not open and bleeding), a leave-on lactic or SA body cream a few nights a week can help — AmLactin Daily Moisturizing Lotion ([Amazon](${AMLACTIN})) or CeraVe SA Smoothing Cream ([Amazon](${CERAVE_SA})) — then seal with plain cream. Stop if stinging lasts.`,
           "Keep a tube at every sink you use. One tube by the bed is not enough in January.",

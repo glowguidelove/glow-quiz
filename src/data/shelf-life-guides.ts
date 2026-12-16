@@ -1109,6 +1109,7 @@ export const shelfLifeGuides: Guide[] = [
         heading: "Cloudiness and texture changes that mean replace",
         paragraphs: [
           "Cloudiness, unexpected particles, mold-like spots, a sour smell, thinning to plain water, or thickening into gel clumps that will not spread are replace cues. Sticky feel alone is often too much product on dry skin — use less on damp skin, then cream — but stickiness plus sour smell or particles means open a new bottle.",
+          "Travel minis and refillable droppers still need an open date. A leaky tip that sits wet between uses is a contamination risk — wipe the tip, recap, and replace early if the liquid looks cloudy after a trip.",
         ],
         table: {
           caption: "HA serum habits that protect a water-based formula",

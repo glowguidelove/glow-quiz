@@ -115,7 +115,7 @@ export const audienceGuides: Guide[] = [
       {
         heading: "Night details and optional actives",
         paragraphs: [
-          "Cleanse once. Moisturize again. Boring cream beats skipping. If clogged pores or blackheads are the named problem — not a vague wish for “better skin” — a leave-on BHA a few nights a week can help after the beginner window. Paula's Choice 2% BHA Liquid is a classic paced option ([shop Paula's Choice](${PC_BHA})); start slow and keep moisturizer in the routine. See [best BHA for beginners](/guides/best-bha-exfoliant-for-beginners). Do not stack BHA with a brand-new retinoid on night one.",
+          `Cleanse once. Moisturize again. Boring cream beats skipping. If clogged pores or blackheads are the named problem — not a vague wish for “better skin” — a leave-on BHA a few nights a week can help after the beginner window. Paula's Choice 2% BHA Liquid is a classic paced option ([shop Paula's Choice](${PC_BHA})); start slow and keep moisturizer in the routine. See [best BHA for beginners](/guides/best-bha-exfoliant-for-beginners). Do not stack BHA with a brand-new retinoid on night one.`,
           "Shaving lives next to skincare, not outside it. Shave on clean skin, use a lubricant you tolerate, and moisturize after. Persistent razor bumps and ingrowns deserve a focused plan: [ingrown hairs and razor bumps](/guides/ingrown-hairs-and-razor-bumps). If fragrance or aftershaves sting, keep the face routine short and fragrance-light — [sensitive skin routine](/guides/sensitive-skin-routine).",
         ],
       },
@@ -259,7 +259,7 @@ export const audienceGuides: Guide[] = [
       {
         heading: "Night (PM) and breakout pacing",
         paragraphs: [
-          "Cleanse once. Moisturize. That alone is a valid teen routine on calm weeks. If clogged pores are the main issue, a leave-on BHA a few nights a week can help — Paula's Choice 2% BHA ([shop Paula's Choice](${PC_BHA})) — only with slow starts and moisturizer afterward. Broader acne context: [acne skincare routine](/guides/acne-skincare-routine) and [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin).",
+          `Cleanse once. Moisturize. That alone is a valid teen routine on calm weeks. If clogged pores are the main issue, a leave-on BHA a few nights a week can help — Paula's Choice 2% BHA ([shop Paula's Choice](${PC_BHA})) — only with slow starts and moisturizer afterward. Broader acne context: [acne skincare routine](/guides/acne-skincare-routine) and [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin).`,
           "Do not scrub daily. Do not run benzoyl peroxide, BHA, and retinol in the same week as a first experiment. If a new acid brings a wave of bumps, sort irritation from true purge with [purging vs breakout](/guides/purging-vs-breakout). Body and back breakouts need their own wash rhythm — see [body and back acne routine](/guides/body-and-back-acne-routine) — not more face scrubbing.",
         ],
       },
@@ -400,7 +400,7 @@ export const audienceGuides: Guide[] = [
         heading: "Morning (AM)",
         paragraphs: [
           `Cleanse or rinse — CeraVe Hydrating Facial Cleanser ([shop on Amazon](${CERAVE_HYDRATING})). Optional: vitamin C such as CeraVe Skin Brightening Vitamin C Serum ([shop on Amazon](${CERAVE_VIT_C})) once your barrier feels steady. Moisturize with CeraVe cream or lotion based on dryness ([shop cream](${CERAVE_CREAM}); [shop PM](${CERAVE_PM})). SPF last every day — EltaMD UV Clear ([shop on Amazon](${ELTAMD})). Cloudy errands still count.`,
-          "If you want a sheer, makeup-friendly finish some mornings, Supergoop Unseen is another facial SPF direction ([shop on Supergoop](${UNSEEN})) — wearability matters more than chasing the highest number you will not reapply. Worth reading: [is Supergoop Unseen sunscreen worth it](/guides/is-supergoop-unseen-sunscreen-worth-it).",
+          `If you want a sheer, makeup-friendly finish some mornings, Supergoop Unseen is another facial SPF direction ([shop on Supergoop](${UNSEEN})) — wearability matters more than chasing the highest number you will not reapply. Worth reading: [is Supergoop Unseen sunscreen worth it](/guides/is-supergoop-unseen-sunscreen-worth-it).`,
         ],
       },
       {
