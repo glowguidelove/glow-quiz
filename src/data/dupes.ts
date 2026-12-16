@@ -71,7 +71,7 @@ export const dupes: DupePage[] = [
     slug: "glow-recipe-dew-drops-dupe",
     title: "Glow Recipe Dew Drops dupe",
     description:
-      "Glow Recipe Watermelon Glow Niacinamide Dew Drops alternatives: niacinamide strength, dewy emulsion finish, cheaper serums and moisturizers, and when.",
+      "Glow Recipe Watermelon Glow Niacinamide Dew Drops alternatives: niacinamide strength, dewy emulsion finish, cheaper serums and moisturizers.",
     eyebrow: "Dupe",
     originalName: "Glow Recipe Watermelon Glow Niacinamide Dew Drops",
     intro:
@@ -193,7 +193,7 @@ export const dupes: DupePage[] = [
     slug: "supergoop-unseen-sunscreen-dupe",
     title: "Supergoop Unseen sunscreen dupe",
     description:
-      "GlowGuide compares Tatcha The Water Cream to Neutrogena Hydro Boost, Paula's Choice CLEAR, and Glow Recipe Pink Juice: gel-cream texture, oil-free.",
+      "Supergoop Unseen SPF 50 alternatives: clear primer-like chemical sunscreen, drugstore lotions, K-beauty priming SPF, and when Unseen still wins on finish.",
     eyebrow: "Dupe",
     originalName: "Supergoop Unseen Sunscreen SPF 50",
     intro:
@@ -440,7 +440,7 @@ export const dupes: DupePage[] = [
     slug: "la-mer-moisturizing-cream-dupe",
     title: "La Mer Moisturizing Cream dupe",
     description:
-      "La Mer Moisturizing Cream alternatives: rich ceramide moisturizers, lighter clinical lotions, luxury ritual vs drugstore barrier repair, and when La.",
+      "La Mer Moisturizing Cream alternatives: rich ceramide moisturizers, lighter clinical lotions, luxury ritual vs drugstore barrier repair.",
     eyebrow: "Dupe",
     originalName: "La Mer Moisturizing Cream",
     intro:
@@ -568,7 +568,7 @@ export const dupes: DupePage[] = [
     slug: "skinceuticals-ce-ferulic-dupe",
     title: "SkinCeuticals C E Ferulic dupe",
     description:
-      "GlowGuide compares SkinCeuticals C E Ferulic to Paula's Choice C15, CeraVe vitamin C, and Timeless-style CE serums: actives, texture, price per ounce,.",
+      "GlowGuide compares SkinCeuticals C E Ferulic to Paula's Choice C15, CeraVe vitamin C, and Timeless-style CE serums: actives, texture, and price bands.",
     eyebrow: "Dupe",
     originalName: "SkinCeuticals C E Ferulic",
     intro:
@@ -614,7 +614,7 @@ export const dupes: DupePage[] = [
               "~15% vitamin C booster with supporting antioxidants (not identical CE trio)",
               "Thin booster liquid",
               "Depends on mixer; often silky when blended into cream",
-              "~20 ml / ~0.67 fl oz (verify listing)",
+              "~20 ml / ~0.67 fl oz",
               "$$–$$$ (mid-range treatment)",
             ],
           ],
@@ -701,7 +701,7 @@ export const dupes: DupePage[] = [
     slug: "tatcha-water-cream-dupe",
     title: "Tatcha Water Cream dupe",
     description:
-      "GlowGuide compares Sunday Riley Good Genes to The Ordinary lactic acid, Paula's Choice 8% AHA gel, and 2% BHA liquid: exfoliant strength, texture, and.",
+      "GlowGuide compares Tatcha The Water Cream to Neutrogena Hydro Boost, Paula's Choice CLEAR, and Glow Recipe Pink Juice: gel-cream texture, oil-free.",
     eyebrow: "Dupe",
     originalName: "Tatcha The Water Cream",
     intro:
@@ -740,7 +740,7 @@ export const dupes: DupePage[] = [
               "Oil-free gel cream; botanical + hydration story (see label)",
               "Water-cream gel",
               "Soft, often semi-matte once set; makeup-friendly",
-              "~50 ml / ~1.7 oz jar (verify SKU)",
+              "~50 ml / ~1.7 oz jar",
               "$$$$ (prestige moisturizer)",
             ],
             [
@@ -748,7 +748,7 @@ export const dupes: DupePage[] = [
               "Hyaluronic acid-forward water gel (variant-dependent)",
               "Clear-ish water gel",
               "Light, sometimes slightly tacky until dry",
-              "~48 ml / ~1.7 oz (verify variant)",
+              "~50 ml / ~1.7 oz",
               "$ (drugstore)",
             ],
           ],
@@ -839,7 +839,7 @@ export const dupes: DupePage[] = [
     slug: "sunday-riley-good-genes-dupe",
     title: "Sunday Riley Good Genes dupe",
     description:
-      "GlowGuide compares Sunday Riley Good Genes to The Ordinary lactic acid, Paula's Choice 8% AHA gel, and 2% BHA liquid: exfoliant strength, texture, and.",
+      "GlowGuide compares Sunday Riley Good Genes to The Ordinary lactic acid, Paula's Choice 8% AHA gel, and 2% BHA liquid: strength, texture, and use.",
     eyebrow: "Dupe",
     originalName: "Sunday Riley Good Genes",
     intro:
@@ -878,7 +878,7 @@ export const dupes: DupePage[] = [
               "Lactic acid treatment (confirm % on label) + supporting blend",
               "Silky treatment serum",
               "Satin, often fast-absorbing",
-              "~50 ml / ~1.7 oz (verify SKU)",
+              "~30 ml / ~1 fl oz",
               "$$$$ (prestige treatment)",
             ],
             [
