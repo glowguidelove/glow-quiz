@@ -7,7 +7,7 @@ const SITE = siteOrigin();
 export const metadata: Metadata = {
   title: "Affiliate Disclosure — GlowGuide",
   description:
-    "How GlowGuide affiliate links work across Amazon Associates, Paula's Choice, Glow Recipe, Supergoop, Dermstore, and more.",
+    "GlowGuide affiliate disclosure: Amazon, Paula\u2019s Choice, Awin, and Rakuten links may earn a commission. Your price stays the same.",
   alternates: { canonical: `${SITE}/affiliate-disclosure` },
   openGraph: {
     title: "Affiliate Disclosure — GlowGuide",

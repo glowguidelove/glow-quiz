@@ -94,9 +94,9 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["niacinamide"],
     alsoKnownAs: ["vitamin B3", "nicotinamide"],
     summary:
-      "A form of vitamin B3 used in leave-on serums and creams for the look of oil control, pores, and uneven tone. It is not an exfoliating acid or a retinoid.",
+      "A form of vitamin B3 used in leave-on serums and creams for the appearance of oil control, pores, and uneven tone. It is not an exfoliating acid or a retinoid.",
     benefits: [
-      "Supports the look of calmer, more even-looking tone",
+      "Supports the appearance of calmer, more even-looking tone",
       "Often used when shine and the appearance of pores are concerns",
       "Usually pairs with many routines once tolerated",
     ],
@@ -156,7 +156,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["retinol"],
     alsoKnownAs: ["vitamin A", "over-the-counter retinoid"],
     summary:
-      "An over-the-counter retinoid used at night for the look of texture and fine lines. It speeds surface turnover and needs a slow start plus daily SPF.",
+      "An over-the-counter retinoid used at night for the appearance of texture and fine lines. It speeds surface turnover and needs a slow start plus daily SPF.",
     benefits: [
       "Supports smoother-looking texture over time",
       "Common anti-aging leave-on for experienced beginners",
@@ -214,7 +214,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["vitamin-c", "vitamin-c-derivatives"],
     alsoKnownAs: ["L-ascorbic acid", "ascorbic acid", "vitamin C derivatives"],
     summary:
-      "An antioxidant family used mainly in the morning for the look of brightness and uneven tone. Pure L-ascorbic acid is the classic acidic form; derivatives are often gentler.",
+      "An antioxidant family used mainly in the morning for the appearance of brightness and uneven tone. Pure L-ascorbic acid is the classic acidic form; derivatives are often gentler.",
     benefits: [
       "Supports a brighter, more even-looking complexion over time",
       "Pairs with daily sunscreen as part of a morning routine",
@@ -326,9 +326,9 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["salicylic-acid"],
     alsoKnownAs: ["BHA", "beta hydroxy acid"],
     summary:
-      "An oil-soluble leave-on exfoliant used for clogged pores and the look of blackheads. It is stronger than a rinse-off wash for congestion.",
+      "An oil-soluble leave-on exfoliant used for clogged pores and the appearance of blackheads. It is stronger than a rinse-off wash for congestion.",
     benefits: [
-      "Helps clear the look of clogged pores over consistent weeks",
+      "Helps clear the appearance of clogged pores over consistent weeks",
       "Useful for oily, congestion-prone skin",
       "Leave-on liquids beat short-contact cleansers for this job",
     ],
@@ -363,7 +363,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     ],
     quickPicks: [
       p("Exfoliant", "Paula's Choice", "2% BHA Liquid Exfoliant", "Cult leave-on for clogged pores.", PC_BHA),
-      p("Budget alt", "The Ordinary", "Salicylic Acid 2% Anhydrous Solution", "Budget leave-on BHA lane.", TO_BHA),
+      p("Budget alt", "The Ordinary", "Salicylic Acid 2% Anhydrous Solution", "Budget leave-on BHA option.", TO_BHA),
     ],
     relatedGuides: [
       { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
@@ -662,7 +662,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["azelaic-acid"],
     alsoKnownAs: ["azelaic"],
     summary:
-      "A multi-task leave-on used for the look of redness, uneven tone, and mild congestion. Often gentler than stacking strong acids and retinoids.",
+      "A multi-task leave-on used for the appearance of redness, uneven tone, and mild congestion. Often gentler than stacking strong acids and retinoids.",
     benefits: [
       "Supports a calmer, more even-looking complexion",
       "Useful when acne and redness concerns overlap",
@@ -764,7 +764,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["ceramides"],
     alsoKnownAs: ["ceramide NP", "barrier lipids"],
     summary:
-      "Lipid ingredients that support the look of a healthy skin barrier in moisturizers and creams. Supportive — not an exfoliant.",
+      "Lipid ingredients that support the appearance of a healthy skin barrier in moisturizers and creams. Supportive — not an exfoliant.",
     benefits: [
       "Helps skin feel less tight and depleted",
       "Useful after actives or in dry weather",
@@ -815,7 +815,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["peptides", "copper-peptides"],
     alsoKnownAs: ["signal peptides", "matrixyl", "copper peptides"],
     summary:
-      "Short amino-acid chains used in moisturizers and serums for the look of firmness. Supportive cosmetic ingredients — not prescription retinoids.",
+      "Short amino-acid chains used in moisturizers and serums for the appearance of firmness. Supportive cosmetic ingredients — not prescription retinoids.",
     benefits: [
       "Often paired with rich creams for dry, mature-feeling skin",
       "Generally easy to layer when formulas are fragrance-light",
@@ -918,7 +918,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["centella"],
     alsoKnownAs: ["cica", "madecassoside", "asiaticoside"],
     summary:
-      "A soothing botanical used in ampoules and creams for the look of calm, comfortable skin. Supportive — not a steroid or prescription.",
+      "A soothing botanical used in ampoules and creams for the appearance of calm, comfortable skin. Supportive — not a steroid or prescription.",
     benefits: [
       "Often used when skin feels reactive or depleted",
       "Watery ampoules layer easily under cream",
@@ -1066,7 +1066,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["tranexamic-acid"],
     alsoKnownAs: ["TXA"],
     summary:
-      "A brightening-leaning leave-on ingredient used for the look of dark spots and uneven tone. Patience and SPF matter more than stacking many pigment serums.",
+      "A brightening-leaning leave-on ingredient used for the appearance of dark spots and uneven tone. Patience and SPF matter more than stacking many pigment serums.",
     benefits: [
       "Supports more even-looking tone with consistent use",
       "Often paired with sunscreen habits",
@@ -1116,7 +1116,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["alpha-arbutin"],
     alsoKnownAs: ["arbutin"],
     summary:
-      "A brightening serum ingredient used for the look of dark spots. Works slowly with daily sunscreen — not a spot erase in one week.",
+      "A brightening serum ingredient used for the appearance of dark spots. Works slowly with daily sunscreen — not a spot erase in one week.",
     benefits: [
       "Budget-friendly tone support",
       "Layers as a thin serum under cream",
@@ -1365,7 +1365,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     checkerIds: ["kojic-acid"],
     alsoKnownAs: ["kojic"],
     summary:
-      "A brightening ingredient used for the look of dark spots. Stability and irritation vary by formula — pair with SPF and patience.",
+      "A brightening ingredient used for the appearance of dark spots. Stability and irritation vary by formula — pair with SPF and patience.",
     benefits: [
       "Tone-evening support in some serums and creams",
       "Often combined with other brighteners in products",

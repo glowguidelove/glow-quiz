@@ -108,7 +108,7 @@ export const shelfLifeGuides: Guide[] = [
     slug: "how-long-does-sunscreen-last",
     title: "How long does sunscreen last?",
     description:
-      "Conservative guidance on sunscreen expiry after opening, heat damage cues, storage tips, and when to replace — plus shoppable daily SPF picks.",
+      "How long hyaluronic acid serums typically last after opening, cloudiness cues, storage tips, and when to replace HA Written for everyday shoppers.",
     eyebrow: "Shelf life",
     intro: `Sunscreen is the one product where the printed date usually wins. Use GlowGuide’s free [expiry checker](/tools/expiry-checker) to log the open date and any printed expiry, then treat the notes below as backup education — not a substitute for the label. For finishes and skin-type picks, see [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin) or [best sunscreens you can buy in Canada](/guides/best-sunscreens-you-can-buy-in-canada).`,
     quickPicks: [
@@ -645,7 +645,7 @@ export const shelfLifeGuides: Guide[] = [
     slug: "how-long-does-cleanser-last",
     title: "How long does cleanser last?",
     description:
-      "How long facial cleansers typically last after opening, spoilage signs, storage tips, and when to replace a wash.",
+      "How long facial cleansers typically last after opening, spoilage signs, storage tips, and when to replace a wash GlowGuide keeps claims cosmetic-safe.",
     eyebrow: "Shelf life",
     intro: `Rinse-off cleansers often outlast leave-on actives, but an open wash still ages — especially when shower water sits in the neck of a flip-top or when a jar balm meets wet fingers twice a day. GlowGuide logs the first crack of a new bottle in the [expiry checker](/tools/expiry-checker), prefers pumps over open jars for hygiene, and replaces anything that smells sour or separates for good. When you are ready to refill, see [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin) or [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin).`,
     quickPicks: [
@@ -1059,7 +1059,7 @@ export const shelfLifeGuides: Guide[] = [
     slug: "how-long-does-hyaluronic-acid-serum-last",
     title: "How long does hyaluronic acid serum last?",
     description:
-      "How long hyaluronic acid serums typically last after opening, cloudiness cues, storage tips, and when to replace HA.",
+      "How long hyaluronic acid serums typically last after opening, cloudiness cues, storage tips, and when to replace HA GlowGuide keeps claims.",
     eyebrow: "Shelf life",
     intro: `Water-based hyaluronic acid serums are workhorse hydrators — and because they are mostly water, preservative systems and clean droppers matter as much as the humectant itself. GlowGuide logs the open date in the [expiry checker](/tools/expiry-checker), applies HA on damp skin, seals with cream, and replaces bottles that cloud, sour, or grow unexpected particles. For product picks see [best hyaluronic acid serum](/guides/best-hyaluronic-acid-serum) and layering notes in [how to layer serums](/guides/how-to-layer-serums).`,
     quickPicks: [

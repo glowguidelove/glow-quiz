@@ -268,7 +268,7 @@ export const valentinesGuides: Guide[] = [
     slug: "couples-skincare-gift-ideas",
     title: "Couples skincare gift ideas",
     description:
-      "Skincare gifts couples can share — gentle cleansers, barrier creams, facial SPF, and one optional serum without buying two full vanity trays.",
+      "Sweet Valentine's skincare gifts that usually land under thirty dollars — The Ordinary staples, drugstore cleansers, and gel creams that still feel.",
     eyebrow: "Valentine's Day",
     intro:
       "Couples gifts work when both people can use the same bottle — or when you buy one shared staple plus one personal add-on. Skip matching “his and hers” acid kits. Prefer a cleanser, a cream, and SPF that survive a shared bathroom shelf. Approximate ranges only. Pair with [Valentine's gifts for her](/guides/valentines-day-skincare-gifts-for-her) and [gifts for him](/guides/skincare-gifts-for-him). Holiday lists: [gifts under $50](/guides/best-skincare-gifts-under-50). Prestige SPF context: [Supergoop Unseen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).",
@@ -362,7 +362,7 @@ export const valentinesGuides: Guide[] = [
     slug: "valentines-skincare-gifts-under-30",
     title: "Valentine's skincare gifts under $30",
     description:
-      "Sweet Valentine's skincare gifts that usually land under thirty dollars — The Ordinary staples, drugstore cleansers, and gel creams that still feel intentional.",
+      "Sweet Valentine's skincare gifts that usually land under thirty dollars \u2014 The Ordinary staples, drugstore cleansers, and gel creams that still feel.",
     eyebrow: "Valentine's Day",
     intro:
       "Under-$30 Valentine's gifts should feel useful, not cheap. Think fragrance-light serums and cleansers people actually finish. Treat thirty dollars as a shopping band — pricing moves. For fuller holiday lists see [gifts under $25](/guides/best-skincare-gifts-under-25) and [stocking stuffers under $15](/guides/skincare-stocking-stuffers-under-15). Prestige-to-drugstore context: browse [skincare dupes](/dupes).",

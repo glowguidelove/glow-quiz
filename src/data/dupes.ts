@@ -71,7 +71,7 @@ export const dupes: DupePage[] = [
     slug: "glow-recipe-dew-drops-dupe",
     title: "Glow Recipe Dew Drops dupe",
     description:
-      "Glow Recipe Watermelon Glow Niacinamide Dew Drops alternatives: niacinamide strength, dewy emulsion finish, cheaper serums and moisturizers, and when the original still makes sense.",
+      "Glow Recipe Watermelon Glow Niacinamide Dew Drops alternatives: niacinamide strength, dewy emulsion finish, cheaper serums and moisturizers, and when.",
     eyebrow: "Dupe",
     originalName: "Glow Recipe Watermelon Glow Niacinamide Dew Drops",
     intro:
@@ -82,7 +82,7 @@ export const dupes: DupePage[] = [
         paragraphs: [
           `Watermelon Glow Niacinamide Dew Drops are marketed as a hybrid glow serum: modest niacinamide plus hyaluronic acid, watermelon fruit extract, and mica-style luminosity in a cushy emulsion. They land in Glow Recipe’s mid-to-prestige price band, which means you are paying partly for finish and sensory branding, not only for niacinamide grams per dollar. Fragrance is part of the product identity for many fans, so reactive skin should patch test on the jaw before committing to daily face use. Shop the official listing when you want the current INCI and size options ([shop on Glow Recipe](${DEW})).`,
           "Dew Drops are not a prescription brightening treatment, a pore eraser, or a replacement for dermatology when pigment shifts suddenly. They behave like a radiance-forward treatment step that plays nicely with makeup when your skin tolerates the formula. That matters because a lot of disappointment comes from buying them as a clinical niacinamide tank when you really wanted a subtle highlight serum.",
-          "If oil control and visible pores are your main niacinamide goals, pairing education with product choice helps. [Niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores) explains what niacinamide can and cannot do in a daily routine without turning this page into a treatment promise.",
+          "If oil control and the appearance of pores are your main niacinamide goals, pairing education with product choice helps. [Niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores) explains what niacinamide can and cannot do in a daily routine without turning this page into a treatment promise.",
         ],
       },
       {
@@ -193,7 +193,7 @@ export const dupes: DupePage[] = [
     slug: "supergoop-unseen-sunscreen-dupe",
     title: "Supergoop Unseen sunscreen dupe",
     description:
-      "Supergoop Unseen SPF 50 alternatives: clear primer-like chemical sunscreen, drugstore lotions, K-beauty priming SPF, and when Unseen still wins on finish.",
+      "GlowGuide compares Tatcha The Water Cream to Neutrogena Hydro Boost, Paula's Choice CLEAR, and Glow Recipe Pink Juice: gel-cream texture, oil-free.",
     eyebrow: "Dupe",
     originalName: "Supergoop Unseen Sunscreen SPF 50",
     intro:
@@ -313,7 +313,7 @@ export const dupes: DupePage[] = [
     slug: "drunk-elephant-protini-dupe",
     title: "Drunk Elephant Protini dupe",
     description:
-      "Drunk Elephant Protini polypeptide cream alternatives: peptide serums, ceramide creams, texture differences, and when Protini stays worth the prestige price.",
+      "Drunk Elephant Protini polypeptide cream alternatives: peptide serums, ceramide creams, texture differences, and when Protini stays worth the prestige.",
     eyebrow: "Dupe",
     originalName: "Drunk Elephant Protini Polypeptide Cream",
     intro:
@@ -440,7 +440,7 @@ export const dupes: DupePage[] = [
     slug: "la-mer-moisturizing-cream-dupe",
     title: "La Mer Moisturizing Cream dupe",
     description:
-      "La Mer Moisturizing Cream alternatives: rich ceramide moisturizers, lighter clinical lotions, luxury ritual vs drugstore barrier repair, and when La Mer still makes sense.",
+      "La Mer Moisturizing Cream alternatives: rich ceramide moisturizers, lighter clinical lotions, luxury ritual vs drugstore barrier repair, and when La.",
     eyebrow: "Dupe",
     originalName: "La Mer Moisturizing Cream",
     intro:
@@ -568,7 +568,7 @@ export const dupes: DupePage[] = [
     slug: "skinceuticals-ce-ferulic-dupe",
     title: "SkinCeuticals C E Ferulic dupe",
     description:
-      "GlowGuide compares SkinCeuticals C E Ferulic to Paula's Choice C15, CeraVe vitamin C, and Timeless-style CE serums: actives, texture, price per ounce, and where cheaper bottles fall short.",
+      "GlowGuide compares SkinCeuticals C E Ferulic to Paula's Choice C15, CeraVe vitamin C, and Timeless-style CE serums: actives, texture, price per ounce,.",
     eyebrow: "Dupe",
     originalName: "SkinCeuticals C E Ferulic",
     intro:
@@ -701,7 +701,7 @@ export const dupes: DupePage[] = [
     slug: "tatcha-water-cream-dupe",
     title: "Tatcha Water Cream dupe",
     description:
-      "GlowGuide compares Tatcha The Water Cream to Neutrogena Hydro Boost, Paula's Choice CLEAR, and Glow Recipe Pink Juice: gel-cream texture, oil-free moisture, and where budget jars differ.",
+      "GlowGuide compares Sunday Riley Good Genes to The Ordinary lactic acid, Paula's Choice 8% AHA gel, and 2% BHA liquid: exfoliant strength, texture, and.",
     eyebrow: "Dupe",
     originalName: "Tatcha The Water Cream",
     intro:
@@ -839,7 +839,7 @@ export const dupes: DupePage[] = [
     slug: "sunday-riley-good-genes-dupe",
     title: "Sunday Riley Good Genes dupe",
     description:
-      "GlowGuide compares Sunday Riley Good Genes to The Ordinary lactic acid, Paula's Choice 8% AHA gel, and 2% BHA liquid: exfoliant strength, texture, and when to keep the prestige bottle.",
+      "GlowGuide compares Sunday Riley Good Genes to The Ordinary lactic acid, Paula's Choice 8% AHA gel, and 2% BHA liquid: exfoliant strength, texture, and.",
     eyebrow: "Dupe",
     originalName: "Sunday Riley Good Genes",
     intro:

@@ -54,7 +54,7 @@ export const budgetGuides: Guide[] = [
     slug: "skincare-routine-under-25",
     title: "Skincare routine under $25",
     description:
-      "A realistic under-$25 starter stack with acne-prone, dry, oily, and sensitive variants — cleanser plus one treatment or cream, using real drugstore products.",
+      "A realistic under-$25 starter stack with acne-prone, dry, oily, and sensitive variants — cleanser plus one treatment or cream, using real drugstore.",
     eyebrow: "Budget",
     intro: `Under $25 usually means cleanser + one hero product first — not a full luxury four-step. Add moisturizer and SPF as the next purchases. Check the [routine builder](/tools/routine-builder) for order, rough out spend in the [routine cost calculator](/tools/routine-cost-calculator), and take the [quiz](/quiz) when you are ready for a matched set. For a fuller budget map see [skincare routine under $50](/guides/skincare-routine-under-50).`,
     quickPicks: [
@@ -185,7 +185,7 @@ export const budgetGuides: Guide[] = [
     slug: "skincare-routine-under-50",
     title: "Skincare routine under $50",
     description:
-      "A full drugstore under-$50 routine with priced roles, AM/PM order, and acne-prone, dry, oily, and sensitive variants — real CeraVe and The Ordinary products, honest cart math.",
+      "A full drugstore under-$50 routine with priced roles, AM/PM order, and acne-prone, dry, oily, and sensitive variants — real CeraVe and The Ordinary.",
     eyebrow: "Budget",
     intro: `Fifty dollars is enough for a complete drugstore routine — cleanser, one treatment, moisturizer, and a basic SPF — if you stay in The Ordinary and CeraVe price band and resist prestige sunscreen. This GlowGuide page is the merged under-$50 / drugstore plan: priced roles first, then an AM/PM table, then skin-type swaps so you are not hunting a separate “drugstore routine” article. Dollar figures below are approximate US shelf or Amazon ranges as of Dec 2026 (CAD notes called out where Amazon.ca helps); always total your live cart. Use the [routine builder](/tools/routine-builder) for order, the [routine cost calculator](/tools/routine-cost-calculator) to sanity-check spend, and the [quiz](/quiz) for a matched profile. Tighter first paycheck? Start with [skincare routine under $25](/guides/skincare-routine-under-25) and add SPF next.`,
     quickPicks: [
@@ -340,7 +340,7 @@ export const budgetGuides: Guide[] = [
         paragraphs: [
           "Finish what you open before buying backups. A half-used niacinamide plus a new “better” serum is how under-$50 turns into under-$80 with nothing finished. Log open dates in the [expiry checker](/tools/expiry-checker) so you are not tossing cream you could still use.",
           "Sales calendars that actually move drugstore prices: [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026) and [after-Christmas sales](/guides/after-christmas-skincare-sales-2026). Canadian shoppers can cross-check the same CeraVe / Ordinary SKUs on [best drugstore skincare in Canada](/guides/best-drugstore-skincare-in-canada).",
-          "Brand shortlists that stay in this price lane: [best The Ordinary for beginners](/guides/best-the-ordinary-products-for-beginners), [minimalist 3-step routine](/guides/minimalist-3-step-skincare-routine) if four steps still feels like too many bottles on the sink.",
+          "Brand shortlists that stay in this price focus: [best The Ordinary for beginners](/guides/best-the-ordinary-products-for-beginners), [minimalist 3-step routine](/guides/minimalist-3-step-skincare-routine) if four steps still feels like too many bottles on the sink.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },

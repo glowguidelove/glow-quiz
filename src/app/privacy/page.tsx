@@ -6,7 +6,7 @@ const SITE = siteOrigin();
 
 export const metadata: Metadata = {
   title: "Privacy Policy — GlowGuide",
-  description: "How GlowGuide collects, uses, and protects your personal information.",
+  description: "GlowGuide privacy policy: what data we collect through the quiz and site, how cookies and analytics work, and how to contact us about your information.",
   alternates: {
     canonical: `${SITE}/privacy`,
   },

@@ -56,7 +56,7 @@ const steps = [
   {
     number: "01",
     title: "Take the Quiz",
-    description: "Answer 7 quick questions about your skin type, concerns, and goals.",
+    description: "Take the free 60-second GlowGuide skin quiz for a personalized routine matched to your skin type, concerns, and budget \u2014 no account required.",
   },
   {
     number: "02",

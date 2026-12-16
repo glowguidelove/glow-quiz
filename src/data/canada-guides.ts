@@ -58,7 +58,7 @@ export const canadaGuides: Guide[] = [
     slug: "best-sunscreens-you-can-buy-in-canada",
     title: "Best sunscreens you can buy in Canada",
     description:
-      "How Health Canada sunscreen filters work in plain language, plus drugstore and pharmacy SPF picks commonly sold in Canada — with Amazon.ca links where they exist.",
+      "How Health Canada sunscreen filters work in plain language, plus drugstore and pharmacy SPF picks commonly sold in Canada — with Amazon.ca links where.",
     eyebrow: "Canada",
     intro: `Sunscreen sold in Canada must be authorized by Health Canada — look for a DIN (drug) or NPN (natural health product) on the label. Filters and claims are limited to what the Primary Sunscreen Monograph allows; that is why some viral US-only formulas never appear on Canadian shelves. This guide sticks to products you can actually buy here. Match finish with the [sunscreen finder](/tools/sunscreen-finder), check bottle age in [how long does sunscreen last](/guides/how-long-does-sunscreen-last), and pair with the [quiz](/quiz) or [routine builder](/tools/routine-builder) if you still need a full routine.`,
     quickPicks: [
@@ -169,7 +169,7 @@ export const canadaGuides: Guide[] = [
     slug: "best-drugstore-skincare-in-canada",
     title: "Best drugstore skincare in Canada",
     description:
-      "Cleansers, moisturizers, serums, and beginner treatments you can actually find at Shoppers, Rexall, London Drugs, and Amazon.ca — with Canada affiliate links where they help.",
+      "The Ordinary/DECIEM, Province Apothecary, and Consonant — what “made in Canada” vs “Canadian-owned” actually means, plus honest shopping notes for.",
     eyebrow: "Canada",
     intro: `Canadian drugstore skincare is less about chasing viral US-only jars and more about knowing which Shoppers aisle, Rexall end-cap, or Amazon.ca listing will still be in stock next month. This GlowGuide map sticks to barrier-friendly staples that show up nationwide: CeraVe cleansers and creams, The Ordinary leave-ons made in Toronto, La Roche-Posay pharmacy moisturizers, and a few fragrance-free backups when your face is already angry. It is a shopping shortlist, not a live price ticker — CAD figures below are approximate as of Dec 2026 and move with Optimum points, Optimum offers, and Amazon.ca sellers. Sort AM/PM order in the [routine builder](/tools/routine-builder), rough out a cart in the [routine cost calculator](/tools/routine-cost-calculator), or take the [quiz](/quiz) when you want a matched four-step instead of picking bottles one by one.`,
     quickPicks: [
@@ -211,7 +211,7 @@ export const canadaGuides: Guide[] = [
         heading: "Where Canadians actually buy these",
         paragraphs: [
           "Shoppers Drug Mart and Pharmaprix stock CeraVe, La Roche-Posay, and rotating The Ordinary SKUs in most provinces; Optimum points and Beauty Bonus events often matter more than the sticker when you are choosing between a 237 ml cleanser and a travel size. Rexall and Independent pharmacies lean the same pharmacy brands with different flyer weeks. London Drugs is a strong Western Canada check for CeraVe tubs and Anthelios SPF when central Canada shelves look thin.",
-          "Amazon.ca is useful when your nearest Shoppers is out of a specific pump or you want The Ordinary delivered to a rural address — prefer Sold by / Shipped by Amazon when the buy box is noisy, and still read the product title so you do not get a US-only filter SPF that will not clear a Canadian return. Sephora Canada is the other reliable Ordinary and Consonant lane; it is not a drugstore, but many Canadians cross-shop it for the same Toronto-made serums we list below.",
+          "Amazon.ca is useful when your nearest Shoppers is out of a specific pump or you want The Ordinary delivered to a rural address — prefer Sold by / Shipped by Amazon when the buy box is noisy, and still read the product title so you do not get a US-only filter SPF that will not clear a Canadian return. Sephora Canada is the other reliable Ordinary and Consonant option; it is not a drugstore, but many Canadians cross-shop it for the same Toronto-made serums we list below.",
           "Cross-border Amazon.com carts look cheaper until duties, shipping, and a refused SPF show up. For anything with a DIN or NPN (especially sunscreen), buy through a Canadian pharmacy, Shoppers, Sephora Canada, or an Amazon.ca listing that ships in Canada. Pair this shelf map with [best sunscreens you can buy in Canada](/guides/best-sunscreens-you-can-buy-in-canada) before you treat SPF as just another cream.",
         ],
       },
@@ -310,7 +310,7 @@ export const canadaGuides: Guide[] = [
         paragraphs: [
           `${shopLine("CeraVe Moisturizing Cream", CERAVE_CREAM, CERAVE_CREAM_CA)} in the tub is the winter face-and-neck cream many Canadians already own for body. A pea-sized amount after serum is enough on the face; more is not better if you clog easily. See [best CeraVe for dry skin](/guides/best-cerave-products-for-dry-skin) when you want SKU-level swaps.`,
           `${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)} is the lighter night (or day-under-SPF) option with niacinamide when a jar feels heavy under makeup. It is not a retinol — do not treat the “PM” label as permission to skip sunscreen the next morning.`,
-          `${shopLine("La Roche-Posay Toleriane Double Repair", LRP_TOLERIANE)} shows up at Shoppers pharmacy counters and is the cream many sensitive routines already trust. If fragrance-free drugstore brands are your whole lane, keep [drugstore brands for sensitive skin](/guides/best-drugstore-brands-for-sensitive-skin) open beside this page.`,
+          `${shopLine("La Roche-Posay Toleriane Double Repair", LRP_TOLERIANE)} shows up at Shoppers pharmacy counters and is the cream many sensitive routines already trust. If fragrance-free drugstore brands are your whole option, keep [drugstore brands for sensitive skin](/guides/best-drugstore-brands-for-sensitive-skin) open beside this page.`,
         ],
       },
       {
@@ -443,7 +443,7 @@ export const canadaGuides: Guide[] = [
     slug: "canadian-skincare-brands",
     title: "Canadian skincare brands worth knowing",
     description:
-      "The Ordinary/DECIEM, Province Apothecary, and Consonant — what “made in Canada” vs “Canadian-owned” actually means, plus honest shopping notes for Amazon.ca and brand sites.",
+      "The Ordinary/DECIEM, Province Apothecary, and Consonant \u2014 what \u201cmade in Canada\u201d vs \u201cCanadian-owned\u201d actually means, plus honest shopping notes for.",
     eyebrow: "Canada",
     intro: `“Canadian skincare” gets used three different ways in marketing: made in Canada, Canadian-owned today, or Canadian-founded years ago. GlowGuide keeps those labels separate so you are not buying a story that the ownership fine print contradicts. This page focuses on three brands already familiar to Canadian shoppers — The Ordinary / DECIEM (Toronto-made, now Estée Lauder–owned), Province Apothecary (Toronto-based, Canadian-owned, plant-forward), and Consonant Skincare (Toronto-made, Canadian-owned clean beauty) — with brand-site links and Amazon.ca notes where Ordinary staples actually sell. It is not a complete directory of every indie label in the country, and it does not invent clinical credentials. Shop droppers on [Amazon.ca](https://www.amazon.ca/?tag=glowguidelo0a-20) or brand sites, then match cleanser–cream–SPF order with the [quiz](/quiz) or [routine builder](/tools/routine-builder).`,
     quickPicks: [
@@ -518,7 +518,7 @@ export const canadaGuides: Guide[] = [
       {
         heading: "Province Apothecary — Toronto, plant-forward, Canadian-owned",
         paragraphs: [
-          "Province Apothecary is a Toronto-based, Canadian-owned organic skincare brand with a spa practice beside the product line. The brand is known for reactive and sensitive-leaning rituals that lean botanical — a different lane from DECIEM’s clinical-looking droppers. GlowGuide does not claim dermatologist certification or medical outcomes for the line; shop it when you want a Canadian-owned, plant-forward option and you already tolerate botanical formulas.",
+          "Province Apothecary is a Toronto-based, Canadian-owned organic skincare brand with a spa practice beside the product line. The brand is known for reactive and sensitive-leaning rituals that lean botanical — a different option from DECIEM’s clinical-looking droppers. GlowGuide does not claim dermatologist certification or medical outcomes for the line; shop it when you want a Canadian-owned, plant-forward option and you already tolerate botanical formulas.",
           `Buy directly at [provinceapothecary.com](${PROVINCE}) and check the live site for current prices, kits, and stock. Brand-site checkout is the honest path — we are not inventing Amazon.ca ASINs for every spa SKU.`,
           "If your face flares on essential oils or rich plant oils, keep a fragrance-free drugstore backup (CeraVe Hydrating or Vanicream plus a plain cream) while you patch-test anything new. Sensitive-skin drugstore context: [best drugstore brands for sensitive skin](/guides/best-drugstore-brands-for-sensitive-skin).",
         ],
@@ -527,7 +527,7 @@ export const canadaGuides: Guide[] = [
         heading: "Consonant Skincare — Toronto clean beauty with Canadian roots",
         paragraphs: [
           "Consonant is a Toronto-made, Canadian-owned clean-skincare brand with a long presence in Canadian clean beauty retail. “Clean” here is a marketing and formulation philosophy — not a regulated medical category — so still read INCI lists if fragrance or a specific oil is your trigger.",
-          `Shop at [consonant.com](${CONSONANT}) and through retailers that already carry the line. Consonant sits in a higher price band than The Ordinary; treat it as a Canadian-owned upgrade lane, not as a replacement for a CAD $7 niacinamide when budget is the constraint.`,
+          `Shop at [consonant.com](${CONSONANT}) and through retailers that already carry the line. Consonant sits in a higher price band than The Ordinary; treat it as a Canadian-owned upgrade option, not as a replacement for a CAD $7 niacinamide when budget is the constraint.`,
           "Morning SPF still needs a Health Canada–authorized DIN or NPN whether the moisturizer is Consonant or CeraVe. Pair any Canadian cream with pharmacy SPF guidance in [best sunscreens you can buy in Canada](/guides/best-sunscreens-you-can-buy-in-canada).",
         ],
       },

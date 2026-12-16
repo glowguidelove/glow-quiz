@@ -7,7 +7,7 @@ const SITE = siteOrigin();
 export const metadata: Metadata = {
   title: "Contact — GlowGuide",
   description:
-    "Email the GlowGuide team for general questions or privacy requests. No forms — email only.",
+    "Contact the GlowGuide team about guide corrections, affiliate questions, or partnership ideas. We read every note and reply when a response is needed.",
   alternates: { canonical: `${SITE}/contact` },
   openGraph: {
     title: "Contact — GlowGuide",

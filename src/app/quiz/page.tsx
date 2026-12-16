@@ -9,7 +9,7 @@ const SITE = siteOrigin();
 export const metadata: Metadata = {
   title: "Skin Quiz — GlowGuide",
   description:
-    "Answer 7 quick questions and get a personalized skincare routine matched to your skin type, concerns, and budget.",
+    "Answer 7 quick GlowGuide questions and get a personalized skincare routine matched to your skin type, concerns, and budget in about a minute.",
   alternates: {
     canonical: `${SITE}/quiz`,
   },

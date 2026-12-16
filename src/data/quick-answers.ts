@@ -113,7 +113,7 @@ export const quickAnswers: Record<string, QuickAnswer> = {
   },
   "azelaic-acid-and-vitamin-c": {
     summary:
-      "Azelaic acid and vitamin C can work together for the look of uneven tone once each product is tolerated alone. The safest beginner default is an AM/PM split (vitamin C under morning SPF; azelaic acid at night). Same-routine layering is optional after a quiet week.",
+      "Azelaic acid and vitamin C can work together for the appearance of uneven tone once each product is tolerated alone. The safest beginner default is an AM/PM split (vitamin C under morning SPF; azelaic acid at night). Same-routine layering is optional after a quiet week.",
     takeaways: [
       "Introduce one product first, then the second",
       "Beginner default: vitamin C AM, azelaic acid PM",
@@ -251,7 +251,7 @@ export const quickAnswers: Record<string, QuickAnswer> = {
       "Oily skin still needs moisturizer — just a lighter one. A short Ordinary stack is niacinamide, leave-on BHA a few nights a week, Natural Moisturizing Factors cream, and optional azelaic on alternate nights. Do not stack every acid in week one.",
     takeaways: [
       "Niacinamide + light NMF cream as the base",
-      "One leave-on treatment lane at a time",
+      "One leave-on treatment path at a time",
       "Morning SPF still matters on oily days",
     ],
   },

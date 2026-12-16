@@ -60,7 +60,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-cerave-moisturizing-cream-worth-it",
     title: "Is CeraVe Moisturizing Cream worth it?",
     description:
-      "GlowGuide take on CeraVe Moisturizing Cream: ceramides and occlusion, who finishes the tub, when a lighter lotion is smarter, and how it compares to prestige cream.",
+      "GlowGuide take on CeraVe Moisturizing Cream: ceramides and occlusion, who finishes the tub, when a lighter lotion is smarter, and how it compares to.",
     eyebrow: "Worth it?",
     intro: `Yes for dry, tight, or barrier-stressed skin that wants a no-drama ceramide cream you can use on face and body. Skip it if you are very oily and bounce off thick tub textures. Shop the cream ${shop("on Amazon", CERAVE_CREAM, CERAVE_CREAM_CA)}. Take the [skin quiz](/quiz) if you want a full matched routine instead of one jar.`,
     quickPicks: [
@@ -186,7 +186,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-cosrx-snail-mucin-worth-it",
     title: "Is COSRX Snail Mucin worth it?",
     description:
-      "GlowGuide take on COSRX Advanced Snail 96 Mucin Power Essence: what the slippery essence is for, who should patch-test, when plain hyaluronic acid is enough, and how to layer it.",
+      "GlowGuide take on La Roche-Posay Toleriane Double Repair moisturizer: barrier lotion for sensitive skin, when a richer CeraVe tub is better, and how it.",
     eyebrow: "Worth it?",
     intro: `Worth trying if you want a slippery K-beauty essence under cream and you are comfortable with snail-derived ingredients. Skip it if you prefer plant-only formulas or the simplest damp-skin hydrator. Verified listing ${shop("on Amazon", COSRX_SNAIL)}. Take the [skin quiz](/quiz) when you want a full routine match.`,
     quickPicks: [
@@ -299,7 +299,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-the-ordinary-niacinamide-worth-it",
     title: "Is The Ordinary Niacinamide worth it?",
     description:
-      "GlowGuide take on The Ordinary Niacinamide 10% + Zinc 1%: oil and pore goals, who should buffer or skip 10%, how to use it, and when a dewier niacinamide serum is the better buy.",
+      "GlowGuide take on The Ordinary Niacinamide 10% + Zinc 1%: oil and pore goals, who should buffer or skip 10%, how to use it, and when a dewier.",
     eyebrow: "Worth it?",
     intro: `Yes as a budget oil-and-pore serum for oily or combination skin that tolerates 10% niacinamide. It is not automatic for sensitive faces that sting at that strength. Shop ${shop("on Amazon", TO_NIACINAMIDE, TO_NIACINAMIDE_CA)}. Prefer a full routine map? Start with the [skin quiz](/quiz).`,
     quickPicks: [
@@ -310,7 +310,7 @@ export const worthItGuides: Guide[] = [
       {
         heading: "Bottom line before the ingredient geekery",
         paragraphs: [
-          "The Ordinary Niacinamide 10% + Zinc 1% is one of the cheapest leave-on serums people actually finish. The bottle is plain on purpose. The job is straightforward: support the look of oil control, pores, and uneven tone for faces that tolerate niacinamide at this strength. It will not replace sunscreen, benzoyl peroxide, or a clinician for cystic acne.",
+          "The Ordinary Niacinamide 10% + Zinc 1% is one of the cheapest leave-on serums people actually finish. The bottle is plain on purpose. The job is straightforward: support the appearance of oil control, pores, and uneven tone for faces that tolerate niacinamide at this strength. It will not replace sunscreen, benzoyl peroxide, or a clinician for cystic acne.",
           `GlowGuide keeps recommending it because the price-to-usefulness ratio is hard to beat when oily T-zones are the complaint. ${shop("Buy it on Amazon", TO_NIACINAMIDE, TO_NIACINAMIDE_CA)} when you want a blunt tool. Buy something dewier when finish and ritual matter more than milligrams of niacinamide.`,
         ],
       },
@@ -424,7 +424,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-paulas-choice-2-bha-worth-it",
     title: "Is Paula's Choice 2% BHA worth it?",
     description:
-      "GlowGuide take on Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant: clogged pores, how to start slow, when drugstore salicylic acid is enough, and how to use it without wrecking your barrier.",
+      "GlowGuide take on Glow Recipe Watermelon Glow Niacinamide Dew Drops: dewy finish, fragrance tradeoffs, when The Ordinary niacinamide is the better.",
     eyebrow: "Worth it?",
     intro: `Worth it if clogged pores and rough texture are your main complaint and you will start a few nights a week. It is not a casual toner for sensitive beginners. Shop ${shop("Paula's Choice", PC_BHA)} or ${shop("Amazon", PC_BHA_AMZ)}. Build a full plan with the [skin quiz](/quiz) if one bottle is not enough.`,
     quickPicks: [
@@ -546,7 +546,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-drunk-elephant-protini-worth-it",
     title: "Is Drunk Elephant Protini worth it?",
     description:
-      "GlowGuide take on Drunk Elephant Protini Polypeptide Cream: peptide moisturizer feel, when a ceramide tub does the same job for less, and how to use the jar without wasting product.",
+      "GlowGuide take on Drunk Elephant Protini Polypeptide Cream: peptide moisturizer feel, when a ceramide tub does the same job for less, and how to use.",
     eyebrow: "Worth it?",
     intro: `Worth it if you love the peptide cream texture and will finish the jar. Skip it if you mainly need ceramides and a drugstore tub will do the same dryness job for less. Shop ${shop("on Amazon", PROTINI)}. Cheaper cream ideas: [Protini dupe](/dupes/drunk-elephant-protini-dupe). Prefer a matched routine? Take the [skin quiz](/quiz).`,
     quickPicks: [
@@ -557,7 +557,7 @@ export const worthItGuides: Guide[] = [
       {
         heading: "Sticker shock, then the honest job description",
         paragraphs: [
-          "Drunk Elephant Protini Polypeptide Cream is a prestige moisturizer with a peptide blend and a rich cream feel. Signal peptides are marketed for the look of firmness; supporting humectants and emollients do the everyday moisturizing. Fragrance-aware shoppers should still read the live ingredient list, because clean-leaning brand stories are not the same as a blank label.",
+          "Drunk Elephant Protini Polypeptide Cream is a prestige moisturizer with a peptide blend and a rich cream feel. Signal peptides are marketed for the appearance of firmness; supporting humectants and emollients do the everyday moisturizing. Fragrance-aware shoppers should still read the live ingredient list, because clean-leaning brand stories are not the same as a blank label.",
           `GlowGuide’s worth-it test is simple: will you use the jar down, and is the texture better than a ceramide cream you already tolerate? If yes, ${shop("Protini on Amazon", PROTINI)} can earn a place. If no, you are mostly buying packaging and brand heat.`,
         ],
       },
@@ -666,7 +666,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-glow-recipe-dew-drops-worth-it",
     title: "Is Glow Recipe Dew Drops worth it?",
     description:
-      "GlowGuide take on Glow Recipe Watermelon Glow Niacinamide Dew Drops: dewy finish, fragrance tradeoffs, when The Ordinary niacinamide is the better spend, and how to wear it under makeup.",
+      "GlowGuide take on Glow Recipe Watermelon Glow Niacinamide Dew Drops: dewy finish, fragrance tradeoffs, when The Ordinary niacinamide is the better.",
     eyebrow: "Worth it?",
     intro: `Worth it if you want a dewy niacinamide serum with a fun texture and you tolerate fragrance. Skip it if you need fragrance-free or maximum strength on a budget. Shop ${shop("on Glow Recipe", DEW)}. Strength and finish comparison: [Dew Drops vs Ordinary niacinamide](/guides/glow-recipe-dew-drops-vs-ordinary-niacinamide). Take the [skin quiz](/quiz) for a full routine.`,
     quickPicks: [
@@ -786,7 +786,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-laneige-lip-sleeping-mask-worth-it",
     title: "Is Laneige Lip Sleeping Mask worth it?",
     description:
-      "GlowGuide take on Laneige Lip Sleeping Mask: overnight jelly lip ritual, scent tradeoffs, when plain ointment is enough, and how to use it without expecting facial-cream results.",
+      "GlowGuide take on Laneige Lip Sleeping Mask: overnight jelly lip ritual, scent tradeoffs, when plain ointment is enough, and how to use it without.",
     eyebrow: "Worth it?",
     intro: `Worth it if you love the jelly mask ritual and scent. Skip it if you only need bland occlusion and a drugstore ointment will do. Find current stock via ${shop("Dermstore search", LANEIGE_DERM)}. Cheaper seals: [Laneige Lip Sleeping Mask dupe](/dupes/laneige-lip-sleeping-mask-dupe). Full-face dryness still needs a cream — take the [skin quiz](/quiz) if lips are only part of the problem.`,
     quickPicks: [
@@ -913,7 +913,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-tatcha-dewy-skin-cream-worth-it",
     title: "Is Tatcha The Dewy Skin Cream worth it?",
     description:
-      "GlowGuide take on Tatcha The Dewy Skin Cream: rich dewy moisturizer for dry skin, when a ceramide tub is enough, Dewy vs Water Cream, and how to apply without midday shine overload.",
+      "GlowGuide take on Tatcha The Dewy Skin Cream: rich dewy moisturizer for dry skin, when a ceramide tub is enough, Dewy vs Water Cream, and how to apply.",
     eyebrow: "Worth it?",
     intro: `Worth it if dry skin wants a dewy prestige cream you will actually finish. Skip it if a ceramide tub meets the same dryness goal for less. Find stock via ${shop("Dermstore search", TATCHA_DEWY_DERM)}. Compare: [Tatcha Dewy Skin Cream dupe](/dupes/tatcha-dewy-skin-cream-dupe). Need a full routine? Take the [skin quiz](/quiz).`,
     quickPicks: [
@@ -1041,7 +1041,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-skin1004-centella-ampoule-worth-it",
     title: "Is SKIN1004 Centella Ampoule worth it?",
     description:
-      "GlowGuide take on SKIN1004 Madagascar Centella Ampoule: soothing watery layer, who should patch-test botanicals, when niacinamide is the better spend, and how to layer it under cream.",
+      "GlowGuide take on SKIN1004 Madagascar Centella Ampoule: soothing watery layer, who should patch-test botanicals, when niacinamide is the better spend,.",
     eyebrow: "Worth it?",
     intro: `Worth a try as a budget soothing ampoule for reactive or dryness-prone skin. It is not a cure for medical redness conditions. Shop ${shop("on Amazon", CENTELLA)}. Compare soothing versus oil-control paths in [centella vs niacinamide for redness](/guides/centella-vs-niacinamide-for-redness). Take the [skin quiz](/quiz) for a short calm routine.`,
     quickPicks: [
@@ -1159,9 +1159,9 @@ export const worthItGuides: Guide[] = [
 
   {
     slug: "is-la-roche-posay-toleriane-worth-it",
-    title: "Is La Roche-Posay Toleriane Double Repair worth it?",
+    title: "Is LRP Toleriane worth it?",
     description:
-      "GlowGuide take on La Roche-Posay Toleriane Double Repair moisturizer: barrier lotion for sensitive skin, when a richer CeraVe tub is better, and how it differs from Cicaplast.",
+      "GlowGuide take on La Roche-Posay Toleriane Double Repair moisturizer: barrier lotion for sensitive skin, when a richer CeraVe tub is better, and how it.",
     eyebrow: "Worth it?",
     intro: `Worth it as a fragrance-aware barrier lotion for sensitive or depleted skin. Skip it if you need a rich tub cream or a gel for oily shine. Shop ${shop("on Amazon", LRP_TOLERIANE)}. GlowGuide features Toleriane Double Repair here because it has a verified affiliate URL in our catalog — it is not Cicaplast Baume. Take the [skin quiz](/quiz) for a short sensitive routine.`,
     quickPicks: [
@@ -1180,7 +1180,7 @@ export const worthItGuides: Guide[] = [
       {
         heading: "Ingredients in plain English",
         paragraphs: [
-          "Ceramides support the look of barrier lipids. Niacinamide adds tone and oil-look support for some people. The lotion base is meant to seal without the weight of a body-style cream. Fragrance-aware does not mean every reactive person will love it — patch-test if your history is messy.",
+          "Ceramides support the appearance of barrier lipids. Niacinamide adds tone and oil-look support for some people. The lotion base is meant to seal without the weight of a body-style cream. Fragrance-aware does not mean every reactive person will love it — patch-test if your history is messy.",
           "This is still cosmetic moisturizer territory. It is not a treatment for medical dermatitis, perioral dermatitis protocols, or infected rashes. Persistent burning needs a clinician. Related routine notes: [perioral dermatitis routine](/guides/perioral-dermatitis-routine) is educational context, not a prescription.",
         ],
       },
@@ -1290,7 +1290,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-supergoop-unseen-sunscreen-worth-it",
     title: "Is Supergoop Unseen Sunscreen worth it?",
     description:
-      "GlowGuide take on Supergoop Unseen Sunscreen SPF 50: clear primer-feel SPF, who should choose mineral instead, reapplication reality, and how it compares to EltaMD UV Clear.",
+      "GlowGuide take on Supergoop Unseen Sunscreen SPF 50: clear primer-feel SPF, who should choose mineral instead, reapplication reality, and how it.",
     eyebrow: "Worth it?",
     intro: `Worth it if you will wear facial SPF more often because of the clear, primer-like finish. Skip it if you need mineral-only filters or a cheaper lotion SPF already sticks in your routine. Shop ${shop("Supergoop", UNSEEN)} or ${shop("Amazon", UNSEEN_AMZ)}. Deep dive: [Supergoop Unseen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin). Take the [skin quiz](/quiz) if SPF is one step in a larger rebuild.`,
     quickPicks: [
@@ -1412,7 +1412,7 @@ export const worthItGuides: Guide[] = [
     slug: "is-neutrogena-hydro-boost-worth-it",
     title: "Is Neutrogena Hydro Boost worth it?",
     description:
-      "GlowGuide take on Neutrogena Hydro Boost Water Gel: drugstore gel moisturizer, fragrance label checks, when a richer cream is smarter, and how it compares to oil-free clinical gels.",
+      "GlowGuide take on Neutrogena Hydro Boost Water Gel: drugstore gel moisturizer, fragrance label checks, when a richer cream is smarter, and how it.",
     eyebrow: "Worth it?",
     intro: `Worth it as an easy drugstore gel cream for oily or combination skin. Skip it if you are very dry and need a ceramide tub, or if your local bottle’s fragrance bothers you. Shop ${shop("on Amazon", HYDRO_BOOST)}. GlowGuide reviews Hydro Boost because it has a verified Amazon ASIN in our catalog for this viral gel-moisturizer search. Take the [skin quiz](/quiz) for a full routine match.`,
     quickPicks: [
