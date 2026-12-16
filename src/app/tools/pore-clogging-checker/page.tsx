@@ -168,8 +168,8 @@ export default function PoreCloggingCheckerPage() {
               </h3>
               <p className="mt-2 text-foreground/80 leading-relaxed">
                 Fragrance is more often an irritation story than a classic
-                comedogenicity story. Irritation can still worsen the look of
-                acne-prone skin, so we surface it clearly.
+                comedogenicity story. Irritation can still make acne-prone skin
+                look worse, so we surface it clearly.
               </p>
             </div>
             <div>
