@@ -11,9 +11,12 @@ const TO_HA = amazonUrl("B01MYEZPC8");
 const TO_AZELAIC = amazonUrl("B06WD5J8KY");
 const TO_ARBUTIN = amazonUrl("B06XCZFCFZ");
 const TO_BHA = amazonUrl("B09NGJ1PRP");
+const TO_GLYCOLIC = amazonUrl("B071914GGL");
+const TO_LACTIC = amazonUrl("B07NDNPCKW");
 const TO_SQUALANE = amazonUrl("B0719WNNK4");
 const TO_RETINOL = amazonUrl("B077DWJ4H5");
 const BAKUCHIOL = amazonUrl("B09XN69W4M");
+const AMLACTIN = amazonUrl("B07BRQC5XZ");
 const CERAVE_CREAM = amazonUrl("B087GNBPXT");
 const CERAVE_PM = amazonUrl("B00365DABC");
 const CERAVE_VIT_C = amazonUrl("B07PNCCLD2");
@@ -22,11 +25,13 @@ const CENTELLA = amazonUrl("B09B7DZVHS");
 const COSRX_SNAIL = amazonUrl("B00PBX3L7K");
 const ELTAMD = amazonUrl("B002MSN3QQ");
 const ELTAMD_PHYSICAL = amazonUrl("B00C8FVZZY");
+const LRP_TOLERIANE = amazonUrl("B01N9SPQHQ");
 const PANOXYL = amazonUrl("B081KL2QYJ");
 const PROTINI = amazonUrl("B07934S6WK");
 const PC_BHA = cjPaulasChoiceUrl(
   "/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
 );
+const PC_AHA = cjPaulasChoiceUrl("/skin-perfecting-8pct-aha-gel/190.html");
 const PC_C15 = cjPaulasChoiceUrl("/c15-brightening-super-booster/808.html");
 const DEW = awinGlowRecipeUrl("/products/watermelon-glow-niacinamide-dew-drops");
 const UNSEEN = rakutenSupergoopUrl(
@@ -371,154 +376,284 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     slug: "glycolic-acid",
     name: "Glycolic acid",
     checkerIds: ["aha"],
-    alsoKnownAs: ["AHA", "alpha hydroxy acid"],
+    alsoKnownAs: ["AHA", "alpha hydroxy acid", "smallest common AHA"],
     summary:
-      "A water-soluble AHA exfoliant used for the look of dullness and uneven texture. Smaller molecule than lactic or mandelic — often stronger-feeling on sensitive skin.",
+      "The smallest widely used AHA. Its compact molecule is famous for deeper-feeling penetration and faster intensity than lactic or mandelic — useful for stubborn dullness and rough surface texture when skin is resilient enough.",
     benefits: [
-      "Supports brighter-looking tone with consistent use",
-      "Common in toners and peels for texture",
-      "Needs moisturizer and daily SPF",
+      "Fastest AHA “wake-up” for flat, sandpaper-y surface texture among the three common AHAs",
+      "Widely available as measured leave-on toners (often around 7%) and occasional rinse-off peels",
+      "Pairs cleanly with a rich cream buffer and non-negotiable morning SPF",
     ],
-    suits: "Normal to oily skin chasing dullness — not a first exfoliant for very reactive faces.",
-    caution: "Easy to overdo. Do not stack with retinoids or BHA every night as a beginner.",
+    suits:
+      "Normal, combination, or oily faces with resilient barriers that already tolerate leave-on actives. Skip if your skin is currently peeling, stinging, rosacea-flaring, or brand-new to acids — start with lactic or mandelic instead.",
+    caution:
+      "Highest irritation reputation of the three. Do not mix the same night with retinoids, BHA, vitamin C acids, or another AHA. Never use on broken or barrier-compromised skin. Daily SPF is required after every glycolic night.",
     howToUse: {
-      timing: "Night, 1–3 times weekly to start. SPF every morning after.",
-      strength: "Leave-ons often use low-to-mid single-digit percentages; peels can be stronger — follow label.",
-      tips: "Patch-test. Buffer with moisturizer. Alternate with retinol nights.",
+      timing:
+        "Night only to start: 1–2 nights per week for two weeks, then up to 3 if calm. Keep retinoid or BHA on separate evenings. Broad-spectrum SPF every morning after.",
+      strength:
+        "Beginner leave-ons commonly sit around 5–7% (The Ordinary Glycolic Acid 7% Exfoliating Toner is the classic budget toner). Mid-range gels such as Paula’s Choice 8% AHA are a step up once 7% feels boring. Professional or 20%+ peels are not week-one products — follow the label and rinse-off rules.",
+      tips: "Patch-test on the jaw for three nights. Apply a thin layer with clean hands or a lightly dampened pad — soaking the face is not better. Moisturize after. If sting lasts past a few minutes or skin flakes, pause and repair before retrying.",
     },
-    sideEffects: "Stinging, peeling, redness, sun sensitivity.",
+    sideEffects:
+      "Sharp sting, tightness, peeling, redness, and heightened sunburn risk. Overuse can create new irritation marks that look worse than the dullness you started with.",
     pregnancyNote: PREG_EXFOLIANT,
     faqs: [
       {
-        question: "Glycolic vs lactic acid?",
+        question: "Why does glycolic feel stronger than lactic or mandelic?",
         answer:
-          "Glycolic is often more intense; lactic can feel gentler. See our AHA notes and [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin).",
+          "It has the smallest molecular size of the three, so it is often described as penetrating faster and feeling more intense. That is why resilient, non-reactive skin is the usual match — not first-week sensitive routines.",
       },
       {
-        question: "Can I use glycolic every night?",
-        answer: "Most beginners should not. Build up slowly.",
+        question: "Glycolic vs lactic acid — which should I buy first?",
+        answer:
+          "Choose glycolic when dullness is stubborn and your barrier already handles actives. Choose lactic when dryness or sting history makes you want a mid-size AHA. Compare surface vs pore jobs in [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin) and shopping steps in [best glycolic acid toner for beginners](/guides/best-glycolic-acid-toner-for-beginners).",
       },
       {
-        question: "Do I still need SPF?",
-        answer: "Yes — AHAs increase sun care needs.",
+        question: "Can I use glycolic acid every night?",
+        answer:
+          "Most beginners should not. Start 1–2 nights weekly and only increase if there is no lasting sting, peeling, or tightness. Daily glycolic is an advanced habit, not a default.",
+      },
+      {
+        question: "What should I not mix with glycolic?",
+        answer:
+          "Same-night retinoids, BHA (salicylic), other AHAs, and strong low-pH vitamin C. Keep those on alternate nights. Check combinations in the [ingredient checker](/tools/ingredient-checker).",
+      },
+      {
+        question: "Do I need SPF after glycolic?",
+        answer:
+          "Yes. AHAs raise sun sensitivity. Use broad-spectrum SPF 30+ every morning after a glycolic night — skipping SPF undercuts the whole experiment.",
       },
       {
         question: "Is this medical advice?",
-        answer: "No.",
+        answer: "No. Persistent burning, rash, or pigment changes need a clinician.",
       },
     ],
     quickPicks: [
-      p("Moisturizer", "CeraVe", "Moisturizing Cream", "Buffer and repair after acid nights.", CERAVE_CREAM),
-      p("SPF", "EltaMD", "UV Clear SPF 46", "Morning SPF after AHA use.", ELTAMD),
+      p(
+        "Toner",
+        "The Ordinary",
+        "Glycolic Acid 7% Exfoliating Toner",
+        "Budget leave-on glycolic for resilient texture nights — start 1–2x weekly.",
+        TO_GLYCOLIC,
+      ),
+      p(
+        "Gel",
+        "Paula's Choice",
+        "Skin Perfecting 8% AHA Gel",
+        "Glycolic-forward gel once a 7% toner feels easy.",
+        PC_AHA,
+      ),
+      p(
+        "Moisturizer",
+        "CeraVe",
+        "Moisturizing Cream",
+        "Rich buffer after glycolic nights.",
+        CERAVE_CREAM,
+      ),
+      p("SPF", "EltaMD", "UV Clear SPF 46", "Morning SPF after every glycolic night.", ELTAMD),
     ],
     relatedGuides: [
-      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
       { slug: "best-glycolic-acid-toner-for-beginners", label: "Best glycolic acid toner for beginners" },
+      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
       { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
-      { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
+      { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
     ],
   },
   {
     slug: "lactic-acid",
     name: "Lactic acid",
     checkerIds: ["aha"],
-    alsoKnownAs: ["AHA", "alpha hydroxy acid"],
+    alsoKnownAs: ["AHA", "alpha hydroxy acid", "mid-size AHA"],
     summary:
-      "An AHA exfoliant often chosen for a slightly gentler feel than glycolic while still targeting dull-looking texture.",
+      "A mid-size AHA — larger than glycolic, smaller than mandelic — often chosen when you want surface smoothing with more comfort than glycolic’s sharp bite. Face serums and body lotions both use it; neither replaces moisturizer or SPF.",
     benefits: [
-      "Supports smoother, brighter-looking skin with patience",
-      "Often preferred when glycolic stings",
-      "Still requires SPF the next day",
+      "Mid-molecule AHA that many dry or glycolic-sting-prone users tolerate better than glycolic",
+      "Useful for dull, rough face texture and for leave-on body lotions on KP-rough arms",
+      "Still a real exfoliant: cream after, SPF next morning",
     ],
-    suits: "Dry or sensitive-leaning beginners who want an AHA but not the strongest option.",
-    caution: "It is still an acid — overuse damages the barrier.",
+    suits:
+      "Dry, normal, or sensitive-leaning beginners who want an AHA after glycolic stung, plus people shopping lactic body lotions for rough arm texture. Skip during active barrier flares, open cracks, or if you already peel from another acid.",
+    caution:
+      "Gentler than glycolic is not gentle forever — stacking with retinoids or BHA the same night still strips the barrier. Face percentages and body lotions are different products; do not treat AmLactin like a facial peel. SPF remains mandatory after leave-on use.",
     howToUse: {
-      timing: "Night, a few times weekly. Moisturize after. SPF every morning.",
-      strength: "Leave-ons vary; start with the lowest labeled leave-on you tolerate.",
-      tips: "Do not combine with retinoid or BHA on night one.",
+      timing:
+        "Face: night, 2–3 times weekly to start, then moisturize. Body KP lotions: nightly on intact skin after bathing is common once tolerated. Keep facial retinoids on other nights. Morning SPF after face use.",
+      strength:
+        "Budget face leave-ons often use about 5–10% (The Ordinary Lactic Acid 10% + HA is a common starter serum — begin with a thin layer a few nights weekly, not nightly). Prestige treatments such as Sunday Riley Good Genes sit in the same acid family at a higher price. Body lotions like AmLactin use lactic in a moisturizer base for rough body texture, not as a face toner substitute.",
+      tips: "If 10% tingles hard, apply moisturizer first as a buffer or drop to fewer nights. Never layer lactic with glycolic or mandelic the same evening. Introduce niacinamide on separate mornings until each step is boring alone.",
     },
-    sideEffects: "Tingling, dryness, flaking, sun sensitivity.",
+    sideEffects:
+      "Tingling, dry flakes, tightness, and sun sensitivity. Body lotions can sting freshly shaved or cracked skin — pause until intact.",
     pregnancyNote: PREG_EXFOLIANT,
     faqs: [
       {
-        question: "Is lactic acid hydrating?",
+        question: "Is lactic acid hydrating or exfoliating?",
         answer:
-          "It is still an exfoliant first. Moisturizer does the sealing job.",
+          "It is an exfoliating AHA first. Formulas may include humectants (like HA in The Ordinary’s serum), but the sealing job still belongs to your moisturizer. Do not skip cream because the bottle mentions hydration.",
       },
       {
-        question: "Lactic vs mandelic?",
+        question: "Lactic vs glycolic — when is lactic the better first bottle?",
         answer:
-          "Mandelic is often discussed as gentler still; individual tolerance varies.",
+          "When dryness, sting history, or a cautious barrier makes glycolic’s small-molecule intensity a bad first bet. Lactic sits in the middle for molecule size; mandelic is usually discussed as slower still. Shopping context: [Sunday Riley Good Genes dupe](/dupes/sunday-riley-good-genes-dupe).",
       },
       {
-        question: "Can I use it with niacinamide?",
-        answer: "Often yes once each is tolerated alone — introduce one at a time.",
+        question: "Lactic vs mandelic acid?",
+        answer:
+          "Lactic is mid-size; mandelic is the largest of the three common AHAs and is often framed as the slowest, mildest start. If even lactic stings, try fewer nights, a buffer cream, or a non-AHA leave-on such as azelaic before forcing another acid.",
+      },
+      {
+        question: "Can I use lactic acid on my body for KP?",
+        answer:
+          "Leave-on lactic moisturizers (for example AmLactin) are a common OTC direction for rough, bumpy arm texture. Use on intact skin after bathing, not on open sores. See [keratosis pilaris routine](/guides/keratosis-pilaris-routine).",
+      },
+      {
+        question: "Can I mix lactic acid with niacinamide or retinol?",
+        answer:
+          "Niacinamide is often fine once each product is tolerated alone — add one new step at a time. Retinol belongs on alternate nights until your barrier is predictable.",
       },
       {
         question: "Is this medical advice?",
-        answer: "No.",
+        answer: "No. Severe KP, eczema flares, or lasting burns need a clinician.",
       },
     ],
     quickPicks: [
-      p("Cream", "CeraVe", "PM Facial Moisturizing Lotion", "Light seal after acid nights.", CERAVE_PM),
-      p("SPF", "CeraVe", "Hydrating Mineral SPF 30", "Accessible morning SPF.", CERAVE_MINERAL),
+      p(
+        "Serum",
+        "The Ordinary",
+        "Lactic Acid 10% + HA",
+        "Budget mid-size AHA face serum — thin layer, a few nights weekly.",
+        TO_LACTIC,
+      ),
+      p(
+        "Body lotion",
+        "AmLactin",
+        "Daily Moisturizing Lotion",
+        "Leave-on lactic body lotion for rough KP-prone arms — not a face peel.",
+        AMLACTIN,
+      ),
+      p(
+        "Moisturizer",
+        "CeraVe",
+        "PM Facial Moisturizing Lotion",
+        "Light ceramide seal after face lactic nights.",
+        CERAVE_PM,
+      ),
+      p(
+        "SPF",
+        "CeraVe",
+        "Hydrating Mineral SPF 30",
+        "Accessible morning SPF after face AHA use.",
+        CERAVE_MINERAL,
+      ),
     ],
     relatedGuides: [
+      { slug: "dry-skin-routine", label: "Dry skin routine" },
+      { slug: "keratosis-pilaris-routine", label: "Keratosis pilaris routine" },
       { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
       { slug: "sensitive-skin-routine", label: "Sensitive skin routine" },
-      { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
-      { slug: "skin-barrier-repair-routine", label: "Barrier repair routine" },
+    ],
+    relatedDupes: [
+      { slug: "sunday-riley-good-genes-dupe", label: "Sunday Riley Good Genes dupe" },
     ],
   },
   {
     slug: "mandelic-acid",
     name: "Mandelic acid",
     checkerIds: ["aha"],
-    alsoKnownAs: ["AHA", "alpha hydroxy acid"],
+    alsoKnownAs: ["AHA", "alpha hydroxy acid", "largest common AHA"],
     summary:
-      "A larger-molecule AHA often marketed as a gentler exfoliant option for the look of tone and texture.",
+      "The largest of the three common AHAs. Its bigger molecule is known for slower penetration and a milder pace than glycolic or lactic — often picked when tone and texture matter but sting risk needs to stay low.",
     benefits: [
-      "Exfoliation with a reputation for being milder than glycolic for some users",
-      "Used for dullness and uneven-looking tone",
-      "Still needs sunscreen habits",
+      "Largest-molecule AHA reputation: slower feel, often preferred when irritation marks are a worry",
+      "Targets dull surface texture and uneven tone without glycolic’s sharp intensity for many users",
+      "Still demands patch tests, moisturizer, and daily SPF — “gentle” is relative",
     ],
-    suits: "Sensitive-curious beginners who want an AHA path with a slower feel.",
-    caution: "Gentler is not zero-risk — patch-test and moisturize.",
+    suits:
+      "Sensitive-curious beginners, people who bounced off glycolic (or even lactic), and tone-focused routines where slow, low-drama exfoliation beats speed. Skip if the barrier is actively broken, if you are mid-retinoid purge with peeling, or if a clinician has you pausing all acids.",
+    caution:
+      "Milder than glycolic does not mean stackable. Do not combine the same night with retinoids, BHA, glycolic, or lactic. Percentage marketing can still sting reactive skin. SPF every morning after use — especially if post-acne marks are part of why you chose mandelic.",
     howToUse: {
-      timing: "Night, 1–3 times weekly to start, before moisturizer.",
-      strength: "Follow product label; start infrequent regardless of percentage marketing.",
-      tips: "Keep retinoids on other nights until comfortable.",
+      timing:
+        "Night, 1–3 times weekly to start on clean, dry skin, then moisturizer. Hold retinoids and other acids for alternate evenings. Broad-spectrum SPF every morning.",
+      strength:
+        "Leave-on mandelic serums commonly land around 5–10% depending on brand; start with the lowest labeled leave-on and the least frequent schedule on the bottle. Frequency matters more than chasing a higher percent. If a dedicated mandelic serum is unavailable where you shop, a non-AHA leave-on such as azelaic is a calmer tone-support detour — not the same acid.",
+      tips: "Patch-test along the jaw for several nights. Apply a thin layer; more product does not equal faster glow. If you want pore congestion help instead of surface dullness, look at BHA rather than raising mandelic frequency.",
     },
-    sideEffects: "Mild sting, dryness, or redness if overused.",
+    sideEffects:
+      "Usually milder sting than glycolic, but dryness, redness, and sun sensitivity still happen when overused. Irritation can worsen the marks you hoped to soften.",
     pregnancyNote: PREG_EXFOLIANT,
     faqs: [
       {
-        question: "Is mandelic better for dark skin tones?",
+        question: "Why do people say mandelic is gentler than glycolic?",
         answer:
-          "Some educators prefer larger AHAs when irritation-related marks are a concern — still use SPF and go slow. This is not medical advice.",
+          "Mandelic has the largest molecular size of the three common AHAs, so it is often described as penetrating more slowly. That slower reputation is why many educators suggest it when glycolic felt too sharp — individual tolerance still varies.",
       },
       {
-        question: "Can I use mandelic every day?",
-        answer: "Most people should not start daily. Build tolerance.",
+        question: "Is mandelic better for dark skin tones or PIH-prone skin?",
+        answer:
+          "Some educators prefer larger AHAs when irritation-related marks are a concern, because aggressive stinging can trigger more uneven tone. Mandelic is still an acid: go slow and wear SPF. See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [best sunscreen for dark spots](/guides/best-sunscreen-for-dark-spots). This is not medical advice.",
       },
       {
-        question: "Mandelic vs BHA?",
-        answer: "BHA (salicylic) is oil-soluble for pores; mandelic is a water-soluble AHA for surface dullness.",
+        question: "Mandelic vs lactic vs glycolic — quick pick?",
+        answer:
+          "Glycolic = smallest / most intense. Lactic = mid-size / comfort middle. Mandelic = largest / slowest start. Match the molecule to your barrier, not the highest percentage on the shelf.",
+      },
+      {
+        question: "Mandelic vs BHA (salicylic)?",
+        answer:
+          "Mandelic is a water-soluble AHA for surface dullness and tone. BHA is oil-soluble and better aimed at clogged pores and blackheads. Different jobs — see [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin).",
+      },
+      {
+        question: "Can I use mandelic acid every day?",
+        answer:
+          "Most people should not start daily. Build from 1–3 nights weekly. Daily use is only for skin that already finds mandelic boring — and SPF still stays mandatory.",
+      },
+      {
+        question: "What if I cannot find a mandelic serum?",
+        answer:
+          "Do not substitute glycolic just to “have an AHA.” Consider lactic at a cautious schedule, or a non-AHA leave-on such as [azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners) when redness and marks overlap.",
       },
       {
         question: "Is this medical advice?",
-        answer: "No.",
+        answer: "No. Melasma, scarring, or lasting irritation needs a clinician.",
       },
     ],
     quickPicks: [
-      p("Moisturizer", "La Roche-Posay", "Toleriane Double Repair", "Barrier lotion after exfoliant nights.", amazonUrl("B01N9SPQHQ")),
-      p("SPF", "EltaMD", "UV Clear SPF 46", "Daily SPF after AHA use.", ELTAMD),
+      p(
+        "Alt leave-on",
+        "The Ordinary",
+        "Azelaic Acid Suspension 10%",
+        "Non-AHA tone/redness leave-on when you want a gentler path than small-molecule AHAs.",
+        TO_AZELAIC,
+      ),
+      p(
+        "Moisturizer",
+        "La Roche-Posay",
+        "Toleriane Double Repair",
+        "Barrier lotion after slow AHA nights.",
+        LRP_TOLERIANE,
+      ),
+      p(
+        "SPF",
+        "CeraVe",
+        "Hydrating Mineral SPF 30",
+        "Mineral morning SPF when post-mark tone is part of the goal.",
+        CERAVE_MINERAL,
+      ),
+      p(
+        "SPF alt",
+        "EltaMD",
+        "UV Clear SPF 46",
+        "Lightweight daily SPF after any AHA night.",
+        ELTAMD,
+      ),
     ],
     relatedGuides: [
-      { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
       { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
-      { slug: "sensitive-skin-routine", label: "Sensitive skin routine" },
       { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
+      { slug: "best-azelaic-acid-for-beginners", label: "Best azelaic acid for beginners" },
+      { slug: "sensitive-skin-routine", label: "Sensitive skin routine" },
     ],
   },
   {
