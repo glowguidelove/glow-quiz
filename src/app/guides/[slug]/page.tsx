@@ -183,23 +183,25 @@ export default async function GuidePage({ params }: GuidePageProps) {
           className="mt-5 text-lg text-foreground/80 leading-relaxed"
         />
         {guideVideo && <GuideVideoEmbed video={guideVideo} />}
-        {guide.quickPicks && guide.quickPicks.length > 0 && (
-          <QuickPicksTable picks={guide.quickPicks} />
-        )}
-        {shopProducts && shopProducts.length > 0 && (
+        {/* One product list only — prefer shop box; else quick picks table */}
+        {shopProducts && shopProducts.length > 0 ? (
           <ShopThisRoutine
             products={shopProducts}
             title={
               guide.eyebrow === "Worth it?"
                 ? "Shop this product"
-                : "Shop this routine"
+                : guide.quickPicks && guide.quickPicks.length > 0
+                  ? "Editor picks to shop"
+                  : "Shop this routine"
             }
           />
-        )}
+        ) : guide.quickPicks && guide.quickPicks.length > 0 ? (
+          <QuickPicksTable picks={guide.quickPicks} />
+        ) : null}
         <div className="relative mt-10 w-full max-w-sm aspect-[2/3]">
           <Image
             src={`/pins/${guide.slug}.png`}
-            alt={guide.title}
+            alt={`Pinterest graphic for ${guide.title}: skincare tip card with GlowGuide branding`}
             fill
             sizes="(max-width: 640px) 90vw, 384px"
             className="rounded-2xl object-cover"

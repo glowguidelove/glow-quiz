@@ -49,7 +49,7 @@ export const audienceGuides: Guide[] = [
     slug: "skincare-routine-for-men",
     title: "Skincare routine for men",
     description:
-      "A practical men’s skincare routine with a beginner three-step path, AM/PM schedule, shaving-aware tips, drugstore picks, and facial SPF — without a ten-step lecture.",
+      "A practical men’s skincare routine with a beginner three-step path, AM/PM schedule, shaving-aware tips, drugstore picks, and facial SPF — without a.",
     eyebrow: "Audience",
     intro:
       "GlowGuide keeps men’s skincare short on purpose. Most faces do better with four steps max: cleanse, one optional treatment, moisturize, and sunscreen. You do not need a gendered “for him” kit, a fragrance cloud, or a glass-skin checklist. If you are brand new — including anyone who landed here after looking for a simple beginners routine — start with three bottles only and stay there for a few weeks. Take the [quiz](/quiz) when you want a matched list by skin type. Gift overlap: [skincare gifts for him](/guides/skincare-gifts-for-him).",
@@ -108,7 +108,7 @@ export const audienceGuides: Guide[] = [
       {
         heading: "Morning details",
         paragraphs: [
-          `Cleanse if you are shiny, wore product overnight, or sweat in your sleep — CeraVe Foaming Facial Cleanser ([shop on Amazon](${CERAVE_FOAMING})) — or rinse with water when skin runs dry. Optional after that: The Ordinary Niacinamide 10% + Zinc 1% for oil and the look of pores ([shop on Amazon](${TO_NIACINAMIDE})). Moisturize with CeraVe PM ([shop on Amazon](${CERAVE_PM})) or the thicker cream if cheeks feel tight ([shop on Amazon](${CERAVE_CREAM})).`,
+          `Cleanse if you are shiny, wore product overnight, or sweat in your sleep — CeraVe Foaming Facial Cleanser ([shop on Amazon](${CERAVE_FOAMING})) — or rinse with water when skin runs dry. Optional after that: The Ordinary Niacinamide 10% + Zinc 1% for oil and the appearance of pores ([shop on Amazon](${TO_NIACINAMIDE})). Moisturize with CeraVe PM ([shop on Amazon](${CERAVE_PM})) or the thicker cream if cheeks feel tight ([shop on Amazon](${CERAVE_CREAM})).`,
           `Finish with facial SPF every morning you go outside. EltaMD UV Clear is a fluid many people wear under the day ([shop on Amazon](${ELTAMD})). Prefer a clear, grippy finish? Supergoop Unseen SPF 50 is another direction ([shop on Supergoop](${UNSEEN})). Body beach lotion often pills under shirts and feels heavy on the face — facial formulas exist for a reason.`,
         ],
       },
@@ -334,7 +334,7 @@ export const audienceGuides: Guide[] = [
     slug: "skincare-routine-in-your-40s",
     title: "Skincare routine in your 40s",
     description:
-      "A realistic 40s skincare routine: daily SPF, barrier-first moisture, optional vitamin C, and a slow retinoid — with age-specific concerns and an AM/PM table.",
+      "A realistic 40s skincare routine: daily SPF, barrier-first moisture, optional vitamin C, and a slow retinoid — with age-specific concerns and an AM/PM.",
     eyebrow: "Audience",
     intro:
       "In your 40s the highest-impact habits are still sunscreen every morning and a moisturizer your barrier can keep — then a retinoid at a pace that does not shred your face. GlowGuide skips the ten-serum shelf and the promise of a weekend transformation. Take the [quiz](/quiz). Beginner retinoid shortlist: [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40).",
@@ -483,7 +483,7 @@ export const audienceGuides: Guide[] = [
     slug: "skincare-routine-in-your-50s",
     title: "Skincare routine in your 50s",
     description:
-      "A practical 50s skincare routine: richer moisture, daily SPF, gentle cleansing, and cautious retinoid or bakuchiol pacing — with comfort-first tables and FAQs.",
+      "A practical 50s skincare routine: richer moisture, daily SPF, gentle cleansing, and cautious retinoid or bakuchiol pacing — with comfort-first tables.",
     eyebrow: "Audience",
     intro:
       "In your 50s, comfort and SPF usually beat a crowded shelf. GlowGuide leans richer moisturizers, a gentle cleanse, and a retinoid only as fast as your barrier allows. Hormone-related changes vary widely; this page stays cosmetic and general. Take the [quiz](/quiz). Related: [skincare routine in your 40s](/guides/skincare-routine-in-your-40s) and [winter dry skin](/guides/winter-skincare-routine-for-dry-skin).",
@@ -565,7 +565,7 @@ export const audienceGuides: Guide[] = [
           "Neck and chest see the same UV as the face; extend moisturizer and SPF downward when you can. Hands show sun and dryness early — cream after washing helps more than another facial essence. Rough elbows and knees are body-care, not a reason to scrub the face harder ([rough elbows and knees](/guides/rough-elbows-and-knees)).",
           "Hormone therapy, prescription retinoids, and medical dermatology sit with your clinician. GlowGuide will not diagnose menopause-related skin changes or promise that bakuchiol equals a prescription. Cream worth finishing: [is CeraVe moisturizing cream worth it](/guides/is-cerave-moisturizing-cream-worth-it).",
           "If foundation starts clinging to dry patches, fix moisture and cleansing before buying a blur primer as a skincare substitute. Overnight, a slightly thicker cream layer often helps more than a second serum. On mornings after retinoid or bakuchiol nights, keep the routine bland — hydrate, seal, SPF — so you can tell whether discomfort comes from the active or from stacking too much at once.",
-          "Judge progress over months, not mornings. Texture and tone shift slowly when the barrier is protected; chasing faster results with daily peels usually backfires into redness and flake. Keep one overnight active lane at a time, finish the bottle you started, and let SPF do the quiet long work that serums cannot replace.",
+          "Judge progress over months, not mornings. Texture and tone shift slowly when the barrier is protected; chasing faster results with daily peels usually backfires into redness and flake. Keep one overnight active category at a time, finish the bottle you started, and let SPF do the quiet long work that serums cannot replace.",
         ],
       },
       {
@@ -632,7 +632,7 @@ export const audienceGuides: Guide[] = [
     slug: "pregnancy-safe-skincare-routine",
     title: "Pregnancy-safe skincare routine",
     description:
-      "A cautious pregnancy skincare outline: gentle cleanse, moisturizer, mineral-leaning SPF, ingredient categories commonly discussed for avoidance — always confirm with your doctor or midwife.",
+      "A cautious pregnancy skincare outline: gentle cleanse, moisturizer, mineral-leaning SPF, ingredient categories commonly discussed for avoidance —.",
     eyebrow: "Audience",
     intro:
       "Pregnancy changes what many clinicians suggest avoiding in leave-on products. GlowGuide stays deliberately cautious: short routine, fragrance-light basics, and categories commonly discussed for avoidance — not a prescription, not medical clearance, and not a claim that any linked product is universally pregnancy-safe. Confirm actives and SPF choices with your doctor or midwife before you use them. Take the [quiz](/quiz) for non-pregnancy matched ideas after you have clinical guidance.",

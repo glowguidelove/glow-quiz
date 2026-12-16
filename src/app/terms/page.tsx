@@ -6,7 +6,7 @@ const SITE = siteOrigin();
 
 export const metadata: Metadata = {
   title: "Terms of Use — GlowGuide",
-  description: "Terms and conditions for using GlowGuide.",
+  description: "GlowGuide terms of use covering site content, affiliate disclosures, medical disclaimer limits, and your responsibilities when using our guides and quiz.",
   alternates: {
     canonical: `${SITE}/terms`,
   },

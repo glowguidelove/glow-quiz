@@ -7,7 +7,7 @@ const SITE = siteOrigin();
 export const metadata: Metadata = {
   title: "Free 7-Day Glow Reset — GlowGuide",
   description:
-    "Get GlowGuide's free printable 7-Day Glow Reset PDF. Take the skin quiz, leave your email, and we'll send the guide with your routine.",
+    "Download GlowGuide\u2019s free skincare starter notes and learn how to build a short routine without clutter, hype, or one-brand sales pitches.",
   alternates: {
     canonical: `${SITE}/free-guide`,
   },

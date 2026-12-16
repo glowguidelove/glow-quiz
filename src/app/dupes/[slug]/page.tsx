@@ -110,7 +110,7 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
         </p>
         <img
           src={`/pins/${dupe.slug}.png`}
-          alt={dupe.title}
+          alt={`Pinterest graphic for ${dupe.title}: cheaper alternatives to ${dupe.originalName}`}
           width={1000}
           height={1500}
           className="mt-8 w-full max-w-sm rounded-2xl"

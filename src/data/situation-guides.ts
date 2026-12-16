@@ -67,7 +67,7 @@ export const situationGuides: Guide[] = [
           "Pat until slightly damp, then moisturize within about a minute. Waiting until skin is bone-dry lets mineral film sit longer before you seal.",
           `Straightforward sealers: CeraVe Moisturizing Cream ([Amazon](${CERAVE_CREAM})) when cheeks feel chalky, or CeraVe PM ([Amazon](${CERAVE_PM})) when you want a lighter lotion that still cushions.`,
           `If you like a watery step first, The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) ([Amazon](${TO_HA})) on damp skin can help hold water under cream — press it in; do not let it evaporate on a dry face in a heated room.`,
-          "Pause strong acids and retinoids while the tight, coated feeling dominates. Reintroduce one lane at a time with the [ingredient checker](/tools/ingredient-checker) once rinse-and-seal feels uneventful for a week or more.",
+          "Pause strong acids and retinoids while the tight, coated feeling dominates. Reintroduce one category at a time with the [ingredient checker](/tools/ingredient-checker) once rinse-and-seal feels uneventful for a week or more.",
         ],
       },
       {
@@ -224,7 +224,7 @@ export const situationGuides: Guide[] = [
           "Double cleanse only when sunscreen, insect repellent, or makeup remains. On bare-skin days, one gentle cleanse is enough and often kinder when you already washed after workouts.",
           `Congestion along the nose and chin responds better to a few nights of leave-on BHA than to daily scrubs — Paula's Choice 2% BHA ([Paula's Choice](${PC_BHA})). Start two to three nights a week while humidity and sweat are high.`,
           "Keep a moisturizer. Skipping cream “because it is muggy” often pushes oil production up the next day. Use a lotion outdoors and save richer balms for air-conditioned hotel rooms or flights.",
-          "If you use a retinoid, keep frequency steady rather than adding an acid the same night you also sweat through SPF all day. One active lane at a time is the humid-weather rule.",
+          "If you use a retinoid, keep frequency steady rather than adding an acid the same night you also sweat through SPF all day. One active category at a time is the humid-weather rule.",
         ],
       },
       {
@@ -264,7 +264,7 @@ export const situationGuides: Guide[] = [
             [
               "Night active",
               "AHA + BHA + retinoid same week",
-              "BHA a few nights or retinoid — pick one lane",
+              "BHA a few nights or retinoid — pick one category",
               "Sweat + stacked peels = sting",
             ],
           ],
@@ -356,7 +356,7 @@ export const situationGuides: Guide[] = [
     slug: "skincare-for-dry-heated-apartments",
     title: "Skincare for dry heated apartments",
     description:
-      "Indoor heating dries skin fast — humidifier tips, richer night cream, and a short routine that stops the tight-awake cycle.",
+      "A mini travel skincare routine that survives TSA and hotel water — cleanser, moisturizer, SPF, and one active max Written for everyday shoppers.",
     eyebrow: "By situation",
     intro:
       "Forced air and radiators drop indoor humidity while you sleep, so water leaves the outer skin faster than a thin daytime lotion can replace. That tight, itchy “winter skin” feeling is often an apartment problem as much as a weather problem. GlowGuide’s order of operations: fix airflow and bedroom moisture, then seal at night with cream — buy another acid last. Pair with [winter skincare for dry skin](/guides/winter-skincare-routine-for-dry-skin) and [winter skin barrier repair](/guides/winter-skin-barrier-repair) when sting has already started. Same-season zone guides: [chapped lips](/guides/how-to-heal-chapped-lips-in-winter), [cracked hands](/guides/cracked-dry-hands-in-winter), [flaky skin around the nose](/guides/flaky-skin-around-the-nose), and [windburn and red cheeks](/guides/windburn-and-red-cheeks).",
@@ -531,7 +531,7 @@ export const situationGuides: Guide[] = [
     slug: "skincare-routine-for-travel",
     title: "Skincare routine for travel",
     description:
-      "A mini travel skincare routine that survives TSA and hotel water — cleanser, moisturizer, SPF, and one active max.",
+      "A mini travel skincare routine that survives TSA and hotel water \u2014 cleanser, moisturizer, SPF, and one active max GlowGuide keeps claims cosmetic-safe.",
     eyebrow: "By situation",
     intro:
       "Travel skincare fails when the suitcase becomes a second bathroom shelf. GlowGuide’s rule: pack a cleanse–moisturize–SPF core, add at most one active you already tolerate, and plan the flight and first hotel night as their own mini routines. Rebuild order anytime in the [routine builder](/tools/routine-builder). Log open minis in the [expiry checker](/tools/expiry-checker), and read [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last) before you rely on sealed backups that have sat in a drawer for years.",
@@ -692,7 +692,7 @@ export const situationGuides: Guide[] = [
     slug: "scarf-and-mask-irritation",
     title: "Scarf and mask irritation",
     description:
-      "How to calm winter scarf friction and mask rub — fabric tips, barrier-first skincare, and when to pause actives.",
+      "How to calm winter scarf friction and mask rub — fabric tips, barrier-first skincare, and when to pause actives Affiliate links may earn a commission;",
     eyebrow: "By situation",
     intro:
       "Wool scarves, knit gaiters, and snug masks drag across the same few centimeters of skin every commute — chin, cheeks, nose bridge, and behind the ears. Friction plus trapped warm air can look like acne or an allergy when the main driver is irritant dermatitis from rub and heat. GlowGuide’s fix starts with fabric and fit, then a short fragrance-free leave-on plan until sting fades. Neighboring calm-down reads: [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin), [winter skin barrier repair](/guides/winter-skin-barrier-repair), and [windburn and red cheeks](/guides/windburn-and-red-cheeks) when cold wind is also in the mix.",

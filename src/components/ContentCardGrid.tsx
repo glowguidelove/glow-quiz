@@ -29,7 +29,7 @@ export default function ContentCardGrid({
               <div className="relative w-20 sm:w-24 shrink-0 aspect-[2/3] overflow-hidden rounded-xl bg-primary-light/30">
                 <Image
                   src={item.imageSrc}
-                  alt=""
+                  alt={`Preview card for ${item.title}${item.eyebrow ? ` (${item.eyebrow})` : ""}`}
                   fill
                   sizes={imageSizes}
                   className="object-cover"

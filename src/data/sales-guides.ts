@@ -39,7 +39,7 @@ export const salesGuides: Guide[] = [
     slug: "boxing-day-skincare-sales-2026",
     title: "Boxing Day skincare sales 2026 (Canada)",
     description:
-      "How to shop Boxing Day and late-December skincare sales in Canada — what usually goes on sale at Sephora CA, Shoppers, Amazon.ca, and Dermstore, what is worth stocking up on by skin type, and how to spot a real deal. Updated as sales go live.",
+      "How to shop Boxing Day and late-December skincare sales in Canada — what usually goes on sale at Sephora CA, Shoppers, Amazon.ca, and Dermstore, what.",
     eyebrow: "Sales guide",
     intro:
       "Boxing Day skincare sales in Canada are useful when you already know what you will finish — not when you chase every red tag. This page covers what **usually** goes on sale after Christmas at Sephora Canada, Shoppers Drug Mart, Amazon.ca, and retailers like Dermstore that ship to Canada, which GlowGuide picks are worth watching by skin type, and how to tell a real deal from a fake markdown. When a sale is live, we update this guide. Log open dates in the [expiry checker](/tools/expiry-checker), check sealed backups in [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last), and verify SPF age via [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before you stock up. Pair with the [quiz](/quiz) if you still need a routine, and our [holiday gift guides](/guides#gift-guides) if you are shopping for someone else.",
@@ -175,7 +175,7 @@ export const salesGuides: Guide[] = [
     slug: "after-christmas-skincare-sales-2026",
     title: "After-Christmas skincare sales 2026 (US)",
     description:
-      "How to shop after-Christmas and late-December skincare sales in the US — what usually goes on sale, what is worth stocking by skin type, which GlowGuide picks to watch, and how to spot a real deal. Updated as sales go live.",
+      "How to shop after-Christmas and late-December skincare sales in the US — what usually goes on sale, what is worth stocking by skin type, which.",
     eyebrow: "Sales guide",
     intro:
       "After-Christmas skincare sales in the US are for restocking what you finish — not for rebuilding a ten-step shelf in one cart. This guide covers what **usually** discounts after the holidays, what is worth buying by skin type, which GlowGuide staples to watch, and how to read a real deal. When major US promotions are announced, we update this page. Cross-shop Canada? See [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026). Still need a routine? Take the [quiz](/quiz).",

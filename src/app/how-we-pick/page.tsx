@@ -8,9 +8,9 @@ const SITE = siteOrigin();
 const DATES = STATIC_PAGE_DATES["how-we-pick"];
 
 export const metadata: Metadata = {
-  title: "How We Pick Products — Editorial & Review Policy — GlowGuide",
+  title: "How We Pick Products \u2014 GlowGuide",
   description:
-    "GlowGuide editorial and review policy: how we choose products, what we don't do, how affiliate links work, how pages are updated, how claims are sourced, and how to report an error. Not medical advice.",
+    "GlowGuide editorial policy: how we choose products, what we skip, how affiliate links work, how pages update, and how to report errors.",
   alternates: { canonical: `${SITE}/how-we-pick` },
   openGraph: {
     title: "How We Pick Products — GlowGuide",
@@ -51,7 +51,7 @@ export default function HowWePickPage() {
               How products are chosen
             </h2>
             <p className="mt-3">
-              Shortlists start from a skin concern or brand brief, then we
+              Shortlists start from a skin concern or brand shortlist, then we
               narrow with the same questions every time:
             </p>
             <ul className="mt-3 list-disc pl-5 space-y-2">

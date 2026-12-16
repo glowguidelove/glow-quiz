@@ -39,7 +39,7 @@ export const bodyGuides: Guide[] = [
     slug: "keratosis-pilaris-routine",
     title: "Keratosis pilaris routine (strawberry skin)",
     description:
-      "A simple KP routine for rough, bumpy “strawberry skin” on arms and thighs: gentle cleanse, leave-on lactic or SA moisturizer, and when to see a dermatologist.",
+      "A simple KP routine for rough, bumpy “strawberry skin” on arms and thighs: gentle cleanse, leave-on lactic or SA moisturizer, and when to see a.",
     eyebrow: "Body care",
     intro: `Keratosis pilaris — the sandpaper feel people nickname strawberry skin — shows up as tiny rough bumps, most often on upper arms and outer thighs. GlowGuide treats it as a texture pattern to soften with leave-on moisturizing exfoliation, not a hygiene failure or something you can scrub away in one shower. Cold, dry air and tight fabrics can make bumps look redder; picking almost always leaves marks longer than the bump itself. This guide walks through what KP is in plain language, why leave-on lactic or salicylic moisturizers outperform body scrubs, a realistic softening timeline, and the moments when a dermatologist visit is the smarter next step. ${TOOLS_BLURB}`,
     sections: [
@@ -332,7 +332,7 @@ export const bodyGuides: Guide[] = [
     slug: "how-to-get-rid-of-milia",
     title: "How to get rid of milia",
     description:
-      "What milia are, why you should not dig them out at home, gentle routine changes that may help the look of tiny cysts, and when to see a dermatologist.",
+      "What milia are, why you should not dig them out at home, gentle routine changes that may help soften how tiny cysts look, and when to see a dermatologist.",
     eyebrow: "Body care",
     intro: `Milia look like tiny white grains under the skin — often on cheeks, around the eyes, or elsewhere on the face — and they tempt people into needles, tape, and “extraction hacks” that risk scars. GlowGuide’s stance is straightforward: milia are keratin cysts, not whiteheads you can safely squeeze, and professional removal is the honest answer for stubborn bumps. At home you can simplify heavy products, protect the barrier, and avoid digging; you cannot guarantee DIY clearance without trading marks or infection. This guide explains what milia are, what gentle changes may support surrounding skin, and when to see a clinician — especially near the eyes. ${TOOLS_BLURB}`,
     sections: [
@@ -470,7 +470,7 @@ export const bodyGuides: Guide[] = [
     slug: "perioral-dermatitis-routine",
     title: "Perioral dermatitis routine",
     description:
-      "A cautious routine outline for perioral dermatitis–prone skin: simplify products, pause heavy actives, barrier support, and clear triggers for seeing a dermatologist.",
+      "A cautious routine outline for perioral dermatitis–prone skin: simplify products, pause heavy actives, barrier support, and clear triggers for seeing a.",
     eyebrow: "Body care",
     intro: `Perioral dermatitis often shows as clusters of bumps and redness around the mouth — sometimes near the nose or eyes — and it is easy to mistake for acne or “dryness that needs a richer cream.” GlowGuide publishes this page as supportive skincare education only: diagnosis and prescription therapy belong with a clinician, especially if topical steroids have been used on the face. The helpful move at home is usually subtraction — pause scrubs, strong acids, and retinoids, cleanse blandly, moisturize lightly, and protect with a gentle SPF — while you get a proper plan. ${TOOLS_BLURB}`,
     sections: [
@@ -732,7 +732,7 @@ export const bodyGuides: Guide[] = [
       {
         question: "Why are my elbows darker than the rest of my arms?",
         answer:
-          "Friction and buildup often deepen the look of tone there. Moisturizing care helps texture; stubborn pigment changes deserve a clinician’s eye rather than endless scrubbing.",
+          "Friction and buildup often deepen uneven tone there. Moisturizing care helps texture; stubborn pigment changes deserve a clinician’s eye rather than endless scrubbing.",
       },
       {
         question: "Can I scrub elbows daily?",

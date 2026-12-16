@@ -103,7 +103,7 @@ export default function BrandsHubPage() {
         <div className="relative mt-8 w-full max-w-sm aspect-[2/3]">
           <Image
             src="/pins/brands.png"
-            alt="GlowGuide skincare brand guides"
+            alt="Pinterest graphic: GlowGuide skincare brand guides for The Ordinary, CeraVe, and more"
             fill
             sizes="(max-width: 640px) 90vw, 384px"
             className="rounded-2xl object-cover"

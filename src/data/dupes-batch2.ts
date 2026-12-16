@@ -22,7 +22,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "drunk-elephant-lala-retro-dupe",
     title: "Drunk Elephant Lala Retro dupe",
     description:
-      "Drunk Elephant Lala Retro Whipped Cream compared to CeraVe Moisturizing Cream, La Roche-Posay Toleriane Double Repair, and The Ordinary NMF+HA — ceramides, texture, and price per ounce.",
+      "Drunk Elephant Lala Retro Whipped Cream compared to CeraVe Moisturizing Cream, La Roche-Posay Toleriane Double Repair, and The Ordinary NMF+HA —.",
     eyebrow: "Dupe",
     originalName: "Drunk Elephant Lala Retro Whipped Cream",
     intro:
@@ -132,7 +132,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "sol-de-janeiro-bum-bum-cream-dupe",
     title: "Sol de Janeiro Bum Bum Cream dupe",
     description:
-      "Sol de Janeiro Brazilian Bum Bum Cream versus CeraVe Moisturizing Cream, Neutrogena Hydro Boost, and The Ordinary NMF+HA — body texture, scent, caffeine on the label, and cost per ounce.",
+      "Kiehl's Ultra Facial Cream compared to CeraVe PM, CeraVe Moisturizing Cream, The Ordinary NMF+HA, and Paula's Choice CLEAR — everyday moisture,.",
     eyebrow: "Dupe",
     originalName: "Sol de Janeiro Brazilian Bum Bum Cream",
     intro:
@@ -241,7 +241,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "laneige-lip-sleeping-mask-dupe",
     title: "Laneige Lip Sleeping Mask dupe",
     description:
-      "Laneige Lip Sleeping Mask compared to The Ordinary squalane and CeraVe Moisturizing Cream for overnight lip moisture — texture, seal, scent, and price bands without identical berry mask claims.",
+      "Laneige Lip Sleeping Mask compared to The Ordinary squalane and CeraVe Moisturizing Cream for overnight lip moisture — texture, seal, scent, and price.",
     eyebrow: "Dupe",
     originalName: "Laneige Lip Sleeping Mask",
     intro:
@@ -351,7 +351,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "tatcha-dewy-skin-cream-dupe",
     title: "Tatcha Dewy Skin Cream dupe",
     description:
-      "Tatcha The Dewy Skin Cream versus La Roche-Posay Toleriane Double Repair, CeraVe Moisturizing Cream, and Glow Recipe Pink Juice — dewy finish, ceramides, dryness level, and price per ounce.",
+      "Summer Fridays Jet Lag Mask compared to La Roche-Posay Toleriane Double Repair, CeraVe Moisturizing Cream, and The Ordinary hyaluronic serum — recovery.",
     eyebrow: "Dupe",
     originalName: "Tatcha The Dewy Skin Cream",
     intro:
@@ -464,7 +464,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "summer-fridays-jet-lag-mask-dupe",
     title: "Summer Fridays Jet Lag Mask dupe",
     description:
-      "Summer Fridays Jet Lag Mask compared to La Roche-Posay Toleriane Double Repair, CeraVe Moisturizing Cream, and The Ordinary hyaluronic serum — recovery moisture, cream-mask flexibility, texture, and price bands.",
+      "Summer Fridays Jet Lag Mask compared to La Roche-Posay Toleriane Double Repair, CeraVe Moisturizing Cream, and The Ordinary hyaluronic serum \u2014 recovery.",
     eyebrow: "Dupe",
     originalName: "Summer Fridays Jet Lag Mask",
     intro:
@@ -602,7 +602,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "glossier-futuredew-dupe",
     title: "Glossier Futuredew dupe",
     description:
-      "Glossier Futuredew compared to Glow Recipe Dew Drops, The Ordinary niacinamide, and squalane — oil-serum glow finish, niacinamide paths, texture, and price per ounce.",
+      "Glossier Futuredew compared to Glow Recipe Dew Drops, The Ordinary niacinamide, and squalane — oil-serum glow finish, niacinamide paths, texture, and.",
     eyebrow: "Dupe",
     originalName: "Glossier Futuredew",
     intro:
@@ -746,7 +746,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "skinceuticals-phloretin-cf-dupe",
     title: "SkinCeuticals Phloretin CF dupe",
     description:
-      "SkinCeuticals Phloretin CF compared to Paula's Choice C15, CeraVe vitamin C, and The Ordinary ascorbyl glucoside — L-ascorbic acid blends, texture, combination-skin fit, and price bands.",
+      "SkinCeuticals Phloretin CF compared to Paula's Choice C15, CeraVe vitamin C, and The Ordinary ascorbyl glucoside — L-ascorbic acid blends, texture,.",
     eyebrow: "Dupe",
     originalName: "SkinCeuticals Phloretin CF",
     intro:
@@ -888,7 +888,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "kiehls-ultra-facial-cream-dupe",
     title: "Kiehl's Ultra Facial Cream dupe",
     description:
-      "Kiehl's Ultra Facial Cream compared to CeraVe PM, CeraVe Moisturizing Cream, The Ordinary NMF+HA, and Paula's Choice CLEAR — everyday moisture, squalane cream feel, texture, and price bands.",
+      "Kiehl's Ultra Facial Cream compared to CeraVe PM, CeraVe Moisturizing Cream, The Ordinary NMF+HA, and Paula's Choice CLEAR \u2014 everyday moisture,.",
     eyebrow: "Dupe",
     originalName: "Kiehl's Ultra Facial Cream",
     intro:

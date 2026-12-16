@@ -234,7 +234,7 @@ const sensitivePicks: GuideShopProduct[] = [
     "Treatment",
     "The Ordinary",
     "Azelaic Acid Suspension 10%",
-    "Calm-leaning leave-on for the look of redness — start slow.",
+    "Calm-leaning leave-on for the appearance of redness — start slow.",
     TO_AZELAIC,
   ),
   pick(
@@ -286,7 +286,7 @@ const acnePicks: GuideShopProduct[] = [
     "Serum",
     "The Ordinary",
     "Niacinamide 10% + Zinc 1%",
-    "Supports the look of oil and pores beside BHA nights.",
+    "Supports the appearance of oil and pores beside BHA nights.",
     TO_NIACINAMIDE,
   ),
   pick(
@@ -323,9 +323,9 @@ const acnePicks: GuideShopProduct[] = [
 export const bestOf2026Guides: Guide[] = [
   {
     slug: "best-skincare-products-2026-dry-skin",
-    title: "Best skincare products for dry skin (2026 editor's picks)",
+    title: "Best dry-skin products (2026)",
     description:
-      "Editor's 2026 dry-skin shortlist: non-stripping cleansers, damp-skin hydration, richer creams, and wearable SPF — drugstore-to-mid picks we already use in GlowGuide, not invented awards.",
+      "Editor's 2026 dry-skin shortlist: non-stripping cleansers, damp-skin hydration, richer creams, and wearable SPF — drugstore-to-mid picks we already use.",
     eyebrow: "Best of 2026",
     intro:
       "Dry skin in 2026 still responds to the same boring physics: clean without stripping, bind water on damp skin, then seal with a cream that actually finishes the job. This GlowGuide shortlist is an editor's shopping map drawn from products already wired through our routines, dupes, and affiliate helpers — not a paid awards show, not a lab ranking, and not a clinical protocol. If you want a matched path instead of a shelf tour, take the [skin quiz](/quiz) or start with the [dry skin routine](/guides/dry-skin-routine). Prestige cream context lives in [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe).",
@@ -490,9 +490,9 @@ export const bestOf2026Guides: Guide[] = [
   },
   {
     slug: "best-skincare-products-2026-oily-skin",
-    title: "Best skincare products for oily skin (2026 editor's picks)",
+    title: "Best oily-skin products (2026)",
     description:
-      "Editor's 2026 oily-skin shortlist: ceramide foam cleansers, leave-on BHA, niacinamide, gel moisture, and lightweight facial SPF — practical drugstore-to-mid picks, not fake awards.",
+      "Editor's 2026 sensitive-skin shortlist: fragrance-light cleansers, slow azelaic, ceramide lotions, and mineral-friendly SPF — calm drugstore-to-mid.",
     eyebrow: "Best of 2026",
     intro:
       "Oily skin is not a hygiene failure, and scrubbing harder rarely fixes midday shine. What usually helps is a rinse that respects the barrier, a leave-on treatment for congestion, gel-weight moisture so you do not skip cream, and an SPF texture you will actually finish under makeup. This 2026 GlowGuide shortlist pulls from products already in our oily routines and guides — an editor's practical map, not a trophy ceremony. Take the [quiz](/quiz) for a full match, or read the [oily skin routine](/guides/oily-skin-routine). Clear SPF context: [Supergoop Unseen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
@@ -508,7 +508,7 @@ export const bestOf2026Guides: Guide[] = [
       {
         heading: "Role map for oily faces",
         paragraphs: [
-          "Compared with the dry-skin page, treatment and gel moisture carry more weight here. The cleanser should control film without punishing the barrier; BHA is the congestion tool; niacinamide supports the look of oil and pores for many people; SPF must feel like a face product, not beach lotion.",
+          "Compared with the dry-skin page, treatment and gel moisture carry more weight here. The cleanser should control film without punishing the barrier; BHA is the congestion tool; niacinamide supports the appearance of oil and pores for many people; SPF must feel like a face product, not beach lotion.",
         ],
         table: {
           caption:
@@ -571,7 +571,7 @@ export const bestOf2026Guides: Guide[] = [
         paragraphs: [
           `Cleanser — CeraVe Foaming Facial Cleanser ([shop on Amazon](${CERAVE_FOAMING})). Foam does not have to equal damage. This wash is on the list because it pairs oil control with ceramides, which matters when oily faces also use BHA. Rinse thoroughly; leftover surfactant feels like “tight oil,” which is confusing and unpleasant.`,
           `Treatment — Paula's Choice 2% BHA Liquid Exfoliant ([shop Paula's Choice](${PC_BHA}); [also on Amazon](${PC_BHA_AMZ})). Leave-on BHA is the congestion tool we reach for before physical scrubs. Soft cotton pad or clean fingers, thin layer, then moisturizer. Beginner pacing: [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners). Budget path: The Ordinary Salicylic Acid 2% Anhydrous Solution ([shop on Amazon](${TO_BHA})).`,
-          `Serum — The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](${TO_NIACINAMIDE})). Many oily routines use niacinamide in the morning for the look of oil and pores without a prestige markup. It is not a substitute for SPF or for prescription acne care. More context: [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores).`,
+          `Serum — The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](${TO_NIACINAMIDE})). Many oily routines use niacinamide in the morning for the appearance of oil and pores without a prestige markup. It is not a substitute for SPF or for prescription acne care. More context: [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores).`,
           `Moisturizer — Neutrogena Hydro Boost Water Gel ([shop on Amazon](${HYDRO_BOOST})). Gel creams exist so oily faces stop treating moisturizer as optional. Worth-it nuance: [is Neutrogena Hydro Boost worth it](/guides/is-neutrogena-hydro-boost-worth-it). Oil-free alternate: Paula's Choice CLEAR Oil-Free Moisturizer ([shop Paula's Choice](${PC_CLEAR_MOIST}); [Amazon](${PC_CLEAR_MOIST_AMZ})). Lightweight moisturizer map: [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin).`,
           `SPF — Supergoop! Unseen ([shop on Supergoop](${UNSEEN}); [Amazon](${UNSEEN_AMZ})) when you want a clear, primer-adjacent finish, or EltaMD UV Clear Broad-Spectrum SPF 46 ([shop on Amazon](${ELTAMD}); [Dermstore](${ELTAMD_DERM})) when you prefer a clinical facial SPF with niacinamide already in the mix. Sunscreen shopping: [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin).`,
         ],
@@ -580,7 +580,7 @@ export const bestOf2026Guides: Guide[] = [
         heading: "Myths that keep oily routines stuck",
         paragraphs: [
           "Myth: “If I moisturize, I will look oilier.” Reality: dehydrated oily skin often looks shinier and makeup fails faster. Use gel or oil-free lotion, not a heavy balm you hate.",
-          "Myth: “Daily scrubbing clears pores.” Reality: physical scrubs can inflame and thicken the look of texture. Leave-on BHA is the calmer first experiment for many people.",
+          "Myth: “Daily scrubbing clears pores.” Reality: physical scrubs can inflame and thicken the appearance of texture. Leave-on BHA is the calmer first experiment for many people.",
           "Myth: “I can skip SPF because I stay indoors.” Reality: window light and daily incidental UV still matter for uneven tone — especially if you treat breakouts and care about marks later. If oily skin also breaks out often, cross-read the [acne-prone 2026 shortlist](/guides/best-skincare-products-2026-acne-prone-skin).",
         ],
       },
@@ -656,9 +656,9 @@ export const bestOf2026Guides: Guide[] = [
   },
   {
     slug: "best-skincare-products-2026-combination-skin",
-    title: "Best skincare products for combination skin (2026 editor's picks)",
+    title: "Best combo-skin products (2026)",
     description:
-      "Editor's 2026 combination-skin shortlist: balancing cleansers, niacinamide dew, vitamin C, zoneable gel-creams, and one facial SPF — flexible drugstore-to-mid picks, not fake awards.",
+      "Editor's 2026 acne-prone shortlist: oil-aware cleansers, leave-on BHA, niacinamide, oil-free moisture, and facial SPF — practical bottles for.",
     eyebrow: "Best of 2026",
     intro:
       "Combination skin is usually one face with two moods: a shinier T-zone and cheeks that still want cushion. The 2026 GlowGuide answer is not two unrelated shelves — it is one flexible routine with different amounts and occasional zoning. These editor's picks come from products already in our combo routines and guides: practical drugstore-to-mid textures, honest reasons, zero trophy language. Take the [quiz](/quiz), or read the [combination skin routine](/guides/combination-skin-routine). Water-cream context: [Tatcha Water Cream dupe](/dupes/tatcha-water-cream-dupe).",
@@ -674,7 +674,7 @@ export const bestOf2026Guides: Guide[] = [
       {
         heading: "Role map: balance, brighten, zone, protect",
         paragraphs: [
-          "This table emphasizes flexible moisture and optional T-zone BHA more than the dry-skin cream seal or the acne page’s benzoyl peroxide lane. Vitamin C shows up when dullness — not breakouts — is the main combo complaint.",
+          "This table emphasizes flexible moisture and optional T-zone BHA more than the dry-skin cream seal or the acne page’s benzoyl peroxide option. Vitamin C shows up when dullness — not breakouts — is the main combo complaint.",
         ],
         table: {
           caption:
@@ -823,9 +823,9 @@ export const bestOf2026Guides: Guide[] = [
   },
   {
     slug: "best-skincare-products-2026-sensitive-skin",
-    title: "Best skincare products for sensitive skin (2026 editor's picks)",
+    title: "Best sensitive-skin products (2026)",
     description:
-      "Editor's 2026 sensitive-skin shortlist: fragrance-light cleansers, slow azelaic, ceramide lotions, and mineral-friendly SPF — calm drugstore-to-mid picks, not hype awards.",
+      "Editor's 2026 sensitive-skin shortlist: fragrance-light cleansers, slow azelaic, ceramide lotions, and mineral-friendly SPF \u2014 calm drugstore-to-mid.",
     eyebrow: "Best of 2026",
     intro:
       "Sensitive skin usually improves when the shelf gets quieter, not louder. This 2026 GlowGuide shortlist sticks to fragrance-light basics already in our catalog: a low-drama wash, a ceramide lotion, mineral-leaning SPF, and azelaic only after the face feels boring again. These are editor's practical picks — not awards, not credential theater, not a diagnosis. Take the [quiz](/quiz), read the [sensitive skin routine](/guides/sensitive-skin-routine), or go fragrance-free with the [fragrance-free sensitive routine](/guides/fragrance-free-skincare-routine-for-sensitive-skin).",
@@ -899,7 +899,7 @@ export const bestOf2026Guides: Guide[] = [
             [
               "Treatment (slow)",
               "The Ordinary Azelaic Acid 10%",
-              "Calm-leaning leave-on for the look of redness",
+              "Calm-leaning leave-on for the appearance of redness",
               "Fragrance-free lean",
               "2–3 nights/week after barrier feels boring",
             ],
@@ -912,7 +912,7 @@ export const bestOf2026Guides: Guide[] = [
           `Cleanser — Vanicream Gentle Facial Cleanser ([shop on Amazon](${VANICREAM})) is the lead wash because minimal formulas give reactive faces fewer surprises. Alternate: CeraVe Hydrating Facial Cleanser ([shop on Amazon](${CERAVE_HYDRATING})) when you want a milky cleanse from a widely stocked drugstore brand. Lukewarm water, short contact, moisturizer while damp. Cleanser map: [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin).`,
           `Moisturizer — La Roche-Posay Toleriane Double Repair ([shop on Amazon](${LRP_TOLERIANE})) for a ceramide lotion many sensitive and combination faces wear under SPF. Alternate lighter lotion: CeraVe PM ([shop on Amazon](${CERAVE_PM})). Worth-it context for Toleriane: [is La Roche-Posay Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it). If winter cheeks stay tight, dab a richer cream on patches at night rather than rotating cleansers weekly.`,
           `SPF — EltaMD UV Physical Broad-Spectrum SPF 41 ([shop on Amazon](${ELTAMD_PHYSICAL})) when mineral filters are the preference, or CeraVe Hydrating Mineral Sunscreen SPF 30 ([shop on Amazon](${CERAVE_MINERAL})) for a drugstore mineral path. Mineral SPF shopping: [best mineral sunscreen for sensitive skin](/guides/best-mineral-sunscreen-for-sensitive-skin). Patch test along the hairline — eyes are a common sting zone.`,
-          `Treatment — The Ordinary Azelaic Acid Suspension 10% ([shop on Amazon](${TO_AZELAIC})). Azelaic is often better tolerated than aggressive glycolic peels for people chasing the look of redness or uneven texture — still not a free pass. Start slow, moisturize after, and stop if burning worsens. Beginner pacing: [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners). Mid-flare, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin) before adding it.`,
+          `Treatment — The Ordinary Azelaic Acid Suspension 10% ([shop on Amazon](${TO_AZELAIC})). Azelaic is often better tolerated than aggressive glycolic peels for people chasing the appearance of redness or uneven texture — still not a free pass. Start slow, moisturize after, and stop if burning worsens. Beginner pacing: [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners). Mid-flare, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin) before adding it.`,
         ],
       },
       {
@@ -998,9 +998,9 @@ export const bestOf2026Guides: Guide[] = [
   },
   {
     slug: "best-skincare-products-2026-acne-prone-skin",
-    title: "Best skincare products for acne-prone skin (2026 editor's picks)",
+    title: "Best acne-prone products (2026)",
     description:
-      "Editor's 2026 acne-prone shortlist: oil-aware cleansers, leave-on BHA, niacinamide, oil-free moisture, and facial SPF — practical bottles for consistency, not miracle claims.",
+      "Editor's 2026 acne-prone shortlist: oil-aware cleansers, leave-on BHA, niacinamide, oil-free moisture, and facial SPF \u2014 practical bottles for.",
     eyebrow: "Best of 2026",
     intro:
       "Acne-prone skin rewards consistency more than a ten-step shelf: cleanse, one leave-on treatment, light moisture, SPF every morning. This 2026 GlowGuide shortlist is an editor's map of products already wired through our affiliate helpers and acne guides — drugstore-to-mid bottles with clear jobs, not miracle claims or fake awards. Take the [quiz](/quiz), follow the [acne skincare routine](/guides/acne-skincare-routine), or compare gifts in [skincare gifts for acne-prone skin](/guides/skincare-gifts-for-acne-prone-skin).",
@@ -1010,13 +1010,13 @@ export const bestOf2026Guides: Guide[] = [
         heading: "Consistency beats a crowded bathroom",
         paragraphs: [
           "Mild congestion and blackheads often respond to a steady leave-on BHA, oil-aware cleansing, and moisture that does not feel like a pore blanket. Painful cysts, scarring acne, and sudden severe flares are different — those belong with a clinician, not a longer Amazon cart. This page stays honest about that line.",
-          "We favor oil-aware cleansers, leave-on salicylic acid, niacinamide for the look of oil and pores, oil-free moisture, and facial SPF. Heavy balm kits and multi-acid “detox” stacks stayed off the shortlist. Benzoyl peroxide is optional and only if you already understand dryness and fabric bleaching. Check new creams in the [pore-clogging checker](/tools/pore-clogging-checker).",
+          "We favor oil-aware cleansers, leave-on salicylic acid, niacinamide for the appearance of oil and pores, oil-free moisture, and facial SPF. Heavy balm kits and multi-acid “detox” stacks stayed off the shortlist. Benzoyl peroxide is optional and only if you already understand dryness and fabric bleaching. Check new creams in the [pore-clogging checker](/tools/pore-clogging-checker).",
         ],
       },
       {
         heading: "Role map: clear, treat, hydrate, protect",
         paragraphs: [
-          "Acne-prone shopping differs from the dry-skin cream seal and the sensitive mineral-first path. Treatment frequency and oil-free moisture matter more. SPF still belongs every morning — untreated UV makes post-breakout marks linger in the look of the skin for many people.",
+          "Acne-prone shopping differs from the dry-skin cream seal and the sensitive mineral-first path. Treatment frequency and oil-free moisture matter more. SPF still belongs every morning — untreated UV makes post-breakout marks linger in the appearance of the skin for many people.",
         ],
         table: {
           caption:
@@ -1086,7 +1086,7 @@ export const bestOf2026Guides: Guide[] = [
         paragraphs: [
           `Cleanser — CeraVe Foaming Facial Cleanser ([shop on Amazon](${CERAVE_FOAMING})) is the reliable oil-control cleanse with ceramides. Alternate gel: La Roche-Posay Effaclar Purifying Foaming Gel ([shop on Amazon](${LRP_EFFACLAR})). Pick one wash; rotating three cleansers weekly makes irritation hard to trace.`,
           `Treatment — Paula's Choice 2% BHA Liquid Exfoliant ([shop Paula's Choice](${PC_BHA}); [Amazon](${PC_BHA_AMZ})). Leave-on BHA is the congestion workhorse on this page. How-to: [how to use Paula's Choice 2% BHA](/guides/how-to-use-paulas-choice-2-percent-bha). Beginner framing: [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners). If breakouts worsen in a confusing way after a new active, read [purging vs breakout](/guides/purging-vs-breakout).`,
-          `Serum — The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](${TO_NIACINAMIDE})). Useful beside BHA nights for the look of oil and pores; not a stand-alone cystic acne cure. If mornings sting, use it alone without other new actives that day.`,
+          `Serum — The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](${TO_NIACINAMIDE})). Useful beside BHA nights for the appearance of oil and pores; not a stand-alone cystic acne cure. If mornings sting, use it alone without other new actives that day.`,
           `Moisturizer — Paula's Choice CLEAR Oil-Free Moisturizer ([shop Paula's Choice](${PC_CLEAR_MOIST}); [Amazon](${PC_CLEAR_MOIST_AMZ})). Moisture is part of acne care, not a betrayal of it. Detail: [best moisturizer for acne-prone skin](/guides/best-moisturizer-for-acne-prone-skin).`,
           `SPF — EltaMD UV Clear ([shop on Amazon](${ELTAMD}); [Dermstore](${ELTAMD_DERM})). Facial SPF built for acne-adjacent daytime routines. Shopping map: [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin).`,
           `Optional wash — PanOxyl Acne Foaming Wash ([shop on Amazon](${PANOXYL})). Benzoyl peroxide can help stubborn spots when you already tolerate BP, protect fabrics, and moisturize after. It is not a required fourth active for everyone on this list.`,

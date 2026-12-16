@@ -358,7 +358,7 @@ export const conflictRules: ConflictRule[] = [
     b: "niacinamide",
     verdict: "fine",
     reason:
-      "Niacinamide is widely used with retinol and can help support the barrier and calm visible redness while you build tolerance.",
+      "Niacinamide is widely used with retinol and can help support the barrier and calm the appearance of redness while you build tolerance.",
     routineTip:
       "Apply niacinamide first (or use a moisturizer that contains it), then retinol at night. Continue SPF every morning.",
   },
@@ -407,7 +407,7 @@ export const conflictRules: ConflictRule[] = [
     reason:
       "Retinal plus glycolic or lactic acid is a frequent over-exfoliation combo.",
     routineTip:
-      "Pick one exfoliating lane per night. If you love AHAs, drop retinal frequency rather than stacking.",
+      "Pick one exfoliating focus per night. If you love AHAs, drop retinal frequency rather than stacking.",
   },
   {
     a: "tretinoin",

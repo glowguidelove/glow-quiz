@@ -163,7 +163,7 @@ const guidesRaw: Guide[] = [
     slug: "acne-skincare-routine",
     title: "A simple skincare routine for acne-prone skin",
     description:
-      "How to order a cleanser, treatment, moisturizer, and sunscreen when you get breakouts — plus two ready-made routines.",
+      "How to choose a first niacinamide serum: strength, texture, fragrance, and beginner-friendly shoppable options GlowGuide compares fit, texture, and.",
     eyebrow: "Acne",
     intro:
       "Breakouts get worse when a routine strips the skin and then piles on heavy cream to compensate. The useful version is short: one cleanser, one leave-on exfoliant, a light moisturizer, and sunscreen every morning. For leave-on acid shopping, see [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners), and check bottle age in [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last). If a new active brings bumps, read [purging vs breakout](/guides/purging-vs-breakout). For leftover dents versus flat marks, see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks).",
@@ -394,7 +394,7 @@ const guidesRaw: Guide[] = [
     slug: "sensitive-skin-routine",
     title: "A skincare routine for skin that reacts easily",
     description:
-      "A short GlowGuide routine for redness and stingy products — mineral sunscreen, one calming step, patch testing, and an AM/PM table.",
+      "How to choose a face cream for dry skin: ceramides, textures, what to avoid, and shoppable drugstore options GlowGuide compares fit, texture, and.",
     eyebrow: "Sensitive skin",
     intro:
       "Reactive skin on GlowGuide does better with fewer products, not a longer list of soothing serums stacked on top of each other. Fragrance, essential oils, menthol tingles, and strong acids are the usual triggers. Start with a cleanser that does not foam hard, a simple moisturizer, and a mineral sunscreen you will actually wear. For a full no-perfume shelf map, see the [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). For wash shopping, see [best gentle cleanser for sensitive skin](/guides/best-gentle-cleanser-for-sensitive-skin). Mid-flare, pause actives and follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin) before you shop again. This page is general routine education — not a rosacea or allergy diagnosis.",
@@ -526,7 +526,7 @@ const guidesRaw: Guide[] = [
     slug: "dark-spots-routine",
     title: "A skincare routine for dark spots",
     description:
-      "Why sunscreen does more for dark spots than another brightening serum — GlowGuide AM/PM plan, pigment ingredient forks, and realistic timelines.",
+      "How to pick a fragrance-free moisturizer when redness-prone or rosacea-prone skin is the concern: textures, ceramides, what to avoid, and shoppable.",
     eyebrow: "Dark spots",
     intro:
       "Dark spots fade slowly on GlowGuide timelines, and they come back if the skin keeps getting UV. A brightening serum without daily sunscreen is how people spend a year seeing no change. The useful routine is sunscreen every morning, one pigment-focused serum, and patience measured in weeks — not a five-acid shelf. Stubborn mask-like patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home). Pits are not the same as flat color marks — see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks). For leftover acne color specifically, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
@@ -654,7 +654,7 @@ const guidesRaw: Guide[] = [
     slug: "oily-skin-routine",
     title: "A skincare routine for oily skin",
     description:
-      "How to cut midday shine without stripping your face — GlowGuide AM/PM plan with niacinamide, light moisturizer, optional BHA, and wearable SPF.",
+      "Whether and how to layer azelaic acid and vitamin C, AM/PM split versus the same routine, and beginner product picks Take the free GlowGuide quiz when.",
     eyebrow: "Oily skin",
     intro:
       "Oily skin is not dirty skin, and washing it harder usually makes the shine worse by afternoon. The GlowGuide routine that helps is light at every step: a cleanser that does not squeak, something that tells oil glands to calm down, a gel moisturizer, and a sunscreen that is not a heavy cream. Match finish with the [sunscreen finder](/tools/sunscreen-finder), and keep leave-on acids current via [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last). For moisturizer shopping alone, see the [best lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin). For zone habits, see [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone). For serum focus, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores).",
@@ -1034,7 +1034,7 @@ const guidesRaw: Guide[] = [
     slug: "niacinamide-routine",
     title: "A simple niacinamide skincare routine",
     description:
-      "Where niacinamide fits for pores, oil, and uneven tone — GlowGuide AM/PM plan, strength tips, and what to pair it with.",
+      "Why retinol causes peeling, how to tell dryness from damage, how to repair, and when to stop or see a dermatologist Patch-test new actives and keep.",
     eyebrow: "Niacinamide",
     intro:
       "Niacinamide is the serum people add when they want smaller-looking pores, less shine, or a more even tone without jumping straight to a retinoid. On GlowGuide it is usually used morning and night, on clean skin, under moisturizer. For oily pore goals specifically, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores). For a beginner serum shortlist, see [best niacinamide serum for beginners](/guides/best-niacinamide-serum-for-beginners). For dullness forks, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin). Wondering about retinoids too? See [can you use niacinamide with retinol](/guides/can-you-use-niacinamide-with-retinol).",
@@ -1171,7 +1171,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "What is worth the shelf space",
         paragraphs: [
-          "Daily broad-spectrum SPF prevents new UV damage while you try to soften the look of existing lines. A paced retinoid supports collagen-related changes over months — not weekend transformations. Moisturizer keeps both wearable. Everything else is optional seasoning.",
+          "Daily broad-spectrum SPF prevents new UV damage while you try to soften visible existing lines. A paced retinoid supports collagen-related changes over months — not weekend transformations. Moisturizer keeps both wearable. Everything else is optional seasoning.",
           "Eye creams are optional. The retinoid, used carefully and kept off the eyelids, often does more than a tiny jar of the same moisturizer with a different label. See a dermatologist for anything that is a changing spot rather than a line. Age-band habits: [skincare routine in your 40s](/guides/skincare-routine-in-your-40s) and [skincare routine in your 50s](/guides/skincare-routine-in-your-50s).",
         ],
       },
@@ -1383,7 +1383,7 @@ const guidesRaw: Guide[] = [
     slug: "skin-barrier-repair-routine",
     title: "Skin barrier repair routine",
     description:
-      "How to fix a damaged skin barrier: the routine that rebuilds it, the ingredients that help, and how long it takes.",
+      "How to fix a damaged skin barrier: the routine that rebuilds it, the ingredients that help, and how long it takes Patch-test new actives and keep daily.",
     eyebrow: "Barrier repair",
     intro:
       "A damaged barrier shows up as tight skin, stinging products, redness that does not fade, and sudden sensitivity to things that used to work. The fix is not a new serum. It is pulling back to basics: a gentle cleanser, a ceramide-rich moisturizer, and a few weeks of no strong actives. For an acute flare week, follow [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin). In cold weather specifically, see [winter skin barrier repair](/guides/winter-skin-barrier-repair). This guide walks through the routine that lets your skin rebuild itself. If you are starting from scratch, our quiz can match the rest of your steps. If retinol caused the flare, read [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
@@ -1487,7 +1487,7 @@ const guidesRaw: Guide[] = [
     slug: "best-moisturizer-for-acne-prone-skin",
     title: "Best moisturizer for acne-prone skin",
     description:
-      "How to pick a face moisturizer that hydrates without clogging pores, and what to look for in the ingredient list.",
+      "How to pick a face moisturizer that hydrates without clogging pores, and what to look for in the ingredient list Affiliate links may earn a commission;",
     eyebrow: "Moisturizer",
     intro:
       "Skipping moisturizer does not make acne-prone skin less oily. It just leaves the barrier weak, which then tells your oil glands to produce more sebum to compensate. The right moisturizer for breakout-prone skin is light, oil-free, and pairs with your treatment actives instead of fighting them. This guide covers what to look for and which products work. If you are building a full acne routine, our quiz can match the rest of your steps.",
@@ -1584,7 +1584,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "What it does",
         paragraphs: [
-          "Azelaic acid is used in three common ways in cosmetic routines. First, it is a mild exfoliant that can help with the look of clogged pores and rough texture. Second, it may help calm the look of redness on reactive skin. Third, it is often chosen for the look of dark spots and uneven tone. It is not a medical treatment for rosacea or other disease diagnoses — see a clinician for those concerns.",
+          "Azelaic acid is used in three common ways in cosmetic routines. First, it is a mild exfoliant that can help with the appearance of clogged pores and rough texture. Second, it may help calm the appearance of redness on reactive skin. Third, it is often chosen for the appearance of dark spots and uneven tone. It is not a medical treatment for rosacea or other disease diagnoses — see a clinician for those concerns.",
           "The strength you will find in over-the-counter products is 10%. Prescription azelaic acid is 15% or 20%, but those need a dermatologist. For most people starting out, 10% is enough to see results without irritation.",
           "It is slower than stronger actives, but it is also less likely to wreck your barrier. That makes it the right choice if you have tried salicylic acid or retinoids and had too much flaking or stinging.",
         ],
@@ -1673,7 +1673,7 @@ const guidesRaw: Guide[] = [
     slug: "how-to-get-rid-of-closed-comedones",
     title: "How to get rid of closed comedones",
     description:
-      "What closed comedones are, why regular cleansing does not clear them, and the routine that actually works: salicylic acid, patience, and a light moisturizer.",
+      "What closed comedones are, why regular cleansing does not clear them, and the routine that actually works: salicylic acid, patience, and a light.",
     eyebrow: "Closed comedones",
     intro:
       "Closed comedones are the small, flesh-colored bumps that do not hurt, do not come to a head, and do not go away with regular cleansing. They are clogged pores with a layer of skin over them, which is why scrubbing harder does not help. The fix is a leave-on exfoliant, a light moisturizer, and a few weeks of consistency. This guide covers what works. If you are building a full routine, our quiz can match the rest of your steps.",
@@ -1881,7 +1881,7 @@ const guidesRaw: Guide[] = [
     slug: "dehydrated-oily-skin-routine",
     title: "Skincare routine for dehydrated oily skin",
     description:
-      "How to fix skin that is oily and tight at the same time: the right cleanser, hydration without heaviness, and what to avoid.",
+      "Vitamin C vs niacinamide for visible dull skin: quick verdict, textures, who should pick which, and honest FAQ Patch-test new actives and keep daily.",
     eyebrow: "Dehydrated oily",
     intro:
       "Dehydrated oily skin is oily on the surface but tight and uncomfortable underneath. It happens when your skin is producing oil to compensate for a lack of water. The fix is not stronger cleansers or skipping moisturizer. It is gentle hydration that rebuilds your barrier without a heavy cream — start with a [lightweight moisturizer for oily skin](/guides/best-lightweight-moisturizer-for-oily-skin).dding more oil. This guide covers what works. If you are building a full routine, our quiz can match the rest of your steps.",
@@ -1970,7 +1970,7 @@ const guidesRaw: Guide[] = [
     slug: "fungal-acne-safe-routine",
     title: "Fungal acne safe routine",
     description:
-      "What a fungal acne safe routine looks like, which ingredients to avoid, and how to build a routine that does not feed yeast. Not a diagnosis or treatment plan.",
+      "What a fungal acne safe routine looks like, which ingredients to avoid, and how to build a routine that does not feed yeast.",
     eyebrow: "Fungal acne",
     intro:
       "Fungal acne is not acne. It is a yeast overgrowth that looks like small, uniform bumps. If your breakouts do not respond to regular acne treatments, they might be fungal. A fungal acne safe routine avoids ingredients that feed yeast and uses products that keep your skin balanced. This guide is not a diagnosis or a treatment plan. If you think you have fungal acne, see a dermatologist for confirmation and prescription treatment. If you are building a routine while you treat it, our quiz can help match your steps.",
@@ -2071,7 +2071,7 @@ const guidesRaw: Guide[] = [
   },
   {
     slug: "benzoyl-peroxide-and-retinol",
-    title: "Can you use benzoyl peroxide and retinol together",
+    title: "Benzoyl peroxide with retinol?",
     description:
       "Whether benzoyl peroxide and retinol can be used in the same routine, how to layer them without irritation, and what to avoid.",
     eyebrow: "Layering actives",
@@ -2269,7 +2269,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Best mineral sunscreens for sensitive skin",
         paragraphs: [
-          "Supergoop Mineral Mattescreen SPF 40 is a mineral matte primer-SPF for faces that want physical filters without a greasy cream finish. Patch test on the jaw if you are redness-prone, and see the [Supergoop-by-skin-type hub](/guides/best-supergoop-sunscreens-by-skin-type) for when Unseen is the wrong lane ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Fsmooth-and-poreless-mattescreen)).",
+          "Supergoop Mineral Mattescreen SPF 40 is a mineral matte primer-SPF for faces that want physical filters without a greasy cream finish. Patch test on the jaw if you are redness-prone, and see the [Supergoop-by-skin-type hub](/guides/best-supergoop-sunscreens-by-skin-type) for when Unseen is the wrong direction ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Fsmooth-and-poreless-mattescreen)).",
           "EltaMD UV Clear Broad-Spectrum SPF 46 is a top pick for sensitive, acne-prone skin. It has 9% zinc oxide, niacinamide, and hyaluronic acid. It is oil-free, fragrance-free, and dries down to a smooth, non-greasy finish. The niacinamide calms redness, which makes it good for rosacea-prone skin. It does leave a slight white cast on very dark skin, but it is minimal compared to most mineral sunscreens ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20); [search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DEltaMD%2520UV%2520Clear)).",
           "CeraVe Hydrating Mineral Sunscreen SPF 30 has zinc oxide and titanium dioxide, plus ceramides and hyaluronic acid. It is fragrance-free, paraben-free, and formulated for sensitive skin. The texture is thicker than EltaMD, so it works better for dry or normal skin than oily skin. It leaves a mild white cast that fades within a few minutes ([shop on Amazon](https://www.amazon.com/dp/B07KL5K96X?tag=glowguidelove-20)).",
           "La Roche-Posay Anthelios Mineral Sunscreen SPF 50 is a lightweight, tinted mineral sunscreen with zinc oxide and titanium dioxide. The tint helps reduce the white cast, which makes it a good option if you have medium or dark skin. It is fragrance-free, paraben-free, and water-resistant for up to 40 minutes. The finish is slightly dewy, so it works for dry or normal skin ([shop on Amazon](https://www.amazon.com/dp/B007U54P36?tag=glowguidelove-20)).",
@@ -2777,7 +2777,7 @@ const guidesRaw: Guide[] = [
           "Cleanser: MISSHA Super Aqua Ultra Hyalron Cleansing Foam is a gentle foaming cleanser with several hyaluronic acid compounds. It is a reasonable starter if you want a K-beauty foam that does not leave skin squeaky. If your skin is very dry or reactive, a cream cleanser may feel better ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cleansing-foam)).",
           "Essence: MISSHA Time Revolution The First Essence 5X is the brand's flagship first treatment essence. It uses a high percentage of fermented yeast filtrate plus niacinamide and ceramides. It suits normal, dry, dull, or aging-leaning skin that wants hydration and a more even look over time. It is not an acne treatment and it will not replace a retinoid ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Ftime-revolution-the-first-essence-5x)).",
           "Moisturizer: MISSHA Super Aqua Ultra Hyalron Cream is a hyaluronic acid cream that pairs with the essence without feeling heavy for normal or combination skin. If your skin is very dry, you may still want a richer cream on top at night ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fsuper-aqua-ultra-hyalron-cream-1)).",
-          "Sunscreen: For daily wear under makeup, MISSHA Glow Weightless Priming Sunscreen SPF50+ is a lightweight Korean SPF that also softens the look of pores ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)). For drier skin, MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is the more moisturizing option ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-dewy-hydrating-sunscreen-spf40-50ml-otc-hydrating-essence-sunscreen-no-white-cast-makeup-friendly)). If you prefer a mineral filter for sensitive or reactive skin, EltaMD UV Clear SPF 46 remains a solid non-K-beauty alternative on Amazon and Dermstore.",
+          "Sunscreen: For daily wear under makeup, MISSHA Glow Weightless Priming Sunscreen SPF50+ is a lightweight Korean SPF that also softens the appearance of pores ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-weightless-priming-sunscreen-spf50-50ml-otc-blurring-primer-sunscreen-pore-smoothing-lightweight-for-oily-skin)). For drier skin, MISSHA Glow Dewy Hydrating Sunscreen SPF40+ is the more moisturizing option ([shop on MISSHA](https://www.awin1.com/cread.php?awinmid=94039&awinaffid=2849591&ued=https%3A%2F%2Fwww.misshaus.com%2Fproducts%2Fmissha-official-glow-dewy-hydrating-sunscreen-spf40-50ml-otc-hydrating-essence-sunscreen-no-white-cast-makeup-friendly)). If you prefer a mineral filter for sensitive or reactive skin, EltaMD UV Clear SPF 46 remains a solid non-K-beauty alternative on Amazon and Dermstore.",
           "Optional treatment: Keep this empty for the first two weeks. After that, add one product for one concern. Niacinamide for oil and pores, a gentle vitamin C for dullness, or a low-strength retinoid at night if aging is the goal. Do not stack acids, retinoids, and brightening ampoules in week one.",
         ],
       },
@@ -3117,7 +3117,7 @@ const guidesRaw: Guide[] = [
     slug: "how-to-layer-niacinamide-and-vitamin-c",
     title: "How to layer niacinamide and vitamin C",
     description:
-      "Whether you can use niacinamide and vitamin C together, what order to try, and when to separate them morning and night.",
+      "Whether you can use niacinamide and vitamin C together, what order to try, and when to separate them morning and night Take the free GlowGuide quiz.",
     eyebrow: "Layering",
     intro:
       "How to layer niacinamide and vitamin C is a common question because both show up in brightening routines. If the goal is simply less dullness, start with [how to fix dull skin](/guides/how-to-fix-dull-skin) before complex stacks. You can often use them in the same week, and many people use them in the same routine, if your skin is calm and the formulas are not both aggressively acidic. This guide covers order options, who should separate them, and product examples. For a personalized short list, take the quiz. For general serum order, see [how to layer serums](/guides/how-to-layer-serums).",
@@ -3222,7 +3222,7 @@ const guidesRaw: Guide[] = [
     slug: "skincare-routine-for-rosacea-prone-skin",
     title: "Skincare routine for rosacea-prone skin",
     description:
-      "A gentle, short routine for redness-prone skin: what to use, what to avoid, and how to add products without guessing.",
+      "A gentle, short routine for redness-prone skin: what to use, what to avoid, and how to add products without guessing Written for everyday shoppers.",
     eyebrow: "Redness-prone",
     intro:
       "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. For moisturizer shopping alone, see the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin). For flare days, see [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin). For a fragrance-free rebuild, see a [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). If you are choosing between azelaic acid and niacinamide as a first active, read azelaic acid vs niacinamide for redness. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
@@ -3337,7 +3337,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "What Dew Drops are actually for",
         paragraphs: [
-          "Glow Recipe Watermelon Glow Niacinamide Dew Drops are a serum-emulsion with 2% niacinamide, hyaluronic acid, and watermelon extract. The brand positions them for glow, hydration, and the look of pores and dullness over time. The niacinamide level is lower than many 10% treatment serums, which can make them feel gentler for beginners.",
+          "Glow Recipe Watermelon Glow Niacinamide Dew Drops are a serum-emulsion with 2% niacinamide, hyaluronic acid, and watermelon extract. The brand positions them for glow, hydration, and the appearance of pores and dullness over time. The niacinamide level is lower than many 10% treatment serums, which can make them feel gentler for beginners.",
           "They can work as a serum under moisturizer, as a glowy primer step, or mixed into foundation. That versatility is useful. It is also how people over-apply. One to two pumps is enough for face use.",
           "The formula includes a small amount of fragrance. If fragrance is a known trigger for you, patch test on the jaw and be ready to choose a fragrance-free niacinamide instead.",
           "Dew Drops are not a sunscreen and not a spot treatment. They are a texture-forward niacinamide serum. Keep expectations honest so you do not add five more glow products when one underperforms.",
@@ -3645,8 +3645,8 @@ const guidesRaw: Guide[] = [
       {
         heading: "Who this winter routine suits",
         paragraphs: [
-          "Suits dry, tight, flaky skin that feels worse from November through March, especially with indoor heat.",
-          "Suits people whose summer gel moisturizer suddenly feels like nothing. Switching texture is enough for many without a full product haul.",
+          "Aimed at dry, tight, flaky skin that feels worse from November through March, especially with indoor heat.",
+          "Aimed at people whose summer gel moisturizer suddenly feels like nothing. Switching texture is enough for many without a full product haul.",
           "Less ideal if your winter problem is only an oily T-zone. Use zone care instead of a heavy cream everywhere.",
           "Not a substitute for medical care when cracking bleeds, rash spreads, or eczema flares need prescriptions.",
           "If you also want anti-aging actives, keep them slow and buffered. Winter is for barrier first, ambition second.",
@@ -3714,7 +3714,7 @@ const guidesRaw: Guide[] = [
     slug: "best-moisturizer-for-combination-skin",
     title: "Best moisturizer for combination skin",
     description:
-      "How to pick one moisturizer when your T-zone is oily and your cheeks are dry, plus gel-cream options that usually work.",
+      "How to pick one moisturizer when your T-zone is oily and your cheeks are dry, plus gel-cream options that usually work GlowGuide compares fit, texture,.",
     eyebrow: "Combination moisturizer",
     intro:
       "The best moisturizer for combination skin is usually one balanced gel-cream used in two amounts, not two unrelated jars. This guide covers what to look for, how to zone application, and honest product directions from brands we can link through Amazon, Glow Recipe, MISSHA, Supergoop, and Dermstore helpers. It complements the broader combination-skin routine guide with a moisturizer-first focus. It is not medical advice. For a full routine match, take the quiz. Water-cream prestige comparisons: [Tatcha Water Cream dupe](/dupes/tatcha-water-cream-dupe). For richer dew on dry cheeks, see [Tatcha Dewy Skin Cream dupe](/dupes/tatcha-dewy-skin-cream-dupe).",
@@ -3866,7 +3866,7 @@ const guidesRaw: Guide[] = [
     slug: "how-to-fade-acne-dark-spots",
     title: "How to fade acne dark spots",
     description:
-      "A patient plan for post-acne marks: daily sunscreen, one brightening ingredient, and what not to scrub away.",
+      "A patient plan for post-acne marks: daily sunscreen, one brightening ingredient, and what not to scrub away GlowGuide keeps claims cosmetic-safe and.",
     eyebrow: "Acne marks",
     intro:
       "How to fade acne dark spots is mostly about sunscreen plus one steady brightening step, not a week of peels. Dark marks after breakouts are common and fade slowly. This guide covers a simple routine, ingredient options we can link, and when to see a clinician. It is more specific than a general dark-spots routine because it focuses on marks left after pimples. It is not a treatment plan for melasma or changing moles. For product matching, take the quiz. If the mark feels like a dent, see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks). For timelines, see [how long does it take for skincare to work](/guides/how-long-does-it-take-for-skincare-to-work).",
@@ -3959,7 +3959,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Ingredient shortlist with honest roles",
         paragraphs: [
-          "Niacinamide: supports barrier and the look of pores and uneven tone. Good everyday partner with sunscreen.",
+          "Niacinamide: supports barrier and the appearance of pores and uneven tone. Good everyday partner with sunscreen.",
           "Alpha arbutin: tone-focused support for dark marks. Patience required.",
           "Azelaic acid: useful when marks and breakouts overlap, if tolerated.",
           "Salicylic acid: prevents new clogged bumps that become new marks. Not a pigment bleach.",
@@ -4190,7 +4190,7 @@ const guidesRaw: Guide[] = [
     slug: "how-to-use-missha-first-essence",
     title: "How to use MISSHA First Essence",
     description:
-      "Where Time Revolution The First Essence 5X fits in a routine, how to apply it, who it suits, and what not to expect.",
+      "Where Time Revolution The First Essence 5X fits in a routine, how to apply it, who it suits, and what not to expect Take the free GlowGuide quiz when.",
     eyebrow: "MISSHA essence",
     intro:
       "How to use MISSHA First Essence is straightforward: cleanse, apply on damp skin, then moisturize and protect. Time Revolution The First Essence 5X is a fermented first-treatment essence, not a ten-step requirement by itself. This guide covers order, pairing, and honest limits for beginners who liked the Korean skincare routine overview and want one verified essence to practice with. Shop only verified MISSHA US URLs through our Awin helper. For a wider routine match, take the quiz.",
@@ -4233,8 +4233,8 @@ const guidesRaw: Guide[] = [
       {
         heading: "Who it suits and who should skip",
         paragraphs: [
-          "Suits normal, dry, dull, or aging-leaning skin that wants a hydrating K-beauty step without a complicated ritual.",
-          "Suits people moving from a three-step routine into a beginner Korean routine without jumping to ten steps.",
+          "Aimed at normal, dry, dull, or aging-leaning skin that wants a hydrating K-beauty step without a complicated ritual.",
+          "Aimed at people moving from a three-step routine into a beginner Korean routine without jumping to ten steps.",
           "Weaker fit if you break out from many fermented products or if your budget only allows sunscreen and moisturizer right now. Prioritize SPF and barrier cream first.",
           "Skip full-face use during an active irritated flare. Patch test on the jaw when skin is calm.",
         ],
@@ -4372,6 +4372,37 @@ const guidesRaw: Guide[] = [
           "Pros for CeraVe: value size, strong occlusive feel for winter dryness, familiar barrier formula, easy to find. Cons: jar packaging on some sizes, can feel too heavy for oily skin, face-and-body size may feel less elegant under makeup.",
           "Pros for La Roche-Posay: face-focused pump or tube formats, faster absorb, niacinamide already in the moisturizer, comfortable under many primers. Cons: higher price per ounce, less cushion for very dry winter cheeks unless you layer, not the cheapest first buy.",
         ],
+        table: {
+          caption: "CeraVe Moisturizing Cream vs La Roche-Posay Toleriane Double Repair.",
+          headers: ["Factor","CeraVe Moisturizing Cream","LRP Toleriane Double Repair"],
+          rows: [
+                    [
+                              "Price tier",
+                              "Budget drugstore tub",
+                              "Mid drugstore face lotion"
+                    ],
+                    [
+                              "Key extras",
+                              "Ceramides + HA",
+                              "Ceramide-3 + niacinamide"
+                    ],
+                    [
+                              "Texture",
+                              "Thick, velvety cream",
+                              "Lighter cream-lotion"
+                    ],
+                    [
+                              "Best when",
+                              "Very dry / rich seal needed",
+                              "Faster absorb under makeup"
+                    ],
+                    [
+                              "Skip when",
+                              "Oily T-zone hates richness",
+                              "Cheeks need heavy cushion"
+                    ]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -4497,6 +4528,37 @@ const guidesRaw: Guide[] = [
           "Pros for Paula's Choice: familiar routine fit, easy to spread evenly, pairs cleanly with gel moisturizers, Dermstore search backup via Rakuten when you want retailer options. Cons: higher price, easy to overuse if you treat it like a daily toner from night one.",
           "Pros for The Ordinary: lower cost to try 2% BHA, compact bottle for travel, Amazon convenience. Cons: texture surprise for people expecting a watery BHA, packaging and feel are less toner-like, still requires the same sun care and patience rules.",
         ],
+        table: {
+          caption: "Paula's Choice 2% BHA vs The Ordinary Salicylic Acid 2% Anhydrous.",
+          headers: ["Factor","Paula's Choice 2% BHA","The Ordinary SA 2% Anhydrous"],
+          rows: [
+                    [
+                              "Price tier",
+                              "Mid-range brand site",
+                              "Budget Amazon pick"
+                    ],
+                    [
+                              "Base",
+                              "Watery liquid exfoliant",
+                              "Anhydrous (oil-like) solution"
+                    ],
+                    [
+                              "Feel",
+                              "Thin, easy to pat",
+                              "Slicker until it settles"
+                    ],
+                    [
+                              "Best when",
+                              "You want classic BHA liquid",
+                              "Budget + oil-serum texture OK"
+                    ],
+                    [
+                              "Skip when",
+                              "Price is the blocker",
+                              "You need a watery toner feel"
+                    ]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -4517,7 +4579,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What this won't do",
         paragraphs: [
           "Neither product is a cure for hormonal cystic acne. They help with congestion for many people. Scarring, pain, or sudden widespread breakouts deserve clinician care.",
           "We have not run a lab study crowning one bottle the winner. Texture preference and irritation response matter more than marketing rankings.",
@@ -4622,6 +4684,16 @@ const guidesRaw: Guide[] = [
           "Pros for Anthelios: easier price entry on Amazon, hydrating lotion story, familiar Anthelios branding for daily face use. Cons: less primer-like for makeup lovers who specifically want Unseen's grip, still a chemical-filter path that needs a patch test if you are reactive.",
           "Shopping path: Unseen through Supergoop Rakuten links and Dermstore search. Anthelios UV Hydra through Amazon. Keep receipts and check expiration dates on sunscreen either way.",
         ],
+        table: {
+          caption: "Supergoop Unseen SPF 50 vs La Roche-Posay Anthelios UV Hydra SPF 50.",
+          headers: ["Factor", "Supergoop Unseen", "LRP Anthelios UV Hydra"],
+          rows: [
+            ["Finish", "Primer-like, invisible grip", "Hydrating lotion"],
+            ["Price tier", "Prestige / specialty", "Easier drugstore entry"],
+            ["Best when", "Makeup underlayer priority", "Comfort lotion SPF on a budget"],
+            ["Skip when", "Silicone feel bothers you", "You specifically want Unseen grip"]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -4643,7 +4715,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Keep expectations realistic",
         paragraphs: [
           "We are not claiming one SPF filters UV better based on a private lab test. Label SPF and broad-spectrum claims are the starting point; daily use is what matters.",
           "Fragrance-free preference still requires reading the carton you buy, because Anthelios has multiple formulas. This comparison focuses on UV Hydra versus Unseen.",
@@ -4671,7 +4743,7 @@ const guidesRaw: Guide[] = [
         heading: "When to pick a different SPF family",
         paragraphs: [
           "Stinging, rash, or eye watering with chemical filters is a signal to trial mineral SPF, not to alternate Unseen and Anthelios every morning.",
-          "If you want a K-beauty finish lane, compare separately with the best Korean sunscreen for daily wear guide rather than forcing this US-drugstore-versus-prestige pair.",
+          "If you want a K-beauty finish direction, compare separately with the best Korean sunscreen for daily wear guide rather than forcing this US-drugstore-versus-prestige pair.",
           "Kids' formulas and medical photosensitivity are outside this adult face-SPF comparison.",
         ],
       },
@@ -4693,7 +4765,7 @@ const guidesRaw: Guide[] = [
           "Can I use Anthelios body lotion on my face? Face formulas are usually more elegant. Stick to a face SPF when possible.",
           "What if both pill under makeup? Simplify the layers under SPF before blaming only the sunscreen.",
           "Mineral alternative? See best mineral sunscreen for sensitive skin if chemical filters sting.",
-          "Korean SPF instead? The best Korean sunscreen for daily wear guide covers that lane separately.",
+          "Korean SPF instead? The best Korean sunscreen for daily wear guide covers that direction separately.",
           "Does this replace shade and hats? No. Sunscreen is one layer of sun behavior.",
           "Can I wear Unseen only on my T-zone and Anthelios on cheeks? Zone mixing is fine if both agree with you, but most people should master one full-face SPF first.",
           "Does higher prestige mean higher SPF? No. Both options discussed here are labeled SPF 50. Wear amount and reapplication dominate real-world protection habits.",
@@ -4725,7 +4797,7 @@ const guidesRaw: Guide[] = [
     slug: "glow-recipe-dew-drops-vs-ordinary-niacinamide",
     title: "Glow Recipe Dew Drops vs Ordinary niacinamide",
     description:
-      "Glow Recipe Watermelon Glow Niacinamide Dew Drops vs The Ordinary Niacinamide 10% + Zinc 1%: strength, finish, fragrance, price, and who should choose which.",
+      "Glow Recipe Watermelon Glow Niacinamide Dew Drops vs The Ordinary Niacinamide 10% + Zinc 1%: strength, finish, fragrance, price, and who should choose.",
     eyebrow: "Comparison",
     intro:
       "Glow Recipe Dew Drops vs Ordinary niacinamide is a glow-serum versus treatment-serum choice. Watermelon Glow Niacinamide Dew Drops use a lower niacinamide percentage with a dewy emulsion finish on Glow Recipe via our Awin helper ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)). The Ordinary Niacinamide 10% + Zinc 1% is the budget Amazon staple ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). This page compares fit, not miracle claims. It is not medical advice. For a full match, take the quiz. For more budget options beyond Ordinary, see [Glow Recipe Dew Drops dupe](/dupes/glow-recipe-dew-drops-dupe).",
@@ -4734,7 +4806,7 @@ const guidesRaw: Guide[] = [
         heading: "Quick verdict",
         paragraphs: [
           "Pick Dew Drops if you want a glowy, makeup-friendly emulsion, a gentler-feeling niacinamide level, and you accept a lightly fragranced formula after a patch test.",
-          "Pick The Ordinary Niacinamide 10% + Zinc 1% if you want a higher-strength, fragrance-free budget serum focused on oil and the look of pores, and you are willing. For oily-skin scheduling around either bottle, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores) to start slow if 10% itches.",
+          "Pick The Ordinary Niacinamide 10% + Zinc 1% if you want a higher-strength, fragrance-free budget serum focused on oil and the appearance of pores, and you are willing. For oily-skin scheduling around either bottle, see [niacinamide for oily skin and pores](/guides/niacinamide-for-oily-skin-and-pores) to start slow if 10% itches.",
           "Do not layer both as two niacinamide steps every morning. Pick one niacinamide source so you can judge results.",
           "Gift buyers who want a sensorial Glow Recipe experience should lean Dew Drops after a patch test. Practical oil-control shoppers should lean The Ordinary and save the difference for sunscreen you will rebuy.",
         ],
@@ -4750,6 +4822,37 @@ const guidesRaw: Guide[] = [
           "Pros for The Ordinary: price, strength, fragrance-free simplicity, easy to find on Amazon. Cons: 10% can itch, finish is not glamorous, zinc-containing serum is not everyone's favorite under makeup.",
           "Scent and additives: Dew Drops include fragrance and watermelon extract storytelling. The Ordinary formula stays minimal and fragrance-free, which is the safer default for reactive noses and barriers.",
         ],
+        table: {
+          caption: "Glow Recipe Dew Drops vs The Ordinary Niacinamide 10% + Zinc 1%.",
+          headers: ["Factor","Glow Recipe Dew Drops","The Ordinary Niacinamide"],
+          rows: [
+                    [
+                              "Niacinamide level",
+                              "Lower % in emulsion",
+                              "10% with zinc"
+                    ],
+                    [
+                              "Finish",
+                              "Dewy, primer-adjacent",
+                              "Plain watery serum"
+                    ],
+                    [
+                              "Fragrance",
+                              "Scented watermelon story",
+                              "Fragrance-free"
+                    ],
+                    [
+                              "Best when",
+                              "Glow + pleasant texture",
+                              "Budget treatment strength"
+                    ],
+                    [
+                              "Skip when",
+                              "Fragrance bothers you",
+                              "You want a glamorous finish"
+                    ]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -4771,9 +4874,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Limits of this guide",
         paragraphs: [
-          "Niacinamide serums support the look of pores, oil, and tone for many people. They are not prescription pigment treatments.",
+          "Niacinamide serums support the appearance of pores, oil, and tone for many people. They are not prescription pigment treatments.",
           "We are not claiming Dew Drops outperform 10% niacinamide in a controlled trial. They solve different texture and experience preferences.",
           "If itching, hives, or swelling appear, stop and seek care as needed. Patch tests reduce but do not erase risk.",
           "Brand storytelling about watermelon does not replace ingredient lists. Read the carton for fragrance and your known triggers before you commit.",
@@ -4868,7 +4971,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Who this guide is for",
         paragraphs: [
-          "You want brighter-looking skin or help with the look of dullness and uneven tone, and you have never used vitamin C consistently. If you are torn between vitamin C and niacinamide first, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin).",
+          "You want brighter-looking skin or help with the appearance of dullness and uneven tone, and you have never used vitamin C consistently. If you are torn between vitamin C and niacinamide first, see [vitamin C vs niacinamide for dull skin](/guides/vitamin-c-vs-niacinamide-for-dull-skin).",
           "Your barrier is mostly calm. If you are mid barrier repair, wait until sting and flaking settle. See the skin barrier repair routine guide first.",
           "You can commit to morning sunscreen. Vitamin C without SPF is a weak plan for tone goals.",
         ],
@@ -4888,7 +4991,7 @@ const guidesRaw: Guide[] = [
           "Budget stable option: CeraVe Skin Brightening Vitamin C Serum is a verified drugstore Amazon starter when you want cushioned vitamin C with ceramides ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)).",
           "Drugstore cushioned option: CeraVe Skin Renewing Vitamin C Serum pairs vitamin C with ceramides for people who want hydration in the same step ([shop on Amazon](https://www.amazon.com/dp/B07PNCCLD2?tag=glowguidelove-20)).",
           "Mid-range booster once you tolerate vitamin C: Paula's Choice C15 Super Booster via our Paula's Choice CJ helper is a stronger direction, not night-one for most beginners ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fc15-brightening-super-booster%2F808.html); [also on Amazon](https://www.amazon.com/dp/B00EYVSOKY?tag=glowguidelove-20)).",
-          "Glow-forward path: Glow Recipe Guava Vitamin C Dark Spot Serum on glowrecipe.com via our Awin helper suits people who want a modern multi-form vitamin C serum for dullness and the look of dark spots, after a patch test ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)).",
+          "Glow-forward path: Glow Recipe Guava Vitamin C Dark Spot Serum on glowrecipe.com via our Awin helper suits people who want a modern multi-form vitamin C serum for dullness and the appearance of dark spots, after a patch test ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)).",
           "Pick one bottle. Do not debut vitamin C, a new acid, and a new retinoid in the same week.",
         ],
       },
@@ -4928,9 +5031,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What we won't claim",
         paragraphs: [
-          "Vitamin C serums support the look of brightness and tone for many people. They are not prescription pigment treatments.",
+          "Vitamin C serums support visible brightness and tone for many people. They are not prescription pigment treatments.",
           "We are not claiming one serum outperformed another in a private lab test. Choose by tolerance, packaging, and whether you will use sunscreen.",
           "Melasma, changing moles, or sudden pigment changes need clinical evaluation.",
         ],
@@ -5039,7 +5142,7 @@ const guidesRaw: Guide[] = [
         heading: "What actually earns a spot in your 30s",
         paragraphs: [
           "Sunscreen every morning is the non-negotiable. UV is the quiet aging accelerator you can influence daily.",
-          "A retinoid at night, introduced slowly, is the usual next lever for the look of texture and fine lines over time. The same slow rules apply if you start later — see [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40) for gentler first bottles.",
+          "A retinoid at night, introduced slowly, is the usual next lever for the appearance of texture and fine lines over time. The same slow rules apply if you start later — see [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40) for gentler first bottles.",
           "Moisturizer keeps the plan wearable. Skipping cream to look more serious is backwards.",
           "Vitamin C in the morning is optional once SPF and moisturizer are consistent. See the best vitamin C serum for beginners guide if you are new.",
         ],
@@ -5102,7 +5205,7 @@ const guidesRaw: Guide[] = [
         heading: "Prevention versus correction language",
         paragraphs: [
           "In your 30s, most of the win is prevention: UV habits, sleep, and not wrecking the barrier with constant peels.",
-          "Correction language online often oversells serums. Keep claims honest: support the look of firmness and texture over months.",
+          "Correction language online often oversells serums. Keep claims honest: support the appearance of firmness and texture over months.",
           "Photo comparisons in identical lighting beat mirror anxiety after one late night.",
           "If you have active acne scarring concerns, treat congestion with a dedicated plan rather than only anti-aging serums.",
         ],
@@ -5208,12 +5311,12 @@ const guidesRaw: Guide[] = [
       "How to start a bakuchiol routine: where it fits at night, how often to use it, what to pair with it, and how it differs from retinol.",
     eyebrow: "Bakuchiol",
     intro:
-      "A bakuchiol skincare routine for beginners is a short night plan built around a plant-derived retinol alternative for people who want the look of smoother texture with a gentler reputation than classic retinol. This guide covers patch testing, schedule, and supportive moisturizer and SPF habits. Compare ingredient families in retinol vs bakuchiol if you are still choosing. It is not medical advice and not a pregnancy-care plan — ask a clinician for personal medical questions. Take the quiz for a full match.",
+      "A bakuchiol skincare routine for beginners is a short night plan built around a plant-derived retinol alternative for people who want visible smoother texture with a gentler reputation than classic retinol. This guide covers patch testing, schedule, and supportive moisturizer and SPF habits. Compare ingredient families in retinol vs bakuchiol if you are still choosing. It is not medical advice and not a pregnancy-care plan — ask a clinician for personal medical questions. Take the quiz for a full match.",
     sections: [
       {
         heading: "What bakuchiol is doing in a routine",
         paragraphs: [
-          "Bakuchiol is used in serums as a retinol alternative aimed at the look of fine lines and uneven texture over time.",
+          "Bakuchiol is used in serums as a retinol alternative aimed at the appearance of fine lines and uneven texture over time.",
           "It is not identical to retinol. Some people tolerate it better; others still get irritation from the full formula, fragrance, or oils in a given bottle.",
           "Sunscreen remains essential. Night serums do not replace morning UV habits.",
         ],
@@ -5334,7 +5437,7 @@ const guidesRaw: Guide[] = [
         paragraphs: [
           "The retinol refugee: barrier repaired, wants a gentler night serum — bakuchiol fits the experiment.",
           "The minimalist: cleanser, bakuchiol, moisturizer, SPF — enough.",
-          "The curious comparer: read retinol vs bakuchiol first, then pick one lane for a month.",
+          "The curious comparer: read retinol vs bakuchiol first, then pick one direction for a month.",
           "The reactive flusher: maybe neither yet — use the redness and sensitive guides first.",
           "Whatever persona you match, give the plan a quiet month before you rewrite it from a new reel.",
           "Keep the free Glow Reset PDF in mind if you need a calm week before night serums.",
@@ -5352,7 +5455,7 @@ const guidesRaw: Guide[] = [
           "Can I use bakuchiol every night from week one? Better not. Earn the schedule.",
           "Does bakuchiol make you sun sensitive like retinoids are said to? Daily SPF is still required either way.",
           "Can I mix bakuchiol into moisturizer? Yes as a buffer method if full strength feels rich.",
-          "What if I congest on Herbivore specifically? Stop and try a different bakuchiol formula or a different active lane.",
+          "What if I congest on Herbivore specifically? Stop and try a different bakuchiol formula or a different active direction.",
         ],
       },
     ],
@@ -5387,8 +5490,8 @@ const guidesRaw: Guide[] = [
       {
         heading: "Quick verdict",
         paragraphs: [
-          "Pick azelaic acid if uneven texture, breakouts, and the look of redness share the stage and you can tolerate a thicker suspension texture. Brand shopping next: [Paula's Choice vs The Ordinary azelaic acid](/guides/paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid).",
-          "Pick niacinamide if you want a thinner serum aimed at the look of oil, pores, and barrier support with a usually simpler watery feel — starting slow if 10% itch. For a plant-soothing fork instead, see [centella vs niacinamide for redness](/guides/centella-vs-niacinamide-for-redness)es.",
+          "Pick azelaic acid if uneven texture, breakouts, and the appearance of redness share the stage and you can tolerate a thicker suspension texture. Brand shopping next: [Paula's Choice vs The Ordinary azelaic acid](/guides/paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid).",
+          "Pick niacinamide if you want a thinner serum aimed at visible oil, pores, and barrier support with a usually simpler watery feel — starting slow if 10% itch. For a plant-soothing fork instead, see [centella vs niacinamide for redness](/guides/centella-vs-niacinamide-for-redness)es.",
           "If skin is actively burning, stop actives and repair with cleanser, moisturizer, and mineral-leaning SPF habits first.",
           "When in doubt, choose the texture you will apply correctly rather than the ingredient with louder marketing.",
           "Your moisturizer and SPF quality will influence comfort as much as the active bottle.",
@@ -5404,6 +5507,32 @@ const guidesRaw: Guide[] = [
           "Pros for azelaic: multi-concern reputation for breakouts and tone; fits the azelaic acid routine for beginners path. Cons: texture friction, possible tingling, slower cosmetic elegance under makeup.",
           "Pros for niacinamide: easy layering, oil-control angle, pairs with many moisturizers. Cons: 10% can itch; zinc formula is not everyone's favorite finish.",
         ],
+        table: {
+          caption: "Azelaic acid vs niacinamide when redness is part of the picture.",
+          headers: ["Factor","Azelaic acid","Niacinamide"],
+          rows: [
+                    [
+                              "Typical role",
+                              "Texture + tone + calm look",
+                              "Oil look, pores, barrier support"
+                    ],
+                    [
+                              "Texture",
+                              "Often thicker suspension",
+                              "Usually thin watery serum"
+                    ],
+                    [
+                              "Best when",
+                              "Uneven texture + redness share stage",
+                              "You want a simple watery step"
+                    ],
+                    [
+                              "Skip when",
+                              "Thick textures irritate you",
+                              "10% strength itches you"
+                    ]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -5424,7 +5553,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Straight talk on limits",
         paragraphs: [
           "We do not claim either ingredient cures rosacea or medical facial redness.",
           "Painful, eye-involving, or worsening redness needs a clinician.",
@@ -5470,8 +5599,8 @@ const guidesRaw: Guide[] = [
         heading: "Myths to ignore",
         paragraphs: [
           "Myth: niacinamide always calms everyone. Some people flush from it.",
-          "Myth: azelaic is only for acne. People also use it for the look of uneven tone and redness, with variable comfort.",
-          "Myth: higher frequency always means faster calm. Overuse can worsen the look of redness.",
+          "Myth: azelaic is only for acne. People also use it for the appearance of uneven tone and redness, with variable comfort.",
+          "Myth: higher frequency always means faster calm. Overuse can worsen the appearance of redness.",
           "Myth: you need both bottles to be thorough. One well-tolerated active is thorough enough.",
         ],
       },
@@ -5505,7 +5634,7 @@ const guidesRaw: Guide[] = [
           "Niacinamide routine for pore and oil context.",
           "Dew Drops vs Ordinary niacinamide if you want a glow emulsion instead of 10%.",
           "Rosacea-prone routine for a conservative base.",
-          "Quiz for personalized product lists after you know your active lane.",
+          "Quiz for personalized product lists after you know your active direction.",
           "Patch testing remains the cheapest insurance before either active.",
           "If you flush from temperature more than from products, lifestyle triggers deserve as much attention as serum choice.",
           "A bland diet experiment is optional folklore — prioritize skincare triggers you can document.",
@@ -5553,12 +5682,12 @@ const guidesRaw: Guide[] = [
       "Retinol vs bakuchiol: quick verdict, comparison table on strength reputation, irritation risk, price tier, and who should pick which.",
     eyebrow: "Comparison",
     intro:
-      "Retinol vs bakuchiol is the classic retinoid-versus-plant-alternative decision for people chasing the look of smoother texture. This page compares beginner retinol habits with bakuchiol serums such as Herbivore Bakuchiol on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20)). It links to the retinol beginners guide and the bakuchiol beginners routine. It is not medical advice and not personalized pregnancy guidance. Take the quiz for a full routine.",
+      "Retinol vs bakuchiol is the classic retinoid-versus-plant-alternative decision for people chasing visible smoother texture. This page compares beginner retinol habits with bakuchiol serums such as Herbivore Bakuchiol on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20)). It links to the retinol beginners guide and the bakuchiol beginners routine. It is not medical advice and not personalized pregnancy guidance. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
         paragraphs: [
-          "Pick retinol if you want the most discussed night active for the look of aging and texture and you can go slow with moisturizer and SPF. For a drugstore-versus-clinical retinol fork later, see [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol).",
+          "Pick retinol if you want the most discussed night active for visible aging and texture and you can go slow with moisturizer and SPF. For a drugstore-versus-clinical retinol fork later, see [CeraVe Resurfacing retinol vs Paula's Choice 1% retinol](/guides/cerave-resurfacing-retinol-vs-paulas-choice-1-retinol).",
           "Pick bakuchiol if you want a retinol-alternative night serum with a gentler reputation and you accept that formulas vary widely by brand.",
           "Pick neither yet if your barrier is raw — repair first.",
         ],
@@ -5573,6 +5702,16 @@ const guidesRaw: Guide[] = [
           "Pros for retinol: deep routine literature online, clear beginner pathways, easy to pair with the anti-aging in your 30s guide. Cons: irritation and purge-adjacent stories when people rush.",
           "Pros for bakuchiol: often easier cosmetic comfort for some users; good fork when retinol failed from dryness. Cons: less standardized percentages across brands; some formulas include fragrance or oils.",
         ],
+        table: {
+          caption: "Retinol vs bakuchiol for texture-focused night routines.",
+          headers: ["Factor", "Retinol", "Bakuchiol"],
+          rows: [
+            ["Reputation", "Most discussed night active", "Plant-derived alternative"],
+            ["Irritation risk", "Higher if rushed", "Often gentler reputation"],
+            ["Best when", "You can go slow with SPF", "Retinol repeatedly fails comfort"],
+            ["Shared rule", "Moisturizer + morning SPF", "Moisturizer + morning SPF"]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -5593,17 +5732,17 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Where honesty matters",
         paragraphs: [
           "We are not publishing a private clinical trial winner.",
           "Pregnancy, breastfeeding, and prescription retinoids require clinician guidance beyond this page.",
-          "Results language stays about the look of skin over time, not disease treatment.",
+          "Results language stays about visible skin over time, not disease treatment.",
         ],
       },
       {
         heading: "Sample decision week",
         paragraphs: [
-          "Day 1: choose one lane after reading both beginner guides.",
+          "Day 1: choose one direction after reading both beginner guides.",
           "Days 2 to 7: patch test and two applications max.",
           "End of week: keep, buffer more, or stop — do not add the other ingredient yet.",
         ],
@@ -5620,7 +5759,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Goal matching",
         paragraphs: [
-          "Texture and the look of fine lines: either can be a cosmetic experiment with sunscreen required.",
+          "Texture and the appearance of fine lines: either can be a cosmetic experiment with sunscreen required.",
           "Acne: retinol is more commonly discussed in breakout routines; bakuchiol is less of a classic acne hero. Use acne-specific guides when breakouts dominate.",
           "Dark spots: pair either with morning SPF and consider vitamin C separately.",
           "Dullness: consistency and exfoliation habits matter; do not expect a night serum to replace sleep.",
@@ -5629,8 +5768,8 @@ const guidesRaw: Guide[] = [
       {
         heading: "Routine examples",
         paragraphs: [
-          "Retinol lane: cleanse, retinol two nights weekly, moisturizer; morning SPF; optional vitamin C after week two.",
-          "Bakuchiol lane: same skeleton with bakuchiol serum and the beginner bakuchiol guide schedule.",
+          "Retinol direction: cleanse, retinol two nights weekly, moisturizer; morning SPF; optional vitamin C after week two.",
+          "Bakuchiol direction: same skeleton with bakuchiol serum and the beginner bakuchiol guide schedule.",
           "Shared rule: no new AHA peel on the same night.",
           "Shared rule: photograph monthly, not daily.",
         ],
@@ -5743,6 +5882,27 @@ const guidesRaw: Guide[] = [
           "Pros for CeraVe: ceramide story, clear dry-versus-oily SKUs, easy Amazon availability. Cons: some people dislike the feel of one CeraVe surfactant system and do better on Cetaphil.",
           "Pros for Cetaphil: familiar gentle profile, flexible rinse or wipe method, widely recommended in basic sensitive routines. Cons: less of a ceramide marketing story; oily users may want a stronger rinse feel from a foam.",
         ],
+        table: {
+          caption: "CeraVe cleansers vs Cetaphil Gentle Skin Cleanser.",
+          headers: ["Factor","CeraVe (hydrating/foaming)","Cetaphil Gentle"],
+          rows: [
+                    [
+                              "Range",
+                              "Hydrating and foaming options",
+                              "One classic milky wash"
+                    ],
+                    [
+                              "Best when",
+                              "You want ceramides in the cleanse",
+                              "You want the simplest gentle wash"
+                    ],
+                    [
+                              "Skip when",
+                              "Foam strips you",
+                              "You need a foaming oily-skin cleanse"
+                    ]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -5960,7 +6120,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Realistic boundaries",
         paragraphs: [
           "Sunscreen reduces UV-driven darkening; it does not erase deep pigment overnight.",
           "We are not ranking filters with a private lab score. Wearability wins.",
@@ -6032,7 +6192,7 @@ const guidesRaw: Guide[] = [
           "Is SPF 100 necessary? Not for most daily indoor-outdoor routines. Consistent SPF 30 to 50 used well beats unused SPF 100.",
           "Can I use Unseen with vitamin C? Often yes after each is tolerated alone. Wait between layers if you pill.",
           "Does mineral SPF work for dark spots too? Yes if you apply enough. Cast preference is personal.",
-          "What about Korean SPF? MISSHA and the Korean sunscreen guide cover that lane.",
+          "What about Korean SPF? MISSHA and the Korean sunscreen guide cover that direction.",
           "Quiz? Yes — match moisturizer and treatments around the SPF you will wear.",
           "Medical advice? No.",
         ],
@@ -6067,10 +6227,10 @@ const guidesRaw: Guide[] = [
     slug: "tranexamic-acid-vs-alpha-arbutin",
     title: "Tranexamic acid vs alpha arbutin",
     description:
-      "Tranexamic acid vs alpha arbutin for the look of dark spots: quick verdict, comparison table, who should pick which, and honest FAQ.",
+      "Tranexamic acid vs alpha arbutin for the appearance of dark spots: quick verdict, comparison table, who should pick which, and honest FAQ.",
     eyebrow: "Comparison",
     intro:
-      "Tranexamic acid vs alpha arbutin is a common dark-spot serum fork. This page compares Good Molecules Discoloration Correcting Serum (tranexamic acid derivative plus niacinamide) on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20)) with The Ordinary Alpha Arbutin 2% + HA on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). Glow Recipe Guava Vitamin C Dark Spot Serum via Awin is noted as another tranexamic-containing option ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)). This is shopping guidance for the look of uneven tone, not a melasma cure. Take the quiz for a full routine.",
+      "Tranexamic acid vs alpha arbutin is a common dark-spot serum fork. This page compares Good Molecules Discoloration Correcting Serum (tranexamic acid derivative plus niacinamide) on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20)) with The Ordinary Alpha Arbutin 2% + HA on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). Glow Recipe Guava Vitamin C Dark Spot Serum via Awin is noted as another tranexamic-containing option ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)). This is shopping guidance for the appearance of uneven tone, not a melasma cure. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -6088,9 +6248,19 @@ const guidesRaw: Guide[] = [
           "Key ingredients: Good Molecules uses a tranexamic acid derivative with niacinamide. The Ordinary uses 2% alpha arbutin plus hyaluronic acid. Guava serum combines multiple vitamin C forms with tranexamic acid and other brightening supports.",
           "Skin types: all three can suit many skin types when well tolerated. Reactive skin should patch test and keep the base routine short.",
           "Texture: Ordinary arbutin is thin and watery. Good Molecules is a lightweight serum. Guava is a silky gel-serum with a distinctive finish.",
-          "Pros for tranexamic lane: popular for the look of discoloration and post-acne marks; pairs with the dark spots routine guide mindset. Cons: derivative percentages vary by brand; results are slow and SPF-dependent.",
+          "Pros for tranexamic direction: popular for the appearance of discoloration and post-acne marks; pairs with the dark spots routine guide mindset. Cons: derivative percentages vary by brand; results are slow and SPF-dependent.",
           "Pros for alpha arbutin: focused ingredient story, easy Amazon access, hydrating HA support. Cons: alone it will not outrun daily sun; some people want a multi-ingredient serum instead.",
         ],
+        table: {
+          caption: "Tranexamic acid vs alpha arbutin for uneven tone shopping.",
+          headers: ["Factor", "Tranexamic path", "Alpha arbutin path"],
+          rows: [
+            ["Common pick", "Good Molecules discoloration serum", "The Ordinary Alpha Arbutin 2% + HA"],
+            ["Feel", "Varies by brand base", "Simple watery serum"],
+            ["Best when", "Discoloration / post-mark focus", "Simple dark-spot serum trial"],
+            ["Shared rule", "Daily SPF required", "Daily SPF required"]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -6114,13 +6284,13 @@ const guidesRaw: Guide[] = [
         heading: "Routine partners that matter more than the debate",
         paragraphs: [
           "Best sunscreen for dark spots habits beat serum brand loyalty.",
-          "Azelaic acid can be a separate lane — see Paula's Choice vs Ordinary azelaic if that is your next comparison.",
+          "Azelaic acid can be a separate direction — see Paula's Choice vs Ordinary azelaic if that is your next comparison.",
           "Vitamin C beginners should stabilize SPF before stacking Guava and arbutin together.",
           "Barrier repair first if your face is currently stinging from everything.",
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What results language means here",
         paragraphs: [
           "Neither ingredient is a prescription melasma protocol. See the melasma at-home guide for careful limits and dermatologist cues.",
           "We do not claim a private head-to-head clinical winner.",
@@ -6148,7 +6318,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Ingredient roles in plain language",
         paragraphs: [
-          "Tranexamic acid topicals are popular in discoloration serums aimed at the look of uneven tone and marks.",
+          "Tranexamic acid topicals are popular in discoloration serums aimed at the appearance of uneven tone and marks.",
           "Alpha arbutin is used to support a brighter, more even-looking complexion over time.",
           "Neither replaces sunscreen. UV keeps writing new pigment stories.",
           "Niacinamide in Good Molecules may help oil and barrier comfort for some users while the tranexamic derivative works on tone appearance.",
@@ -6208,7 +6378,7 @@ const guidesRaw: Guide[] = [
         paragraphs: [
           "Can I use tranexamic acid and arbutin together later? Sometimes, on a staggered schedule after each is fine alone.",
           "Is Good Molecules the same as prescription tranexamic? No. Strengths and forms differ; prescriptions belong with clinicians.",
-          "Does arbutin bleach skin? It is used cosmetically for the look of dark spots; follow label use and SPF.",
+          "Does arbutin bleach skin? It is used cosmetically for the appearance of dark spots; follow label use and SPF.",
           "What if I am pregnant? Ask a clinician which topicals are appropriate for you.",
           "Quiz? Yes, after you know which brightener you tolerate.",
           "Medical advice? No.",
@@ -6239,16 +6409,16 @@ const guidesRaw: Guide[] = [
     slug: "how-to-get-rid-of-melasma-at-home",
     title: "How to get rid of melasma at home",
     description:
-      "Careful at-home habits for the look of melasma: daily SPF, gentle brighteners, what not to do, and when to see a dermatologist.",
+      "Careful at-home habits for visible melasma: daily SPF, gentle brighteners, what not to do, and when to see a dermatologist.",
     eyebrow: "Dark spots",
     intro:
-      "How to get rid of melasma at home is a search full of overpromises. Melasma is a pigment pattern that often needs professional care, and over-the-counter products alone may only support the look of tone while sun protection does the real prevention work. This guide covers conservative habits, gentle shoppable brighteners, and clear cues to see a dermatologist. It is not a diagnosis, prescription plan, or guarantee of clearance. Take the quiz for general routine matching after you understand the limits.",
+      "How to get rid of melasma at home is a search full of overpromises. Melasma is a pigment pattern that often needs professional care, and over-the-counter products alone may only support visible tone while sun protection does the real prevention work. This guide covers conservative habits, gentle shoppable brighteners, and clear cues to see a dermatologist. It is not a diagnosis, prescription plan, or guarantee of clearance. Take the quiz for general routine matching after you understand the limits.",
     sections: [
       {
         heading: "Start with honesty, not a miracle serum",
         paragraphs: [
           "Melasma often appears as symmetrical patches on cheeks, forehead, or upper lip and can worsen with sun and heat.",
-          "At-home care can support comfort and the look of uneven tone. It does not replace evaluation when pigment is deep, spreading, or unclear.",
+          "At-home care can support comfort and the appearance of uneven tone. It does not replace evaluation when pigment is deep, spreading, or unclear.",
           "See a dermatologist if patches are new, changing, painful, or not improving with careful SPF — especially before trying strong bleaching products.",
           "Pregnancy-related pigment questions belong with your clinician, not an affiliate article.",
         ],
@@ -6265,9 +6435,9 @@ const guidesRaw: Guide[] = [
       {
         heading: "Gentle OTC supports people try",
         paragraphs: [
-          "Alpha arbutin: The Ordinary Alpha Arbutin 2% + HA on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)) is a simple watery option for the look of dark spots.",
+          "Alpha arbutin: The Ordinary Alpha Arbutin 2% + HA on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)) is a simple watery option for the appearance of dark spots.",
           "Tranexamic-forward serum: Good Molecules Discoloration Correcting Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20)) pairs a tranexamic derivative with niacinamide.",
-          "Azelaic acid: The Ordinary Azelaic Acid Suspension 10% (Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) or Paula's Choice 10% Azelaic Acid Booster via CJ ([also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)) can support the look of uneven tone for some users after patch testing.",
+          "Azelaic acid: The Ordinary Azelaic Acid Suspension 10% (Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) or Paula's Choice 10% Azelaic Acid Booster via CJ ([also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)) can support the appearance of uneven tone for some users after patch testing.",
           "Vitamin C: a stable beginner serum in the morning under SPF — see best vitamin C serum for beginners.",
           "Introduce one active at a time. Aggressive stacking is a common way people irritate pigment-prone skin.",
         ],
@@ -6277,7 +6447,7 @@ const guidesRaw: Guide[] = [
         paragraphs: [
           "Do not scrape, ice-burn, or use unknown internet peels on the face.",
           "Do not use high-strength acids daily because a forum promised fast fading.",
-          "Do not skip moisturizer while chasing brightness; barrier damage can worsen the look of tone.",
+          "Do not skip moisturizer while chasing brightness; barrier damage can worsen visible tone.",
           "Do not treat every brown mark as melasma. Post-acne marks and sun freckles are different patterns — see how to fade acne dark spots when breakouts left the color.",
         ],
       },
@@ -6309,10 +6479,10 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Caveats before you buy",
         paragraphs: [
           "We do not claim OTC products erase melasma.",
-          "Language here stays about the look of pigment and supportive habits.",
+          "Language here stays about the appearance of pigment and supportive habits.",
           "If anything hurts, oozes, or changes oddly, seek care promptly.",
         ],
       },
@@ -6328,7 +6498,7 @@ const guidesRaw: Guide[] = [
         heading: "Makeup and camouflage notes",
         paragraphs: [
           "Color-correcting makeup can help confidence while you work with a clinician. Removal must stay gentle.",
-          "Do not scrub to force pigment off. Friction can worsen the look of marks for some people.",
+          "Do not scrub to force pigment off. Friction can worsen the appearance of marks for some people.",
           "Tinted SPF can combine coverage and sun habits if you like the finish.",
         ],
       },
@@ -6345,7 +6515,7 @@ const guidesRaw: Guide[] = [
         heading: "Language to avoid when shopping",
         paragraphs: [
           "Ignore cure, erase, and bleach promises on social ads.",
-          "Supportive OTC products may help the look of uneven tone for some people; they are not a substitute for diagnosis.",
+          "Supportive OTC products may help the appearance of uneven tone for some people; they are not a substitute for diagnosis.",
           "If a kit ships unlabeled whitening cream from an unknown seller, do not use it.",
         ],
       },
@@ -6369,7 +6539,7 @@ const guidesRaw: Guide[] = [
         heading: "What we are not claiming",
         paragraphs: [
           "This page does not diagnose melasma.",
-          "Home SPF and gentle brighteners may support the look of tone for some people; stubborn or spreading pigment needs a dermatologist.",
+          "Home SPF and gentle brighteners may support visible tone for some people; stubborn or spreading pigment needs a dermatologist.",
           "We do not recommend oral tranexamic acid, hydroquinone stacking, or unlabelled bleaching creams from random marketplaces.",
         ],
       },
@@ -6424,10 +6594,10 @@ const guidesRaw: Guide[] = [
       {
         heading: "Product directions that fit a true beginner",
         paragraphs: [
-          "CeraVe Resurfacing Retinol Serum is a fragrance-free encapsulated retinol with niacinamide and ceramides aimed at the look of texture and post-blemish marks. Shop verified Amazon listings ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)).",
+          "CeraVe Resurfacing Retinol Serum is a fragrance-free encapsulated retinol with niacinamide and ceramides aimed at the appearance of texture and post-blemish marks. Shop verified Amazon listings ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)).",
           "The Ordinary Retinol 0.2% in Squalane is an entry strength in a nourishing base on Amazon ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20)) when that listing is in stock — Amazon stock for this SKU can be intermittent. Refrigerate after opening per brand guidance and use within the advised window. If it is unavailable, stay on CeraVe Resurfacing rather than jumping to 1%.",
           "Paula's Choice CLINICAL 1% Retinol Treatment via our CJ helper is potent ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1-percent-retinol-treatment%2F801.html)). Most true beginners over 40 should graduate to it later — see CeraVe Resurfacing retinol vs Paula's Choice 1% retinol.",
-          "Bakuchiol remains an alternative lane if retinol repeatedly fails; see retinol vs bakuchiol.",
+          "Bakuchiol remains an alternative direction if retinol repeatedly fails; see retinol vs bakuchiol.",
         ],
       },
       {
@@ -6476,9 +6646,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Stay clear-eyed about results",
         paragraphs: [
-          "Retinol supports the look of texture and fine lines over time for many people. It is not a facelift.",
+          "Retinol supports the appearance of texture and fine lines over time for many people. It is not a facelift.",
           "Pregnancy and breastfeeding need clinician guidance on retinoids.",
           "We do not invent clinical trial percentages for these bottles.",
         ],
@@ -6574,12 +6744,12 @@ const guidesRaw: Guide[] = [
   },
   {
     slug: "paulas-choice-azelaic-acid-vs-the-ordinary-azelaic-acid",
-    title: "Paula's Choice azelaic acid vs The Ordinary azelaic acid",
+    title: "Paula's Choice vs Ordinary azelaic",
     description:
       "Paula's Choice 10% Azelaic Acid Booster vs The Ordinary Azelaic Acid Suspension 10%: verdict, table, textures, who should pick which, FAQ.",
     eyebrow: "Comparison",
     intro:
-      "Paula's Choice azelaic acid vs The Ordinary azelaic acid is a mid-range versus budget 10% decision for people targeting the look of uneven tone, bumps, or redness. This page compares Paula's Choice 10% Azelaic Acid Booster via our CJ helper ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html)) with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). Dermstore search can help locate Paula's Choice when you want a retailer cart ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DPaula%2527s%2520Choice)). It is not medical advice. Take the quiz for a full routine.",
+      "Paula's Choice azelaic acid vs The Ordinary azelaic acid is a mid-range versus budget 10% decision for people targeting the appearance of uneven tone, bumps, or redness. This page compares Paula's Choice 10% Azelaic Acid Booster via our CJ helper ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html)) with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). Dermstore search can help locate Paula's Choice when you want a retailer cart ([search Dermstore](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=53945&murl=https%3A%2F%2Fwww.dermstore.com%2Fsearch%3Fq%3DPaula%2527s%2520Choice)). It is not medical advice. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -6599,6 +6769,16 @@ const guidesRaw: Guide[] = [
           "Pros for Paula's Choice: elegant spread, booster flexibility, Dermstore search backup via Rakuten. Cons: higher price; salicylate allergy is a stop for that formula.",
           "Pros for The Ordinary: value, widely stocked on Amazon, simple ingredient story. Cons: texture learning curve; packaging is less luxurious.",
         ],
+        table: {
+          caption: "Paula's Choice 10% Azelaic Booster vs The Ordinary Azelaic 10% Suspension.",
+          headers: ["Factor", "Paula's Choice 10% Azelaic", "The Ordinary Azelaic 10%"],
+          rows: [
+            ["Format", "Booster / treatment texture", "Thick suspension"],
+            ["Price tier", "Mid-range brand path", "Budget Amazon pick"],
+            ["Best when", "You want PC routine fit", "Budget 10% azelaic trial"],
+            ["Skip when", "Budget is tight", "You dislike thick suspensions"]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -6619,7 +6799,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What this won't do",
         paragraphs: [
           "Neither OTC 10% product is the same as prescription 15% or 20% azelaic.",
           "We are not claiming one brand clinically outperformed the other in our lab.",
@@ -6751,7 +6931,7 @@ const guidesRaw: Guide[] = [
   },
   {
     slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol",
-    title: "CeraVe Resurfacing Retinol vs Paula's Choice 1% Retinol",
+    title: "CeraVe vs Paula's Choice retinol",
     description:
       "CeraVe Resurfacing Retinol Serum vs Paula's Choice CLINICAL 1% Retinol Treatment: verdict, strength, texture, who should pick which, FAQ.",
     eyebrow: "Comparison",
@@ -6761,7 +6941,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Quick verdict",
         paragraphs: [
-          "Pick CeraVe Resurfacing Retinol if you are new to retinoids, want ceramides and niacinamide in the same serum, and prefer a budget Amazon path for the look of texture and post-blemish marks.",
+          "Pick CeraVe Resurfacing Retinol if you are new to retinoids, want ceramides and niacinamide in the same serum, and prefer a budget Amazon path for the appearance of texture and post-blemish marks.",
           "Pick Paula's Choice CLINICAL 1% Retinol if you already tolerate lower-strength retinol and want a potent 1% lotion with peptides and vitamin C support — started only a few nights weekly.",
           "If you have never used retinol, start with CeraVe or another low-strength option before 1%.",
         ],
@@ -6776,6 +6956,16 @@ const guidesRaw: Guide[] = [
           "Pros for CeraVe: approachable strength story, barrier-minded supporting ingredients, easy to find. Cons: may feel mild if you already use strong retinoids comfortably.",
           "Pros for Paula's Choice: high retinol percentage with soothing companions, clear CLINICAL positioning. Cons: easier to overdo; higher cost; not ideal as night-one for true beginners.",
         ],
+        table: {
+          caption: "CeraVe Resurfacing Retinol vs Paula's Choice CLINICAL 1% Retinol.",
+          headers: ["Factor", "CeraVe Resurfacing Retinol", "Paula's Choice 1% Retinol"],
+          rows: [
+            ["Strength story", "Drugstore encapsulated beginner", "Clinical 1% treatment"],
+            ["Support extras", "Niacinamide + ceramides", "Treatment-focused formula"],
+            ["Best when", "First retinol bottle", "Ready for stronger PC path"],
+            ["Skip when", "You already tolerate 1%", "You are still barrier-fragile"]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -6796,7 +6986,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Keep expectations realistic",
         paragraphs: [
           "Percentage is not a personality. Comfort and consistency beat label bragging.",
           "We do not publish a private clinical winner between these bottles.",
@@ -6806,7 +6996,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Sample decision month",
         paragraphs: [
-          "Weeks 1 to 2: CeraVe lane or confirm you truly tolerate retinol already.",
+          "Weeks 1 to 2: CeraVe direction or confirm you truly tolerate retinol already.",
           "Weeks 3 to 4: either stay, or only then consider stepping toward 1% with a cautious schedule.",
           "Photograph monthly in the same light.",
           "Keep the 7-Day Glow Reset option via quiz email if you need a pause week.",
@@ -6934,7 +7124,7 @@ const guidesRaw: Guide[] = [
     slug: "best-moisturizer-for-rosacea-prone-skin",
     title: "Best moisturizer for rosacea-prone skin",
     description:
-      "How to pick a fragrance-free moisturizer when redness-prone or rosacea-prone skin is the concern: textures, ceramides, what to avoid, and shoppable options.",
+      "How to pick a fragrance-free moisturizer when redness-prone or rosacea-prone skin is the concern: textures, ceramides, what to avoid, and shoppable.",
     eyebrow: "Redness-prone",
     intro:
       "The best moisturizer for rosacea-prone skin is usually a fragrance-free cream or lotion you will actually finish — not a cooling gel packed with menthol or essential oils. This guide covers what to look for, drugstore picks such as CeraVe Moisturizing Cream and La Roche-Posay Toleriane Double Repair on Amazon, and how moisturizer fits a short routine. It complements the rosacea-prone skincare routine and is not a diagnosis or treatment plan. When the barrier is calm enough for one treatment, see [how to use azelaic acid for redness](/guides/how-to-use-azelaic-acid-for-redness). Persistent flushing, eye symptoms, or painful flares deserve a dermatologist. Take the quiz for a full match.",
@@ -6942,7 +7132,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Start with honesty about rosacea language",
         paragraphs: [
-          "Rosacea is a medical condition. Over-the-counter moisturizers may support comfort and the look of dryness for some people, but they do not cure rosacea.",
+          "Rosacea is a medical condition. Over-the-counter moisturizers may support comfort and visible dryness for some people, but they do not cure rosacea.",
           "If you have not been evaluated and your redness is new, worsening, or includes bumps, burning eyes, or skin thickening, see a clinician before you build a long product shelf.",
           "This page is shopping and habit guidance for redness-prone faces that want a gentle moisturizer.",
           "Affiliate links may earn us a commission. The price you pay stays the same.",
@@ -7002,7 +7192,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Limits of this guide",
         paragraphs: [
           "We are not ranking moisturizers with a private clinical trial for diagnosed rosacea.",
           "Some faces need prescription topicals, laser plans, or ocular care that no drugstore cream replaces.",
@@ -7097,12 +7287,12 @@ const guidesRaw: Guide[] = [
       "A careful plan for trying 10% azelaic acid when redness is the goal: schedule, buffering, product options, and when to see a dermatologist.",
     eyebrow: "Redness-prone",
     intro:
-      "How to use azelaic acid for redness is a search full of before-and-after promises. Over-the-counter 10% azelaic acid may support the look of redness and uneven tone for some people, but it is not a cure for rosacea and it is not the same as prescription strengths. This guide covers a slow start with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) and Paula's Choice 10% Azelaic Acid Booster via CJ ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html); [also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)), plus sunscreen habits. It complements azelaic acid vs niacinamide for redness and the azelaic beginners routine. It is not medical advice. Take the quiz for a full match.",
+      "How to use azelaic acid for redness is a search full of before-and-after promises. Over-the-counter 10% azelaic acid may support the appearance of redness and uneven tone for some people, but it is not a cure for rosacea and it is not the same as prescription strengths. This guide covers a slow start with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) and Paula's Choice 10% Azelaic Acid Booster via CJ ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html); [also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)), plus sunscreen habits. It complements azelaic acid vs niacinamide for redness and the azelaic beginners routine. It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "What azelaic acid is doing in plain language",
         paragraphs: [
-          "Azelaic acid is a leave-on active used in many over-the-counter and prescription products aimed at the look of bumps, uneven tone, and redness.",
+          "Azelaic acid is a leave-on active used in many over-the-counter and prescription products aimed at visible bumps, uneven tone, and redness.",
           "OTC shelves usually top out around 10%. Prescription 15% or 20% formulas belong with a clinician.",
           "Results, if any, are gradual. Weeks of consistent, non-irritating use beat aggressive stacking.",
           "If redness is painful, spreading, or eye-related, pause DIY experiments and see a dermatologist.",
@@ -7138,7 +7328,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Morning partners that matter more than the serum debate",
         paragraphs: [
-          "Sunscreen protects the look of tone while you work on redness habits. Mineral options are covered in best mineral sunscreen for sensitive skin and mineral vs chemical sunscreen for sensitive skin.",
+          "Sunscreen protects visible tone while you work on redness habits. Mineral options are covered in best mineral sunscreen for sensitive skin and mineral vs chemical sunscreen for sensitive skin.",
           "A boring moisturizer such as Toleriane Double Repair or CeraVe cream keeps the barrier from feeling stripped.",
           "Skip fragrance mists and essential-oil toners that undo the calm plan.",
         ],
@@ -7161,7 +7351,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What we won't claim",
         paragraphs: [
           "Azelaic acid is not guaranteed to calm every red face.",
           "We do not claim OTC 10% equals prescription therapy.",
@@ -7253,7 +7443,7 @@ const guidesRaw: Guide[] = [
     slug: "mineral-vs-chemical-sunscreen-for-sensitive-skin",
     title: "Mineral vs chemical sunscreen for sensitive skin",
     description:
-      "Mineral vs chemical sunscreen for reactive faces: filters, finish, sting risk, and shoppable options including EltaMD mineral and lighter chemical finishes.",
+      "Mineral vs chemical sunscreen for reactive faces: filters, finish, sting risk, and shoppable options including EltaMD mineral and lighter chemical.",
     eyebrow: "Sensitive skin",
     intro:
       "Mineral vs chemical sunscreen for sensitive skin is less about which filter is morally better and more about which formula your face will wear every morning without burning. Prefer a guided match? Use the [sunscreen finder](/tools/sunscreen-finder), and check opened tubes in [how long does sunscreen last](/guides/how-long-does-sunscreen-last). This page compares 100% mineral options such as EltaMD UV Physical SPF 41 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B00C8FVZZY?tag=glowguidelove-20)) with chemical-filter finishes such as Supergoop Unseen SPF 50 via Rakuten ([shop on Supergoop](https://click.linksynergy.com/deeplink?id=YEI5p3yFVoE&mid=45197&murl=https%3A%2F%2Fsupergoop.com%2Fproducts%2Funseen-sunscreen-spf-50%3Fvariant%3D41610274275426)) and La Roche-Posay Anthelios UV Hydra SPF 50 on Amazon ([shop on Amazon](https://www.amazon.com/dp/B0CM4JVK6H?tag=glowguidelove-20)). It complements best mineral sunscreen for sensitive skin. It is not medical advice. Take the quiz for a full routine.",
@@ -7312,7 +7502,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Straight talk on limits",
         paragraphs: [
           "Neither filter family cures rosacea or allergy.",
           "White cast preference is personal and skin-tone dependent.",
@@ -7411,7 +7601,7 @@ const guidesRaw: Guide[] = [
     slug: "how-to-calm-irritated-red-skin",
     title: "How to calm irritated red skin",
     description:
-      "A short, non-medical plan for calming the look of irritated, stinging, red skin: strip the routine, soothe, SPF, and when to see a dermatologist.",
+      "A short, non-medical plan for calming visible irritated, stinging, red skin: strip the routine, soothe, SPF, and when to see a dermatologist.",
     eyebrow: "Sensitive skin",
     intro:
       "How to calm irritated red skin starts with subtraction, not a new ten-step calm serum stack. When your face stings, burns, or looks abruptly red after products, the job is to stop aggressors, moisturize simply, and protect with SPF you tolerate. This guide covers a flare-week plan with fragrance-free cleansers and creams on Amazon, plus links to longer barrier repair. It is not a diagnosis. Painful, spreading, blistering, or eye-involved rashes need a clinician. Take the quiz once skin is calm enough to answer honestly. When you need sheer coverage on a calm day, see [makeup over red, dry skin](/guides/makeup-over-red-dry-skin).",
@@ -7476,11 +7666,11 @@ const guidesRaw: Guide[] = [
           "Wait until sting-free days stack up.",
           "First return: moisturizer and SPF consistency.",
           "Second return: one treatment such as azelaic for redness or a low-strength niacinamide — not both week one.",
-          "Centella vs niacinamide for redness can help you choose a gentle serum lane after the flare.",
+          "Centella vs niacinamide for redness can help you choose a gentle serum direction after the flare.",
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Where honesty matters",
         paragraphs: [
           "Calming routines support comfort; they do not diagnose infection or autoimmune disease.",
           "We are not promising a one-night reset.",
@@ -7582,16 +7772,16 @@ const guidesRaw: Guide[] = [
     slug: "centella-vs-niacinamide-for-redness",
     title: "Centella vs niacinamide for redness",
     description:
-      "Centella vs niacinamide for the look of redness: quick verdict, textures, who should pick which, and honest FAQ with shoppable options.",
+      "Centella vs niacinamide for the appearance of redness: quick verdict, textures, who should pick which, and honest FAQ with shoppable options.",
     eyebrow: "Comparison",
     intro:
-      "Centella vs niacinamide for redness is a soothing-serum versus multi-task serum decision. This page compares a centella-forward ampoule such as SKIN1004 Madagascar Centella Ampoule on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09B7DZVHS?tag=glowguidelove-20)) with The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin are noted as a lower-strength, dewy niacinamide option ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)). This is shopping guidance for the look of redness and comfort — not a rosacea cure. Take the quiz for a full routine.",
+      "Centella vs niacinamide for redness is a soothing-serum versus multi-task serum decision. This page compares a centella-forward ampoule such as SKIN1004 Madagascar Centella Ampoule on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09B7DZVHS?tag=glowguidelove-20)) with The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin are noted as a lower-strength, dewy niacinamide option ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)). This is shopping guidance for the appearance of redness and comfort — not a rosacea cure. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
         paragraphs: [
           "Pick centella if you want a watery, minimal soothing ampoule with fewer multitasking claims and you prefer a hydration-first feel.",
-          "Pick niacinamide if you also care about the look of pores, oil, or uneven tone and your skin already tolerates niacinamide.",
+          "Pick niacinamide if you also care about the appearance of pores, oil, or uneven tone and your skin already tolerates niacinamide.",
           "Start with one. Do not debut 10% niacinamide and a new centella ampoule on the same night as an acid.",
           "If redness is diagnosed rosacea or keeps escalating, see a dermatologist rather than collecting serums.",
         ],
@@ -7600,10 +7790,19 @@ const guidesRaw: Guide[] = [
         heading: "Side-by-side comparison",
         paragraphs: [
           "Price tier: Both Amazon options sit in an accessible budget-to-low-mid range. Dew Drops sit higher via Glow Recipe Awin.",
-          "Key ingredients: Centella asiatica extract is used in many K-beauty soothing formulas. Niacinamide (vitamin B3) is used for the look of barrier support, tone, and oil.",
+          "Key ingredients: Centella asiatica extract is used in many K-beauty soothing formulas. Niacinamide (vitamin B3) is used for visible barrier support, tone, and oil.",
           "Skin types: Centella ampoules often suit dry and sensitive testers who want water-light layers. Niacinamide 10% + zinc suits oily and combination users more often — sensitive users should patch test because 10% can tingle.",
           "Texture: SKIN1004 Centella Ampoule is thin and watery. The Ordinary niacinamide is a lightweight serum that can pill under some moisturizers if you use too much. Dew Drops feel more emollient and dewy.",
         ],
+        table: {
+          caption: "Centella vs niacinamide when calming is the shopping goal.",
+          headers: ["Factor", "Centella", "Niacinamide"],
+          rows: [
+            ["Typical role", "Soothing hydration story", "Oil / pore / barrier support"],
+            ["Best when", "Reactive, dryness-prone calm", "Shine and pore look share the goal"],
+            ["Skip when", "You need oil-control first", "Higher % niacinamide itches"]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -7624,7 +7823,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Realistic boundaries",
         paragraphs: [
           "Neither ingredient is guaranteed to erase facial redness.",
           "Centella products vary widely in concentration and formula quality — buy clear brand packaging.",
@@ -7693,7 +7892,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "When to bring azelaic into the conversation",
         paragraphs: [
-          "If neither centella nor niacinamide moves the needle on the look of redness after a fair trial, azelaic is a common next OTC discussion — see how to use azelaic acid for redness.",
+          "If neither centella nor niacinamide moves the needle on the appearance of redness after a fair trial, azelaic is a common next OTC discussion — see how to use azelaic acid for redness.",
           "Do not start azelaic the same week you are still deciding between centella and niacinamide.",
           "Clinician-directed care remains appropriate for stubborn medical redness.",
         ],
@@ -7738,7 +7937,7 @@ const guidesRaw: Guide[] = [
   },
   {
     slug: "fragrance-free-skincare-routine-for-sensitive-skin",
-    title: "Fragrance-free skincare routine for sensitive skin",
+    title: "Fragrance-free sensitive routine",
     description:
       "Build a short fragrance-free routine for sensitive skin: cleanser, moisturizer, SPF, optional one active, and what to avoid.",
     eyebrow: "Sensitive skin",
@@ -7809,7 +8008,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What results language means here",
         paragraphs: [
           "Fragrance-free routines reduce one common irritant class; they do not fix every sensitivity.",
           "Preservatives and other ingredients can still irritate — patch testing remains required.",
@@ -7928,7 +8127,7 @@ const guidesRaw: Guide[] = [
           "Oil-free or non-comedogenic labeling is a useful filter, not a guarantee your pores will never clog.",
           "Gel, gel-cream, or fluid lotions usually wear better than rich tubs on oily cheeks.",
           "Fragrance-free is easier to troubleshoot if you also get irritation. Some popular gels are scented — read labels.",
-          "Niacinamide in a moisturizer can support the look of oil control for some people without needing a separate serum on day one.",
+          "Niacinamide in a moisturizer can support the appearance of oil control for some people without needing a separate serum on day one.",
         ],
       },
       {
@@ -7968,7 +8167,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Caveats before you buy",
         paragraphs: [
           "No moisturizer permanently turns off oil glands.",
           "Hormonal oiliness and medical conditions need clinician input.",
@@ -8075,15 +8274,15 @@ const guidesRaw: Guide[] = [
     slug: "niacinamide-for-oily-skin-and-pores",
     title: "Niacinamide for oily skin and pores",
     description:
-      "How to use niacinamide when oil and the look of pores are the goals: strength, schedule, product options, and honest expectations.",
+      "How to use niacinamide when oil and the appearance of pores are the goals: strength, schedule, product options, and honest expectations.",
     eyebrow: "Oily skin",
     intro:
-      "Niacinamide for oily skin and pores is one of the most searched budget serum moves. Niacinamide may support the look of oil control, texture, and pore appearance for some people with consistent use — it is not a pore eraser or a medical treatment. This guide covers The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) and Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin, plus how to schedule them. It complements the niacinamide routine and Dew Drops vs Ordinary comparison. Take the quiz for a full match. Want Dew Drops alternatives by texture and percent? See [Glow Recipe Dew Drops dupe](/dupes/glow-recipe-dew-drops-dupe).",
+      "Niacinamide for oily skin and pores is one of the most searched budget serum moves. Niacinamide may support the appearance of oil control, texture, and pore appearance for some people with consistent use — it is not a pore eraser or a medical treatment. This guide covers The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) and Glow Recipe Watermelon Glow Niacinamide Dew Drops via Awin, plus how to schedule them. It complements the niacinamide routine and Dew Drops vs Ordinary comparison. Take the quiz for a full match. Want Dew Drops alternatives by texture and percent? See [Glow Recipe Dew Drops dupe](/dupes/glow-recipe-dew-drops-dupe).",
     sections: [
       {
         heading: "What niacinamide is doing in plain language",
         paragraphs: [
-          "Niacinamide is vitamin B3 used in many leave-on serums aimed at the look of oil, uneven tone, and barrier comfort.",
+          "Niacinamide is vitamin B3 used in many leave-on serums aimed at visible oil, uneven tone, and barrier comfort.",
           "10% formulas are common drugstore strengths. Lower percentages in dew serums feel different and are not a like-for-like swap.",
           "Visible pore size is influenced by oil, texture, and genetics. A serum can help the look; it cannot redesign your anatomy.",
           "Affiliate disclosure: Amazon and Glow Recipe Awin links may earn commissions.",
@@ -8143,7 +8342,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Stay clear-eyed about results",
         paragraphs: [
           "Niacinamide will not permanently shrink pore openings.",
           "Zinc in The Ordinary formula targets oilier, congestion-prone routines — sensitive users should patch test.",
@@ -8177,7 +8376,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Myths",
         paragraphs: [
-          "Myth: niacinamide permanently shrinks pores. It may help the look of oil and texture.",
+          "Myth: niacinamide permanently shrinks pores. It may help visible oil and texture.",
           "Myth: more drops equal faster results.",
           "Myth: oily skin should never moisturize while using niacinamide.",
         ],
@@ -8256,10 +8455,10 @@ const guidesRaw: Guide[] = [
     slug: "how-to-fix-dull-skin",
     title: "How to fix dull skin",
     description:
-      "A practical, non-medical plan for the look of dull skin: SPF, gentle exfoliation, vitamin C or niacinamide, and habits that matter more than a 10-step shelf.",
+      "A practical, non-medical plan for visible dull skin: SPF, gentle exfoliation, vitamin C or niacinamide, and habits that matter more than a 10-step shelf.",
     eyebrow: "Dullness",
     intro:
-      "How to fix dull skin usually means improving the look of radiance with sunscreen, one smart active, and less barrier damage — not bleaching your face overnight. This guide covers daily SPF, optional vitamin C or niacinamide, and careful AHA or BHA use with products from Amazon, Paula's Choice CJ, and Glow Recipe Awin. It complements vitamin C vs niacinamide for dull skin and AHA vs BHA for dull skin. It is not medical advice. Take the quiz for a full routine. Good Genes-style AHA alternatives: [Sunday Riley Good Genes dupe](/dupes/sunday-riley-good-genes-dupe).",
+      "How to fix dull skin usually means improving visible radiance with sunscreen, one smart active, and less barrier damage — not bleaching your face overnight. This guide covers daily SPF, optional vitamin C or niacinamide, and careful AHA or BHA use with products from Amazon, Paula's Choice CJ, and Glow Recipe Awin. It complements vitamin C vs niacinamide for dull skin and AHA vs BHA for dull skin. It is not medical advice. Take the quiz for a full routine. Good Genes-style AHA alternatives: [Sunday Riley Good Genes dupe](/dupes/sunday-riley-good-genes-dupe).",
     sections: [
       {
         heading: "What dullness often is",
@@ -8280,10 +8479,10 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Pick one brightening lane",
+        heading: "Pick one brightening direction",
         paragraphs: [
-          "Vitamin C in the morning under SPF is a common radiance lane once tolerated — see best vitamin C serum for beginners.",
-          "Niacinamide helps some people with the look of tone and oil — see niacinamide for oily skin and pores.",
+          "Vitamin C in the morning under SPF is a common radiance direction once tolerated — see best vitamin C serum for beginners.",
+          "Niacinamide helps some people with visible tone and oil — see niacinamide for oily skin and pores.",
           "Do not start vitamin C, niacinamide 10%, and a strong acid in the same week.",
           "Vitamin C vs niacinamide for dull skin helps you choose one.",
         ],
@@ -8316,7 +8515,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What this won't do",
         paragraphs: [
           "No OTC routine guarantees a filter-level glow.",
           "Melasma and medical pigment need clinician care — see how to get rid of melasma at home for careful limits.",
@@ -8432,16 +8631,16 @@ const guidesRaw: Guide[] = [
     slug: "vitamin-c-vs-niacinamide-for-dull-skin",
     title: "Vitamin C vs niacinamide for dull skin",
     description:
-      "Vitamin C vs niacinamide for the look of dull skin: quick verdict, textures, who should pick which, and honest FAQ.",
+      "Vitamin C vs niacinamide for dull-looking skin: quick verdict, textures, who should pick which first, and a calm FAQ without medical claims.",
     eyebrow: "Comparison",
     intro:
-      "Vitamin C vs niacinamide for dull skin is a morning antioxidant versus multi-task serum decision. This page compares beginner vitamin C habits with The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) and Glow Recipe Dew Drops via Awin. It links to best vitamin C serum for beginners and how to layer niacinamide and vitamin C. It is shopping guidance for the look of radiance — not a medical brightening protocol. Take the quiz for a full routine.",
+      "Vitamin C vs niacinamide for dull skin is a morning antioxidant versus multi-task serum decision. This page compares beginner vitamin C habits with The Ordinary Niacinamide 10% + Zinc 1% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)) and Glow Recipe Dew Drops via Awin. It links to best vitamin C serum for beginners and how to layer niacinamide and vitamin C. It is shopping guidance for visible radiance — not a medical brightening protocol. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
         paragraphs: [
-          "Pick vitamin C if your main goal is the look of radiance and tone support under daily SPF, and you will store and use a stable formula.",
-          "Pick niacinamide if oil, the look of pores, and barrier comfort share the stage with dullness — especially on oily skin.",
+          "Pick vitamin C if your main goal is visible radiance and tone support under daily SPF, and you will store and use a stable formula.",
+          "Pick niacinamide if oil, the appearance of pores, and barrier comfort share the stage with dullness — especially on oily skin.",
           "Many calm skins eventually use both (often vitamin C AM and niacinamide AM/PM), but beginners should start with one for two weeks.",
           "Affiliate disclosure: Amazon and Glow Recipe Awin links may earn commissions.",
         ],
@@ -8450,10 +8649,20 @@ const guidesRaw: Guide[] = [
         heading: "Side-by-side comparison",
         paragraphs: [
           "Price tier: The Ordinary niacinamide is budget Amazon. Drugstore and mid-range vitamin C options vary; see the beginners vitamin C guide for picks.",
-          "Key jobs: Vitamin C (ascorbic or derivatives) is used for antioxidant and radiance-oriented routines. Niacinamide is used for the look of oil, texture, and tone support.",
+          "Key jobs: Vitamin C (ascorbic or derivatives) is used for antioxidant and radiance-oriented routines. Niacinamide is used for visible oil, texture, and tone support.",
           "Skin types: Niacinamide 10% often suits oily and combination users. Vitamin C formulas vary — some sting on sensitive or compromised barriers.",
           "Finish: Niacinamide serums are usually watery. Dew Drops are emollient and dewy. Vitamin C textures range from watery to sticky depending on the formula.",
         ],
+        table: {
+          caption: "Vitamin C vs niacinamide for dull-looking skin.",
+          headers: ["Factor", "Vitamin C", "Niacinamide"],
+          rows: [
+            ["Typical role", "Brightness / tone support", "Oil look, pores, barrier support"],
+            ["Timing", "Often morning under SPF", "Morning or night flexibility"],
+            ["Best when", "Dullness is the main complaint", "Oil and pores share the stage"],
+            ["Skip when", "Unstable C stings you", "High % itches on night one"]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -8474,7 +8683,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Keep expectations realistic",
         paragraphs: [
           "Neither serum guarantees a glass-skin filter.",
           "Oxidized, brown vitamin C should be replaced — it will not help radiance.",
@@ -8486,7 +8695,7 @@ const guidesRaw: Guide[] = [
         paragraphs: [
           "Both sit after cleansing and before heavier creams for many routines.",
           "SPF is mandatory the same day you chase radiance.",
-          "Exfoliating acids should wait until the serum lane is quiet — see AHA vs BHA for dull skin.",
+          "Exfoliating acids should wait until the serum direction is quiet — see AHA vs BHA for dull skin.",
         ],
       },
       {
@@ -8596,7 +8805,7 @@ const guidesRaw: Guide[] = [
     slug: "aha-vs-bha-for-dull-skin",
     title: "AHA vs BHA for dull skin",
     description:
-      "AHA vs BHA for the look of dull skin: glycolic-style surface exfoliation versus salicylic oil-friendly exfoliation, who should pick which, and safe schedules.",
+      "AHA vs BHA for visible dull skin: glycolic-style surface exfoliation versus salicylic oil-friendly exfoliation, who should pick which, and safe schedules.",
     eyebrow: "Comparison",
     intro:
       "AHA vs BHA for dull skin is the classic surface-radiance versus pore-congestion exfoliant decision. This page compares AHA directions such as The Ordinary Glycolic Acid 7% Exfoliating Toner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)) with BHA directions such as Paula's Choice 2% BHA Liquid via CJ and The Ordinary Salicylic Acid 2% Anhydrous on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). It complements Paula's Choice BHA vs Ordinary salicylic acid. It is not medical advice. Take the quiz for a full routine. Prestige lactic treatment comparisons: [Sunday Riley Good Genes dupe](/dupes/sunday-riley-good-genes-dupe).",
@@ -8613,11 +8822,20 @@ const guidesRaw: Guide[] = [
       {
         heading: "Side-by-side comparison",
         paragraphs: [
-          "AHA: water-soluble acids that mainly exfoliate the surface — often used for the look of radiance and texture.",
+          "AHA: water-soluble acids that mainly exfoliate the surface — often used for visible radiance and texture.",
           "BHA: oil-soluble salicylic acid that can work inside oilier pores — often used for congestion and blackheads.",
           "Texture: Glycolic toners are watery. Paula's Choice 2% BHA is a thin liquid. Ordinary anhydrous salicylic is more oil-like.",
           "Sun care: Both increase the need for diligent SPF the next day.",
         ],
+        table: {
+          caption: "AHA vs BHA when dullness is the shopping question.",
+          headers: ["Factor", "AHA (glycolic-style)", "BHA (salicylic)"],
+          rows: [
+            ["Primary job", "Surface exfoliation / glow", "Oil-friendly congestion help"],
+            ["Best when", "Rough dull surface, less clog-prone", "Dullness with blackheads / clogs"],
+            ["Shared rule", "Slow schedule + SPF", "Slow schedule + SPF"]
+          ],
+        },
       },
       {
         heading: "Who should pick which",
@@ -8638,7 +8856,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Limits of this guide",
         paragraphs: [
           "Exfoliation cannot replace sunscreen for lasting radiance.",
           "Paula's Choice 25% AHA + 2% BHA peel is an advanced step — not a beginner dullness fix. Earn it later if at all.",
@@ -8795,7 +9013,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Actives that target the look of oil",
+        heading: "Actives that target visible oil",
         paragraphs: [
           "Niacinamide serum mornings — see niacinamide for oily skin and pores.",
           "BHA a few nights a week on the T-zone or full face if tolerated — see how to use Paula's Choice 2% BHA.",
@@ -8822,7 +9040,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What we won't claim",
         paragraphs: [
           "You cannot permanently switch off sebum with OTC skincare.",
           "Hormonal shifts, heat, and some medications increase oil — discuss patterns with a clinician if sudden or severe.",
@@ -8952,22 +9170,22 @@ const guidesRaw: Guide[] = [
           "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — best for oily or combination beginners who want a well-known leave-on liquid. Shop Paula's Choice via our CJ helper, with Amazon also available ([shop on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)). Dermstore search is a retailer backup.",
           "The Ordinary Salicylic Acid 2% Anhydrous Solution — best for budget shoppers who want a verified Amazon listing ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). Confirm DECIEM branding before buying.",
           "Paula's Choice CLEAR Pore Normalizing Cleanser — best as a gentle wash support, not a replacement for leave-on BHA. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20)).",
-          "Paula's Choice 25% AHA + 2% BHA Exfoliant Peel — not a week-one beginner leave-on. Suits people who already tolerate acids and want an occasional rinse-off peel. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B089973QWM?tag=glowguidelove-20)).",
-          "The Ordinary Azelaic Acid Suspension 10% — best when redness and breakout marks travel together and you want a gentler multi-task lane instead of stacking acids ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). See also Paula's Choice 10% Azelaic Acid Booster via CJ ([also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)).",
+          "Paula's Choice 25% AHA + 2% BHA Exfoliant Peel — not a week-one beginner leave-on. Helpful for people who already tolerate acids and want an occasional rinse-off peel. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B089973QWM?tag=glowguidelove-20)).",
+          "The Ordinary Azelaic Acid Suspension 10% — best when redness and breakout marks travel together and you want a gentler multi-task direction instead of stacking acids ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). See also Paula's Choice 10% Azelaic Acid Booster via CJ ([also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)).",
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose Paula's Choice 2% BHA Liquid if clogged pores and blackheads are the main story and your skin is not mid-flare.",
           "Choose The Ordinary 2% anhydrous if budget and Amazon shipping matter most and you will patch test carefully.",
           "Keep CLEAR cleanser if your wash is too harsh; still add a true leave-on BHA only after the wash feels comfortable.",
           "Save the 25% AHA + 2% BHA peel for later. It is a weekly rinse-off, not a daily toner.",
-          "Lean azelaic if flushing and the look of marks bother you more than classic blackheads.",
+          "Lean azelaic if flushing and the appearance of marks bother you more than classic blackheads.",
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Paula's Choice 2% BHA Liquid — leave-on liquid — clogged pores — CJ + Amazon.",
           "The Ordinary Salicylic Acid 2% Anhydrous — leave-on — budget Amazon path — Amazon.",
@@ -8992,9 +9210,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Straight talk on limits",
         paragraphs: [
-          "BHA can support the look of clearer pores for many people. It is not a cure for hormonal or cystic acne.",
+          "BHA can support visible clearer pores for many people. It is not a cure for hormonal or cystic acne.",
           "We do not invent ratings, prices, or clinical percentages for these bottles.",
           "Painful, scarring, or sudden breakouts need clinical care.",
         ],
@@ -9234,7 +9452,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose CeraVe Hydrating if dryness and barrier comfort are the priority.",
           "Choose Cetaphil if you want a widely available milky wash and already know you tolerate it.",
@@ -9244,7 +9462,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "CeraVe Hydrating — non-foaming — dry / sensitive — Amazon.",
           "Cetaphil Gentle — milky — reactive beginners — Amazon.",
@@ -9260,7 +9478,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Where honesty matters",
         paragraphs: [
           "A gentle cleanser cannot replace prescription care for eczema, rosacea, or infection.",
           "We do not list star ratings or prices that will go stale.",
@@ -9307,7 +9525,7 @@ const guidesRaw: Guide[] = [
     slug: "best-moisturizer-for-dry-skin",
     title: "Best moisturizer for dry skin",
     description:
-      "How to choose a face cream for dry skin: ceramides, textures, what to avoid, and shoppable drugstore options.",
+      "How to choose a face cream for dry skin: ceramides, textures, what to avoid, and shoppable drugstore options GlowGuide keeps claims cosmetic-safe and.",
     eyebrow: "Dry skin",
     intro:
       "The best moisturizer for dry skin is a cream you will use morning and night — rich enough to stop tightness without a long ingredient circus. This guide covers how to choose, five shoppable picks with verified Amazon links, who each suits, and a quick comparison. Track open jars in the [expiry checker](/tools/expiry-checker) and see [how long does moisturizer last](/guides/how-long-does-moisturizer-last); if you seal with oil, also read [how long does face oil last](/guides/how-long-does-face-oil-last). It complements the [dry skin routine](/guides/dry-skin-routine) and [CeraVe vs La Roche-Posay moisturizer](/guides/cerave-vs-la-roche-posay-moisturizer). It is not medical advice. Take the quiz for a full match. Prestige cream comparisons: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe) and [Drunk Elephant Protini dupe](/dupes/drunk-elephant-protini-dupe).",
@@ -9333,7 +9551,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose CeraVe Moisturizing Cream if cheeks feel tight and flaky.",
           "Choose Toleriane Double Repair if you want lotion slip under makeup.",
@@ -9343,7 +9561,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "CeraVe Moisturizing Cream — rich cream — classic dry face/body — Amazon.",
           "LRP Toleriane Double Repair — face lotion — lighter under makeup — Amazon.",
@@ -9359,7 +9577,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Realistic boundaries",
         paragraphs: [
           "Moisturizer supports comfort. It does not diagnose eczema or ichthyosis.",
           "We avoid star ratings and prices that go stale quickly.",
@@ -9412,7 +9630,7 @@ const guidesRaw: Guide[] = [
     slug: "best-niacinamide-serum-for-beginners",
     title: "Best niacinamide serum for beginners",
     description:
-      "How to choose a first niacinamide serum: strength, texture, fragrance, and beginner-friendly shoppable options.",
+      "How to choose a first niacinamide serum: strength, texture, fragrance, and beginner-friendly shoppable options GlowGuide keeps claims cosmetic-safe and.",
     eyebrow: "Niacinamide",
     intro:
       "The best niacinamide serum for beginners is usually a simple formula you will use consistently — not every glow emulsion on your shelf at once. This guide covers how to choose, five directions with Amazon and approved network links, who each suits, and a quick comparison. It pairs with the [niacinamide routine](/guides/niacinamide-routine) and [Glow Recipe Dew Drops vs Ordinary niacinamide](/guides/glow-recipe-dew-drops-vs-ordinary-niacinamide). It is not medical advice. Take the quiz for a full match. Comparing Dew Drops to cheaper niacinamide picks? See [Glow Recipe Dew Drops dupe](/dupes/glow-recipe-dew-drops-dupe).",
@@ -9434,21 +9652,21 @@ const guidesRaw: Guide[] = [
           "CeraVe PM Facial Moisturizing Lotion — best if you want niacinamide inside a lightweight moisturizer instead of a separate serum ([shop on Amazon](https://www.amazon.com/dp/B00365DABC?tag=glowguidelove-20)).",
           "Glow Recipe Watermelon Glow Niacinamide Dew Drops — best for a dewy, lower-strength emulsion if you accept fragrance after a patch test ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)).",
           "Paula's Choice CLEAR Oil-Free Moisturizer — best when oil control and barrier support matter more than a standalone serum. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
-          "The Ordinary Azelaic Acid Suspension 10% — best alternate lane if redness is louder than oil and you want to delay high-percentage niacinamide ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
+          "The Ordinary Azelaic Acid Suspension 10% — best alternate direction if redness is louder than oil and you want to delay high-percentage niacinamide ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose The Ordinary 10% if you want a minimal, fragrance-free treatment serum.",
           "Choose CeraVe PM if you prefer fewer bottles and a lotion texture.",
           "Choose Dew Drops if glow finish matters and fragrance passes a patch test.",
           "Choose CLEAR moisturizer if your quiz leans oily acne and you want niacinamide in cream form.",
-          "Choose azelaic if flushing and the look of marks are the bigger complaint.",
+          "Choose azelaic if flushing and the appearance of marks are the bigger complaint.",
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Ordinary Niacinamide 10% + Zinc — watery serum — oil / pores look — Amazon.",
           "CeraVe PM — lotion with niacinamide — fewer steps — Amazon.",
@@ -9464,9 +9682,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What results language means here",
         paragraphs: [
-          "Niacinamide may support the look of oil control and even tone for some people. It is not a prescription.",
+          "Niacinamide may support the appearance of oil control and even tone for some people. It is not a prescription.",
           "We do not invent ratings or before-and-after claims.",
           "Stop if you get lasting itch or rash.",
         ],
@@ -9529,15 +9747,15 @@ const guidesRaw: Guide[] = [
       {
         heading: "Our beginner retinol picks",
         paragraphs: [
-          "CeraVe Resurfacing Retinol Serum — best fragrance-free encapsulated starter for the look of texture and post-blemish marks ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)).",
+          "CeraVe Resurfacing Retinol Serum — best fragrance-free encapsulated starter for the appearance of texture and post-blemish marks ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)).",
           "The Ordinary Retinol 0.2% in Squalane — best entry strength in a nourishing base when that Amazon listing is in stock ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20)). Stock can be intermittent.",
           "Paula's Choice CLINICAL 1% Retinol Treatment — later step for people who already tolerate retinol; shop via our CJ helper, not night one for most beginners.",
-          "Herbivore Bakuchiol Retinol Alternative Serum — best plant-alternative lane if retinol repeatedly fails after patch testing ([shop on Amazon](https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20)). See [retinol vs bakuchiol](/guides/retinol-vs-bakuchiol).",
+          "Herbivore Bakuchiol Retinol Alternative Serum — best plant-alternative direction if retinol repeatedly fails after patch testing ([shop on Amazon](https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20)). See [retinol vs bakuchiol](/guides/retinol-vs-bakuchiol).",
           "CeraVe Moisturizing Cream as the buffer — not a retinol, but the cream many beginners need under and over retinoid nights ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose CeraVe Resurfacing Retinol if you want a widely available gentle starter.",
           "Choose Ordinary 0.2% if you prefer a low percentage in squalane and the listing is available.",
@@ -9547,7 +9765,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "CeraVe Resurfacing Retinol — encapsulated serum — true beginners — Amazon.",
           "Ordinary Retinol 0.2% — low % in squalane — budget entry — Amazon.",
@@ -9572,9 +9790,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Caveats before you buy",
         paragraphs: [
-          "Retinol may support the look of texture and fine lines over time. It is not a facelift.",
+          "Retinol may support the appearance of texture and fine lines over time. It is not a facelift.",
           "We do not invent clinical trial claims or star ratings.",
           "See a clinician for prescription retinoids, pregnancy questions, or severe irritation.",
         ],
@@ -9646,13 +9864,13 @@ const guidesRaw: Guide[] = [
         paragraphs: [
           "The Ordinary Azelaic Acid Suspension 10% — best budget starter on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). Use a thin layer; more product is not more benefit.",
           "Paula's Choice 10% Azelaic Acid Booster — best when you want a mid-range booster texture via our CJ helper on paulaschoice.com, with Amazon also listed when stock allows ([also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)).",
-          "The Ordinary Niacinamide 10% + Zinc 1% — best support serum if oil and the look of pores travel with redness ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Not azelaic, but a common calm-shelf partner after patch testing.",
+          "The Ordinary Niacinamide 10% + Zinc 1% — best support serum if oil and the appearance of pores travel with redness ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Not azelaic, but a common calm-shelf partner after patch testing.",
           "CeraVe Moisturizing Cream — best buffer cream under or over azelaic on dry nights ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
           "EltaMD UV Clear Broad-Spectrum SPF 46 — best daytime finish many acne- and redness-prone faces already tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)). Dermstore search can locate EltaMD when Amazon stock is thin.",
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose The Ordinary 10% if budget and Amazon shipping matter most and you will patch test carefully.",
           "Choose Paula's Choice 10% Booster if you prefer a smoother booster feel and will buy via Paula's Choice.",
@@ -9662,7 +9880,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Ordinary Azelaic 10% — cream-gel — budget Amazon — Amazon.",
           "Paula's Choice 10% Booster — booster — mid-range — CJ + Amazon.",
@@ -9687,9 +9905,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Stay clear-eyed about results",
         paragraphs: [
-          "Azelaic acid may support the look of redness and uneven tone for some people. It is not a cure for rosacea or hormonal acne.",
+          "Azelaic acid may support the appearance of redness and uneven tone for some people. It is not a cure for rosacea or hormonal acne.",
           "We do not invent ratings, prices, or clinical percentages for these bottles.",
           "Painful, scarring, or sudden flares need clinical care.",
         ],
@@ -9760,7 +9978,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose Paula's Choice CLEAR if clogged pores and shine are the main story and you will buy via Paula's Choice.",
           "Choose Ordinary NMF if you want a simple Amazon moisturizer without fragrance drama.",
@@ -9770,7 +9988,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Paula's Choice CLEAR — oil-free gel-cream — acne-prone oily — CJ + Amazon.",
           "Ordinary NMF + HA — cream-gel — budget everyday — Amazon.",
@@ -9786,10 +10004,10 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What this won't do",
         paragraphs: [
           "No moisturizer permanently turns oily skin into dry skin. Shine management is texture, blotting, and a calm routine.",
-          "We are not ranking with private lab scores — wearability under SPF wins.",
+          "We are not inventing private ranking scores — everyday wearability wins.",
           "See a clinician for cystic acne or sudden oil changes with other symptoms.",
         ],
       },
@@ -9861,7 +10079,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose Protec(tint) if you want sheer coverage plus SPF and a shade match matters.",
           "Choose Glowscreen if you want a dewy tinted primer-SPF finish.",
@@ -9871,7 +10089,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Supergoop Protec(tint) SPF 50 — sheer skin tint — shade-matched daily — Rakuten.",
           "Supergoop Glowscreen SPF 40 — tinted glow primer — dry / dewy — Rakuten.",
@@ -9887,10 +10105,10 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Keep expectations realistic",
         paragraphs: [
           "Tinted SPF is still sunscreen first. It will not replace a full foundation match for deep or very fair undertones every time.",
-          "We are not ranking SPF with private lab scores — daily wearability wins.",
+          "We are not inventing private SPF ranking scores — daily wearability wins.",
           "See a clinician for SPF allergy questions or photosensitivity conditions.",
         ],
       },
@@ -9939,7 +10157,7 @@ const guidesRaw: Guide[] = [
     slug: "best-acne-spot-treatment",
     title: "Best acne spot treatment",
     description:
-      "How to choose a leave-on spot treatment for the look of blemishes: salicylic acid, benzoyl peroxide alternatives in a routine, and when to skip stacking.",
+      "How to choose a leave-on spot treatment for visible blemishes: salicylic acid, benzoyl peroxide alternatives in a routine, and when to skip stacking.",
     eyebrow: "Acne",
     intro:
       "The best acne spot treatment is usually a leave-on acid or calming active used thinly on the spot — not five drying pastes at once. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. It complements [acne skincare routine](/guides/acne-skincare-routine) and [salicylic acid vs benzoyl peroxide for acne](/guides/salicylic-acid-vs-benzoyl-peroxide-for-acne). It is not medical advice. Take the quiz for a full match.",
@@ -9959,13 +10177,13 @@ const guidesRaw: Guide[] = [
         paragraphs: [
           "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — best leave-on for clogged pores; dab on spots or use as directed on larger areas. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)).",
           "The Ordinary Salicylic Acid 2% Anhydrous Solution — best budget BHA spot path on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). Confirm DECIEM branding.",
-          "The Ordinary Azelaic Acid Suspension 10% — best when redness and the look of post-blemish marks travel together ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). See also [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners).",
+          "The Ordinary Azelaic Acid Suspension 10% — best when redness and visible post-blemish marks travel together ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). See also [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners).",
           "Paula's Choice CLEAR Pore Normalizing Cleanser — best gentle wash support around spot nights, not a leave-on replacement. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20)).",
           "Paula's Choice CLEAR Oil-Free Moisturizer — best buffer so spot treatments do not leave the face tight. CJ primary with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose Paula's Choice 2% BHA if blackheads and clogged pores are the main story.",
           "Choose Ordinary anhydrous BHA if budget and Amazon shipping matter most.",
@@ -9975,7 +10193,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Paula's Choice 2% BHA — leave-on liquid — clogged pores — CJ + Amazon.",
           "Ordinary Salicylic 2% Anhydrous — leave-on — budget Amazon — Amazon.",
@@ -9991,9 +10209,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Limits of this guide",
         paragraphs: [
-          "Spot treatments may support the look of clearer spots over time. They are not a cure for hormonal or cystic acne.",
+          "Spot treatments may support visible clearer spots over time. They are not a cure for hormonal or cystic acne.",
           "We do not invent before-and-after timelines or star ratings.",
           "See a clinician for scarring acne or prescription options such as benzoyl peroxide combinations when OTC is not enough.",
         ],
@@ -10064,7 +10282,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose COSRX Snail 96 if you want a classic K-beauty essence feel on dry skin.",
           "Choose MISSHA First Essence if you like a watery first step before serum.",
@@ -10074,7 +10292,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "COSRX Snail 96 — essence — dry / dehydrated — Amazon.",
           "MISSHA First Essence 5X — watery essence — K-beauty first step — Awin + Amazon.",
@@ -10090,7 +10308,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What we won't claim",
         paragraphs: [
           "Hydrating toners support comfort and the feel of plumpness. They are not a medical treatment for eczema or barrier disease.",
           "We do not invent dew scores or clinical hydration percentages.",
@@ -10139,7 +10357,7 @@ const guidesRaw: Guide[] = [
     slug: "best-eye-cream-for-dark-circles",
     title: "Best eye cream for dark circles",
     description:
-      "How to choose an eye cream for the look of dark circles: caffeine, peptides, retinol, and nearby tone-support options with shoppable picks.",
+      "How to choose an eye cream for visible dark circles: caffeine, peptides, retinol, and nearby tone-support options with shoppable picks.",
     eyebrow: "Eye care",
     intro:
       "The best eye cream for dark circles is usually a gentle caffeine, peptide, or beginner-retinol formula you can patch test — not a miracle eraser for every shadow. Genetics, thin under-eye skin, and lack of sleep all change what a cream can do. This guide covers how to choose, five shoppable directions with verified Amazon links (including one nearby tone serum that is not an eye cream), who each pick suits, and a quick comparison. Track open tubes in the [expiry checker](/tools/expiry-checker) and see [how long does eye cream last](/guides/how-long-does-eye-cream-last). It pairs with [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice. Take the quiz for a full match.",
@@ -10147,8 +10365,8 @@ const guidesRaw: Guide[] = [
       {
         heading: "How to choose an eye cream for dark circles",
         paragraphs: [
-          "Decide what you are shopping for: the look of puffiness, dryness lines, or uneven tone. One cream rarely covers every concern equally.",
-          "Caffeine and cooling textures are common first tries for the look of morning puffiness. Peptides and ceramides lean toward comfort and the look of fine dryness lines.",
+          "Decide what you are shopping for: visible puffiness, dryness lines, or uneven tone. One cream rarely covers every concern equally.",
+          "Caffeine and cooling textures are common first tries for visible morning puffiness. Peptides and ceramides lean toward comfort and visible fine dryness lines.",
           "Retinol eye creams need a slow schedule, sunscreen by day, and a pause if sting lasts. See [best retinol for beginners](/guides/best-retinol-for-beginners) for face-wide habits.",
           "Allergy-prone lids often do better fragrance-free and ophthalmologist-tested formulas. Patch test on the outer orbital bone first.",
           "Face tone serums with alpha arbutin are not eye creams. Keep them away from the waterline and only use where the brand intends.",
@@ -10157,30 +10375,30 @@ const guidesRaw: Guide[] = [
       {
         heading: "Our picks",
         paragraphs: [
-          "The Ordinary Caffeine Solution 5% + EGCG — best budget watery eye serum for the look of morning puffiness ([shop on Amazon](https://www.amazon.com/dp/B01MUZVE1C?tag=glowguidelove-20)). Use a tiny drop; more liquid is not more benefit.",
+          "The Ordinary Caffeine Solution 5% + EGCG — best budget watery eye serum for visible morning puffiness ([shop on Amazon](https://www.amazon.com/dp/B01MUZVE1C?tag=glowguidelove-20)). Use a tiny drop; more liquid is not more benefit.",
           "CeraVe Eye Repair Cream — best drugstore peptide, caffeine, and niacinamide cream for dry under-eyes ([shop on Amazon](https://www.amazon.com/dp/B0B3GCCRVH?tag=glowguidelove-20)).",
           "Neutrogena Rapid Wrinkle Repair Retinol Eye Cream — best widely available retinol-leaning eye cream when you already tolerate gentle retinoids ([shop on Amazon](https://www.amazon.com/dp/B004D24818?tag=glowguidelove-20)).",
-          "Obagi Elastiderm Eye Cream — best premium clinical-lane option if budget allows and you want a richer eye cream texture ([shop on Amazon](https://www.amazon.com/dp/B00303GLXY?tag=glowguidelove-20)).",
-          "The Ordinary Alpha Arbutin 2% + HA — nearby tone-support serum for the look of uneven pigment on the face, not an eye cream ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). Do not treat it as under-eye safe by default; keep it off the lash line.",
+          "Obagi Elastiderm Eye Cream — best premium clinical-direction option if budget allows and you want a richer eye cream texture ([shop on Amazon](https://www.amazon.com/dp/B00303GLXY?tag=glowguidelove-20)).",
+          "The Ordinary Alpha Arbutin 2% + HA — nearby tone-support serum for visible uneven pigment on the face, not an eye cream ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). Do not treat it as under-eye safe by default; keep it off the lash line.",
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
-          "Choose Ordinary Caffeine Solution if you want a cheap watery step for the look of puffiness and will seal with moisturizer.",
+          "Choose Ordinary Caffeine Solution if you want a cheap watery step for visible puffiness and will seal with moisturizer.",
           "Choose CeraVe Eye Repair Cream if dryness and a fragrance-aware cream texture matter more than a strong active.",
           "Choose Neutrogena retinol eye cream only after face retinol nights already feel quiet.",
-          "Choose Obagi Elastiderm if you prefer a premium cream and will pay for that lane.",
+          "Choose Obagi Elastiderm if you prefer a premium cream and will pay for that direction.",
           "Use Ordinary Alpha Arbutin on face tone goals — not as a substitute eye cream for circles.",
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Ordinary Caffeine 5% + EGCG — watery serum — puffiness look / budget — Amazon.",
           "CeraVe Eye Repair Cream — peptide cream — dry under-eyes — Amazon.",
           "Neutrogena Rapid Wrinkle Repair Eye — retinol eye cream — later beginners — Amazon.",
-          "Obagi Elastiderm Eye — richer cream — premium clinical lane — Amazon.",
+          "Obagi Elastiderm Eye — richer cream — premium clinical direction — Amazon.",
           "Ordinary Alpha Arbutin 2% + HA — face tone serum — not an eye cream — Amazon.",
         ],
       },
@@ -10191,9 +10409,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Straight talk on limits",
         paragraphs: [
-          "Eye creams may support the look of dryness, puffiness, or fine lines for some people. They do not erase genetic hollows, vascular shadows, or every pigment pattern.",
+          "Eye creams may support visible dryness, puffiness, or fine lines for some people. They do not erase genetic hollows, vascular shadows, or every pigment pattern.",
           "We do not invent clinical trial claims, star ratings, or before-and-after guarantees.",
           "Sudden swelling, vision changes, or painful rashes need clinical care — not another cream.",
         ],
@@ -10210,7 +10428,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Frequently asked questions",
         paragraphs: [
-          "Will caffeine erase dark circles? It may help the look of puffiness for some people; deep pigment and hollows often need different strategies.",
+          "Will caffeine erase dark circles? It may help visible puffiness for some people; deep pigment and hollows often need different strategies.",
           "Can I use face retinol under my eyes? Only if the formula and your skin tolerate it — start slower than face nights.",
           "Is alpha arbutin an eye cream? No. It is a face tone serum in this guide for honesty.",
           "Take the quiz for a full routine match. This is not medical advice.",
@@ -10267,7 +10485,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose Ordinary HA 2% + B5 if you want a cheap, fragrance-aware serum and will moisturize after.",
           "Choose COSRX Snail 96 if you prefer an essence feel over a sticky thin serum.",
@@ -10277,7 +10495,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Ordinary HA 2% + B5 — watery serum — budget classic — Amazon.",
           "COSRX Snail 96 — essence — slip / dehydrated feel — Amazon.",
@@ -10293,7 +10511,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Where honesty matters",
         paragraphs: [
           "Hyaluronic acid supports the feel of hydration and plumpness for many people. It is not a medical treatment for eczema, dermatitis, or barrier disease.",
           "We do not invent dew scores, molecular-weight rankings, or clinical hydration percentages.",
@@ -10370,7 +10588,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose CeraVe Hydrating if you want ceramides in a widely available cream wash.",
           "Choose Cetaphil if you want a long-standing lotion cleanser and a simple ingredient story.",
@@ -10380,7 +10598,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "CeraVe Hydrating — cream cleanser — everyday dry — Amazon.",
           "Cetaphil Gentle — lotion cleanser — classic simple — Amazon.",
@@ -10396,7 +10614,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Realistic boundaries",
         paragraphs: [
           "A gentler cleanser supports comfort. It does not cure eczema, rosacea, or barrier disease on its own.",
           "We do not invent stripping scores or clinical dryness percentages for these bottles.",
@@ -10470,13 +10688,13 @@ const guidesRaw: Guide[] = [
         paragraphs: [
           "The Ordinary Glycolic Acid 7% Exfoliating Toner — best budget beginner AHA toner on Amazon ([shop on Amazon](https://www.amazon.com/dp/B071914GGL?tag=glowguidelove-20)). Use a cotton pad or clean hands; less liquid is fine.",
           "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — best pore-focused alternative when oil and congestion are the dullness story; shop via our CJ helper on paulaschoice.com first, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B00949CTQQ?tag=glowguidelove-20)).",
-          "The Ordinary Azelaic Acid Suspension 10% — best leave-on backup when you want a non-toner active for the look of uneven tone ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
+          "The Ordinary Azelaic Acid Suspension 10% — best leave-on backup when you want a non-toner active for the appearance of uneven tone ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)).",
           "CeraVe Moisturizing Cream — best buffer cream after AHA nights if dryness shows up ([shop on Amazon](https://www.amazon.com/dp/B087GNBPXT?tag=glowguidelove-20)).",
           "Supergoop Unseen Sunscreen SPF 50 — best invisible morning SPF finish for many oily and combo faces; shop via Rakuten/Supergoop when available, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B0DPNL864S?tag=glowguidelove-20)).",
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose Ordinary Glycolic 7% if you want a clear beginner AHA toner and will keep sunscreen daily.",
           "Choose Paula's Choice 2% BHA if pores and oil are the main dullness drivers instead of surface texture.",
@@ -10486,7 +10704,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Ordinary Glycolic 7% — AHA toner — beginner texture nights — Amazon.",
           "Paula's Choice 2% BHA — BHA liquid — pores / oil — CJ + Amazon.",
@@ -10502,9 +10720,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What results language means here",
         paragraphs: [
-          "Glycolic toner may support the look of dullness and uneven texture for some people. It is not a chemical peel replacement or a cure for melasma.",
+          "Glycolic toner may support the appearance of dullness and uneven texture for some people. It is not a chemical peel replacement or a cure for melasma.",
           "We do not invent peel depths, star ratings, or guaranteed glow timelines.",
           "Painful burns, blistering, or eye contact need clinical care immediately.",
         ],
@@ -10563,7 +10781,7 @@ const guidesRaw: Guide[] = [
           "Benzoyl peroxide washes are short-contact tools. Follow the label on how long to leave the lather on before rinsing.",
           "Higher percentages can feel more drying. Beginners often do better with fewer nights per week first, then building up if skin stays comfortable.",
           "Expect possible fabric bleaching — use white towels and let the wash rinse fully before pillow contact.",
-          "Salicylic acid is a different lane for pores and oil. Compare in [salicylic acid vs benzoyl peroxide for acne](/guides/salicylic-acid-vs-benzoyl-peroxide-for-acne).",
+          "Salicylic acid is a different direction for pores and oil. Compare in [salicylic acid vs benzoyl peroxide for acne](/guides/salicylic-acid-vs-benzoyl-peroxide-for-acne).",
           "Do not stack a new BP wash with a new retinoid the same week. See [benzoyl peroxide and retinol](/guides/benzoyl-peroxide-and-retinol).",
         ],
       },
@@ -10571,14 +10789,14 @@ const guidesRaw: Guide[] = [
         heading: "Our picks",
         paragraphs: [
           "PanOxyl Acne Foaming Wash 10% Benzoyl Peroxide — best widely known BP foaming wash when you will short-contact and moisturize after ([shop on Amazon](https://www.amazon.com/dp/B081KL2QYJ?tag=glowguidelove-20)). Start a few nights a week if you are new to BP.",
-          "The Ordinary Salicylic Acid 2% Anhydrous Solution — best leave-on BHA companion for the look of congestion on non-wash nights ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). Not a BP cleanser; listed so you do not stack both every night.",
+          "The Ordinary Salicylic Acid 2% Anhydrous Solution — best leave-on BHA companion for visible congestion on non-wash nights ([shop on Amazon](https://www.amazon.com/dp/B09NGJ1PRP?tag=glowguidelove-20)). Not a BP cleanser; listed so you do not stack both every night.",
           "Paula's Choice CLEAR Pore Normalizing Cleanser — best gentler clear-line wash when you want a milder cleanse between BP nights; shop via our CJ helper on paulaschoice.com first, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B06ZYNQZKF?tag=glowguidelove-20)).",
           "Paula's Choice CLEAR Oil-Free Moisturizer — best lightweight moisturizer after BP nights; shop via CJ first, with Amazon also ([shop on Amazon](https://www.amazon.com/dp/B07HZWXGJ7?tag=glowguidelove-20)).",
           "EltaMD UV Clear Broad-Spectrum SPF 46 — best daytime finish many acne-prone faces already tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose PanOxyl 10% if you want a classic BP wash and will respect short contact time plus moisturizer.",
           "Choose Ordinary SA 2% Anhydrous on alternate nights if pores are the main story and BP wash nights already feel dry.",
@@ -10588,7 +10806,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "PanOxyl 10% BP Wash — foaming BP cleanser — short-contact acne nights — Amazon.",
           "Ordinary SA 2% Anhydrous — leave-on BHA — alternate congestion nights — Amazon.",
@@ -10604,9 +10822,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Caveats before you buy",
         paragraphs: [
-          "Benzoyl peroxide washes may support the look of blemish-prone skin for some people. They are not a cure for hormonal acne, cystic acne, or scarring.",
+          "Benzoyl peroxide washes may support visible blemish-prone skin for some people. They are not a cure for hormonal acne, cystic acne, or scarring.",
           "We do not invent clearance rates, star ratings, or guaranteed week-two results.",
           "Painful, scarring, or sudden widespread flares need clinical care.",
         ],
@@ -10711,7 +10929,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Stay clear-eyed about results",
         paragraphs: [
           "This page explains common patterns people use to tell purging from irritation. It is not a diagnosis and it cannot see your skin through a screen.",
           "We do not invent purge timelines that guarantee clear skin by a calendar date.",
@@ -10766,7 +10984,7 @@ const guidesRaw: Guide[] = [
       "How to tell atrophic or pitted acne scars from PIH and PIE marks, what skincare can and cannot change, and when to see a dermatologist.",
     eyebrow: "Acne marks",
     intro:
-      "Pitted acne scars vs dark marks are two different leftovers after breakouts. Flat brown PIH or pink/red PIE marks live in color. Atrophic or pitted scars change the surface shape of the skin. Skincare can support the look of tone and texture over time for marks. It cannot fill true pits the way people hope a serum will. This guide explains the difference, what over-the-counter habits can do, and why pitted scars need a dermatologist — without recommending specific procedures. It links [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [dark spots routine](/guides/dark-spots-routine). It is not medical advice. For realistic fading timelines on flat marks, see [how long does it take for skincare to work](/guides/how-long-does-it-take-for-skincare-to-work). Take the quiz for a full match.",
+      "Pitted acne scars vs dark marks are two different leftovers after breakouts. Flat brown PIH or pink/red PIE marks live in color. Atrophic or pitted scars change the surface shape of the skin. Skincare can support visible tone and texture over time for marks. It cannot fill true pits the way people hope a serum will. This guide explains the difference, what over-the-counter habits can do, and why pitted scars need a dermatologist — without recommending specific procedures. It links [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [dark spots routine](/guides/dark-spots-routine). It is not medical advice. For realistic fading timelines on flat marks, see [how long does it take for skincare to work](/guides/how-long-does-it-take-for-skincare-to-work). Take the quiz for a full match.",
     sections: [
       {
         heading: "Color marks: PIH and PIE",
@@ -10789,10 +11007,10 @@ const guidesRaw: Guide[] = [
       {
         heading: "What skincare can help",
         paragraphs: [
-          "For the look of PIH, consistent SPF plus patience, plus optional tone-support ingredients such as azelaic acid, vitamin C, niacinamide, or alpha arbutin, can support fading for some people. See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
+          "For visible PIH, consistent SPF plus patience, plus optional tone-support ingredients such as azelaic acid, vitamin C, niacinamide, or alpha arbutin, can support fading for some people. See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
           "The Ordinary Alpha Arbutin 2% + HA is a simple watery tone serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). The Ordinary Azelaic Acid Suspension 10% is a common leave-on option ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)). EltaMD UV Clear Broad-Spectrum SPF 46 is a daytime finish many acne-prone faces tolerate ([shop on Amazon](https://www.amazon.com/dp/B002MSN3QQ?tag=glowguidelove-20)).",
           "For PIE, gentle barrier care and avoiding new inflammation often matter as much as chasing every brightening bottle.",
-          "Retinoids may support the look of texture over long use for some people, but they are not a pit eraser and they need a slow schedule — see [best retinol for beginners](/guides/best-retinol-for-beginners).",
+          "Retinoids may support the appearance of texture over long use for some people, but they are not a pit eraser and they need a slow schedule — see [best retinol for beginners](/guides/best-retinol-for-beginners).",
         ],
       },
       {
@@ -10820,7 +11038,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What this won't do",
         paragraphs: [
           "This guide helps you sort color marks from surface dents. It is not a scar diagnosis or a treatment plan.",
           "Melasma, changing moles, or sudden pigment changes need clinical evaluation.",
@@ -10839,7 +11057,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "Frequently asked questions",
         paragraphs: [
-          "Can vitamin C erase ice-pick scars? No. It may support the look of tone; pits need clinical discussion.",
+          "Can vitamin C erase ice-pick scars? No. It may support visible tone; pits need clinical discussion.",
           "How long do dark marks take? Months is common — sunscreen speeds honesty more than panic shopping.",
           "Is PIE the same as a scar? It is leftover color, not a depression, though both can coexist.",
           "Take the quiz for a routine match around active acne and tone goals. This is not medical advice.",
@@ -10920,7 +11138,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Keep expectations realistic",
         paragraphs: [
           "Makeup can camouflage redness. It does not treat rosacea, eczema, or barrier disease.",
           "We do not invent shade matches or “foundation that heals flares” claims.",
@@ -10969,12 +11187,12 @@ const guidesRaw: Guide[] = [
   },
   {
     slug: "azelaic-acid-and-vitamin-c",
-    title: "Azelaic acid and vitamin C: can you use them together?",
+    title: "Azelaic acid with vitamin C?",
     description:
-      "Whether and how to layer azelaic acid and vitamin C, AM/PM split versus the same routine, and beginner product picks.",
+      "Whether and how to layer azelaic acid and vitamin C, AM/PM split versus the same routine, and beginner product picks GlowGuide keeps claims.",
     eyebrow: "Actives",
     intro:
-      "Azelaic acid and vitamin C are a common pair for the look of uneven tone and dullness. Many people can use both once each product is tolerated alone. The safest beginner default is an AM/PM split; same-routine layering is optional after a quiet week. This guide covers how to layer, who should wait, and beginner picks. It pairs with our ingredient checker page for [azelaic acid and vitamin C](/tools/ingredient-checker/azelaic-acid-and-vitamin-c) and [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners). It is not medical advice. For general serum order beyond this pair, see [how to layer serums](/guides/how-to-layer-serums). Take the quiz for a full match.",
+      "Azelaic acid and vitamin C are a common pair for the appearance of uneven tone and dullness. Many people can use both once each product is tolerated alone. The safest beginner default is an AM/PM split; same-routine layering is optional after a quiet week. This guide covers how to layer, who should wait, and beginner picks. It pairs with our ingredient checker page for [azelaic acid and vitamin C](/tools/ingredient-checker/azelaic-acid-and-vitamin-c) and [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners). It is not medical advice. For general serum order beyond this pair, see [how to layer serums](/guides/how-to-layer-serums). Take the quiz for a full match.",
     sections: [
       {
         heading: "Can you use them together?",
@@ -11020,9 +11238,9 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Limits of this guide",
         paragraphs: [
-          "Azelaic acid and vitamin C may support the look of tone and dullness for some people. They are not prescription pigment protocols or rosacea cures.",
+          "Azelaic acid and vitamin C may support visible tone and dullness for some people. They are not prescription pigment protocols or rosacea cures.",
           "We do not invent clearance percentages or guaranteed week-two glow.",
           "See a clinician for melasma, painful redness, or reactions that do not settle when you stop.",
         ],
@@ -11073,7 +11291,7 @@ const guidesRaw: Guide[] = [
     slug: "can-you-use-niacinamide-with-retinol",
     title: "Can you use niacinamide with retinol?",
     description:
-      "Yes — most people can use niacinamide with retinol. How to layer them, when to split AM/PM, and when to slow down.",
+      "Yes \u2014 most people can use niacinamide with retinol. How to layer them, when to split AM/PM, and when to slow down GlowGuide keeps claims cosmetic-safe.",
     eyebrow: "Actives",
     intro:
       "Yes — you can use niacinamide with retinol. Many routines put niacinamide in the morning or under moisturizer at night, and retinol on measured night schedules. The mistake is starting both at full strength in the same week while skipping moisturizer and sunscreen. This guide covers a simple answer up top, layering steps, a few beginner picks, and when to pause. It pairs with [retinol routine for beginners](/guides/retinol-routine-for-beginners) and [niacinamide routine](/guides/niacinamide-routine). It is not medical advice. Take the quiz for a full match.",
@@ -11111,10 +11329,10 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What we won't claim",
         paragraphs: [
           "This is shopping and routine guidance, not a prescription. Prescription retinoids follow your clinician’s plan.",
-          "We do not invent lab scores or “niacinamide cancels retinol” myths as medical fact.",
+          "We do not invent ranking scores or treat “niacinamide cancels retinol” myths as medical fact.",
           "See a dermatologist for painful, scarring, or sudden widespread flares.",
         ],
       },
@@ -11223,7 +11441,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Straight talk on limits",
         paragraphs: [
           "Timelines here are educational averages people use to set expectations. Your skin may be faster or slower.",
           "We do not invent guaranteed week-two transformations.",
@@ -11298,7 +11516,7 @@ const guidesRaw: Guide[] = [
     slug: "why-is-my-skin-peeling-after-retinol",
     title: "Why is my skin peeling after retinol?",
     description:
-      "Why retinol causes peeling, how to tell dryness from damage, how to repair, and when to stop or see a dermatologist.",
+      "Why retinol causes peeling, how to tell dryness from damage, how to repair, and when to stop or see a dermatologist GlowGuide keeps claims.",
     eyebrow: "Retinol",
     intro:
       "Peeling after retinol is usually dryness and faster surface turnover — not proof the product is “working harder.” It often means you went too strong, too often, or without enough moisturizer and sunscreen. This guide explains why it happens, how to calm it, and when peeling is a stop sign. It pairs with [retinol routine for beginners](/guides/retinol-routine-for-beginners) and [purging vs breakout](/guides/purging-vs-breakout). It is not medical advice. Take the quiz for a full match.",
@@ -11338,7 +11556,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Where honesty matters",
         paragraphs: [
           "Peeling guidance here is general. It is not a diagnosis of allergy, eczema, or infection.",
           "We do not invent peel percentages that mean “keep going.”",
@@ -11455,7 +11673,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Realistic boundaries",
         paragraphs: [
           "Toner is a format, not a magic category. Ingredients and irritation matter more than the word on the bottle.",
           "We do not invent “pore tightening” claims for astringents.",
@@ -11574,7 +11792,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What results language means here",
         paragraphs: [
           "Layering rules are practical defaults, not laboratory laws for every formula.",
           "We do not invent a mandatory ten-step order.",
@@ -11676,7 +11894,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose Unseen if chemical filters are fine and you hate white cast. Read the Unseen oily-skin guide if you want texture details.",
           "Choose MISSHA Glow Weightless if you want a soft-focus K-beauty priming feel.",
@@ -11686,7 +11904,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Supergoop Unseen SPF 50 — clear gel — oily / makeup — Rakuten + Amazon + Dermstore.",
           "MISSHA Glow Weightless SPF50+ — priming blur — K-beauty finish — Awin + Amazon.",
@@ -11710,10 +11928,10 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Caveats before you buy",
         paragraphs: [
           "No sunscreen permanently matifies oily skin all day. Blotting and a gel moisturizer still matter.",
-          "We are not ranking SPF with private lab scores — wearability wins.",
+          "We are not inventing private SPF ranking scores — daily wearability wins.",
           "See a clinician for cystic acne, scarring, or SPF allergy questions.",
         ],
       },
@@ -11790,7 +12008,7 @@ const guidesRaw: Guide[] = [
       "How to choose a hydrating face SPF for dry and tight skin: cream finishes, mineral options, and shoppable bottles you will actually reapply.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for dry skin is usually a moisturizing lotion, essence-like SPF, or cushioned mineral formula you will wear — not a matte gel that leaves cheeks chalky. This guide covers how to choose, five shoppable directions, and how SPF fits a dry-skin morning. Match finish in the [sunscreen finder](/tools/sunscreen-finder), and see [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before you keep a half-used tube through another summer. Prefer Supergoop’s dewy Glowscreen lane? See [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It pairs with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). It is not medical advice. Take the quiz for a full match.",
+      "The best sunscreen for dry skin is usually a moisturizing lotion, essence-like SPF, or cushioned mineral formula you will wear — not a matte gel that leaves cheeks chalky. This guide covers how to choose, five shoppable directions, and how SPF fits a dry-skin morning. Match finish in the [sunscreen finder](/tools/sunscreen-finder), and see [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before you keep a half-used tube through another summer. Prefer Supergoop’s dewy Glowscreen direction? See [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It pairs with [best moisturizer for dry skin](/guides/best-moisturizer-for-dry-skin) and [how to use hyaluronic acid on dry skin](/guides/how-to-use-hyaluronic-acid-on-dry-skin). It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "How to choose SPF when your skin is dry",
@@ -11813,7 +12031,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose Glowscreen if you want a dewy Supergoop primer-SPF and chemical filters are fine.",
           "Choose MISSHA Glow Dewy if you like K-beauty essence SPF textures.",
@@ -11823,7 +12041,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Supergoop Glowscreen SPF 40 — dewy tinted primer-SPF — dry / glow — Rakuten.",
           "MISSHA Glow Dewy SPF40+ — hydrating essence SPF — dry / dewy finish — Awin.",
@@ -11848,7 +12066,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Stay clear-eyed about results",
         paragraphs: [
           "Hydrating SPF helps comfort. It is not a cure for eczema, dermatitis, or medical dryness.",
           "We do not invent lab hydration scores for these bottles.",
@@ -11928,7 +12146,7 @@ const guidesRaw: Guide[] = [
       "How to choose a dark-spot serum: niacinamide, alpha arbutin, vitamin C, azelaic acid, and tranexamic options with shoppable beginner picks.",
     eyebrow: "Serums",
     intro:
-      "The best serum for dark spots is usually one tone-focused bottle you will use consistently with daily sunscreen — not three brighteners on night one. This is a product roundup for the look of uneven tone and post-blemish marks. For the step-by-step fading plan, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots). For a head-to-head on two popular paths, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice or a melasma cure. Take the quiz for a full match. Prestige vitamin C context: [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
+      "The best serum for dark spots is usually one tone-focused bottle you will use consistently with daily sunscreen — not three brighteners on night one. This is a product roundup for the appearance of uneven tone and post-blemish marks. For the step-by-step fading plan, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots). For a head-to-head on two popular paths, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice or a melasma cure. Take the quiz for a full match. Prestige vitamin C context: [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
     sections: [
       {
         heading: "How to choose a dark-spot serum",
@@ -11936,7 +12154,7 @@ const guidesRaw: Guide[] = [
           "Pick one primary brightening serum for four to eight weeks before you stack another.",
           "Sunscreen is not optional. A serum cannot outrun daily UV that keeps marks looking dark.",
           "Fragrance-free watery serums are easier to troubleshoot than heavily scented glow emulsions if your barrier is reactive.",
-          "Expect gradual change in the look of marks — not overnight erasure.",
+          "Expect gradual change in the appearance of marks — not overnight erasure.",
           "If marks are sudden, spreading, or you suspect melasma, see [how to get rid of melasma at home](/guides/how-to-get-rid-of-melasma-at-home) and consider a clinician.",
         ],
       },
@@ -11952,7 +12170,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose Ordinary Alpha Arbutin if you want a minimal, fragrance-free watery serum.",
           "Choose Good Molecules if you want a budget tranexamic-style option on Amazon.",
@@ -11962,7 +12180,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "Ordinary Alpha Arbutin 2% + HA — watery serum — simple tone support — Amazon.",
           "Good Molecules Discoloration Correcting — serum — tranexamic-forward budget — Amazon.",
@@ -11988,7 +12206,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What this won't do",
         paragraphs: [
           "Serums may support a more even look of tone for some people. They are not guaranteed erasers and not melasma cures.",
           "We do not invent clinical percentages or before-and-after timelines for these bottles.",
@@ -12009,7 +12227,7 @@ const guidesRaw: Guide[] = [
         paragraphs: [
           "How long until dark spots look better? Often weeks to months with sunscreen. Stop guessing after two quiet weeks of inconsistency.",
           "Can I use vitamin C and azelaic together? Many people split AM/PM until each is tolerated — see the azelaic and vitamin C guide.",
-          "Do I need a serum if I already wear SPF? SPF protects; a serum is optional support for the look of existing marks.",
+          "Do I need a serum if I already wear SPF? SPF protects; a serum is optional support for visible existing marks.",
           "Take the quiz for a full matched list. This is not medical advice.",
         ],
       },
@@ -12042,7 +12260,7 @@ const guidesRaw: Guide[] = [
       {
         question: "Do dark-spot serums work without sunscreen?",
         answer:
-          "Results are limited. UV keeps marks looking darker. Wear broad spectrum SPF 30+ every morning while you treat the look of spots.",
+          "Results are limited. UV keeps marks looking darker. Wear broad spectrum SPF 30+ every morning while you treat visible spots.",
       },
       {
         question: "Is vitamin C or niacinamide better for dark spots?",
@@ -12086,7 +12304,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Who each pick fits",
         paragraphs: [
           "Choose CeraVe Foaming if your T-zone is the main story and cheeks stay comfortable.",
           "Choose CeraVe Hydrating if dry cheeks win most mornings.",
@@ -12096,7 +12314,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Quick comparison",
+        heading: "Compare the options",
         paragraphs: [
           "CeraVe Foaming — light foam — oilier combination — Amazon.",
           "CeraVe Hydrating — cream cleanser — dry cheeks — Amazon.",
@@ -12121,10 +12339,10 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Keep expectations realistic",
         paragraphs: [
           "A cleanser cannot permanently rebalance oil glands. It removes the day; leave-ons and moisturizer do the rest.",
-          "We do not invent lab scores for foam height or “pore detox.”",
+          "We do not invent ranking scores for foam height or “pore detox.”",
           "Painful cystic acne needs clinical care, not a stronger wash.",
         ],
       },
@@ -12251,7 +12469,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "Limits of this guide",
         paragraphs: [
           "Double cleansing is a removal method, not a treatment for acne, rosacea, or eczema.",
           "We do not claim oil cleansers dissolve every filter system equally — rinse well and judge residue.",
@@ -12385,7 +12603,7 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What we won't claim",
         paragraphs: [
           "Skin cycling is a scheduling habit. It does not guarantee clearer skin or younger-looking skin on a fixed calendar.",
           "We do not invent clinical proof that a four-night cycle outperforms every other schedule.",
