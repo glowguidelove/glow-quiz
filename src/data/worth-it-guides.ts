@@ -192,7 +192,7 @@ export const worthItGuides: Guide[] = [
       { slug: "is-the-ordinary-niacinamide-worth-it", label: "Is The Ordinary Niacinamide worth it?" },
       { slug: "best-cosrx-products-for-acne", label: "Best COSRX products for acne" },
       { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary for acne" },
-      { slug: "skin-after-a-flight", label: "Skin after a flight" },
+      { slug: "skincare-routine-for-travel", label: "Skincare routine for travel" },
     ],
     routines: [
       {
@@ -498,7 +498,6 @@ export const worthItGuides: Guide[] = [
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
       { slug: "is-cerave-moisturizing-cream-worth-it", label: "Is CeraVe Moisturizing Cream worth it?" },
       { slug: "skincare-routine-for-travel", label: "Skincare routine for travel" },
-      { slug: "skin-after-a-flight", label: "Skin after a flight" },
       { slug: "boxing-day-skincare-sales-2026", label: "Boxing Day skincare sales 2026" },
     ],
     routines: [
@@ -739,7 +738,6 @@ export const worthItGuides: Guide[] = [
       { slug: "best-sunscreens-you-can-buy-in-canada", label: "Best sunscreens you can buy in Canada" },
       { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
       { slug: "skincare-routine-for-travel", label: "Skincare routine for travel" },
-      { slug: "skin-after-a-flight", label: "Skin after a flight" },
     ],
     routines: [
       {
@@ -798,10 +796,9 @@ export const worthItGuides: Guide[] = [
       { slug: "best-lightweight-moisturizer-for-oily-skin", label: "Best lightweight moisturizer for oily skin" },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
       { slug: "best-moisturizer-for-oily-skin", label: "Best moisturizer for oily skin" },
-      { slug: "drugstore-skincare-routine", label: "Drugstore skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
       { slug: "best-drugstore-skincare-in-canada", label: "Best drugstore skincare in Canada" },
-      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
     routines: [
       {

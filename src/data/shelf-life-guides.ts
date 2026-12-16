@@ -619,7 +619,7 @@ export const shelfLifeGuides: Guide[] = [
         slug: "best-cleanser-for-oily-acne-prone-skin",
         label: "Best cleanser for oily acne-prone skin",
       },
-      { slug: "drugstore-skincare-routine", label: "Drugstore skincare routine" },
+      { slug: "skincare-routine-under-50", label: "Drugstore skincare routine" },
       SIBLING_MOIST,
       SIBLING_ACIDS,
       SIBLING_UNOPENED,
@@ -960,7 +960,7 @@ export const shelfLifeGuides: Guide[] = [
     description:
       "How long AHA and BHA exfoliants typically last after opening, contamination cues, storage tips, and when to replace acid toners and liquids.",
     eyebrow: "Shelf life",
-    intro: `Leave-on AHA and BHA liquids are often a year-long project once opened — if the bottle stays clean. Log the first use in the [expiry checker](/tools/expiry-checker), wipe the neck so the cap seals, and do not share pads dunked back into the bottle. For how to use acids gently, pair with [drugstore skincare routine](/guides/drugstore-skincare-routine) and barrier care in [skin barrier repair routine](/guides/skin-barrier-repair-routine).`,
+    intro: `Leave-on AHA and BHA liquids are often a year-long project once opened — if the bottle stays clean. Log the first use in the [expiry checker](/tools/expiry-checker), wipe the neck so the cap seals, and do not share pads dunked back into the bottle. For how to use acids gently, pair with [drugstore skincare routine](/guides/skincare-routine-under-50) and barrier care in [skin barrier repair routine](/guides/skin-barrier-repair-routine).`,
     quickPicks: [
       pick(
         "Exfoliant",
@@ -1027,7 +1027,7 @@ export const shelfLifeGuides: Guide[] = [
       },
     ],
     relatedGuides: [
-      { slug: "drugstore-skincare-routine", label: "Drugstore skincare routine" },
+      { slug: "skincare-routine-under-50", label: "Drugstore skincare routine" },
       { slug: "skin-barrier-repair-routine", label: "Skin barrier repair routine" },
       { slug: "is-paulas-choice-2-bha-worth-it", label: "Is Paula's Choice 2% BHA worth it?" },
       SIBLING_RETINOL,
@@ -1141,7 +1141,7 @@ export const shelfLifeGuides: Guide[] = [
       SIBLING_HA,
       SIBLING_ACIDS,
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
-      { slug: "drugstore-skincare-routine", label: "Drugstore skincare routine" },
+      { slug: "skincare-routine-under-50", label: "Drugstore skincare routine" },
     ],
     faqs: [
       {

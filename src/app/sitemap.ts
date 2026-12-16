@@ -7,10 +7,8 @@ import {
   getGuideDates,
   getIngredientDates,
   getPairDates,
-  getRoutineDates,
   STATIC_PAGE_DATES,
 } from "@/data/page-dates";
-import { routineProfiles } from "@/data/products";
 import { getAllIngredientGlossary } from "@/lib/ingredient-glossary";
 import { getAllSeoPairs } from "@/lib/ingredient-checker";
 import { siteOrigin } from "@/lib/site";
@@ -200,6 +198,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  // Index page for routines stays in the sitemap; individual /routines/[id]
+  // pages are quiz/tool output (noindex,follow) and are omitted like /result/*.
   const routinePages: MetadataRoute.Sitemap = [
     {
       url: `${BASE_URL}/routines`,
@@ -207,19 +207,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.8,
     },
-    ...routineProfiles.map((profile) => ({
-      url: `${BASE_URL}/routines/${profile.id}`,
-      lastModified: toLastMod(
-        effectiveModified(getRoutineDates(profile.id)),
-        buildTime,
-      ),
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    })),
   ];
 
   // /result/* share pages stay live for social sharing but are noindex and
   // intentionally omitted from the sitemap (thin/near-duplicate templates).
+  // /routines/[id] pages are likewise noindex and omitted.
   return [
     ...staticPages,
     ...toolPairPages,

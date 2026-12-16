@@ -146,8 +146,8 @@ export const budgetGuides: Guide[] = [
         label: "Skincare routine under $50",
       },
       {
-        slug: "drugstore-skincare-routine",
-        label: "Drugstore skincare routine (under $50 classic)",
+        slug: "skincare-routine-under-50",
+        label: "Skincare routine under $50",
       },
       {
         slug: "minimalist-3-step-skincare-routine",
@@ -161,7 +161,7 @@ export const budgetGuides: Guide[] = [
         slug: "best-drugstore-skincare-in-canada",
         label: "Best drugstore skincare in Canada",
       },
-      { slug: "simple-skincare-routine-for-men-beginners", label: "Simple skincare for men beginners" },
+      { slug: "skincare-routine-for-men", label: "Skincare routine for men" },
     ],
     faqs: [
       {
@@ -226,7 +226,7 @@ export const budgetGuides: Guide[] = [
         paragraphs: [
           "Aim for four steps: cleanser → treatment → moisturizer → SPF. Skipping moisturizer to “save” usually backfires.",
           `${shopLine("CeraVe Hydrating Facial Cleanser", CERAVE_HYDRATING, CERAVE_HYDRATING_CA)}, ${shopLine("The Ordinary Niacinamide 10% + Zinc 1%", TO_NIAC, TO_NIAC_CA)}, ${shopLine("CeraVe PM lotion", CERAVE_PM)}, and ${shopLine("CeraVe Hydrating Mineral SPF 30", CERAVE_MINERAL)} is a sample stack in the drugstore price band — check live totals before you buy.`,
-          "Our older overview still lives at [drugstore skincare routine](/guides/drugstore-skincare-routine); this page adds skin-type variants.",
+          "This is the drugstore under-$50 plan with skin-type variants — spend on sunscreen and one treatment, and keep cleanser and moisturizer simple.",
         ],
       },
       {
@@ -287,7 +287,7 @@ export const budgetGuides: Guide[] = [
         label: "Skincare routine under $25",
       },
       {
-        slug: "drugstore-skincare-routine",
+        slug: "skincare-routine-under-50",
         label: "Classic drugstore under-$50 overview",
       },
       {

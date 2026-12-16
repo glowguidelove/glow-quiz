@@ -143,14 +143,13 @@ const guidesRaw: Guide[] = [
     relatedGuides: [
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
       { slug: "do-you-need-toner", label: "Do you need toner" },
       { slug: "how-to-layer-serums", label: "How to layer serums" },
       { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
       { slug: "how-to-double-cleanse", label: "How to double cleanse" },
       { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
-      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
       { slug: "best-paulas-choice-products-for-beginners", label: "Best Paula's Choice for beginners" },
       { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
@@ -158,7 +157,6 @@ const guidesRaw: Guide[] = [
       { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
       { slug: "how-long-does-cleanser-last", label: "How long does cleanser last?" },
       { slug: "how-long-does-retinol-last", label: "How long does retinol last?" },
-
     ],
   },
   {
@@ -220,7 +218,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-for-travel", label: "Skincare routine for travel" },
       { slug: "is-skin1004-centella-ampoule-worth-it", label: "Is SKIN1004 centella ampoule worth it?" },
       { slug: "is-glow-recipe-dew-drops-worth-it", label: "Is Glow Recipe Dew Drops worth it?" },
-      { slug: "simple-skincare-routine-for-men-beginners", label: "Simple skincare routine for men beginners" },
+      { slug: "skincare-routine-for-men", label: "Skincare routine for men" },
       { slug: "is-laneige-lip-sleeping-mask-worth-it", label: "Is Laneige lip sleeping mask worth it?" },
       { slug: "teen-skincare-routine", label: "Teen skincare routine" },
       { slug: "is-cosrx-snail-mucin-worth-it", label: "Is COSRX snail mucin worth it?" },
@@ -443,44 +441,6 @@ const guidesRaw: Guide[] = [
     ],
   },
   {
-    slug: "drugstore-skincare-routine",
-    title: "A skincare routine under $50",
-    description:
-      "A four-step routine that stays around fifty dollars, using straightforward formulas instead of a luxury jar.",
-    eyebrow: "Budget",
-    intro:
-      "A useful routine does not need a $150 serum. Cleanser, one treatment, moisturizer, and sunscreen cover almost everyone. The Ordinary and a basic facial sunscreen can land the whole set near $50 if you are not chasing a specific luxury texture. Rough out the cart in the [routine cost calculator](/tools/routine-cost-calculator), and log open dates in the [expiry checker](/tools/expiry-checker) so bargain bottles do not linger past their window — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last).",
-    sections: [
-      {
-        heading: "Where to spend and where to save",
-        paragraphs: [
-          "Spend attention on sunscreen and the one treatment that matches your concern (niacinamide for oil and pores, a retinoid alternative if you want smoother texture and your skin is not irritated). The cleanser and moisturizer can be simple. If you want to go even simpler, a minimalist three-step routine is enough for most people. If you are in your 20s and building your first routine, start with the basics.",
-          "Buying backups of five serums is how a budget routine stops being a budget. Finish the bottle you opened.",
-        ],
-      },
-    ],
-    routines: [
-      {
-        id: "any-any-budget",
-        title: "The Smart Start",
-        blurb: "Cleanser, niacinamide, moisturizer, and a daily SPF, priced as a starter set.",
-      },
-    ],
-    relatedGuides: [
-      { slug: "skincare-routine-order", label: "What order to apply skincare" },
-      { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
-      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
-      { slug: "skincare-routine-under-50", label: "Skincare routine under $50 (by skin type)" },
-      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
-      { slug: "how-long-does-unopened-skincare-last", label: "How long does unopened skincare last?" },
-      { slug: "how-long-does-cleanser-last", label: "How long does cleanser last?" },
-      { slug: "how-long-does-moisturizer-last", label: "How long does moisturizer last?" },
-      { slug: "best-the-ordinary-products-for-hyperpigmentation", label: "Best The Ordinary for hyperpigmentation" },
-      { slug: "is-cosrx-snail-mucin-worth-it", label: "Is COSRX snail mucin worth it?" },
-    ],
-  },
-  {
     slug: "oily-skin-routine",
     title: "A skincare routine for oily skin",
     description:
@@ -578,25 +538,16 @@ const guidesRaw: Guide[] = [
       },
     ],
     relatedGuides: [
-      {
-        slug: "best-skincare-products-2026-combination-skin",
-        label: "Best skincare products for combination skin (2026)",
-      },
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "best-cleanser-for-combination-skin", label: "Best cleanser for combination skin" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "is-neutrogena-hydro-boost-worth-it", label: "Is Neutrogena Hydro Boost worth it?" },
       { slug: "is-glow-recipe-dew-drops-worth-it", label: "Is Glow Recipe Dew Drops worth it?" },
       { slug: "teen-skincare-routine", label: "Teen skincare routine" },
       { slug: "is-supergoop-unseen-sunscreen-worth-it", label: "Is Supergoop Unseen worth it?" },
-      {
-        slug: "best-supergoop-sunscreens-by-skin-type",
-        label: "Best Supergoop sunscreens by skin type",
-      },
       { slug: "best-sunscreens-you-can-buy-in-canada", label: "Best sunscreens you can buy in Canada" },
       { slug: "skincare-routine-for-men", label: "Skincare routine for men" },
-      { slug: "simple-skincare-routine-for-men-beginners", label: "Simple skincare for men beginners" },
       { slug: "best-the-ordinary-products-for-hyperpigmentation", label: "Best The Ordinary for hyperpigmentation" },
       { slug: "skincare-routine-for-humid-weather", label: "Skincare for humid weather" },
     ],
@@ -710,48 +661,6 @@ const guidesRaw: Guide[] = [
     ],
   },
   {
-    slug: "sunscreen-for-acne-prone-skin",
-    title: "Sunscreen for acne-prone skin",
-    description:
-      "How to pick a face sunscreen that will not clog pores, and where it sits in a breakout routine.",
-    eyebrow: "Sunscreen",
-    intro:
-      "A breakout routine without sunscreen is half a routine. Several of the treatments that help acne also make the sun do more damage, and sun exposure makes dark marks from old spots last longer. The sunscreen has to be one you will actually wear on your face. Match finish in the [sunscreen finder](/tools/sunscreen-finder), check age in [how long does sunscreen last](/guides/how-long-does-sunscreen-last), for a buyer shortlist see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin), and for Supergoop by skin type see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type).",
-    sections: [
-      {
-        heading: "What to look for",
-        paragraphs: [
-          "Choose a facial sunscreen, not a thick body lotion. Look for broad spectrum SPF 30 or higher, and a finish that is not a heavy oil. Oil-free and non-comedogenic on the label are useful filters, not guarantees. Sensitive or flush-prone faces may prefer the [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin) breakdown.",
-          "Apply it last in the morning, after moisturizer, on the whole face including the nose and the hairline. A dab on each cheek is not a face.",
-          "If every chemical sunscreen stings, switch to a mineral sunscreen with zinc oxide. It can leave a white cast. That is still better than skipping it. If your skin is sensitive, see which mineral sunscreens work for reactive skin. If chemical filters feel fine and you want a clear oily-skin finish, Unseen-style SPF textures are another path. Reapply if you are outside for hours.",
-        ],
-      },
-    ],
-    routines: [
-      {
-        id: "oily-acne-clinical-budget",
-        title: "The Breakout Fighter",
-        blurb: "An oil-free SPF at the end of a salicylic acid and niacinamide routine.",
-      },
-      {
-        id: "sensitive-redness-clean",
-        title: "The Calm Restore",
-        blurb: "A mineral sunscreen for skin that reacts to a lot of filters.",
-      },
-    ],
-    relatedGuides: [
-      { slug: "acne-skincare-routine", label: "A simple skincare routine for acne-prone skin" },
-      { slug: "best-acne-spot-treatment", label: "Best acne spot treatment" },
-      { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
-      { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
-      {
-        slug: "best-supergoop-sunscreens-by-skin-type",
-        label: "Best Supergoop sunscreens by skin type",
-      },
-      { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
-    ],
-  },
-  {
     slug: "anti-aging-skincare-routine",
     title: "An anti-aging skincare routine that stays short",
     description:
@@ -785,7 +694,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
   },
   {
@@ -879,7 +788,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
 
     ],
@@ -1281,7 +1190,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
   },
   {
@@ -2046,7 +1955,7 @@ const guidesRaw: Guide[] = [
     relatedGuides: [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
       { slug: "how-to-double-cleanse", label: "How to double cleanse" },
       { slug: "how-long-does-cleanser-last", label: "How long does cleanser last?" },
@@ -2248,7 +2157,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
   },
   {
@@ -2362,7 +2271,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "how-to-double-cleanse", label: "How to double cleanse" },
 
     ],
@@ -2612,7 +2521,7 @@ const guidesRaw: Guide[] = [
     relatedGuides: [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
       { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
 
@@ -3847,7 +3756,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
   },
   {
@@ -4095,7 +4004,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
   },
   {
@@ -4223,7 +4132,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
   },
   {
@@ -4703,7 +4612,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
   },
   {
@@ -4877,7 +4786,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3 step skincare routine" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "drugstore-skincare-routine", label: "A skincare routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
     ],
   },
   {
@@ -8548,7 +8457,7 @@ const guidesRaw: Guide[] = [
       "How to choose a face SPF for breakout-prone skin: finish, filters, non-comedogenic labels, and shoppable options you will actually wear.",
     eyebrow: "Sunscreen",
     intro:
-      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. Narrow finishes in the [sunscreen finder](/tools/sunscreen-finder), and replace heat-damaged tubes using [how long does sunscreen last](/guides/how-long-does-sunscreen-last). It builds on the shorter [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin) habit guide. For a Supergoop-only map by skin type, see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It is not medical advice. Take the quiz for a full match. For Unseen-style primer SPF comparisons, see [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
+      "The best sunscreen for acne-prone skin is the one you will wear every morning without feeling greased or clogged. This guide covers how to choose, five shoppable directions with verified Amazon and approved network links, who each pick suits, and a quick comparison. Narrow finishes in the [sunscreen finder](/tools/sunscreen-finder), and replace heat-damaged tubes using [how long does sunscreen last](/guides/how-long-does-sunscreen-last). For a Supergoop-only map by skin type, see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). It is not medical advice. Take the quiz for a full match. For Unseen-style primer SPF comparisons, see [Supergoop Unseen sunscreen dupe](/dupes/supergoop-unseen-sunscreen-dupe).",
     sections: [
       {
         heading: "How to choose SPF for breakout-prone skin",
@@ -8571,13 +8480,13 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Who each pick suits",
+        heading: "Which SPF fits which face",
         paragraphs: [
-          "Choose Unseen if chemical filters are fine and you hate white cast.",
-          "Choose Anthelios UV Hydra if you want drugstore lotion slip without prestige pricing.",
-          "Choose MISSHA Glow Weightless if you like primer-sunscreen hybrids and will buy via MISSHA or Amazon.",
-          "Choose EltaMD UV Physical if mineral-only is non-negotiable or chemical filters sting.",
-          "Keep CLEAR moisturizer in the routine if your face feels tight under SPF.",
+          "Pick Unseen when chemical filters feel fine and you want a clear, primer-like finish under makeup.",
+          "Pick Anthelios UV Hydra when you want drugstore lotion slip without prestige pricing.",
+          "Pick MISSHA Glow Weightless when you like a soft-blur priming sunscreen and will buy via MISSHA or Amazon.",
+          "Pick EltaMD UV Physical when mineral-only is non-negotiable or chemical filters sting.",
+          "Keep CLEAR moisturizer in the routine when your face feels tight under SPF.",
         ],
       },
       {
@@ -8597,20 +8506,20 @@ const guidesRaw: Guide[] = [
         ],
       },
       {
-        heading: "Honest limits",
+        heading: "What this page cannot promise",
         paragraphs: [
           "No sunscreen permanently prevents every breakout. Congestion still needs a calm cleanse and treatment plan.",
-          "We are not ranking SPF with private lab scores — wearability wins.",
+          "Wearability beats chasing the highest SPF number on a bottle you leave in the bag.",
           "See a clinician for cystic acne, scarring, or SPF allergy questions.",
         ],
       },
       {
         heading: "Related reading",
         paragraphs: [
-          "See [sunscreen for acne-prone skin](/guides/sunscreen-for-acne-prone-skin).",
           "See [Supergoop Unseen sunscreen for oily skin](/guides/supergoop-unseen-sunscreen-for-oily-skin).",
           "See [mineral vs chemical sunscreen for sensitive skin](/guides/mineral-vs-chemical-sunscreen-for-sensitive-skin).",
           "See [best sunscreen for oily skin](/guides/best-sunscreen-for-oily-skin) when shine — not breakouts — is the main SPF problem.",
+          "See [acne skincare routine](/guides/acne-skincare-routine) when breakouts need a full plan around SPF.",
         ],
       },
       {
@@ -8636,7 +8545,7 @@ const guidesRaw: Guide[] = [
       },
     ],
     relatedGuides: [
-      { slug: "sunscreen-for-acne-prone-skin", label: "Sunscreen for acne-prone skin" },
+      { slug: "acne-skincare-routine", label: "Acne skincare routine" },
       { slug: "best-tinted-sunscreen", label: "Best tinted sunscreen" },
       { slug: "best-moisturizer-for-acne-prone-skin", label: "Best moisturizer for acne-prone skin" },
       { slug: "best-sunscreen-for-oily-skin", label: "Best sunscreen for oily skin" },

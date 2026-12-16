@@ -1,4 +1,7 @@
 import { dupesBatch2 } from "@/data/dupes-batch2";
+import type { GuideSource, GuideTable } from "@/data/guides";
+import { getDupeSources } from "@/data/guide-sources";
+import { getDupeDates } from "@/data/page-dates";
 import {
   amazonUrl,
   awinGlowRecipeUrl,
@@ -12,6 +15,8 @@ import {
 export interface DupeSection {
   heading: string;
   paragraphs: string[];
+  /** Side-by-side comparison or size/price table. */
+  table?: GuideTable;
 }
 
 export interface DupeFaq {
@@ -35,6 +40,10 @@ export interface DupePage {
   relatedDupes: DupeRelatedLink[];
   relatedGuides: DupeRelatedLink[];
   faqs: DupeFaq[];
+  /** Verifiable citations (PubMed/PMC, AAD, brand product/INCI pages). */
+  sources?: GuideSource[];
+  published?: string;
+  reviewed?: string;
 }
 
 const DEW = awinGlowRecipeUrl("/products/watermelon-glow-niacinamide-dew-drops");
@@ -761,6 +770,22 @@ export const dupes: DupePage[] = [
   ...dupesBatch2,
 ];
 
+function withDupeMeta(dupe: DupePage): DupePage {
+  const dates = getDupeDates(dupe.slug);
+  const sources = dupe.sources ?? getDupeSources(dupe.slug);
+  return {
+    ...dupe,
+    ...(sources?.length ? { sources } : {}),
+    ...(dates?.published ? { published: dupe.published ?? dates.published } : {}),
+    ...(dates?.reviewed || dupe.reviewed
+      ? { reviewed: dupe.reviewed ?? dates?.reviewed }
+      : {}),
+  };
+}
+
+export const dupesWithMeta: DupePage[] = dupes.map(withDupeMeta);
+
 export function getDupe(slug: string): DupePage | undefined {
-  return dupes.find((dupe) => dupe.slug === slug);
+  return dupesWithMeta.find((dupe) => dupe.slug === slug) ??
+    dupes.find((dupe) => dupe.slug === slug);
 }

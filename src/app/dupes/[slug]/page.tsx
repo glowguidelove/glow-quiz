@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import GuideRichText from "@/components/GuideRichText";
+import GuideSectionTable from "@/components/GuideSectionTable";
 import JsonLd from "@/components/JsonLd";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
+import SourcesBlock from "@/components/SourcesBlock";
 import UpdatedDate from "@/components/UpdatedDate";
 import { dupes, getDupe } from "@/data/dupes";
 import { getDupeDates } from "@/data/page-dates";
@@ -77,6 +79,7 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
               imagePath: `/pins/${dupe.slug}.png`,
               datePublished: published,
               dateModified,
+              citations: dupe.sources,
             }),
             breadcrumbListSchema([
               { name: "Home", path: "/" },
@@ -140,9 +143,14 @@ export default async function DupeDetailPage({ params }: DupePageProps) {
                   />
                 ))}
               </div>
+              {section.table ? <GuideSectionTable table={section.table} /> : null}
             </section>
           ))}
         </div>
+
+        {dupe.sources && dupe.sources.length > 0 && (
+          <SourcesBlock sources={dupe.sources} />
+        )}
 
         <section className="mt-12">
           <h2 className="text-2xl font-bold text-foreground">

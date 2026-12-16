@@ -321,7 +321,7 @@ export const situationGuides: Guide[] = [
       "A mini travel skincare routine that survives TSA and hotel water — cleanser, moisturizer, SPF, and one active max.",
     eyebrow: "By situation",
     intro:
-      "Travel routines fail when you pack your whole shelf. Take a cleanse, moisturize, SPF core, plus at most one active you already tolerate. Decant for cabin dryness with [skin after a flight](/guides/skin-after-a-flight), rebuild order anytime in the [routine builder](/tools/routine-builder), and log open minis in the [expiry checker](/tools/expiry-checker) — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last) for sealed travel backups.",
+      "Travel routines fail when you pack your whole shelf. Take a cleanse, moisturize, SPF core, plus at most one active you already tolerate. Rebuild order anytime in the [routine builder](/tools/routine-builder), and log open minis in the [expiry checker](/tools/expiry-checker) — see [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last) for sealed travel backups. This page also covers the first day after a long flight.",
     sections: [
       {
         heading: "The carry-on core",
@@ -347,6 +347,14 @@ export const situationGuides: Guide[] = [
           "Devices that need perfect water quality or long charge times.",
         ],
       },
+      {
+        heading: "Right after a long flight",
+        paragraphs: [
+          "Cabin air is dry. After landing, prioritize water and a bland moisturizer seal — not a peel or a new acid the same night.",
+          "Cleanse gently, apply a hydrating serum if you already use one, then a cream. Wait until the next morning (or until skin feels normal) before restarting retinoids or leave-on exfoliants.",
+          "If breakouts show up two to four days later, treat them like normal congestion: keep SPF, skip stacking new actives, and see the [acne skincare routine](/guides/acne-skincare-routine) if painful cysts appear.",
+        ],
+      },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
     ],
     routines: [
@@ -357,7 +365,7 @@ export const situationGuides: Guide[] = [
       },
     ],
     relatedGuides: [
-      { slug: "skin-after-a-flight", label: "Skin after a flight" },
+      { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
       {
         slug: "minimalist-3-step-skincare-routine",
         label: "Minimalist 3-step routine",
@@ -394,94 +402,6 @@ export const situationGuides: Guide[] = [
         question: "How many products do I really need?",
         answer:
           "Three to five: cleanse, moisturize, SPF, optional active, optional lip balm. Everything else is optional weight.",
-      },
-    ],
-  },
-  {
-    slug: "skin-after-a-flight",
-    title: "Skin after a flight",
-    description:
-      "What to do for dehydrated, dull skin after flying — rehydrate, skip new actives, and ease back into your routine.",
-    eyebrow: "By situation",
-    intro:
-      "Cabin air is dry. After landing, your job is water and seal — not a peel. Soften the barrier first, then return to actives. Neighboring guides: [skincare routine for travel](/guides/skincare-routine-for-travel) and [winter barrier repair](/guides/winter-skin-barrier-repair).",
-    sections: [
-      {
-        heading: "Right after you land",
-        paragraphs: [
-          "Lukewarm cleanse or rinse. Skip scrubs and strong acids the night you land if your face feels tight.",
-          `Hydrating serum on damp skin ([HA on Amazon](${TO_HA})), then moisturizer ([CeraVe cream](${CERAVE_CREAM}) or [PM lotion](${CERAVE_PM})).`,
-          "Lip balm counts. Mouth breathing on planes shows up as cracked lips the next morning.",
-        ],
-      },
-      {
-        heading: "Next morning",
-        paragraphs: [
-          `SPF even if you feel puffy indoors — EltaMD ([Amazon](${ELTAMD})) or your usual. Travel glare and layover windows still count.`,
-          "Wait 24–48 hours before reintroducing retinoid or leave-on acids if your barrier feels raw.",
-          "Puffy under-eyes are often fluid and sleep, not a reason to start five new eye creams in the airport shop.",
-        ],
-      },
-      {
-        heading: "If you break out after travel",
-        paragraphs: [
-          "Sweat + occlusive makeup + new pillowcases are common triggers. Return to your known cleanser and one treatment — not a full reset peel kit.",
-          `A familiar BHA a few nights later can help if congestion is the only leftover issue ([Paula's Choice 2% BHA](${PC_BHA})).`,
-        ],
-      },
-      { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
-    ],
-    routines: [
-      {
-        id: "any-any-budget",
-        title: "The Smart Start",
-        blurb: "Back to basics after the cabin.",
-      },
-      {
-        id: "sensitive-redness-clean",
-        title: "Sensitive path",
-        blurb: "When landing leaves you stingy and red.",
-      },
-    ],
-    relatedGuides: [
-      {
-        slug: "skincare-routine-for-travel",
-        label: "Skincare routine for travel",
-      },
-      {
-        slug: "how-to-calm-irritated-red-skin",
-        label: "How to calm irritated red skin",
-      },
-      {
-        slug: "skin-barrier-repair-routine",
-        label: "Skin barrier repair routine",
-      },
-      {
-        slug: "skincare-for-dry-heated-apartments",
-        label: "Skincare for dry heated apartments",
-      },
-      { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
-      { slug: "is-cosrx-snail-mucin-worth-it", label: "Is COSRX snail mucin worth it?" },
-      { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
-      { slug: "perioral-dermatitis-routine", label: "Perioral dermatitis routine" },
-      { slug: "best-la-roche-posay-products-for-sensitive-skin", label: "Best La Roche-Posay for sensitive skin" },
-      { slug: "best-drugstore-brands-for-sensitive-skin", label: "Best drugstore brands for sensitive skin" },
-    ],
-    faqs: [
-      {
-        question: "Should I wear a sheet mask on the plane?",
-        answer:
-          "Only if you are comfortable. A pea of cream on damp skin is quieter and usually enough for cabin dryness.",
-      },
-      {
-        question: "Why is my makeup separating after a flight?",
-        answer:
-          "Dehydration and leftover SPF layers. Cleanse, moisturize, wait, then makeup — do not stack primers on a tight face.",
-      },
-      {
-        question: "Can I use retinol the night I land?",
-        answer:
-          "If your skin feels calm and that is already your schedule, yes. If you feel tight or stingy, take a moisturizer-only night.",
       },
     ],
   },

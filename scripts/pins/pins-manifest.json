@@ -87,19 +87,6 @@
       "cta": "Read the guide \u2192"
     },
     {
-      "slug": "drugstore-skincare-routine",
-      "image": "drugstore-skincare-routine.png",
-      "url": "https://www.glowguide.love/guides/drugstore-skincare-routine",
-      "source": "guide",
-      "kind": "routine-guide",
-      "layout": "stat",
-      "theme": "sage",
-      "override": false,
-      "content_quality": "basic",
-      "title": "A skincare routine under $50",
-      "cta": "Read the guide \u2192"
-    },
-    {
       "slug": "oily-skin-routine",
       "image": "oily-skin-routine.png",
       "url": "https://www.glowguide.love/guides/oily-skin-routine",
@@ -150,19 +137,6 @@
       "content_quality": "rich",
       "title": "A simple niacinamide skincare routine",
       "cta": "Learn how to use it \u2192"
-    },
-    {
-      "slug": "sunscreen-for-acne-prone-skin",
-      "image": "sunscreen-for-acne-prone-skin.png",
-      "url": "https://www.glowguide.love/guides/sunscreen-for-acne-prone-skin",
-      "source": "guide",
-      "kind": "other",
-      "layout": "soft",
-      "theme": "gold",
-      "override": false,
-      "content_quality": "basic",
-      "title": "Sunscreen for acne-prone skin",
-      "cta": "Read the guide \u2192"
     },
     {
       "slug": "anti-aging-skincare-routine",
@@ -1608,19 +1582,6 @@
       "cta": "Read the guide \u2192"
     },
     {
-      "slug": "simple-skincare-routine-for-men-beginners",
-      "image": "simple-skincare-routine-for-men-beginners.png",
-      "url": "https://www.glowguide.love/guides/simple-skincare-routine-for-men-beginners",
-      "source": "guide",
-      "kind": "routine-guide",
-      "layout": "timeline",
-      "theme": "sage",
-      "override": true,
-      "content_quality": "rich",
-      "title": "Simple skincare routine for men beginners",
-      "cta": "Read the guide \u2192"
-    },
-    {
       "slug": "teen-skincare-routine",
       "image": "teen-skincare-routine.png",
       "url": "https://www.glowguide.love/guides/teen-skincare-routine",
@@ -1852,19 +1813,6 @@
       "override": true,
       "content_quality": "curated",
       "title": "Skincare routine for travel",
-      "cta": "Read the guide \u2192"
-    },
-    {
-      "slug": "skin-after-a-flight",
-      "image": "skin-after-a-flight.png",
-      "url": "https://www.glowguide.love/guides/skin-after-a-flight",
-      "source": "guide",
-      "kind": "other",
-      "layout": "soft",
-      "theme": "mist",
-      "override": true,
-      "content_quality": "curated",
-      "title": "Skin after a flight",
       "cta": "Read the guide \u2192"
     },
     {

@@ -85,6 +85,14 @@ export const audienceGuides: Guide[] = [
         ],
       },
       {
+        heading: "If you are a true beginner",
+        paragraphs: [
+          "Start with three products only for the first two to four weeks: cleanser, moisturizer, and facial SPF. Add one serum later for a named problem — not on day one.",
+          "Cream or gentle non-foaming cleansers suit tight, dry faces; foaming is fine when you run oily and like the feel. Consistency beats buying a fourth bottle.",
+          "Patch-test new leave-ons — see [how to patch test](/guides/how-to-patch-test-skincare). Toner is optional; most beginners can skip it ([do you need toner](/guides/do-you-need-toner)).",
+        ],
+      },
+      {
         heading: "Affiliate disclosure",
         paragraphs: [DISCLOSURE],
       },
@@ -103,8 +111,8 @@ export const audienceGuides: Guide[] = [
     ],
     relatedGuides: [
       {
-        slug: "simple-skincare-routine-for-men-beginners",
-        label: "Simple skincare routine for men beginners",
+        slug: "skincare-routine-for-men",
+        label: "Skincare routine for men",
       },
       { slug: "skincare-gifts-for-him", label: "Skincare gifts for him" },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
@@ -135,94 +143,6 @@ export const audienceGuides: Guide[] = [
         question: "Is this medical advice?",
         answer:
           "No. Persistent rashes, cystic acne, or shaving wounds that will not heal need a clinician.",
-      },
-    ],
-  },
-  {
-    slug: "simple-skincare-routine-for-men-beginners",
-    title: "Simple skincare routine for men beginners",
-    description:
-      "Absolute beginner skincare for men: three drugstore steps, how to add one serum later, and what not to buy first.",
-    eyebrow: "Audience",
-    intro:
-      "If you have never kept a routine, start with three products only. This beginner page is shorter than the full [skincare routine for men](/guides/skincare-routine-for-men) guide. Take the [quiz](/quiz) when you want a matched list.",
-    quickPicks: [
-      pick("Cleanser", "Cetaphil", "Gentle Skin Cleanser", "Classic non-foaming beginner wash.", CETAPHIL),
-      pick("Moisturizer", "The Ordinary", "Natural Moisturizing Factors + HA", "No-drama daily cream.", TO_NMF),
-      pick("SPF", "CeraVe", "Hydrating Mineral SPF 30", "Accessible facial mineral SPF start.", CERAVE_MINERAL),
-      pick("Later serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Add only after the basics stick.", TO_NIACINAMIDE),
-    ],
-    sections: [
-      {
-        heading: "Morning (AM)",
-        paragraphs: [
-          `Rinse or use Cetaphil Gentle Skin Cleanser ([shop on Amazon](${CETAPHIL})).`,
-          `Moisturize with The Ordinary NMF ([shop on Amazon](${TO_NMF})) or CeraVe PM if you want a lotion ([shop on Amazon](${CERAVE_PM})).`,
-          `SPF last — CeraVe Hydrating Mineral SPF 30 ([shop on Amazon](${CERAVE_MINERAL})) is a simple start.`,
-        ],
-      },
-      {
-        heading: "Night (PM)",
-        paragraphs: [
-          "Cleanse once. Moisturize. Stop.",
-          "Week four or later: add niacinamide if shine or pores bother you — not on day one.",
-          "Do not start retinol and a strong acid in your first month.",
-        ],
-      },
-      {
-        heading: "First-month rules",
-        paragraphs: [
-          "Buy refills of what you finish before you buy a fourth bottle.",
-          "Patch-test new leave-ons — see [how to patch test](/guides/how-to-patch-test-skincare).",
-          "Order matters less than consistency — still follow [skincare routine order](/guides/skincare-routine-order) when you add a serum.",
-        ],
-      },
-      {
-        heading: "Affiliate disclosure",
-        paragraphs: [DISCLOSURE],
-      },
-    ],
-    routines: [
-      {
-        id: "any-any-budget",
-        title: "The Smart Start",
-        blurb: "Budget starter set for true beginners.",
-      },
-      {
-        id: "normal-maintenance-any",
-        title: "The Everyday Glow",
-        blurb: "Simple daily routine when skin is mostly calm.",
-      },
-    ],
-    relatedGuides: [
-      { slug: "skincare-routine-for-men", label: "Skincare routine for men" },
-      { slug: "drugstore-skincare-routine", label: "Skincare routine under $50" },
-      { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
-      { slug: "skincare-routine-order", label: "What order to apply skincare" },
-      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
-      { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
-      { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
-    ],
-    faqs: [
-      {
-        question: "How long until I add a serum?",
-        answer:
-          "After two to four weeks of cleanse + moisturize + SPF without irritation. One serum at a time.",
-      },
-      {
-        question: "Foaming or cream cleanser?",
-        answer:
-          "Cream or gentle non-foam if your face feels tight. Foam is fine for oily skin that likes it.",
-      },
-      {
-        question: "Do I need toner?",
-        answer:
-          "No. See [do you need toner](/guides/do-you-need-toner) — beginners can skip.",
-      },
-      {
-        question: "Is this medical advice?",
-        answer:
-          "No. Painful breakouts or rashes need a clinician.",
       },
     ],
   },
@@ -286,7 +206,7 @@ export const audienceGuides: Guide[] = [
     relatedGuides: [
       { slug: "acne-skincare-routine", label: "Acne skincare routine" },
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne-prone skin" },
-      { slug: "drugstore-skincare-routine", label: "Drugstore routine under $50" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "how-to-patch-test-skincare", label: "How to patch test" },
       { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary for acne" },
       { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },

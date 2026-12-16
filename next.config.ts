@@ -32,6 +32,27 @@ const nextConfig: NextConfig = {
         destination: "/guides/skincare-gifts-for-him",
         permanent: true,
       },
+      // Thin near-duplicates consolidated Dec 16 (topic kept on the stronger page).
+      {
+        source: "/guides/sunscreen-for-acne-prone-skin",
+        destination: "/guides/best-sunscreen-for-acne-prone-skin",
+        permanent: true,
+      },
+      {
+        source: "/guides/simple-skincare-routine-for-men-beginners",
+        destination: "/guides/skincare-routine-for-men",
+        permanent: true,
+      },
+      {
+        source: "/guides/drugstore-skincare-routine",
+        destination: "/guides/skincare-routine-under-50",
+        permanent: true,
+      },
+      {
+        source: "/guides/skin-after-a-flight",
+        destination: "/guides/skincare-routine-for-travel",
+        permanent: true,
+      },
     ];
   },
 };

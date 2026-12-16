@@ -421,8 +421,8 @@ export const valentinesGuides: Guide[] = [
         label: "Skincare gifts for him",
       },
       {
-        slug: "drugstore-skincare-routine",
-        label: "A skincare routine under $50",
+        slug: "skincare-routine-under-50",
+        label: "Skincare routine under $50",
       },
     ],
     faqs: [

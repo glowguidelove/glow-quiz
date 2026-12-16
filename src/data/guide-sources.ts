@@ -577,3 +577,13 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
 export function getGuideSources(slug: string): GuideSource[] | undefined {
   return GUIDE_SOURCES[slug];
 }
+
+/**
+ * Verified citations for /dupes pages (AAD/PubMed/PMC/brand INCI).
+ * Prefer attaching sources here so dupe data files stay product-focused.
+ */
+export const DUPE_SOURCES: Record<string, GuideSource[]> = {};
+
+export function getDupeSources(slug: string): GuideSource[] | undefined {
+  return DUPE_SOURCES[slug] ?? GUIDE_SOURCES[slug];
+}

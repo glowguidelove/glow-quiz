@@ -96,7 +96,7 @@ export default function RoutineCostCalculatorPage() {
             </li>
             <li>
               <Link
-                href="/guides/drugstore-skincare-routine"
+                href="/guides/skincare-routine-under-50"
                 className="font-semibold text-primary-ink hover:underline"
               >
                 Drugstore skincare routine
