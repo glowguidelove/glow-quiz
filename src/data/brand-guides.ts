@@ -557,7 +557,7 @@ export const brandGuides: Guide[] = [
           "No. Treat alpha arbutin as support for uneven tone, not a melasma erase button. Melasma often needs clinician-guided care, strict UV habits, and realistic expectations about rebound with heat and seasons. The Ordinary products on this page may sit beside that plan; they do not replace it, and aggressive glycolic use on melasma-prone skin can make the situation feel worse if irritation follows.",
       },
     ],
-},
+  },
   {
     slug: "best-the-ordinary-products-for-dry-skin",
     title: "Best The Ordinary products for dry skin",
@@ -1380,7 +1380,7 @@ export const brandGuides: Guide[] = [
           "Some oily-sensitive faces tolerate Effaclar Purifying Foaming Gel once the barrier is steady, but it is a poor first cleanser while skin is stinging or tight. Prefer Toleriane Hydrating Gentle Facial Cleanser (or another non-foaming wash) until calm returns. If Effaclar leaves you red or squeaky, switch back without finishing the bottle out of stubbornness. Breakout care can resume after the wash step stops being the painful part of the day.",
       },
     ],
-},
+  },
   {
     slug: "best-la-roche-posay-products-for-acne",
     title: "Best La Roche-Posay products for acne",

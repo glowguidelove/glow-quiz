@@ -219,10 +219,7 @@ export const shopBoxesBySlug: Record<string, GuideShopProduct[]> = {
  * Guides with quickPicks already show that list once — do not duplicate it
  * as a second "Shop this routine" box via a quickPicks fallback.
  */
-export function getShopBoxProducts(
-  slug: string,
-  _quickPicks?: GuideShopProduct[],
-): GuideShopProduct[] | null {
+export function getShopBoxProducts(slug: string): GuideShopProduct[] | null {
   const fromMap = shopBoxesBySlug[slug];
   if (fromMap?.length) return fromMap;
   return null;

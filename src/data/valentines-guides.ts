@@ -27,8 +27,6 @@ const PC_BHA = cjPaulasChoiceUrl(
   "/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
 );
 const PC_BHA_AMZ = amazonUrl("B00949CTQQ");
-const PC_CLEAR_MOIST = cjPaulasChoiceUrl("/clear-oil-free-moisturizer/380.html");
-const PC_CLEAR_MOIST_AMZ = amazonUrl("B07HZWXGJ7");
 const UNSEEN = rakutenSupergoopUrl(
   "/products/unseen-sunscreen-spf-50?variant=41610274275426",
 );

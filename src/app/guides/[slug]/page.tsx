@@ -131,7 +131,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
   const guide = getGuide(slug);
   if (!guide) notFound();
 
-  const shopProducts = getShopBoxProducts(guide.slug, guide.quickPicks);
+  const shopProducts = getShopBoxProducts(guide.slug);
   const path = `/guides/${guide.slug}`;
   const quickAnswer = getQuickAnswer(guide.slug);
   const guideVideo = getGuideVideo(guide.slug);
