@@ -354,6 +354,15 @@ export const quickAnswers: Record<string, QuickAnswer> = {
       "Keep the routine short and consistent",
     ],
   },
+  "last-minute-skincare-gifts": {
+    summary:
+      "Last-minute skincare gifts for the US and Canada still work when you pick Prime-eligible staples, buy-online-pickup-today drugstore and Sephora/Ulta favorites, or send an instant gift card plus the free GlowGuide quiz. Check each retailer’s own holiday shipping cutoff — do not guess dates — and gift a gentle cleanser or moisturizer if you do not know their skin type.",
+    takeaways: [
+      "Confirm the retailer’s own holiday shipping cutoff for your address",
+      "Prime, pickup today, or instant gift cards / quiz-linked routine cards",
+      "When unsure of skin type, gift a gentle cleanser or simple moisturizer",
+    ],
+  },
 };
 
 export function getQuickAnswer(slug: string): QuickAnswer | undefined {

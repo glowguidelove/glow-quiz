@@ -95,6 +95,29 @@
     "layout": "stat",
     "theme": "sage"
   },
+  "last-minute-skincare-gifts": {
+    "layout": "checklist",
+    "theme": "berry",
+    "eyebrow": "Gift guide",
+    "title": "Last-minute skincare gifts",
+    "subtitle": "US + Canada: Prime picks, pickup today, and instant gifts before Christmas.",
+    "list_label": "Still on time",
+    "badge": "Dec rush",
+    "groups": [
+      {
+        "label": "Ship fast",
+        "items": ["Amazon Prime US + CA staples", "Confirm the retailer’s cutoff"]
+      },
+      {
+        "label": "Pickup today",
+        "items": ["Shoppers, Sephora, Ulta, CVS, Walgreens", "Check live store availability"]
+      },
+      {
+        "label": "Send now",
+        "items": ["Gift cards + GlowGuide quiz", "Printable routine card"]
+      }
+    ]
+  },
   "luxury-skincare-gifts": {
     "layout": "timeline",
     "theme": "gold"

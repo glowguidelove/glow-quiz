@@ -108,6 +108,10 @@ export const salesGuides: Guide[] = [
         label: "After-Christmas skincare sales 2026 (US)",
       },
       {
+        slug: "last-minute-skincare-gifts",
+        label: "Last-minute skincare gifts",
+      },
+      {
         slug: "best-skincare-gifts-under-25",
         label: "Best skincare gifts under $25",
       },
@@ -237,6 +241,10 @@ export const salesGuides: Guide[] = [
       {
         slug: "boxing-day-skincare-sales-2026",
         label: "Boxing Day skincare sales 2026 (Canada)",
+      },
+      {
+        slug: "last-minute-skincare-gifts",
+        label: "Last-minute skincare gifts",
       },
       {
         slug: "best-skincare-gifts-under-50",

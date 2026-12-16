@@ -1387,6 +1387,19 @@
       "cta": "See the gifts →"
     },
     {
+      "slug": "last-minute-skincare-gifts",
+      "image": "last-minute-skincare-gifts.png",
+      "url": "https://www.glowguide.love/guides/last-minute-skincare-gifts",
+      "source": "guide",
+      "kind": "gift",
+      "layout": "checklist",
+      "theme": "berry",
+      "override": true,
+      "content_quality": "curated",
+      "title": "Last-minute skincare gifts",
+      "cta": "See the gifts →"
+    },
+    {
       "slug": "valentines-day-skincare-gifts-for-her",
       "image": "valentines-day-skincare-gifts-for-her.png",
       "url": "https://www.glowguide.love/guides/valentines-day-skincare-gifts-for-her",

@@ -107,9 +107,10 @@ export default function GuidesPage() {
             Holiday skincare gift ideas
           </h2>
           <p className="mt-2 text-sm text-muted leading-relaxed">
-            Stocking stuffers under $15, under-$25 and under-$50 lists, luxury
-            picks, gifts for him, plus calm options for sensitive skin and
-            oil-aware gifts for acne-prone skin.
+            Last-minute gifts that can still arrive before Christmas, stocking
+            stuffers under $15, under-$25 and under-$50 lists, luxury picks,
+            gifts for him, plus calm options for sensitive skin and oil-aware
+            gifts for acne-prone skin.
           </p>
           <ul className="mt-4 flex flex-col gap-2">
             {guides
