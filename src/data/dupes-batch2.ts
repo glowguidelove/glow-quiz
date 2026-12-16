@@ -22,7 +22,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "drunk-elephant-lala-retro-dupe",
     title: "Drunk Elephant Lala Retro dupe",
     description:
-      "Drunk Elephant Lala Retro Whipped Cream compared to CeraVe Moisturizing Cream, La Roche-Posay Toleriane Double Repair, and The Ordinary NMF+HA —.",
+      "Drunk Elephant Lala Retro Whipped Cream compared to CeraVe Moisturizing Cream, La Roche-Posay Toleriane, and The Ordinary NMF+HA — ceramides and texture.",
     eyebrow: "Dupe",
     originalName: "Drunk Elephant Lala Retro Whipped Cream",
     intro:
@@ -132,7 +132,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "sol-de-janeiro-bum-bum-cream-dupe",
     title: "Sol de Janeiro Bum Bum Cream dupe",
     description:
-      "Kiehl's Ultra Facial Cream compared to CeraVe PM, CeraVe Moisturizing Cream, The Ordinary NMF+HA, and Paula's Choice CLEAR — everyday moisture,.",
+      "Sol de Janeiro Brazilian Bum Bum Cream versus CeraVe Moisturizing Cream, Neutrogena Hydro Boost, and The Ordinary NMF+HA — body texture, scent, cost.",
     eyebrow: "Dupe",
     originalName: "Sol de Janeiro Brazilian Bum Bum Cream",
     intro:
@@ -351,7 +351,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "tatcha-dewy-skin-cream-dupe",
     title: "Tatcha Dewy Skin Cream dupe",
     description:
-      "Summer Fridays Jet Lag Mask compared to La Roche-Posay Toleriane Double Repair, CeraVe Moisturizing Cream, and The Ordinary hyaluronic serum — recovery.",
+      "Tatcha The Dewy Skin Cream versus La Roche-Posay Toleriane Double Repair, CeraVe Moisturizing Cream, and Glow Recipe Pink Juice — dewy cream finish.",
     eyebrow: "Dupe",
     originalName: "Tatcha The Dewy Skin Cream",
     intro:
@@ -464,7 +464,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "summer-fridays-jet-lag-mask-dupe",
     title: "Summer Fridays Jet Lag Mask dupe",
     description:
-      "Summer Fridays Jet Lag Mask compared to La Roche-Posay Toleriane Double Repair, CeraVe Moisturizing Cream, and The Ordinary hyaluronic serum \u2014 recovery.",
+      "Summer Fridays Jet Lag Mask compared to La Roche-Posay Toleriane Double Repair, CeraVe Moisturizing Cream, and The Ordinary HA serum — recovery moisture.",
     eyebrow: "Dupe",
     originalName: "Summer Fridays Jet Lag Mask",
     intro:
@@ -500,10 +500,10 @@ export const dupesBatch2: DupePage[] = [
           rows: [
             [
               "Summer Fridays Jet Lag Mask",
-              "Humectants, soothing-leaning cream base (verify INCI)",
+              "Niacinamide, glycerin, sodium hyaluronate, ceramides",
               "Mid-weight cream; mask-or-moisturizer flexibility",
               "Soft, hydrated slip; prestige cream feel",
-              "~1.7 oz tube / jar (confirm listing)",
+              "~64 g / ~2.25 oz tube",
               "$$–$$$ (mid-prestige cream)",
             ],
             [
@@ -602,7 +602,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "glossier-futuredew-dupe",
     title: "Glossier Futuredew dupe",
     description:
-      "Glossier Futuredew compared to Glow Recipe Dew Drops, The Ordinary niacinamide, and squalane — oil-serum glow finish, niacinamide paths, texture, and.",
+      "Glossier Futuredew compared to Glow Recipe Dew Drops, The Ordinary niacinamide, and squalane — oil-serum glow finish, texture, and price paths.",
     eyebrow: "Dupe",
     originalName: "Glossier Futuredew",
     intro:
@@ -639,7 +639,7 @@ export const dupesBatch2: DupePage[] = [
           rows: [
             [
               "Glossier Futuredew",
-              "Oil-serum hybrid base; glow-focused formula (verify INCI)",
+              "Squalane, glycerin, jojoba/grape/evening primrose/rosehip oils",
               "Light oil-serum",
               "Glassy dew; makeup-grip shine",
               "~1 fl oz / ~30 ml",
@@ -650,7 +650,7 @@ export const dupesBatch2: DupePage[] = [
               "Lower-strength niacinamide in dewy emulsion",
               "Gel-emulsion serum",
               "Radiant emulsion; fragrance-forward brand",
-              "~1.35–1.7 oz (verify SKU)",
+              "~40 ml / ~1.35 oz",
               "$$–$$$ (mid-prestige)",
             ],
           ],
@@ -746,7 +746,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "skinceuticals-phloretin-cf-dupe",
     title: "SkinCeuticals Phloretin CF dupe",
     description:
-      "SkinCeuticals Phloretin CF compared to Paula's Choice C15, CeraVe vitamin C, and The Ordinary ascorbyl glucoside — L-ascorbic acid blends, texture,.",
+      "SkinCeuticals Phloretin CF compared to Paula's Choice C15, CeraVe vitamin C, and The Ordinary ascorbyl glucoside — L-ascorbic blends and texture.",
     eyebrow: "Dupe",
     originalName: "SkinCeuticals Phloretin CF",
     intro:
@@ -794,7 +794,7 @@ export const dupesBatch2: DupePage[] = [
               "~15% vitamin C booster with supporting antioxidants",
               "Thin booster liquid",
               "Depends on mixer; often silky in cream",
-              "~20 ml (verify listing)",
+              "~20 ml / ~0.67 fl oz",
               "$$–$$$ (mid-range treatment)",
             ],
           ],
@@ -888,7 +888,7 @@ export const dupesBatch2: DupePage[] = [
     slug: "kiehls-ultra-facial-cream-dupe",
     title: "Kiehl's Ultra Facial Cream dupe",
     description:
-      "Kiehl's Ultra Facial Cream compared to CeraVe PM, CeraVe Moisturizing Cream, The Ordinary NMF+HA, and Paula's Choice CLEAR \u2014 everyday moisture,.",
+      "Kiehl's Ultra Facial Cream compared to CeraVe PM, CeraVe Moisturizing Cream, The Ordinary NMF+HA, and Paula's Choice CLEAR — everyday moisture.",
     eyebrow: "Dupe",
     originalName: "Kiehl's Ultra Facial Cream",
     intro:
@@ -925,7 +925,7 @@ export const dupesBatch2: DupePage[] = [
           rows: [
             [
               "Kiehl's Ultra Facial Cream",
-              "Squalane, glycerin, daily cream base (verify INCI)",
+              "4.5% squalane, glycerin, glacial glycoprotein",
               "Balanced face cream",
               "Soft cream satin; approachable prestige",
               "~1.7 oz jar / larger sizes",
