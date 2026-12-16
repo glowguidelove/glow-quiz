@@ -1285,6 +1285,238 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
     },
   ],
 
+
+  "is-glow-recipe-dew-drops-worth-it": [
+    {
+      title:
+        "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The effect of 2% niacinamide on facial sebum production",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The Ordinary Niacinamide 10% + Zinc 1% — product page",
+      url: "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "Glow Recipe Watermelon Glow Niacinamide Dew Drops — ingredients",
+      url: "https://incidecoder.com/products/glow-recipe-watermelon-glow-niacinamide-dew-drops",
+      publisher: "INCIDecoder",
+    },
+  ],
+  "is-tatcha-dewy-skin-cream-worth-it": [
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "Tatcha The Dewy Skin Cream — ingredients",
+      url: "https://incidecoder.com/products/tatcha-the-dewy-skin-cream",
+      publisher: "INCIDecoder",
+    },
+  ],
+  "is-la-roche-posay-toleriane-worth-it": [
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "La Roche-Posay Toleriane Double Repair Face Moisturizer — ingredients",
+      url: "https://incidecoder.com/products/la-roche-posay-toleriane-double-repair-face-moisturizer",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+  "is-skin1004-centella-ampoule-worth-it": [
+    {
+      title: "Centella asiatica in dermatology: an overview",
+      url: "https://pubmed.ncbi.nlm.nih.gov/24399761/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Rosacea Resource Center",
+      url: "https://www.aad.org/public/diseases/rosacea",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "SKIN1004 Madagascar Centella Ampoule — ingredients",
+      url: "https://incidecoder.com/products/skin1004-madagascar-centella-ampoule",
+      publisher: "INCIDecoder",
+    },
+  ],
+  "is-neutrogena-hydro-boost-worth-it": [
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Neutrogena Hydro Boost Water Gel — ingredients",
+      url: "https://incidecoder.com/products/neutrogena-hydro-boost-water-gel",
+      publisher: "INCIDecoder",
+    },
+  ],
+  "is-drunk-elephant-protini-worth-it": [
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "How much do we really know about our favorite cosmeceutical ingredients?",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2921764/",
+      publisher: "PMC",
+    },
+    {
+      title: "Drunk Elephant Protini Polypeptide Cream — ingredients",
+      url: "https://incidecoder.com/products/drunk-elephant-protini-polypeptide-cream",
+      publisher: "INCIDecoder",
+    },
+  ],
+  "is-laneige-lip-sleeping-mask-worth-it": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Fragrance allergic contact dermatitis",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25207685/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Laneige Lip Sleeping Mask — ingredients",
+      url: "https://incidecoder.com/products/laneige-lip-sleeping-mask",
+      publisher: "INCIDecoder",
+    },
+  ],
+  "is-cosrx-snail-mucin-worth-it": [
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "COSRX Advanced Snail 96 Mucin Power Essence — ingredients",
+      url: "https://incidecoder.com/products/cosrx-advanced-snail-96-mucin-power-essence",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+  "is-the-ordinary-niacinamide-worth-it": [
+    {
+      title: "The effect of 2% niacinamide on facial sebum production",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+      publisher: "PubMed",
+    },
+    {
+      title:
+        "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The Ordinary Niacinamide 10% + Zinc 1% — product page",
+      url: "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html",
+      publisher: "The Ordinary",
+    },
+    {
+      title: "The Ordinary Niacinamide 10% + Zinc 1% — ingredients",
+      url: "https://incidecoder.com/products/the-ordinary-niacinamide-10-zinc-1",
+      publisher: "INCIDecoder",
+    },
+  ],
+  "is-supergoop-unseen-sunscreen-worth-it": [
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Sunscreen FAQs",
+      url: "https://www.aad.org/media/stats-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "A review of inorganic UV filters zinc oxide and titanium dioxide",
+      url: "https://pubmed.ncbi.nlm.nih.gov/30444533/",
+      publisher: "PubMed",
+    },
+  ],
+  "is-paulas-choice-2-bha-worth-it": [
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — product page",
+      url: "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
+      publisher: "Paula's Choice",
+    },
+    {
+      title: "The Ordinary Salicylic Acid 2% Anhydrous Solution — product page",
+      url: "https://theordinary.com/en-us/salicylic-acid-2-anhydrous-solution-exfoliator-100442.html",
+      publisher: "The Ordinary",
+    },
+  ],
+  "is-cerave-moisturizing-cream-worth-it": [
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Ceramides in Skin Health and Disease: An Update",
+      url: "https://pubmed.ncbi.nlm.nih.gov/34283373/",
+      publisher: "PubMed",
+    },
+    {
+      title: "CeraVe Moisturizing Cream — product page",
+      url: "https://www.cerave.com/skincare/moisturizers/moisturizing-cream",
+      publisher: "CeraVe",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
 };
 
 export function getGuideSources(slug: string): GuideSource[] | undefined {
