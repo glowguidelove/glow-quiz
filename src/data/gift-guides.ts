@@ -17,8 +17,10 @@ const TO_NMF = amazonUrl("B07N74F8NP");
 const TO_BHA = amazonUrl("B09NGJ1PRP");
 const CERAVE_PM = amazonUrl("B00365DABC");
 const CERAVE_HYDRATING = amazonUrl("B01MSSDEPK");
+const CERAVE_HYDRATING_CA = amazonCaUrl("B01MSSDEPK");
 const CERAVE_FOAMING = amazonUrl("B00NQ3463K");
 const CERAVE_CREAM = amazonUrl("B087GNBPXT");
+const CERAVE_CREAM_CA = amazonCaUrl("B087GNBPXT");
 const CERAVE_MINERAL = amazonUrl("B07KL5K96X");
 const HYDRO_BOOST = amazonUrl("B00NR1YQHM");
 const VANICREAM = amazonUrl("B00QY1XZ4W");
@@ -54,6 +56,7 @@ const MISSHA_SPF = misshaLink(
 const MISSHA_SPF_AMZ = amazonUrl("B0GZSP8VR3");
 const ELTAMD_DERM = dermstoreSearchLink("EltaMD UV Clear SPF 46");
 const TO_HA = amazonUrl("B01MYEZPC8");
+const TO_HA_CA = amazonCaUrl("B01MYEZPC8");
 const TO_ARBUTIN = amazonUrl("B06XCZFCFZ");
 const OBAGI_C15 = amazonUrl("B00F6XZVHS");
 const OBAGI_C15_DERM = dermstoreSearchLink("Obagi Professional-C Serum 15%");
@@ -126,6 +129,10 @@ export const giftGuides: Guide[] = [
       },
     ],
     relatedGuides: [
+      {
+        slug: "last-minute-skincare-gifts",
+        label: "Last-minute skincare gifts",
+      },
       {
         slug: "skincare-stocking-stuffers-under-15",
         label: "Skincare stocking stuffers under $15",
@@ -232,6 +239,10 @@ export const giftGuides: Guide[] = [
     ],
     relatedGuides: [
       {
+        slug: "last-minute-skincare-gifts",
+        label: "Last-minute skincare gifts",
+      },
+      {
         slug: "best-skincare-gifts-under-25",
         label: "Best skincare gifts under $25",
       },
@@ -326,6 +337,10 @@ export const giftGuides: Guide[] = [
       },
     ],
     relatedGuides: [
+      {
+        slug: "last-minute-skincare-gifts",
+        label: "Last-minute skincare gifts",
+      },
       {
         slug: "skincare-stocking-stuffers-under-15",
         label: "Skincare stocking stuffers under $15",
@@ -423,6 +438,10 @@ export const giftGuides: Guide[] = [
     ],
     relatedGuides: [
       {
+        slug: "last-minute-skincare-gifts",
+        label: "Last-minute skincare gifts",
+      },
+      {
         slug: "skincare-gifts-for-him",
         label: "Skincare gifts for him",
       },
@@ -511,6 +530,10 @@ export const giftGuides: Guide[] = [
       },
     ],
     relatedGuides: [
+      {
+        slug: "last-minute-skincare-gifts",
+        label: "Last-minute skincare gifts",
+      },
       {
         slug: "best-skincare-gifts-under-25",
         label: "Best skincare gifts under $25",
@@ -607,6 +630,10 @@ export const giftGuides: Guide[] = [
     ],
     relatedGuides: [
       {
+        slug: "last-minute-skincare-gifts",
+        label: "Last-minute skincare gifts",
+      },
+      {
         slug: "best-skincare-gifts-under-50",
         label: "Best skincare gifts under $50",
       },
@@ -702,6 +729,10 @@ export const giftGuides: Guide[] = [
     ],
     relatedGuides: [
       {
+        slug: "last-minute-skincare-gifts",
+        label: "Last-minute skincare gifts",
+      },
+      {
         slug: "skincare-stocking-stuffers-under-15",
         label: "Skincare stocking stuffers under $15",
       },
@@ -742,6 +773,142 @@ export const giftGuides: Guide[] = [
         question: "Is this medical advice?",
         answer:
           "No. Persistent rashes, cystic acne, or shaving wounds that will not heal need a clinician.",
+      },
+    ],
+  },
+  {
+    slug: "last-minute-skincare-gifts",
+    title: "Last-minute skincare gifts",
+    description:
+      "Last-minute skincare gifts for the US and Canada that can still arrive before Christmas — Amazon Prime picks, buy-online-pickup-today staples, and instant digital gifts paired with the GlowGuide quiz.",
+    eyebrow: "Gift guide",
+    intro:
+      "It is mid-December and you still need a skincare gift that feels intentional — not a panic candle. This guide is for US and Canadian shoppers who want options that can still make Christmas: Prime-eligible Amazon picks with US and CA links, widely stocked buy-online-pickup-in-store staples, and instant gifts you can send today. Check each retailer’s own holiday shipping cutoff before you hit buy. For longer lists by budget, see [gifts under $25](/guides/best-skincare-gifts-under-25), [stocking stuffers under $15](/guides/skincare-stocking-stuffers-under-15), [gifts under $50](/guides/best-skincare-gifts-under-50), [luxury picks](/guides/luxury-skincare-gifts), and [gifts for him](/guides/skincare-gifts-for-him). Planning after the holiday? Bookmark [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026).",
+    sections: [
+      {
+        heading: "Shipping cutoff tip",
+        paragraphs: [
+          "Holiday shipping cutoffs change by retailer, carrier, destination, and membership tier. We do not guess dates here.",
+          "Before you check out, open the retailer’s own holiday shipping page (Amazon, Sephora, Ulta, Shoppers Drug Mart, CVS, Walgreens, and any brand site) and confirm the cutoff for your ZIP or postal code and delivery speed.",
+          "If the order will not land before Christmas, switch to pickup today or an instant gift below — that is usually faster than hoping overnight shipping clears the weather.",
+        ],
+      },
+      {
+        heading: "Amazon Prime picks (US + Canada)",
+        paragraphs: [
+          "These are GlowGuide staples that usually ship quickly when Prime or Amazon.ca Prime delivery is available to your address. Confirm Prime delivery date at checkout — inventory and cutoffs move. Approximate price bands only.",
+          `**Under about $15 — stocking-safe:** The Ordinary Niacinamide 10% + Zinc 1% ([shop on Amazon](${TO_NIACINAMIDE}); [Amazon.ca](${TO_NIACINAMIDE_CA})) for oily or pore-focused skin; The Ordinary Hyaluronic Acid 2% + B5 ([shop on Amazon](${TO_HA}); [Amazon.ca](${TO_HA_CA})) for dry or dehydrated faces; The Ordinary Natural Moisturizing Factors + HA ([shop on Amazon](${TO_NMF})) for a no-drama daily cream; The Ordinary Azelaic Acid Suspension 10% ([shop on Amazon](${TO_AZELAIC})) for mild uneven tone when they already tolerate acids lightly.`,
+          `**Under about $25 — useful everyday gifts:** CeraVe Hydrating Facial Cleanser ([shop on Amazon](${CERAVE_HYDRATING}); [Amazon.ca](${CERAVE_HYDRATING_CA})) for dry, normal, or sensitive-leaning skin; CeraVe Foaming Facial Cleanser ([shop on Amazon](${CERAVE_FOAMING})) for oily or combination washers; CeraVe PM Facial Moisturizing Lotion ([shop on Amazon](${CERAVE_PM})) for lighter night moisture; Neutrogena Hydro Boost Water Gel ([shop on Amazon](${HYDRO_BOOST})) for oily or combination gel fans; Vanicream Gentle Facial Cleanser ([shop on Amazon](${VANICREAM})) when you need a fragrance-light surprise.`,
+          `**Under about $50 — still giftable without luxury pricing:** CeraVe Moisturizing Cream ([shop on Amazon](${CERAVE_CREAM}); [Amazon.ca](${CERAVE_CREAM_CA})) for dry or winter skin; La Roche-Posay Toleriane Double Repair ([shop on Amazon](${LRP_TOLERIANE})) for barrier-minded sensitive skin; EltaMD UV Clear Broad-Spectrum SPF 46 ([shop on Amazon](${ELTAMD}); [search Dermstore](${ELTAMD_DERM})) for a facial SPF upgrade; Paula's Choice 2% BHA Liquid Exfoliant ([shop Paula's Choice](${PC_BHA}); [also on Amazon](${PC_BHA_AMZ})) only if they already use leave-on acids; Supergoop Unseen Sunscreen SPF 50 ([shop on Supergoop](${UNSEEN}); [also on Amazon](${UNSEEN_AMZ})) for oily or makeup days.`,
+          "Match by skin type when you know it: dry → hydrating cleanser + cream; oily → foaming cleanser, niacinamide, or gel moisturizer; sensitive → Vanicream, CeraVe hydrating, or Toleriane; acne-aware → foaming cleanser, oil-free moisture, or BHA with a start-slow note. Unsure? A gentle cleanser is the safest last-minute bottle.",
+        ],
+      },
+      {
+        heading: "Buy online, pick up in store today",
+        paragraphs: [
+          "When shipping looks risky, buy online and pick up today at a nearby store. Stock and pickup windows change by location — check the retailer’s site or app for live availability near you. We do not invent store-specific prices or “in stock everywhere” claims.",
+          "**Canada — Shoppers Drug Mart:** Look for CeraVe Hydrating or Foaming Facial Cleanser, CeraVe Moisturizing Cream or PM lotion, Cetaphil Gentle Skin Cleanser, Neutrogena Hydro Boost, and La Roche-Posay Toleriane or Effaclar staples. These are widely carried drugstore lines; confirm pickup for your store.",
+          "**Sephora (US + Canada):** The Ordinary Niacinamide, Hyaluronic Acid, and NMF cream; Laneige Lip Sleeping Mask; Glow Recipe Watermelon Glow Niacinamide Dew Drops; and many facial SPFs. Search the product on Sephora.com or Sephora.ca, choose pickup, and verify the store has it before you drive.",
+          "**Ulta (US):** CeraVe, Cetaphil, Neutrogena Hydro Boost, The Ordinary (where carried), and Supergoop Unseen are common last-minute Ulta finds. Use Ulta’s pickup filter for your ZIP.",
+          "**CVS and Walgreens (US):** CeraVe cleansers and creams, Cetaphil Gentle Skin Cleanser, Vanicream where stocked, Neutrogena Hydro Boost, PanOxyl Acne Foaming Wash (only if they already tolerate benzoyl peroxide), and basic lip balms or facial SPF. Prefer fragrance-light staples over novelty holiday kits.",
+          "Pickup tip: order as early in the day as you can, bring ID if the retailer asks, and skip strong acids or retinoids as surprises unless you know their routine.",
+        ],
+      },
+      {
+        heading: "Gifts you can send instantly",
+        paragraphs: [
+          "When nothing physical will arrive in time, send something they can open today — and keep it honest to what GlowGuide actually offers.",
+          "**Retailer gift cards:** Sephora, Ulta, Amazon, Shoppers Drug Mart, or a drugstore card lets them choose a formula that fits their skin. Email delivery is usually available on the retailer’s gift-card page — follow their steps, not a third-party screenshot.",
+          "**A printable skincare-routine gift + the GlowGuide quiz:** Write (or print) a short card: cleanse → moisturizer → sunscreen in the morning; cleanse → optional serum → moisturizer at night. Add the free [GlowGuide quiz](/quiz) link so they get a matched AM/PM routine instead of a random haul. That is something we can honestly deliver today — no shipping required.",
+          "**Pair a card with a later bottle:** Text the quiz result now, then fulfill a physical product from [gifts under $25](/guides/best-skincare-gifts-under-25) or [Boxing Day sales](/guides/boxing-day-skincare-sales-2026) after the holiday if you want a two-part gift.",
+        ],
+      },
+      {
+        heading: "More GlowGuide gift guides",
+        paragraphs: [
+          "Need a longer shortlist? Browse [stocking stuffers under $15](/guides/skincare-stocking-stuffers-under-15), [under $25](/guides/best-skincare-gifts-under-25), [under $50](/guides/best-skincare-gifts-under-50), [luxury skincare gifts](/guides/luxury-skincare-gifts), [gifts for him](/guides/skincare-gifts-for-him), [sensitive-skin gifts](/guides/skincare-gift-ideas-for-sensitive-skin), and [acne-prone gifts](/guides/skincare-gifts-for-acne-prone-skin).",
+          "After Christmas in Canada, use the [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026) planner. In the US, see [after-Christmas skincare sales 2026](/guides/after-christmas-skincare-sales-2026).",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [DISCLOSURE],
+      },
+    ],
+    routines: [
+      {
+        id: "any-any-budget",
+        title: "The Smart Start",
+        blurb: "A short starter routine when the last-minute gift is only step one.",
+      },
+      {
+        id: "sensitive-redness-clean",
+        title: "The Calm Reset",
+        blurb: "When the safer surprise is fragrance-light and barrier-minded.",
+      },
+    ],
+    relatedGuides: [
+      {
+        slug: "best-skincare-gifts-under-25",
+        label: "Best skincare gifts under $25",
+      },
+      {
+        slug: "skincare-stocking-stuffers-under-15",
+        label: "Skincare stocking stuffers under $15",
+      },
+      {
+        slug: "best-skincare-gifts-under-50",
+        label: "Best skincare gifts under $50",
+      },
+      {
+        slug: "luxury-skincare-gifts",
+        label: "Luxury skincare gifts",
+      },
+      {
+        slug: "skincare-gifts-for-him",
+        label: "Skincare gifts for him",
+      },
+      {
+        slug: "skincare-gift-ideas-for-sensitive-skin",
+        label: "Skincare gift ideas for sensitive skin",
+      },
+      {
+        slug: "skincare-gifts-for-acne-prone-skin",
+        label: "Skincare gifts for acne-prone skin",
+      },
+      {
+        slug: "boxing-day-skincare-sales-2026",
+        label: "Boxing Day skincare sales 2026 (Canada)",
+      },
+      {
+        slug: "after-christmas-skincare-sales-2026",
+        label: "After-Christmas skincare sales 2026 (US)",
+      },
+      {
+        slug: "drugstore-skincare-routine",
+        label: "A skincare routine under $50",
+      },
+    ],
+    faqs: [
+      {
+        question: "Will Amazon Prime still deliver before Christmas?",
+        answer:
+          "It depends on your address, the item, and Amazon’s live cutoff. Check the delivery promise on the product page at checkout — we do not publish guessed cutoff dates.",
+      },
+      {
+        question: "What if I cannot get pickup today?",
+        answer:
+          "Send a retailer gift card or a printable routine card with the free GlowGuide quiz link. Both arrive instantly and still feel thoughtful.",
+      },
+      {
+        question: "What is the safest last-minute skincare gift if I do not know their skin?",
+        answer:
+          "A gentle cleanser or a simple moisturizer — CeraVe Hydrating Cleanser, Cetaphil Gentle Skin Cleanser, Vanicream, or CeraVe Moisturizing Cream. Skip strong acids and retinoids as surprises.",
+      },
+      {
+        question: "Is this medical advice?",
+        answer:
+          "No. GlowGuide offers shopping and routine guidance only. Persistent rashes, cystic acne, or irritation that will not settle need a clinician.",
       },
     ],
   },
