@@ -5,6 +5,105 @@ import type { GuideSource } from "@/data/guides";
  * Only URLs that load and support the page claims — PubMed/PMC, AAD, brand product/INCI pages.
  */
 export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
+  "best-paulas-choice-products-for-beginners": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+    {
+      title: "The versatility of azelaic acid in dermatology",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32730109/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant — product page",
+      url: "https://www.paulaschoice.com/skin-perfecting-2pct-bha-liquid-exfoliant/201.html",
+      publisher: "Paula's Choice",
+    },
+    {
+      title: "Paula's Choice 10% Azelaic Acid Booster — product page",
+      url: "https://www.paulaschoice.com/10pct-azelaic-acid-booster/775.html",
+      publisher: "Paula's Choice",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "best-cosrx-products-for-acne": [
+    {
+      title: "Acne Resource Center",
+      url: "https://www.aad.org/public/diseases/acne",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Topical benzoyl peroxide for acne",
+      url: "https://pubmed.ncbi.nlm.nih.gov/32175593/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Salicylic acid as a peeling agent: a comprehensive review",
+      url: "https://pubmed.ncbi.nlm.nih.gov/26347269/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "COSRX Advanced Snail 96 Mucin Power Essence — ingredients",
+      url: "https://incidecoder.com/products/cosrx-advanced-snail-96-mucin-power-essence",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "COSRX Low pH Good Morning Gel Cleanser — ingredients",
+      url: "https://incidecoder.com/products/cosrx-low-ph-good-morning-gel-cleanser",
+      publisher: "INCIDecoder",
+    },
+  ],
+
+  "best-inkey-list-products-for-beginners": [
+    {
+      title: "The effect of 2% niacinamide on facial sebum production",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+    {
+      title: "The Inkey List 10% Niacinamide Serum — ingredients",
+      url: "https://incidecoder.com/products/the-inkey-list-niacinamide",
+      publisher: "INCIDecoder",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
   "best-the-ordinary-products-for-hyperpigmentation": [
     {
       title: "Melasma: Diagnosis and treatment",

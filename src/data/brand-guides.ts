@@ -1759,9 +1759,9 @@ export const brandGuides: Guide[] = [
     slug: "best-paulas-choice-products-for-beginners",
     title: "Best Paula's Choice products for beginners",
     description:
-      "A beginner Paula's Choice shortlist: CLEAR cleanser, the 2% BHA liquid, oil-free moisturizer, and optional azelaic — with calm introduction rules.",
+      "Paula's Choice beginner shortlist: CLEAR Pore Normalizing Cleanser, Skin Perfecting 2% BHA Liquid, CLEAR Oil-Free Moisturizer, and optional azelaic — paced so you do not buy the whole Clear line on day one.",
     eyebrow: "Brand guide",
-    intro: `Paula's Choice is beginner-friendly when you do not buy the whole Clear line at once. Start with cleanser, moisturizer, and SPF; add BHA a few nights a week. Shop the BHA via our Paula's Choice link and Amazon backup.`,
+    intro: `Paula's Choice works for beginners when the first cart is three products, not a Clear-line bundle. Congestion-prone skin usually needs a gel cleanse, an oil-free moisturizer, morning SPF you already own or will buy separately, and then the famous 2% BHA liquid a few nights a week — not every Clear serum, booster, and peel in one checkout. This GlowGuide page is for people who want blackheads and clogged pores addressed without guessing which PC bottle to open first. Azelaic and C15 wait until the liquid feels boring. Map order in the [routine builder](/tools/routine-builder), check mixes in the [ingredient checker](/tools/ingredient-checker), and take the [quiz](/quiz) if you want a full matched routine beyond one brand.`,
     quickPicks: [
       pick("Cleanser", "Paula's Choice", "CLEAR Pore Normalizing Cleanser", "Gel cleanse for congestion-prone beginners.", PC_CLEAR_CLEANSER),
       pick("Treatment", "Paula's Choice", "Skin Perfecting 2% BHA Liquid Exfoliant", "Leave-on for clogged pores.", PC_BHA),
@@ -1770,21 +1770,144 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "Beginner PC picks",
+        heading: "What “beginner” means on this page",
         paragraphs: [
-          `Paula's Choice CLEAR Pore Normalizing Cleanser ([Amazon](${PC_CLEAR_CLEANSER})). Simple gel wash before treatments.`,
-          `Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant ([Paula's Choice](${PC_BHA}); [Amazon](${PC_BHA_AMZ})). Cotton pad or hands; start twice weekly.`,
-          `Paula's Choice CLEAR Oil-Free Moisturizer ([Amazon](${PC_CLEAR_MOIST})). Gel-cream seal so BHA does not leave you tight.`,
-          `Paula's Choice 10% Azelaic Acid Booster ([Paula's Choice](${PC_AZE_CJ}); [Amazon](${PC_AZE})). Optional — introduce after BHA tolerance is clear.`,
-          `Optional brightening: C15 Super Booster ([Paula's Choice](${PC_C15})) only after mornings with SPF are consistent.`,
+          "A beginner Paula's Choice shelf is cleanser, moisturizer, SPF, and one leave-on BHA introduced slowly. It is not a challenge to empty the Clear category, and it is not a peel kit for night one. If your face is currently stinging, peeling, or recovering from too many acids, pause new BHA and rebuild with a gentle wash plus cream until the barrier feels uneventful — then return here.",
+          "This shortlist assumes congestion, blackheads, or mild breakouts are the main reason you opened a Paula's Choice tab. Pure dryness without clogged pores may prefer a creamier cleanser and a different moisturizer; reactive redness without acne belongs on sensitive-skin shopping elsewhere. Ordinary starters who want water-serum textures first can compare [best The Ordinary products for beginners](/guides/best-the-ordinary-products-for-beginners).",
+          "GlowGuide is shopping and routine education — not a clinic, dermatology degree, or promise that every pore will clear. If cysts, scarring, or sudden adult acne disrupt sleep or confidence, a clinician visit beats another booster. Product links may earn a commission; picks still follow [how we pick](/how-we-pick).",
         ],
       },
       {
-        heading: "Beginner pacing",
+        heading: "Comparison: four Paula's Choice beginner anchors",
         paragraphs: [
-          "Read [is Paula's Choice 2% BHA worth it](/guides/is-paulas-choice-2-bha-worth-it) before you buy duplicates.",
-          "Map order in the [routine builder](/tools/routine-builder) and conflicts in the [ingredient checker](/tools/ingredient-checker).",
-          "Take the [quiz](/quiz) if you need a full routine beyond one brand.",
+          "Use the table to choose a cleanse–treat–seal path before you add optional boosters. The 2% BHA liquid is the leave-on that earns the brand its congestion reputation; peels and multi-acid kits are intentionally off this first table. Price bands move with sales — check the live Paula's Choice or Amazon listing the day you buy.",
+        ],
+        table: {
+          caption:
+            "Paula's Choice beginner staples. Strengths are as labeled on packaging; textures and fit are shopping guidance.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "CLEAR Pore Normalizing Cleanser",
+              "Salicylic acid in a rinse-off gel cleanse (formula-dependent labeling)",
+              "Gel cleanser",
+              "Daily wash for oily or congested beginners",
+              "Rinse-off only — not a leave-on treatment substitute",
+              "$$",
+            ],
+            [
+              "Skin Perfecting 2% BHA Liquid Exfoliant",
+              "Salicylic acid 2%",
+              "Thin leave-on liquid",
+              "Blackheads, clogged pores, texture with consistent use",
+              "Start a few nights/week; can dry or sting if overused",
+              "$$",
+            ],
+            [
+              "CLEAR Oil-Free Moisturizer",
+              "Oil-free gel-cream seal (humectants + light emollients)",
+              "Lightweight gel-cream",
+              "Morning and night moisture after BHA",
+              "Very dry cheeks may want a richer cream on top in winter",
+              "$$",
+            ],
+            [
+              "10% Azelaic Acid Booster",
+              "Azelaic acid 10%",
+              "Creamy booster / treatment",
+              "Optional after BHA when leftover marks join congestion",
+              "Introduce alone; do not stack with peels on night one",
+              "$$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product earns a place",
+        paragraphs: [
+          `${shopLine("Paula's Choice CLEAR Pore Normalizing Cleanser", PC_CLEAR_CLEANSER)} is the gel wash on this page. It cleans without asking you to buy a leave-on on day one. Use lukewarm water, keep contact time short, and follow with moisturizer. A cleanser with salicylic acid still rinses off — it does not replace the 2% BHA liquid for clogged pores.`,
+          `Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant ([Paula's Choice](${PC_BHA}); [Amazon](${PC_BHA_AMZ})) is the leave-on most beginners actually came for. Apply with clean hands or a cotton pad after cleansing; start two or three nights a week, then build only if the skin stays calm. Worth-it context: [is Paula's Choice 2% BHA worth it](/guides/is-paulas-choice-2-bha-worth-it). Texture comparison with a drugstore Ordinary option: [Paula's Choice BHA vs The Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid). Wider BHA shopping: [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).`,
+          `${shopLine("Paula's Choice CLEAR Oil-Free Moisturizer", PC_CLEAR_MOIST)} seals so BHA nights do not leave you tight and shiny-tight at once. Oil-free does not mean skip moisturizer — dehydrated congestion-prone skin often worsens when people chase “matte” by skipping cream. If winter air still leaves cheeks flaky, layer a richer cream on dry zones at night rather than adding a peel.`,
+          `Paula's Choice 10% Azelaic Acid Booster ([Paula's Choice](${PC_AZE_CJ}); [Amazon](${PC_AZE})) is optional. Wait until the 2% liquid is tolerated for a few calm weeks, then add azelaic on alternate nights or opposite times of day — not both at full strength on night one. C15 Super Booster ([Paula's Choice](${PC_C15})) is a morning brightening option only after SPF habits are consistent; it is not part of the day-one cart.`,
+        ],
+      },
+      {
+        heading: "Why the whole Clear line waits",
+        paragraphs: [
+          "Clear branding makes it easy to assume every bottle in the family belongs in week one. That is how beginners end up with a rinse-off BHA cleanser, leave-on liquid, gel moisturizer, spot treatment, toner, and a peel — then cannot tell which product caused the sting. Finish or abandon one leave-on before the next so you have information, not a pile of half-used bottles.",
+          "Peels and multi-acid kits wait until the 2% liquid feels boring on a predictable schedule. A peel is not a faster beginner shortcut; it is a higher-intensity step for people who already tolerate leave-on BHA and still want occasional deeper exfoliation. If you peel while the barrier is angry, you often create new redness and flaking that look like “the product failed.”",
+          "Buying cleanser + moisturizer + SPF first, then the liquid, is still a Paula's Choice routine. Brand loyalty does not require owning every Clear SKU. Sibling shopping when goals shift: Ordinary [acne](/guides/best-the-ordinary-products-for-acne) or [beginners](/guides/best-the-ordinary-products-for-beginners) if you prefer water-serum textures and drugstore pricing.",
+        ],
+      },
+      {
+        heading: "AM / PM beginner schedule",
+        paragraphs: [
+          "Keep mornings simple: cleanse (or rinse), moisturizer, SPF. At night, add BHA on scheduled nights only. Azelaic and C15 stay off the table until the baseline is quiet. If skin runs dry, moisturize before BHA as a buffer rather than quitting moisture to “feel the acid working.”",
+        ],
+        table: {
+          caption:
+            "Sample beginner schedule. Drop BHA frequency if you sting, flake, or look freshly inflamed. Peels are not on this calendar.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (BHA nights)",
+            "Night (rest nights)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "CLEAR Pore Normalizing Cleanser (or water rinse)",
+              "CLEAR Pore Normalizing Cleanser",
+              "CLEAR Pore Normalizing Cleanser",
+              "Daily",
+            ],
+            [
+              "2. Treatment",
+              "— (optional C15 much later)",
+              "2% BHA Liquid",
+              "— or azelaic only after BHA is tolerated",
+              "BHA 2–3 nights/week at first; build only if calm",
+            ],
+            [
+              "3. Moisturizer",
+              "CLEAR Oil-Free Moisturizer",
+              "CLEAR Oil-Free Moisturizer",
+              "CLEAR Oil-Free Moisturizer",
+              "Daily",
+            ],
+            [
+              "4. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How to introduce the 2% BHA without a setback",
+        paragraphs: [
+          "Week one: patch test the liquid on the jaw for a few nights while the rest of the face stays on cleanser, moisturizer, and SPF. If the patch site stays quiet, expand — not a mandate to go nightly immediately.",
+          "Week two: full-face BHA two or three nights a week. Photograph once in consistent light so you are not judging pores by bathroom bulbs alone. Keep moisturizer generous if you feel tight.",
+          "Weeks three and four: move toward more frequent use only if the skin stays calm. Then consider azelaic on opposite nights, or C15 in the morning under SPF — one new product at a time. If you peel or burn, drop back to cleanse + moisturize + SPF for several days before retrying at a lower frequency.",
+          "Never debut a PC peel, a retinoid, and nightly BHA in the same week. Confirm conflicts in the [ingredient checker](/tools/ingredient-checker) before acids meet retinoids. A setback week is normal; quitting moisturizer during that week is not.",
+        ],
+      },
+      {
+        heading: "SPF, partners, and common shopping mistakes",
+        paragraphs: [
+          `Morning sunscreen is non-negotiable on a BHA plan. ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is a frequent face SPF many oily or breakout-prone shoppers finish; match finish with the [sunscreen finder](/tools/sunscreen-finder). Paula's Choice does not replace the UV step.`,
+          "Common traps: buying the whole Clear line because the names match; using the cleanser as if it were leave-on treatment; skipping moisturizer to chase a matte finish; adding a peel when the liquid already stings; judging progress after four days. Congestion plans take weeks of paced use, not a weekend reset.",
+          "If cystic acne, scarring, or sudden painful breakouts are the story, see a clinician. GlowGuide brand pages help you shop a short PC starter set; they do not reinterpret a prescription regimen or diagnose hormonal acne.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1813,17 +1936,40 @@ export const brandGuides: Guide[] = [
         slug: "best-the-ordinary-products-for-beginners",
         label: "Best The Ordinary products for beginners",
       },
+      {
+        slug: "best-the-ordinary-products-for-acne",
+        label: "Best The Ordinary products for acne",
+      },
+      {
+        slug: "acne-skincare-routine",
+        label: "Acne skincare routine",
+      },
     ],
     faqs: [
       {
         question: "Do beginners need the BHA peel too?",
         answer:
-          "No. The 2% liquid is enough to learn tolerance. Peels wait until your barrier is bored of the liquid.",
+          "No. The Skin Perfecting 2% BHA Liquid is enough to learn tolerance and address clogged pores for most beginners. Peels wait until the liquid feels boring on a steady schedule and the barrier is not stinging or flaking. Adding a peel in week one is a common way to create irritation that looks like the routine failed.",
       },
       {
-        question: "Can I use PC BHA every night immediately?",
+        question: "Can I use Paula's Choice BHA every night immediately?",
         answer:
-          "Start slower. Nightly use is a goal after your skin stays calm, not a day-one requirement.",
+          "Start slower. Two or three nights a week is a safer debut than nightly use on day one. Nightly application is a goal after your skin stays calm for a stretch — not a requirement to “get results faster.” If you sting or peel, drop frequency and keep moisturizer and SPF steady.",
+      },
+      {
+        question: "Should beginners buy the whole Clear line?",
+        answer:
+          "No. Start with CLEAR Pore Normalizing Cleanser, CLEAR Oil-Free Moisturizer, morning SPF, and then the 2% BHA liquid. Optional azelaic or C15 comes later, one product at a time. Matching Clear names on the shelf does not mean every bottle belongs in the first cart.",
+      },
+      {
+        question: "Is the CLEAR cleanser enough for blackheads?",
+        answer:
+          "Usually not by itself. Rinse-off cleansers spend limited time on the face. For clogged pores, plan on a leave-on like the 2% BHA liquid, plus moisturizer and daily SPF. The cleanser supports the routine; it does not replace the treatment step.",
+      },
+      {
+        question: "When should I add the 10% azelaic booster?",
+        answer:
+          "After the 2% BHA liquid is tolerated for a few calm weeks and leftover marks or uneven texture still bother you. Introduce azelaic alone at a low frequency — not on the same night you debut a peel or a retinoid. If you flush or burn, separate actives or pause and return to cleanser, moisturizer, and SPF.",
       },
     ],
   },
@@ -1831,9 +1977,9 @@ export const brandGuides: Guide[] = [
     slug: "best-cosrx-products-for-acne",
     title: "Best COSRX products for acne",
     description:
-      "COSRX picks that support acne-prone routines: low-pH cleanser, snail mucin for hydration slip, and how to pair them with a real leave-on treatment.",
+      "COSRX for acne-prone support: Low pH Good Morning Gel Cleanser and Advanced Snail 96 Mucin Power Essence — plus how to pair them with a real leave-on BHA or benzoyl peroxide and daily SPF.",
     eyebrow: "Brand guide",
-    intro: `COSRX shines for gentle cleanse and hydration layers. It is not a full acne pharmacy — you still need a leave-on treatment (BHA or BP) and SPF. See [is COSRX Snail Mucin worth it](/guides/is-cosrx-snail-mucin-worth-it).`,
+    intro: `COSRX is excellent at the soft middle of an acne routine — a low-pH gel cleanse and a slippery snail essence that keep skin from feeling stripped — but it is not a full acne pharmacy by itself. Congestion and breakouts still need a leave-on treatment such as a 2% BHA liquid or benzoyl peroxide, plus morning SPF. This GlowGuide page shows how to use COSRX as support around those actives, not as a substitute for them. Snail mucin is hydration, not a spot treatment. Worth-it context for the essence: [is COSRX Snail Mucin worth it](/guides/is-cosrx-snail-mucin-worth-it). Build order in the [routine builder](/tools/routine-builder), confirm mixes in the [ingredient checker](/tools/ingredient-checker), and take the [quiz](/quiz) if face and body acne both show up.`,
     quickPicks: [
       pick("Cleanser", "COSRX", "Low pH Good Morning Gel Cleanser", "Mild gel cleanse with a low-pH story.", COSRX_LOWPH),
       pick("Essence", "COSRX", "Advanced Snail 96 Mucin Power Essence", "Slippery hydrator under cream.", COSRX_SNAIL),
@@ -1842,19 +1988,151 @@ export const brandGuides: Guide[] = [
     ],
     sections: [
       {
-        heading: "COSRX + treatment partners",
+        heading: "What COSRX can — and cannot — do for acne",
         paragraphs: [
-          `${shopLine("COSRX Low pH Good Morning Gel Cleanser", COSRX_LOWPH)}. Gel cleanse many acne-prone shoppers like; rinse well if tea tree scent bothers you.`,
-          `${shopLine("COSRX Advanced Snail 96 Mucin Power Essence", COSRX_SNAIL)}. Hydration slip — not a spot treatment. Patch-test if you avoid snail ingredients.`,
-          `Add a leave-on BHA: Paula's Choice 2% Liquid ([Paula's Choice](${PC_BHA}); [Amazon](${PC_BHA_AMZ})) or The Ordinary Salicylic Acid 2% ([Amazon](${TO_BHA})).`,
-          `${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)}. Oil-aware seal after essence.`,
+          "Acne-prone skin often fails when cleansing is harsh and moisturizers feel greasy, so people bounce between stripping gels and heavy creams. COSRX Low pH Good Morning Gel Cleanser and Advanced Snail 96 Mucin Power Essence sit in the support role: clean without a squeaky finish, then add water-like slip before a lighter cream. That support matters because leave-on BHA and benzoyl peroxide are easier to stick with when the face is not tight and shiny at once.",
+          "What COSRX does not replace: a leave-on salicylic acid or benzoyl peroxide that stays on the skin, and daily broad-spectrum SPF. Viral snail content sometimes implies the essence “clears” acne on its own. Treat that claim as marketing noise. Mucin can help comfort and hydration for many people; it does not dissolve comedones the way a leave-on BHA can, and it does not kill acne-related bacteria the way benzoyl peroxide is used for.",
+          "If your main issue is midday shine without breakouts, an oil-control page may fit better than an acne stack. If cysts, scarring, or sudden painful flares dominate, see a clinician — GlowGuide brand pages are shopping education, not a diagnosis or prescription plan.",
         ],
       },
       {
-        heading: "Acne routine shape",
+        heading: "Comparison: COSRX anchors and treatment partners",
         paragraphs: [
-          "Cleanse → optional snail essence → BHA or BP treatment → moisturizer → SPF.",
-          "Use the [routine builder](/tools/routine-builder) and [quiz](/quiz) if body and face acne both show up — see also [body and back acne](/guides/body-and-back-acne-routine).",
+          "The first two rows are COSRX. The next rows are leave-on partners from products already used across GlowGuide — pick one primary treatment, not both BHA and strong BP every night on day one. Price bands are drugstore / Amazon ranges and move with sales.",
+        ],
+        table: {
+          caption:
+            "COSRX support products plus leave-on partners. Snail essence is hydration; BHA/BP are the treatment steps.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "COSRX Low pH Good Morning Gel Cleanser",
+              "Mild surfactants; low-pH gel cleanse; tea tree noted on many cartons",
+              "Gel cleanser",
+              "Daily wash for oily or acne-prone faces that hate stripping foams",
+              "Fragrance/tea tree may bother reactive noses; rinse fully",
+              "$",
+            ],
+            [
+              "COSRX Advanced Snail 96 Mucin Power Essence",
+              "Snail secretion filtrate (high % mucin essence)",
+              "Stretchy, slippery essence",
+              "Hydration layer under cream and treatments",
+              "Not a spot treatment; patch-test if you avoid snail ingredients",
+              "$",
+            ],
+            [
+              "Paula's Choice 2% BHA Liquid (partner)",
+              "Salicylic acid 2%",
+              "Thin leave-on liquid",
+              "Clogged pores and blackheads beside COSRX basics",
+              "Start a few nights/week; can dry if overused",
+              "$$",
+            ],
+            [
+              "The Ordinary Salicylic Acid 2% (partner)",
+              "Salicylic acid 2% anhydrous solution",
+              "Oil-like leave-on",
+              "Budget BHA alternative for congestion",
+              "Different feel than PC liquid; patch test",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each piece fits",
+        paragraphs: [
+          `${shopLine("COSRX Low pH Good Morning Gel Cleanser", COSRX_LOWPH)} is the wash many acne-prone shoppers like when drugstore foaming gels leave them tight by noon. Use lukewarm water and short contact time. If tea tree scent bothers you, rinse thoroughly or switch cleansers — scent preference is personal, not a loyalty test. A cleanser still rinses off; it is not your leave-on treatment.`,
+          `${shopLine("COSRX Advanced Snail 96 Mucin Power Essence", COSRX_SNAIL)} goes on clean skin as a hydration layer. The stretchy texture is normal. Patch-test if you prefer to avoid snail-derived ingredients. Worth-it detail: [is COSRX Snail Mucin worth it](/guides/is-cosrx-snail-mucin-worth-it). Apply a thin layer, then treatment and moisturizer — piling on half the bottle does not turn mucin into a spot treatment.`,
+          `Leave-on BHA partners: Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant ([Paula's Choice](${PC_BHA}); [Amazon](${PC_BHA_AMZ})) or ${shopLine("The Ordinary Salicylic Acid 2% Anhydrous Solution", TO_BHA)}. Start a few nights a week. Full Ordinary acne context: [best The Ordinary products for acne](/guides/best-the-ordinary-products-for-acne).`,
+          `${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)} is a light, oil-aware seal after essence and treatment. Skipping moisturizer to “dry out” acne often backfires into more oil and irritation. For inflammatory bumps where benzoyl peroxide fits better than BHA alone, ${shopLine("PanOxyl Acne Foaming Wash", PANOXYL)} is a rinse-off BP option some routines use — still follow with moisture, and do not stack harsh wash + strong leave-on acids every night without a plan.`,
+        ],
+      },
+      {
+        heading: "Snail mucin myths that waste money",
+        paragraphs: [
+          "Myth: snail essence clears active pimples like a benzoyl peroxide spot treatment. Reality: use it for slip and hydration while a real leave-on does the congestion or bacteria-facing work. Dabbing mucin only on a whitehead and expecting overnight flatness is a common disappointment loop.",
+          "Myth: if snail did not “fix acne,” the product failed. Reality: you may still want the essence for comfort under BHA — judge it as a hydrator, not as monotherapy. If the texture pills under makeup or feels too sticky in humid weather, thin the layer or skip it on makeup days rather than abandoning your whole treatment plan.",
+          "Myth: low-pH cleanser plus snail is a complete acne routine. Reality: cleanse → optional snail → leave-on BHA or BP → moisturizer → SPF is the shape. Habit detail beyond this brand page: [acne skincare routine](/guides/acne-skincare-routine). Body and back breakouts need their own wash-and-treatment habits: [body and back acne routine](/guides/body-and-back-acne-routine).",
+        ],
+      },
+      {
+        heading: "AM / PM routine with COSRX support",
+        paragraphs: [
+          "Keep the order watery to creamy. Snail essence is optional every day if humidity or makeup makes it pill — the non-negotiables are cleanse, leave-on treatment on scheduled nights, moisturizer, and morning SPF.",
+        ],
+        table: {
+          caption:
+            "Sample acne-support schedule. Adjust BHA/BP frequency down if you sting or flake. Snail is hydration, not the treatment column.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (treatment nights)",
+            "Night (rest nights)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "COSRX Low pH Good Morning Gel",
+              "COSRX Low pH Good Morning Gel",
+              "COSRX Low pH Good Morning Gel",
+              "Daily",
+            ],
+            [
+              "2. Essence",
+              "Optional thin snail layer",
+              "Optional thin snail layer",
+              "Optional thin snail layer",
+              "As tolerated; skip if pilling",
+            ],
+            [
+              "3. Treatment",
+              "—",
+              "2% BHA liquid or BP plan (pick one primary)",
+              "—",
+              "BHA 2–3 nights/week at first; BP per product directions",
+            ],
+            [
+              "4. Moisturizer",
+              "CeraVe PM or light cream",
+              "CeraVe PM or light cream",
+              "CeraVe PM or light cream",
+              "Daily",
+            ],
+            [
+              "5. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How to introduce pieces without chaos",
+        paragraphs: [
+          "Week one: use only the low-pH cleanser, a moisturizer you already tolerate, and SPF. Confirm the wash does not sting or leave you tight all day.",
+          "Week two: add snail essence on damp skin under moisturizer if you want the hydration layer. Patch-test first. Do not add a new BHA the same week you debut mucin if you want clear cause-and-effect.",
+          "Week three: introduce one leave-on treatment (PC or Ordinary BHA, or a BP product you chose with clear directions). Keep frequency modest. Photograph monthly under the same light.",
+          "If the face becomes raw, shiny-tight, or freshly inflamed, strip back to cleanse, moisturizer, and SPF until calm. Then restart the leave-on at a lower frequency. Teen-friendly pacing notes also live in [teen skincare routine](/guides/teen-skincare-routine).",
+        ],
+      },
+      {
+        heading: "Partners, SPF, and when to get help",
+        paragraphs: [
+          `Morning sunscreen still matters on an acne plan — UV worsens leftover marks and many people skip SPF when they fear grease. Match finish with the [sunscreen finder](/tools/sunscreen-finder). ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is a frequent option for oily or breakout-prone mornings.`,
+          "Sibling brand pages when the shelf shifts: [Paula's Choice for beginners](/guides/best-paulas-choice-products-for-beginners) if BHA pacing is the main question, [Ordinary for acne](/guides/best-the-ordinary-products-for-acne) for a fuller acid shortlist. COSRX remains the cleanse-and-hydrate support story on this page.",
+          "See a clinician for scarring acne, nodules, sudden widespread flares, or routines that only worsen after patient leave-on use. Affiliate guides help you shop support textures; they do not replace medical care for moderate-to-severe acne.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1877,6 +2155,10 @@ export const brandGuides: Guide[] = [
         label: "Best The Ordinary products for acne",
       },
       {
+        slug: "best-paulas-choice-products-for-beginners",
+        label: "Best Paula's Choice products for beginners",
+      },
+      {
         slug: "body-and-back-acne-routine",
         label: "Body and back acne routine",
       },
@@ -1886,12 +2168,27 @@ export const brandGuides: Guide[] = [
       {
         question: "Does snail mucin clear acne?",
         answer:
-          "Treat it as hydration. Congestion still needs a leave-on treatment and solid SPF habits.",
+          "Treat Advanced Snail 96 Mucin Power Essence as hydration and slip, not as a spot treatment or monotherapy for breakouts. Congestion still needs a leave-on such as a 2% BHA liquid or a benzoyl peroxide plan, plus moisturizer and daily SPF. Mucin can make those treatments more comfortable; it does not replace them.",
       },
       {
-        question: "Is the low-pH cleanser enough treatment?",
+        question: "Is the COSRX low-pH cleanser enough treatment?",
         answer:
-          "No. Cleansers rinse off. Keep a leave-on BHA or BP in the routine if pores are the goal.",
+          "No. Cleansers rinse off and spend limited time on the face. Keep a leave-on BHA or BP in the routine if clogged pores or inflammatory bumps are the goal. The Low pH Good Morning Gel Cleanser supports an acne routine by washing without a harsh afterfeel — that is valuable, and it is still not the treatment step.",
+      },
+      {
+        question: "Can I use snail mucin with BHA?",
+        answer:
+          "Many people apply a thin snail layer after cleansing, then BHA, then moisturizer — or snail after BHA if that feels better on their skin. Introduce one new product at a time so you can tell what stung. If everything pills or burns, drop back to cleanser, moisturizer, and SPF before retrying.",
+      },
+      {
+        question: "Should I skip moisturizer if I use COSRX for acne?",
+        answer:
+          "Usually no. Dehydrated acne-prone skin often looks oilier and tolerates leave-on acids worse. A light lotion such as CeraVe PM after snail essence is a common seal. Skip heavy occlusives you personally clog with, not moisture entirely.",
+      },
+      {
+        question: "COSRX or Paula's Choice for acne?",
+        answer:
+          "Different jobs. COSRX covers gentle cleanse and hydration support; Paula's Choice 2% BHA Liquid is a leave-on for clogged pores. Many routines use both — COSRX wash and optional snail, then PC BHA on treatment nights. Choose by the gap in your shelf, not by which brand is trending this week.",
       },
     ],
   },
@@ -1899,31 +2196,162 @@ export const brandGuides: Guide[] = [
     slug: "best-inkey-list-products-for-beginners",
     title: "Best The Inkey List products for beginners",
     description:
-      "A beginner Inkey List shortlist: niacinamide, hyaluronic acid, vitamin C, and a cautious retinol eye option — with slow introduction rules.",
+      "The Inkey List beginner shortlist: 10% Niacinamide, Hyaluronic Acid Serum, 15% Vitamin C + EGF, and a cautious Retinol Eye Cream — one goal at a time, with Dermstore shopping links and SPF habits.",
     eyebrow: "Brand guide",
-    intro: `The Inkey List is built for ingredient-first beginners. Buy one goal at a time. Verify textures in store or on Dermstore when Amazon stock shifts, and keep SPF daily.`,
+    intro: `The Inkey List is built for ingredient-first beginners who want one clear job per bottle — not a ten-serum wall. Pick a single goal (oil control, hydration, morning brightening, or later eye-area retinol), finish or abandon that product, then add the next. This GlowGuide page is a paced starter set, not a mandate to own every Inkey SKU. Textures and finishes differ from The Ordinary’s water-serum style even when ingredient names overlap, so treat the brands as cousins, not clones — see [best The Ordinary products for beginners](/guides/best-the-ordinary-products-for-beginners) if you prefer that shelf. Verify stock and feel via Dermstore search links when Amazon inventory shifts, keep daily SPF, and map order in the [routine builder](/tools/routine-builder).`,
     quickPicks: [
-      pick("Serum", "The Inkey List", "10% Niacinamide Serum", "Oil-look and uneven tone support.", INKEY_NIAC),
+      pick("Serum", "The Inkey List", "10% Niacinamide Serum", "Oil and texture support for a first leave-on.", INKEY_NIAC),
       pick("Serum", "The Inkey List", "Hyaluronic Acid Serum", "Damp-skin hydration layer.", INKEY_HA),
       pick("Serum", "The Inkey List", "15% Vitamin C + EGF Serum", "Morning brightening option after SPF habits exist.", INKEY_VITC),
       pick("Eye", "The Inkey List", "Retinol Eye Cream", "Optional eye-area retinol — go slow.", INKEY_RET),
     ],
     sections: [
       {
-        heading: "Beginner Inkey picks",
+        heading: "One goal at a time — how Inkey beginners succeed",
         paragraphs: [
-          `${shopLine("The Inkey List 10% Niacinamide Serum", INKEY_NIAC)}. Lightweight oil-control serum; compare with [Ordinary niacinamide](/guides/is-the-ordinary-niacinamide-worth-it).`,
-          `The Inkey List Hyaluronic Acid Serum ([Dermstore search](${INKEY_HA})). Use on damp skin under moisturizer.`,
-          `The Inkey List 15% Vitamin C + EGF Serum ([Dermstore search](${INKEY_VITC})). Morning option — patch test and wear SPF.`,
-          `The Inkey List Retinol Eye Cream ([Dermstore search](${INKEY_RET})). Tiny amount a few nights a week after basics are boring.`,
-          `Seal with a plain cream such as ${shopLine("The Ordinary NMF + HA", TO_NMF)} or ${shopLine("CeraVe PM", CERAVE_PM)}.`,
+          "Inkey packaging makes the hero ingredient obvious, which helps beginners shop with a purpose. The trap is buying niacinamide, hyaluronic acid, vitamin C, and retinol eye cream in one order because each label sounds useful. Four new leave-ons in week one erase the advantage of clear labeling — you will not know what helped or what stung.",
+          "Choose the first bottle from your actual complaint: midday oil and uneven texture often start with 10% niacinamide; tight, thirsty skin often starts with hyaluronic acid under a cream; dull mornings that already wear SPF can add vitamin C later; eye-area retinol waits until the face basics feel boring. A minimal shape still wins: cleanse, one optional serum, moisturizer, SPF — detail in [minimalist 3-step skincare routine](/guides/minimalist-3-step-skincare-routine).",
+          "GlowGuide is shopping and routine education, not a clinic credential. Patch-test new products, stop if burning persists, and see a clinician for rashes, infections, or concerns that need prescription care. Affiliate links may earn a commission; picks follow [how we pick](/how-we-pick).",
         ],
       },
       {
-        heading: "Beginner pacing",
+        heading: "Inkey vs The Ordinary for beginners",
         paragraphs: [
-          "One new Inkey bottle every one to two weeks.",
-          "Check mixes in the [ingredient checker](/tools/ingredient-checker) and order in the [routine builder](/tools/routine-builder).",
+          "Both brands sell accessible single-ingredient stories. The Ordinary often leans watery or anhydrous textures with a clinical dropper aesthetic; Inkey formulas can feel creamier, gel-cream, or differently finished even when the ingredient name matches. “Niacinamide” on two cartons is not a promise of identical feel, scent, or pill under makeup.",
+          "Choose Inkey when you like clearer retail labeling, Dermstore or drugstore discovery, and a texture you have already sampled or can return easily. Choose Ordinary when you already know you prefer thin water serums and Amazon-first shopping for those SKUs. Mixing one Inkey serum with an Ordinary cream (or the reverse) is normal — brand purity is not a skin requirement.",
+          "Neither brand replaces sunscreen, and neither brand’s beginner page is an acne or melasma treatment plan. If breakouts lead, jump to concern guides after basics are steady. If you only want a first niacinamide comparison across the category, see [best niacinamide serum for beginners](/guides/best-niacinamide-serum-for-beginners) and [is The Ordinary Niacinamide worth it](/guides/is-the-ordinary-niacinamide-worth-it).",
+        ],
+      },
+      {
+        heading: "Comparison: four Inkey beginner options",
+        paragraphs: [
+          "Use the table to pick one primary leave-on first. Retinol eye cream is last on purpose. Price bands move with retailer sales — check the live listing the day you buy.",
+        ],
+        table: {
+          caption:
+            "The Inkey List beginner-friendly options. Strengths are as labeled on packaging; textures and fit are shopping guidance.",
+          headers: [
+            "Product",
+            "Key ingredient + strength",
+            "Texture",
+            "Best for",
+            "Watch-outs",
+            "Price band",
+          ],
+          rows: [
+            [
+              "10% Niacinamide Serum",
+              "Niacinamide 10%",
+              "Lightweight serum",
+              "First leave-on for oil and texture goals",
+              "Can flush some faces — start every other day if reactive",
+              "$",
+            ],
+            [
+              "Hyaluronic Acid Serum",
+              "Hyaluronic acid (multi-weight formulas vary by carton)",
+              "Hydrating serum",
+              "Damp-skin water step under cream",
+              "Needs a moisturizer seal; alone can feel tight in dry air",
+              "$",
+            ],
+            [
+              "15% Vitamin C + EGF Serum",
+              "Vitamin C 15% with EGF (as labeled)",
+              "Serum (finish varies)",
+              "Morning brightening after SPF habits exist",
+              "Patch test; not a day-one cart with retinol",
+              "$",
+            ],
+            [
+              "Retinol Eye Cream",
+              "Retinol (eye-area formula)",
+              "Eye cream",
+              "Optional later add for eye-area retinoid pacing",
+              "Tiny amount; a few nights/week; keep away from lash line if it stings",
+              "$",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "How each product earns a place",
+        paragraphs: [
+          `${shopLine("The Inkey List 10% Niacinamide Serum", INKEY_NIAC)} is a common first leave-on when oil or uneven texture is the worry. Start every other day if you flush easily, and buffer with moisturizer if needed. Category context: [best niacinamide serum for beginners](/guides/best-niacinamide-serum-for-beginners).`,
+          `The Inkey List Hyaluronic Acid Serum ([Dermstore search](${INKEY_HA})) belongs on damp skin, then a cream seal. In dry climates, hyaluronic acid without moisturizer can leave cheeks feeling tighter — that is a sealing problem, not a reason to fear the ingredient forever. Pair with ${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)} or ${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)}.`,
+          `The Inkey List 15% Vitamin C + EGF Serum ([Dermstore search](${INKEY_VITC})) is a morning option once you already wear SPF most days. Patch test, then a few mornings a week before daily use. Beginner vitamin C shopping beyond Inkey: [best vitamin C serum for beginners](/guides/best-vitamin-c-serum-for-beginners). Vitamin C without sunscreen is a weak investment.`,
+          `The Inkey List Retinol Eye Cream ([Dermstore search](${INKEY_RET})) waits until face basics are boring. Use a grain-of-rice amount a few nights a week, moisturize around the orbital bone, and stop if persistent sting or peeling shows up. Eye-area retinol is still a retinoid — treat it with the same respect as a face retinol, not as a harmless eye moisturizer.`,
+        ],
+      },
+      {
+        heading: "AM / PM beginner schedule",
+        paragraphs: [
+          "Keep mornings and nights short. One serum at a time in the first month is enough. SPF finishes every morning whether or not vitamin C is in the stack.",
+        ],
+        table: {
+          caption:
+            "Sample Inkey beginner schedule. Add only one new leave-on per one to two weeks. Retinol eye cream stays off until basics are quiet.",
+          headers: [
+            "Step",
+            "Morning",
+            "Night (most days)",
+            "Night (retinol-eye nights later)",
+            "How often",
+          ],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle cleanser",
+              "Gentle cleanser",
+              "Gentle cleanser",
+              "Daily",
+            ],
+            [
+              "2. Serum",
+              "Vitamin C (later) or hyaluronic on damp skin",
+              "Niacinamide or hyaluronic (pick one first)",
+              "Skip strong face acids if eye retinol is new",
+              "One primary serum until tolerated",
+            ],
+            [
+              "3. Eye (optional later)",
+              "—",
+              "—",
+              "Retinol Eye Cream, tiny amount",
+              "2–3 nights/week at first",
+            ],
+            [
+              "4. Moisturizer",
+              "NMF, CeraVe PM, or cream you tolerate",
+              "Same",
+              "Same; buffer if dry",
+              "Daily",
+            ],
+            [
+              "5. SPF",
+              "Broad-spectrum SPF 30+",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Introduction rules that prevent a wasted shelf",
+        paragraphs: [
+          "Introduce one new Inkey bottle every one to two weeks. Write the open date on the carton so you are not guessing later. Patch test on the jaw before a full-face debut.",
+          "Check combinations in the [ingredient checker](/tools/ingredient-checker) before vitamin C, niacinamide, and retinoids all land in the same week. Many people eventually wear vitamin C in the morning and niacinamide at night — that still works better after each product is tolerated alone.",
+          "If you sting, flush hard, or peel, strip back to cleanser, moisturizer, and SPF until calm. Then restart the last new product at a lower frequency instead of rotating through three replacements out of frustration.",
+          "Stock note: some Inkey formulas are easier to find via Dermstore search than a single Amazon ASIN. Use the Dermstore links on this page when the bottle you want is out of stock elsewhere, and still read the carton you receive — formulas can update.",
+        ],
+      },
+      {
+        heading: "Moisturizer, SPF, and common mistakes",
+        paragraphs: [
+          `Seal serums with a plain cream. ${shopLine("The Ordinary Natural Moisturizing Factors + HA", TO_NMF)} and ${shopLine("CeraVe PM Facial Moisturizing Lotion", CERAVE_PM)} are frequent, fragrance-aware partners already used across GlowGuide. Match sunscreen finish with the [sunscreen finder](/tools/sunscreen-finder) — ${shopLine("EltaMD UV Clear Broad-Spectrum SPF 46", ELTAMD)} is one option many oily or combination beginners finish.`,
+          "Common mistakes: buying four Inkey serums because the ingredients sound smart; using hyaluronic acid without a cream in dry air; adding retinol eye cream in the same week as a new vitamin C; treating Inkey and Ordinary as interchangeable textures; skipping SPF on “indoor” days.",
+          "Take the [quiz](/quiz) if you want a full matched routine beyond an ingredient-first starter shelf. When a specific concern takes over — acne, dryness, dark marks — jump to the matching concern guide rather than stacking every Inkey active at once.",
         ],
       },
       { heading: "Affiliate disclosure", paragraphs: [DISCLOSURE] },
@@ -1949,20 +2377,43 @@ export const brandGuides: Guide[] = [
         label: "Best vitamin C serum for beginners",
       },
       {
+        slug: "is-the-ordinary-niacinamide-worth-it",
+        label: "Is The Ordinary Niacinamide worth it?",
+      },
+      {
         slug: "minimalist-3-step-skincare-routine",
         label: "Minimalist 3-step skincare routine",
+      },
+      {
+        slug: "best-paulas-choice-products-for-beginners",
+        label: "Best Paula's Choice products for beginners",
       },
     ],
     faqs: [
       {
         question: "Is Inkey better than The Ordinary for beginners?",
         answer:
-          "Both can work. Choose based on texture preference and what you will actually finish — not brand loyalty.",
+          "Neither wins for everyone. Both can work as ingredient-first starter brands. Choose based on texture preference, where you can buy and return easily, and what you will actually finish — not brand loyalty. Inkey and Ordinary formulas with the same hero ingredient can still feel different on the face, so sample or patch-test rather than assuming a perfect swap.",
       },
       {
         question: "Can I use Inkey vitamin C and niacinamide together?",
         answer:
-          "Many people do. If you flush easily, use vitamin C in the morning and niacinamide at night until you know your tolerance.",
+          "Many people do once each is tolerated alone. If you flush easily, use vitamin C in the morning and niacinamide at night until you know your tolerance. Do not debut both at full daily strength in the same week as a new retinol eye cream. Stop or separate them if stinging lasts.",
+      },
+      {
+        question: "What Inkey product should a beginner buy first?",
+        answer:
+          "Match the first bottle to one goal: 10% Niacinamide Serum for oil and texture, Hyaluronic Acid Serum for a damp-skin hydration layer under cream, or wait on vitamin C until morning SPF is already a habit. Retinol Eye Cream is a later optional add. Cleanser, moisturizer, and SPF still matter more than owning every serum.",
+      },
+      {
+        question: "Do I need a moisturizer with Inkey hyaluronic acid?",
+        answer:
+          "Yes for most beginners. Apply hyaluronic acid on damp skin, then seal with a cream such as The Ordinary NMF or CeraVe PM. In dry air, hyaluronic acid without a seal can leave skin feeling tighter. The serum is a water step, not a complete moisturizer replacement.",
+      },
+      {
+        question: "When should beginners use Inkey Retinol Eye Cream?",
+        answer:
+          "After face basics (cleanse, one optional serum, moisturizer, SPF) feel uneventful for a stretch. Use a tiny amount a few nights a week, not a thick ring around the eyes every night on day one. If the area peels or stings persistently, pause and keep the orbital bone moisturized until calm returns.",
       },
     ],
   },
