@@ -3,8 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/components/JsonLd";
 import ResultsDisplay from "@/components/ResultsDisplay";
+import UpdatedDate from "@/components/UpdatedDate";
+import { getRoutineDates } from "@/data/page-dates";
 import { routineProfiles } from "@/data/products";
 import { routineRelatedGuides } from "@/data/routine-related-guides";
+import { SITE_CONTENT_UPDATED } from "@/lib/content-dates";
 import { breadcrumbListSchema } from "@/lib/schema";
 import { getRoutineById } from "@/lib/scoring";
 import { siteOrigin } from "@/lib/site";
@@ -59,6 +62,9 @@ export default async function RoutinePage({ params }: RoutinePageProps) {
   const relatedGuides = routineRelatedGuides[routine.id] ?? [];
   const path = `/routines/${routine.id}`;
   const crumbName = `${routine.title}: ${routine.subtitle}`;
+  const dates = getRoutineDates(routine.id);
+  const published = dates?.published ?? SITE_CONTENT_UPDATED;
+  const reviewed = dates?.reviewed;
 
   return (
     <section className="py-12 sm:py-16">
@@ -78,6 +84,11 @@ export default async function RoutinePage({ params }: RoutinePageProps) {
         >
           &larr; All routines
         </Link>
+        <UpdatedDate
+          published={published}
+          reviewed={reviewed}
+          className="mt-4 text-sm text-muted"
+        />
         <img
           src={`/pins/${routine.id}.png`}
           alt={`${routine.title}: ${routine.subtitle}`}

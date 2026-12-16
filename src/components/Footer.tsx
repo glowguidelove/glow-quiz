@@ -99,6 +99,13 @@ export default function Footer() {
           <p className="text-xs text-muted">
             &copy; {new Date().getFullYear()} GlowGuide.{" "}
             <Link
+              href="/how-we-pick"
+              className="underline underline-offset-2 hover:text-primary-ink"
+            >
+              How we pick
+            </Link>
+            {" · "}
+            <Link
               href="/affiliate-disclosure"
               className="underline underline-offset-2 hover:text-primary-ink"
             >
@@ -106,7 +113,16 @@ export default function Footer() {
             </Link>
             : we earn commissions on qualifying purchases.
           </p>
-          <p className="text-xs text-muted">Not medical advice.</p>
+          <p className="text-xs text-muted">
+            Not medical advice. See{" "}
+            <Link
+              href="/terms"
+              className="underline underline-offset-2 hover:text-primary-ink"
+            >
+              Terms
+            </Link>
+            .
+          </p>
         </div>
       </div>
     </footer>

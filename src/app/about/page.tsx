@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import UpdatedDate from "@/components/UpdatedDate";
+import { STATIC_PAGE_DATES } from "@/data/page-dates";
 import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
+const DATES = STATIC_PAGE_DATES.about;
 
 export const metadata: Metadata = {
   title: "About — GlowGuide",
   description:
-    "GlowGuide helps you find the perfect skincare routine matched to your unique skin. Free, personalized, science-backed.",
+    "GlowGuide helps you find a skincare routine matched to your skin. Free quiz, research-backed shortlists, clear affiliate disclosure — not medical advice.",
   alternates: {
     canonical: `${SITE}/about`,
   },
@@ -28,6 +31,7 @@ export default function AboutPage() {
         <h1 className="text-3xl sm:text-4xl font-bold text-foreground">
           About GlowGuide
         </h1>
+        <UpdatedDate published={DATES.published} reviewed={DATES.reviewed} />
 
         <div className="mt-8 space-y-6 text-foreground/80 leading-relaxed">
           <p>
@@ -37,14 +41,33 @@ export default function AboutPage() {
           </p>
           <p>
             GlowGuide was built to solve that. Our skin quiz matches you with
-            products suited to{" "}
-            <em>your</em> skin type, concerns, sensitivity, and budget.
+            products suited to <em>your</em> skin type, concerns, sensitivity,
+            and budget.
           </p>
           <p>
             We research and recommend products from trusted brands — from
-            affordable options like The Ordinary to premium lines like
-            Obagi and Paula&apos;s Choice. Every recommendation considers
-            ingredient research and formulation quality.
+            affordable options like The Ordinary to premium lines like Obagi and
+            Paula&apos;s Choice. Every recommendation considers ingredient
+            research and formulation quality. We do not run a lab or claim
+            dermatologist credentials we do not have.
+          </p>
+
+          <h2 className="text-xl font-bold text-foreground pt-4">
+            Our editorial process
+          </h2>
+          <p>
+            Shortlists weigh ingredient evidence, formulation, fragrance and
+            irritant profile, US/Canada price and availability, and brand
+            reputation. Affiliate links never buy a ranking. We cite sources on
+            key guides, show honest published and reviewed dates, and correct
+            errors when readers flag them. Read the full policy on{" "}
+            <Link
+              href="/how-we-pick"
+              className="font-semibold text-primary-ink underline underline-offset-2"
+            >
+              How we pick
+            </Link>
+            .
           </p>
 
           <h2 className="text-xl font-bold text-foreground pt-4">
@@ -58,7 +81,14 @@ export default function AboutPage() {
           <p>
             We only recommend products we&apos;ve researched and believe in.
             Affiliate commissions never influence our recommendations — your skin
-            comes first.
+            comes first. See the{" "}
+            <Link
+              href="/affiliate-disclosure"
+              className="font-semibold text-primary-ink underline underline-offset-2"
+            >
+              affiliate disclosure
+            </Link>
+            .
           </p>
 
           <h2 className="text-xl font-bold text-foreground pt-4">
@@ -69,29 +99,18 @@ export default function AboutPage() {
             <li>No sponsored placements or pay-to-play</li>
             <li>Free quiz, forever</li>
             <li>Your data stays private</li>
+            <li>Clear that this is not medical advice</li>
           </ul>
 
-          <h2 className="text-xl font-bold text-foreground pt-4">
-            How we choose products
-          </h2>
           <p>
-            We research ingredients, formulas, reviews, and price — and we are
-            clear that recommendations are not medically reviewed and not medical
-            advice. Read the full method on{" "}
-            <Link
-              href="/how-we-pick"
-              className="font-semibold text-primary-ink underline underline-offset-2"
-            >
-              How we pick
-            </Link>
-            , or{" "}
+            Questions or corrections?{" "}
             <Link
               href="/contact"
               className="font-semibold text-primary-ink underline underline-offset-2"
             >
-              contact us
-            </Link>{" "}
-            with questions.
+              Contact us
+            </Link>
+            .
           </p>
         </div>
 

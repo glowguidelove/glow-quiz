@@ -11,6 +11,7 @@ import {
   INGREDIENT_GLOSSARY_DISCLOSURE,
 } from "@/data/ingredient-glossary";
 import { DISCLAIMER, VERDICT_LABELS } from "@/lib/ingredient-checker";
+import { getIngredientDates } from "@/data/page-dates";
 import {
   getAllIngredientGlossary,
   getGlossaryConflicts,
@@ -87,6 +88,10 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
   const relatedGuides = getGlossaryRelatedGuides(entry);
   const relatedDupes = getGlossaryRelatedDupes(entry);
   const headline = `${entry.name}: benefits, how to use, and what not to mix`;
+  const dates = getIngredientDates(entry.slug);
+  const published = dates?.published ?? SITE_CONTENT_UPDATED;
+  const reviewed = dates?.reviewed;
+  const dateModified = reviewed ?? published;
 
   return (
     <article className="py-16 sm:py-20 px-4">
@@ -98,8 +103,8 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
               description: entry.summary,
               path,
               imagePath: `/ingredients/${entry.slug}/opengraph-image`,
-              datePublished: SITE_CONTENT_UPDATED,
-              dateModified: SITE_CONTENT_UPDATED,
+              datePublished: published,
+              dateModified,
             }),
             breadcrumbListSchema([
               { name: "Home", path: "/" },
@@ -127,7 +132,7 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
           By the{" "}
           <span className="font-semibold text-foreground">GlowGuide</span> team
         </p>
-        <UpdatedDate />
+        <UpdatedDate published={published} reviewed={reviewed} />
         {entry.alsoKnownAs.length > 0 && (
           <p className="mt-2 text-sm text-muted">
             Also known as: {entry.alsoKnownAs.join(", ")}
