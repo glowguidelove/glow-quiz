@@ -12208,7 +12208,7 @@ const guidesRaw: Guide[] = [
       {
         heading: "What this won't do",
         paragraphs: [
-          "Serums may support a more even look of tone for some people. They are not guaranteed erasers and not melasma cures.",
+          "Serums may support a more even-looking tone for some people. They are not guaranteed erasers and not melasma cures.",
           "We do not invent clinical percentages or before-and-after timelines for these bottles.",
           "Sudden pigmentation changes deserve clinical evaluation.",
         ],

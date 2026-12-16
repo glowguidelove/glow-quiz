@@ -48,7 +48,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-niacinamide.jpg",
         whyThisProduct:
-          "Helps control the look of oil and may visibly minimize the look of pores. A budget-friendly active serum many routines start with.",
+          "Helps keep oil less noticeable and may make pores appear less obvious. A budget-friendly active serum many routines start with.",
       },
       {
         step: "Moisturizer",
@@ -72,7 +72,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("EltaMD UV Clear SPF 46"),
         imageUrl: "/products/eltamd-spf.jpg",
         whyThisProduct:
-          "A frequently recommended facial SPF for acne-prone skin. Oil-free, non-comedogenic, and contains niacinamide that may help calm the look of breakouts.",
+          "A frequently recommended facial SPF for acne-prone skin. Oil-free, non-comedogenic, and contains niacinamide that may help calm visible breakouts.",
       },
     ],
   },
@@ -158,7 +158,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Professional-C Serum 15%"),
         imageUrl: "/products/obagi-vitamin-c.jpg",
         whyThisProduct:
-          "A clinical-strength vitamin C serum that may help brighten the look of skin. Apply it in the morning, then moisturizer and sunscreen.",
+          "A clinical-strength vitamin C serum that may help skin look brighter. Apply it in the morning, then moisturizer and sunscreen.",
       },
       {
         step: "Treatment",
@@ -169,7 +169,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Retinol 1.0"),
         imageUrl: "/products/obagi-retinol.jpg",
         whyThisProduct:
-          "A high-strength over-the-counter retinol that may help smooth the look of fine lines and uneven tone over time. Use at night only.",
+          "A high-strength over-the-counter retinol that may help soften fine lines and uneven tone over time. Use at night only.",
       },
       {
         step: "Moisturizer",
@@ -221,7 +221,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B09XN69W4M?tag=glowguidelove-20",
         imageUrl: "/products/herbivore-bakuchiol.jpg",
         whyThisProduct:
-          "Plant-based retinol alternative that may help smooth the look of fine lines with less irritation for some people. Often a fit for sensitive or dry skin — patch-test first.",
+          "Plant-based retinol alternative that may help soften fine lines with less irritation for some people. Often a fit for sensitive or dry skin — patch-test first.",
       },
       {
         step: "Moisturizer",
@@ -231,7 +231,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B07934S6WK?tag=glowguidelove-20",
         imageUrl: "/products/drunk-elephant-protini.jpg",
         whyThisProduct:
-          "Peptide-packed moisturizer that may support the look of firmness. Fragrance-free formula without essential oils.",
+          "Peptide-packed moisturizer that may support a firmer-looking feel. Fragrance-free formula without essential oils.",
       },
       {
         step: "SPF",
@@ -295,7 +295,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Paula's Choice C15 Super Booster"),
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
-          "15% vitamin C + vitamin E may help brighten the look of dark spots and support daytime antioxidant care. Lightweight for combo skin.",
+          "15% vitamin C + vitamin E may help dark spots look less pronounced and support daytime antioxidant care. Lightweight for combo skin.",
       },
       {
         step: "Moisturizer",
@@ -348,7 +348,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-azelaic.jpg",
         whyThisProduct:
-          "May help calm the look of redness and uneven tone. Often better tolerated than stronger acids on sensitive-feeling skin — patch-test first.",
+          "May help quiet visible redness and uneven tone. Often better tolerated than stronger acids on sensitive-feeling skin — patch-test first.",
       },
       {
         step: "Moisturizer",
@@ -471,7 +471,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-arbutin.jpg",
         whyThisProduct:
-          "Helps improve the look of dark spots and uneven tone over time when paired with daily sunscreen.",
+          "Helps fade how dark spots and uneven tone appear over time when paired with daily sunscreen.",
       },
       {
         step: "Treatment",
@@ -483,7 +483,7 @@ export const routineProfiles: RoutineProfile[] = [
         amazonUrl: amazonUrl("B00EYVSOKY"),
         imageUrl: "/products/paulas-choice-vitamin-c.jpg",
         whyThisProduct:
-          "15% L-ascorbic acid may help brighten the look of dark spots and support antioxidant care under daily sunscreen.",
+          "15% L-ascorbic acid may help dark spots look brighter and support antioxidant care under daily sunscreen.",
       },
       {
         step: "Moisturizer",
@@ -540,7 +540,7 @@ export const routineProfiles: RoutineProfile[] = [
         affiliateUrl: "https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20",
         imageUrl: "/products/ordinary-niacinamide.jpg",
         whyThisProduct:
-          "A versatile budget serum that may help with the look of pores and oil while supporting a more even-looking complexion.",
+          "A versatile budget serum that may help pores and oil feel less obvious while supporting a more even-looking complexion.",
       },
       {
         step: "Moisturizer",
@@ -594,7 +594,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Professional-C Serum 20%"),
         imageUrl: "/products/obagi-vitamin-c-20.jpg",
         whyThisProduct:
-          "A high-strength vitamin C serum that may help brighten and even the look of skin tone over time.",
+          "A high-strength vitamin C serum that may help brighten and even out skin tone over time.",
       },
       {
         step: "Treatment",
@@ -605,7 +605,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Retinol 1.0"),
         imageUrl: "/products/obagi-retinol.jpg",
         whyThisProduct:
-          "A high-strength over-the-counter retinol that may help improve the look of fine lines with consistent night use and daily SPF.",
+          "A high-strength over-the-counter retinol that may help fine lines look softer with consistent night use and daily SPF.",
       },
       {
         step: "Eye Cream",
@@ -616,7 +616,7 @@ export const routineProfiles: RoutineProfile[] = [
         dermstoreUrl: dermstoreSearchLink("Obagi Elastiderm Eye Cream"),
         imageUrl: "/products/obagi-eye.jpg",
         whyThisProduct:
-          "Formulated with a bi-mineral complex many people use around the eyes for the look of crow’s feet and under-eye crepiness. Results vary; patch-test first.",
+          "Formulated with a bi-mineral complex many people use around the eyes for crow’s feet and under-eye crepiness. Results vary; patch-test first.",
       },
       {
         step: "Moisturizer",
