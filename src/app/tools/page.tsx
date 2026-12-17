@@ -1,22 +1,114 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ContentCardGrid from "@/components/ContentCardGrid";
-import { siteOrigin } from "@/lib/site";
+import JsonLd from "@/components/JsonLd";
 import { getAllSeoPairs, pairDisplayNames } from "@/lib/ingredient-checker";
+import {
+  breadcrumbListSchema,
+  faqPageSchema,
+  itemListSchema,
+} from "@/lib/schema";
+import { siteOrigin } from "@/lib/site";
 
 const SITE = siteOrigin();
+
+const TOOL_CARDS = [
+  {
+    href: "/quiz",
+    title: "Skin type & routine quiz",
+    description:
+      "Answer seven questions and get a matched AM/PM routine with product options — free, no account.",
+    eyebrow: "Start here",
+  },
+  {
+    href: "/tools/routine-builder",
+    title: "Skincare routine builder",
+    description:
+      "Pick cleanser, serums, retinoid, moisturizer, and SPF for a correct morning and night order with conflict flags.",
+    eyebrow: "Free tool",
+    imageSrc: "/pins/routine-builder.png",
+  },
+  {
+    href: "/tools/ingredient-checker",
+    title: "Ingredient conflict checker",
+    description:
+      "Compare common actives — retinol, vitamin C, niacinamide, AHAs, BHA — and see combine, alternate, or avoid.",
+    eyebrow: "Free tool",
+    imageSrc: "/pins/niacinamide.png",
+  },
+  {
+    href: "/tools/pore-clogging-checker",
+    title: "Pore-clogging ingredient checker",
+    description:
+      "Paste a full ingredient list to flag commonly cited pore-clogging ingredients, fragrance, and irritants.",
+    eyebrow: "Free tool",
+    imageSrc: "/pins/pore-clogging-checker.png",
+  },
+  {
+    href: "/tools/expiry-checker",
+    title: "Skincare expiry checker",
+    description:
+      "Estimate when to replace opened or unopened products with PAO and printed-expiry support.",
+    eyebrow: "Free tool",
+    imageSrc: "/pins/expiry-checker.png",
+  },
+  {
+    href: "/tools/sunscreen-finder",
+    title: "Sunscreen finder",
+    description:
+      "Filter facial SPF by skin type, finish, white cast, mineral or chemical filters, and tint.",
+    eyebrow: "Free tool",
+    imageSrc: "/pins/sunscreen-finder.png",
+  },
+  {
+    href: "/tools/routine-cost-calculator",
+    title: "Routine cost calculator",
+    description:
+      "Enter price and usage to see cost per day, month, and year — then compare dupes and budget routines.",
+    eyebrow: "Free tool",
+    imageSrc: "/pins/routine-cost-calculator.png",
+  },
+];
+
+const FAQS = [
+  {
+    question: "Which GlowGuide tool should I use first?",
+    answer:
+      "New to building a routine? Start with the skin type and routine quiz. Already own products? Use the routine builder for order, the ingredient conflict checker for actives, or the pore-clogging checker for a full label paste.",
+  },
+  {
+    question: "Are these tools free? Do I need an account?",
+    answer:
+      "Yes — every tool on this page is free and works in the browser without sign-up. Embeds for blogs are also free, with a visible credit link required under the iframe.",
+  },
+  {
+    question: "Can I embed these tools on my site?",
+    answer:
+      "Yes. The embed page has copy-paste iframe snippets for the routine builder, ingredient checker, pore-clogging checker, expiry checker, sunscreen finder, and cost calculator.",
+  },
+  {
+    question: "Do these tools replace a dermatologist?",
+    answer:
+      "No. They offer educational guidance for common over-the-counter routines and labels. See a clinician for severe acne, eczema flares, infections, or prescription care.",
+  },
+  {
+    question: "Where else can I dig in after using a tool?",
+    answer:
+      "Browse drugstore dupes, the guides library, and how we pick products for editorial rules. Brand and concern guides pair well once you have a basic AM/PM order.",
+  },
+];
 
 export const metadata: Metadata = {
   title: "Free Skincare Tools — GlowGuide",
   description:
-    "Free GlowGuide tools for smarter routines — routine builder, ingredient checks, pore-clog checker, expiry checker, sunscreen finder, and routine cost calculator.",
+    "Free GlowGuide tools: skin quiz, routine builder, ingredient and pore-clog checkers, expiry checker, sunscreen finder, and routine cost calculator.",
   alternates: {
     canonical: `${SITE}/tools`,
   },
   openGraph: {
     title: "Free Skincare Tools — GlowGuide",
     description:
-      "Build a routine, check ingredients, estimate expiry, find SPF, and calculate cost — then take the quiz for a full match.",
+      "Quiz, routine builder, ingredient checks, expiry, SPF finder, and cost calculator — free, no account.",
     type: "website",
     url: `${SITE}/tools`,
     siteName: "GlowGuide",
@@ -25,89 +117,122 @@ export const metadata: Metadata = {
 
 export default function ToolsHubPage() {
   const popularPairs = getAllSeoPairs().slice(0, 8);
+  const quizCard = TOOL_CARDS[0];
+  const otherTools = TOOL_CARDS.slice(1);
 
   return (
     <section className="py-16 sm:py-20 px-4">
       <div className="max-w-3xl mx-auto">
+        <JsonLd
+          data={[
+            breadcrumbListSchema([
+              { name: "Home", path: "/" },
+              { name: "Tools", path: "/tools" },
+            ]),
+            itemListSchema({
+              name: "GlowGuide free skincare tools",
+              description:
+                "Interactive GlowGuide tools for routines, ingredients, SPF, expiry, and cost.",
+              items: TOOL_CARDS.map((tool) => ({
+                name: tool.title,
+                url: tool.href,
+              })),
+            }),
+            faqPageSchema(FAQS),
+          ]}
+        />
+
         <p className="text-sm font-semibold text-primary-ink">Tools</p>
         <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-foreground tracking-tight">
           Free skincare tools
         </h1>
         <p className="mt-4 text-lg text-foreground/80 leading-relaxed">
-          Quick utilities to build a calmer routine — no account, no paywall.
-          Prefer a written plan first? Try a{" "}
-          <Link
-            href="/guides/skincare-routine-under-50"
-            className="font-semibold text-primary-ink hover:underline"
-          >
-            budget under-$50 routine
-          </Link>
-          , browse{" "}
-          <Link href="/brands" className="font-semibold text-primary-ink hover:underline">
-            brand guides
-          </Link>
-          , or read{" "}
-          <Link
-            href="/guides/skincare-for-hard-water"
-            className="font-semibold text-primary-ink hover:underline"
-          >
-            skincare for hard water
-          </Link>
-          .
+          Build a calmer routine with free browser tools — no account, no
+          paywall. Start with the quiz for a full match, or jump into a single
+          checker when you already know the question.
         </p>
 
-        <ContentCardGrid
-          items={[
-            {
-              href: "/tools/routine-builder",
-              title: "Skincare routine builder",
-              description:
-                "Pick cleanser, serums, retinoid, moisturizer, and SPF to get a correct morning and night order with conflict flags, alternating-night tips, and copy or print.",
-              eyebrow: "Free tool",
-              imageSrc: "/pins/routine-builder.png",
-            },
-            {
-              href: "/tools/ingredient-checker",
-              title: "Ingredient conflict checker",
-              description:
-                "Pick two or more common actives — retinol, vitamin C, niacinamide, AHAs, BHA, and more — and see whether to combine, alternate, or avoid layering.",
-              eyebrow: "Free tool",
-              imageSrc: "/pins/niacinamide.png",
-            },
-            {
-              href: "/tools/pore-clogging-checker",
-              title: "Pore-clogging ingredient checker",
-              description:
-                "Paste a full ingredient list to flag commonly cited pore-clogging ingredients, fragrance, and possible irritants — browser-only, with a clear disclaimer.",
-              eyebrow: "Free tool",
-              imageSrc: "/pins/pore-clogging-checker.png",
-            },
-            {
-              href: "/tools/expiry-checker",
-              title: "Skincare expiry checker",
-              description:
-                "Estimate when to replace opened or unopened products with PAO and printed-expiry support — plus storage tips by product type.",
-              eyebrow: "Free tool",
-              imageSrc: "/pins/expiry-checker.png",
-            },
-            {
-              href: "/tools/sunscreen-finder",
-              title: "Sunscreen finder",
-              description:
-                "Filter facial SPF picks by skin type, finish, white cast, mineral or chemical filters, and tint — with US and Canada links.",
-              eyebrow: "Free tool",
-              imageSrc: "/pins/sunscreen-finder.png",
-            },
-            {
-              href: "/tools/routine-cost-calculator",
-              title: "Routine cost calculator",
-              description:
-                "Enter what you paid and how much you use to see cost per day, month, and year — then browse dupes and budget routines.",
-              eyebrow: "Free tool",
-              imageSrc: "/pins/routine-cost-calculator.png",
-            },
-          ]}
-        />
+        <div className="mt-8 p-5 sm:p-6 rounded-2xl border border-border bg-card">
+          <p className="text-xs font-semibold uppercase tracking-wider text-primary-ink">
+            {quizCard.eyebrow}
+          </p>
+          <h2 className="mt-1 text-xl sm:text-2xl font-bold text-foreground">
+            {quizCard.title}
+          </h2>
+          <p className="mt-2 text-sm sm:text-base text-foreground/80 leading-relaxed">
+            {quizCard.description}
+          </p>
+          <Link
+            href={quizCard.href}
+            className="mt-4 inline-flex items-center px-5 py-2.5 rounded-xl bg-primary text-white font-semibold hover:bg-primary-dark transition-colors"
+          >
+            Take the free quiz
+          </Link>
+        </div>
+
+        <ContentCardGrid items={otherTools} />
+
+        <section className="mt-14">
+          <h2 className="text-2xl font-bold text-foreground">
+            When to use each tool
+          </h2>
+          <p className="mt-3 text-foreground/80 leading-relaxed">
+            Use the{" "}
+            <Link
+              href="/quiz"
+              className="font-semibold text-primary-ink hover:underline"
+            >
+              skin type and routine quiz
+            </Link>{" "}
+            when you want a full product list. Use the{" "}
+            <Link
+              href="/tools/routine-builder"
+              className="font-semibold text-primary-ink hover:underline"
+            >
+              routine builder
+            </Link>{" "}
+            when the bottles are already on your shelf and you need order and
+            conflict flags. Reach for the{" "}
+            <Link
+              href="/tools/ingredient-checker"
+              className="font-semibold text-primary-ink hover:underline"
+            >
+              ingredient conflict checker
+            </Link>{" "}
+            before stacking retinol with acids or vitamin C, and the{" "}
+            <Link
+              href="/tools/pore-clogging-checker"
+              className="font-semibold text-primary-ink hover:underline"
+            >
+              pore-clogging ingredient checker
+            </Link>{" "}
+            when you are reading a long INCI list.
+          </p>
+          <p className="mt-3 text-foreground/80 leading-relaxed">
+            The{" "}
+            <Link
+              href="/tools/expiry-checker"
+              className="font-semibold text-primary-ink hover:underline"
+            >
+              expiry checker
+            </Link>{" "}
+            helps with opened sunscreen and serums. The{" "}
+            <Link
+              href="/tools/sunscreen-finder"
+              className="font-semibold text-primary-ink hover:underline"
+            >
+              sunscreen finder
+            </Link>{" "}
+            narrows facial SPF by finish and filter type. The{" "}
+            <Link
+              href="/tools/routine-cost-calculator"
+              className="font-semibold text-primary-ink hover:underline"
+            >
+              routine cost calculator
+            </Link>{" "}
+            shows what a stack costs over a month before you buy another bottle.
+          </p>
+        </section>
 
         <section className="mt-14">
           <h2 className="text-2xl font-bold text-foreground">
@@ -139,20 +264,43 @@ export default function ToolsHubPage() {
           </Link>
         </section>
 
-        <section className="mt-14 p-6 rounded-2xl border border-border bg-card">
-          <h2 className="text-xl font-bold text-foreground">
-            Add a GlowGuide tool to your site
-          </h2>
-          <p className="mt-2 text-sm text-muted leading-relaxed">
-            Free iframe embeds for blogs and newsletters — with a visible credit
-            link under the tool.
-          </p>
-          <Link
-            href="/embed"
-            className="mt-4 inline-flex text-sm font-semibold text-primary-ink hover:underline"
-          >
-            Get the embed code →
-          </Link>
+        <section className="mt-14 grid gap-4 sm:grid-cols-2">
+          <div className="p-6 rounded-2xl border border-border bg-card">
+            <h2 className="text-xl font-bold text-foreground">Dupes &amp; guides</h2>
+            <p className="mt-2 text-sm text-muted leading-relaxed">
+              Compare drugstore swaps and read concern- or brand-focused
+              routines after you lock the basics.
+            </p>
+            <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold">
+              <Link
+                href="/dupes"
+                className="text-primary-ink hover:underline"
+              >
+                Browse dupes →
+              </Link>
+              <Link
+                href="/guides"
+                className="text-primary-ink hover:underline"
+              >
+                Browse guides →
+              </Link>
+            </div>
+          </div>
+          <div className="p-6 rounded-2xl border border-border bg-card">
+            <h2 className="text-xl font-bold text-foreground">
+              Embed a tool on your site
+            </h2>
+            <p className="mt-2 text-sm text-muted leading-relaxed">
+              Free iframe embeds for blogs and newsletters — with a visible
+              credit link under the tool.
+            </p>
+            <Link
+              href="/embed"
+              className="mt-4 inline-flex text-sm font-semibold text-primary-ink hover:underline"
+            >
+              Get the embed code →
+            </Link>
+          </div>
         </section>
 
         <section className="mt-8 p-6 rounded-2xl border border-border bg-card">
@@ -161,7 +309,14 @@ export default function ToolsHubPage() {
           </h2>
           <p className="mt-2 text-sm text-muted leading-relaxed">
             Plain-English pages for niacinamide, retinol, vitamin C, acids, and
-            more.
+            more — plus{" "}
+            <Link
+              href="/how-we-pick"
+              className="font-semibold text-primary-ink hover:underline"
+            >
+              how we pick products
+            </Link>
+            .
           </p>
           <Link
             href="/ingredients"
@@ -169,6 +324,59 @@ export default function ToolsHubPage() {
           >
             Browse ingredients →
           </Link>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="text-2xl font-bold text-foreground">FAQ</h2>
+          <dl className="mt-5 space-y-5">
+            {FAQS.map((faq) => (
+              <div key={faq.question}>
+                <dt className="font-semibold text-foreground">{faq.question}</dt>
+                <dd className="mt-1 text-sm text-foreground/80 leading-relaxed">
+                  {faq.answer}
+                  {faq.question === "Can I embed these tools on my site?" ? (
+                    <>
+                      {" "}
+                      <Link
+                        href="/embed"
+                        className="font-semibold text-primary-ink hover:underline"
+                      >
+                        Open embed snippets
+                      </Link>
+                      .
+                    </>
+                  ) : null}
+                  {faq.question ===
+                  "Where else can I dig in after using a tool?" ? (
+                    <>
+                      {" "}
+                      <Link
+                        href="/dupes"
+                        className="font-semibold text-primary-ink hover:underline"
+                      >
+                        Dupes
+                      </Link>
+                      {" · "}
+                      <Link
+                        href="/guides"
+                        className="font-semibold text-primary-ink hover:underline"
+                      >
+                        Guides
+                      </Link>
+                      {" · "}
+                      <Link
+                        href="/how-we-pick"
+                        className="font-semibold text-primary-ink hover:underline"
+                      >
+                        How we pick
+                      </Link>
+                      .
+                    </>
+                  ) : null}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </section>
 
         <section className="mt-12 p-6 rounded-2xl bg-primary-light/40 text-center">
@@ -185,6 +393,11 @@ export default function ToolsHubPage() {
             Take the quiz
           </Link>
         </section>
+
+        <p className="mt-8 text-xs text-muted leading-relaxed">
+          Educational guidance only. Not a diagnosis, prescription, or
+          substitute for professional care.
+        </p>
       </div>
     </section>
   );
