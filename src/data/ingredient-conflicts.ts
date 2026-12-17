@@ -54,11 +54,36 @@ export interface SeoPairProductRec {
   productName: string;
 }
 
+export interface SeoPairSection {
+  heading: string;
+  paragraphs: string[];
+}
+
+export interface SeoPairSource {
+  title: string;
+  url: string;
+  publisher?: string;
+}
+
+/** Long-form copy merged onto SEO pair pages at read time. */
+export interface PairPageDeepContent {
+  intro: string;
+  sections: SeoPairSection[];
+  sources: SeoPairSource[];
+  faqs?: { question: string; answer: string }[];
+}
+
 export interface SeoPairPage {
   /** URL segment, e.g. retinol-and-vitamin-c */
   slug: string;
   a: string;
   b: string;
+  /** Pair-specific intro replacing the shared boilerplate sentence. */
+  intro?: string;
+  /** Long-form practical sections (layering, formulation, skin type, irritation). */
+  sections?: SeoPairSection[];
+  /** Verifiable citations for SourcesBlock. */
+  sources?: SeoPairSource[];
   /** Extra FAQ beyond the default can-you-use / how-to-layer questions */
   faqs?: { question: string; answer: string }[];
   relatedGuideSlugs: string[];
@@ -983,10 +1008,10 @@ export const seoPairPages: SeoPairPage[] = [
     a: "retinol",
     b: "niacinamide",
     relatedGuideSlugs: [
+      "can-you-use-niacinamide-with-retinol",
       "retinol-routine-for-beginners",
       "niacinamide-routine",
       "niacinamide-for-oily-skin-and-pores",
-      "best-retinol-for-beginners-over-40",
     ],
     productRecs: [
       { routineId: "any-any-budget", productName: "Niacinamide 10% + Zinc 1%" },

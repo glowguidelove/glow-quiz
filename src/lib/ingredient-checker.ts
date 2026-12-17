@@ -9,6 +9,7 @@ import {
   ingredients,
   seoPairPages,
 } from "@/data/ingredient-conflicts";
+import { PAIR_PAGE_CONTENT } from "@/data/pair-page-content";
 import { routineProfiles } from "@/data/products";
 import { getGuide } from "@/data/guides";
 import type { Product } from "@/types";
@@ -146,12 +147,25 @@ export function resolveSelection(ids: string[]): ResolvedConflict[] {
   return results.sort((x, y) => order[x.verdict] - order[y.verdict]);
 }
 
+function withPairDeepContent(page: SeoPairPage): SeoPairPage {
+  const deep = PAIR_PAGE_CONTENT[page.slug];
+  if (!deep) return page;
+  return {
+    ...page,
+    intro: deep.intro,
+    sections: deep.sections,
+    sources: deep.sources,
+    faqs: [...(page.faqs ?? []), ...(deep.faqs ?? [])],
+  };
+}
+
 export function getSeoPair(slug: string): SeoPairPage | undefined {
-  return seoPairPages.find((page) => page.slug === slug);
+  const page = seoPairPages.find((entry) => entry.slug === slug);
+  return page ? withPairDeepContent(page) : undefined;
 }
 
 export function getAllSeoPairs(): SeoPairPage[] {
-  return seoPairPages;
+  return seoPairPages.map(withPairDeepContent);
 }
 
 export function pairDisplayNames(page: SeoPairPage): {
