@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import GuideRichText from "@/components/GuideRichText";
 import JsonLd from "@/components/JsonLd";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
 import ShopThisRoutine from "@/components/ShopThisRoutine";
+import SourcesBlock from "@/components/SourcesBlock";
 import UpdatedDate from "@/components/UpdatedDate";
 import {
   INGREDIENT_GLOSSARY_DISCLOSURE,
@@ -141,6 +143,18 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
         <p className="mt-5 text-lg text-foreground/80 leading-relaxed">
           {entry.summary}
         </p>
+
+        {entry.comparisonNote ? (
+          <aside className="mt-6 p-5 rounded-2xl border border-border bg-card">
+            <h2 className="text-lg font-bold text-foreground">
+              How this compares
+            </h2>
+            <GuideRichText
+              text={entry.comparisonNote}
+              className="mt-2 text-sm text-foreground/80 leading-relaxed"
+            />
+          </aside>
+        ) : null}
 
         {entry.quickPicks.length > 0 && (
           <ShopThisRoutine
@@ -316,12 +330,16 @@ export default async function IngredientGlossaryPage({ params }: PageProps) {
                     {faq.question}
                   </dt>
                   <dd className="mt-2 text-foreground/80 leading-relaxed">
-                    {faq.answer}
+                    <GuideRichText text={faq.answer} />
                   </dd>
                 </div>
               ))}
             </dl>
           </section>
+
+          {entry.sources && entry.sources.length > 0 ? (
+            <SourcesBlock sources={entry.sources} className="mt-0" />
+          ) : null}
 
           {(relatedGuides.length > 0 || relatedDupes.length > 0) && (
             <section>

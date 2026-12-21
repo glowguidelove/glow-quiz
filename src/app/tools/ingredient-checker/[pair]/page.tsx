@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import GuideRichText from "@/components/GuideRichText";
 import GuideVideoEmbed from "@/components/GuideVideoEmbed";
 import IngredientPairProducts from "@/components/IngredientPairProducts";
 import LeadMagnetCta from "@/components/LeadMagnetCta";
+import SourcesBlock from "@/components/SourcesBlock";
 import UpdatedDate from "@/components/UpdatedDate";
 import { getToolPairVideo } from "@/data/guide-videos";
 import { getPairDates } from "@/data/page-dates";
@@ -55,7 +57,9 @@ export async function generateMetadata({
 
   const { aName, bName } = pairDisplayNames(page);
   const title = `Can you use ${aName} with ${bName}?`;
-  const description = `Plain-English answer: how to combine ${aName} and ${bName} in a skincare routine — verdict, timing tips, and when to alternate AM/PM.`;
+  const description =
+    page.intro?.slice(0, 155) ??
+    `Plain-English answer: how to combine ${aName} and ${bName} in a skincare routine — verdict, timing tips, and when to alternate AM/PM.`;
 
   return {
     title: `${title} — GlowGuide`,
@@ -93,6 +97,8 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
   const dates = getPairDates(page.slug);
   const published = dates?.published ?? SITE_CONTENT_UPDATED;
   const reviewed = dates?.reviewed;
+  const sections = page.sections ?? [];
+  const sources = page.sources ?? [];
 
   return (
     <article className="py-16 sm:py-20 px-4">
@@ -110,10 +116,17 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
           Can you use {aName} with {bName}?
         </h1>
         <UpdatedDate published={published} reviewed={reviewed} />
-        <p className="mt-4 text-lg text-foreground/80 leading-relaxed">
-          A conservative, plain-English take on combining {aName} and {bName}{" "}
-          in the same skincare routine.
-        </p>
+        {page.intro ? (
+          <GuideRichText
+            text={page.intro}
+            className="mt-4 text-lg text-foreground/80 leading-relaxed"
+          />
+        ) : (
+          <p className="mt-4 text-lg text-foreground/80 leading-relaxed">
+            A conservative, plain-English take on combining {aName} and {bName}{" "}
+            in the same skincare routine.
+          </p>
+        )}
 
         {pairVideo && <GuideVideoEmbed video={pairVideo} />}
 
@@ -138,6 +151,27 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
             {conflict.routineTip}
           </p>
         </div>
+
+        {sections.length > 0 && (
+          <div className="mt-12 space-y-10">
+            {sections.map((section) => (
+              <section key={section.heading}>
+                <h2 className="text-2xl font-bold text-foreground">
+                  {section.heading}
+                </h2>
+                <div className="mt-4 space-y-4">
+                  {section.paragraphs.map((paragraph) => (
+                    <GuideRichText
+                      key={paragraph.slice(0, 48)}
+                      text={paragraph}
+                      className="text-foreground/80 leading-relaxed"
+                    />
+                  ))}
+                </div>
+              </section>
+            ))}
+          </div>
+        )}
 
         <script
           type="application/ld+json"
@@ -166,9 +200,10 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
                 className="p-5 rounded-2xl border border-border bg-card"
               >
                 <h3 className="font-bold text-foreground">{faq.question}</h3>
-                <p className="mt-2 text-sm text-foreground/80 leading-relaxed">
-                  {faq.answer}
-                </p>
+                <GuideRichText
+                  text={faq.answer}
+                  className="mt-2 text-sm text-foreground/80 leading-relaxed"
+                />
               </div>
             ))}
           </div>
@@ -197,6 +232,8 @@ export default async function IngredientPairPage({ params }: PairPageProps) {
             </div>
           </section>
         )}
+
+        {sources.length > 0 && <SourcesBlock sources={sources} />}
 
         <section className="mt-12 p-6 rounded-2xl bg-primary-light/40 text-center">
           <h2 className="text-xl font-bold text-foreground">

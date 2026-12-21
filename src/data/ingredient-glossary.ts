@@ -1,4 +1,4 @@
-import type { GuideShopProduct } from "@/data/guides";
+import type { GuideShopProduct, GuideSource } from "@/data/guides";
 import {
   amazonUrl,
   awinGlowRecipeUrl,
@@ -61,10 +61,17 @@ export interface IngredientGlossaryEntry {
   sideEffects: string;
   /** Conservative note — always “check with your doctor or midwife”. */
   pregnancyNote: string;
+  /**
+   * Short callout that positions this ingredient against siblings
+   * (e.g. other AHAs). May include markdown links.
+   */
+  comparisonNote?: string;
   faqs: IngredientGlossaryFaq[];
   quickPicks: GuideShopProduct[];
   relatedGuides: { slug: string; label: string }[];
   relatedDupes?: { slug: string; label: string }[];
+  /** Verifiable citations for SourcesBlock. */
+  sources?: GuideSource[];
 }
 
 function p(
@@ -376,38 +383,49 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     slug: "glycolic-acid",
     name: "Glycolic acid",
     checkerIds: ["aha"],
-    alsoKnownAs: ["AHA", "alpha hydroxy acid", "smallest common AHA"],
+    alsoKnownAs: [
+      "AHA",
+      "alpha hydroxy acid",
+      "smallest common AHA (~76 g/mol)",
+    ],
     summary:
-      "The smallest widely used AHA. Its compact molecule is famous for deeper-feeling penetration and faster intensity than lactic or mandelic — useful for stubborn dullness and rough surface texture when skin is resilient enough.",
+      "Sugarcane-derived AHA with the smallest molecule of the three common alpha hydroxy acids. That compact size is why glycolic is framed for deeper surface penetration and a sharper intensity — a fit for resilient, textured, or sun-dulled skin that already handles leave-on actives, not for a first-week sensitive barrier.",
     benefits: [
-      "Fastest AHA “wake-up” for flat, sandpaper-y surface texture among the three common AHAs",
-      "Widely available as measured leave-on toners (often around 7%) and occasional rinse-off peels",
-      "Pairs cleanly with a rich cream buffer and non-negotiable morning SPF",
+      "Deepest-feeling surface exfoliation among glycolic, lactic, and mandelic for stubborn roughness and flat, sun-dulled texture",
+      "Measured leave-on toners around 5–7% (often near pH 3–4) make intensity more predictable than mystery peels",
+      "Pairs with a rich cream buffer and morning SPF; optional step-up to an 8% glycolic-forward gel once 7% is boring",
     ],
     suits:
-      "Normal, combination, or oily faces with resilient barriers that already tolerate leave-on actives. Skip if your skin is currently peeling, stinging, rosacea-flaring, or brand-new to acids — start with lactic or mandelic instead.",
+      "Normal, combination, oily, or mature faces with a resilient barrier that already tolerate retinoids or acids without lasting sting. Best job: textured, sun-damaged, or stubbornly dull surface skin. Skip while peeling, rosacea-flaring, barrier-compromised, or brand-new to AHAs — start with lactic or mandelic instead.",
     caution:
-      "Highest irritation reputation of the three. Do not mix the same night with retinoids, BHA, vitamin C acids, or another AHA. Never use on broken or barrier-compromised skin. Daily SPF is required after every glycolic night.",
+      "Highest irritation reputation of the three common AHAs. Same-night retinoids, BHA, low-pH vitamin C, or another AHA is a classic over-exfoliation stack. Never use on broken skin. FDA consumer guidance on AHAs stresses sun sensitivity — broad-spectrum SPF after every glycolic night is required, not optional.",
     howToUse: {
       timing:
-        "Night only to start: 1–2 nights per week for two weeks, then up to 3 if calm. Keep retinoid or BHA on separate evenings. Broad-spectrum SPF every morning after.",
+        "Night only to start: 1–2 nights weekly for two weeks, then up to 3 if calm. Keep retinoids and BHA on other evenings (skin-cycling style). Broad-spectrum SPF 30+ every morning after a glycolic night.",
       strength:
-        "Beginner leave-ons commonly sit around 5–7% (The Ordinary Glycolic Acid 7% Exfoliating Toner is the classic budget toner). Mid-range gels such as Paula’s Choice 8% AHA are a step up once 7% feels boring. Professional or 20%+ peels are not week-one products — follow the label and rinse-off rules.",
-      tips: "Patch-test on the jaw for three nights. Apply a thin layer with clean hands or a lightly dampened pad — soaking the face is not better. Moisturize after. If sting lasts past a few minutes or skin flakes, pause and repair before retrying.",
+        "Beginner leave-ons commonly sit around 5–7% at a low cosmetic pH (The Ordinary Glycolic Acid 7% Exfoliating Toner is the budget reference). Paula’s Choice Skin Perfecting 8% AHA Gel is a measured step up once 7% feels easy. Professional or 20%+ peels are not week-one products — follow rinse-off rules on the label.",
+      tips: "Patch-test along the jaw for three nights. Apply a thin layer with clean hands or a lightly dampened pad — soaking the face is not stronger, just wasteful. Moisturize after. If sting lasts past a few minutes, flakes appear, or redness lingers into the next day, pause and repair before retrying.",
     },
     sideEffects:
-      "Sharp sting, tightness, peeling, redness, and heightened sunburn risk. Overuse can create new irritation marks that look worse than the dullness you started with.",
+      "Sharp sting, tightness, peeling, blotchy redness, and a higher sunburn risk than unused skin. Overuse can leave irritation marks that read as “new dullness” or uneven tone — especially if SPF is skipped.",
     pregnancyNote: PREG_EXFOLIANT,
+    comparisonNote:
+      "Glycolic’s job is intensity on resilient, textured, or sun-dulled skin. Need more comfort or dryness support? Read [lactic acid](/ingredients/lactic-acid). Prefer the slowest AHA start for sensitive or PIH-cautious skin? Read [mandelic acid](/ingredients/mandelic-acid). Pore congestion is a different job — compare [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin).",
     faqs: [
       {
         question: "Why does glycolic feel stronger than lactic or mandelic?",
         answer:
-          "It has the smallest molecular size of the three, so it is often described as penetrating faster and feeling more intense. That is why resilient, non-reactive skin is the usual match — not first-week sensitive routines.",
+          "Glycolic has the smallest molecular weight of the three (~76 g/mol), so it is described as penetrating the stratum corneum faster and feeling more intense at comparable leave-on strengths. Resilient, non-reactive skin is the usual match — not first-week sensitive routines.",
       },
       {
-        question: "Glycolic vs lactic acid — which should I buy first?",
+        question: "What % and pH should a beginner glycolic leave-on use?",
         answer:
-          "Choose glycolic when dullness is stubborn and your barrier already handles actives. Choose lactic when dryness or sting history makes you want a mid-size AHA. Compare surface vs pore jobs in [AHA vs BHA for dull skin](/guides/aha-vs-bha-for-dull-skin) and shopping steps in [best glycolic acid toner for beginners](/guides/best-glycolic-acid-toner-for-beginners).",
+          "Start around 5–7% in a leave-on toner or gel at a low cosmetic pH (often roughly 3–4). Frequency (1–2 nights weekly) matters more than jumping to a 10%+ leave-on. Shopping steps: [best glycolic acid toner for beginners](/guides/best-glycolic-acid-toner-for-beginners).",
+      },
+      {
+        question: "Glycolic vs lactic — which should I buy first?",
+        answer:
+          "Buy glycolic when dullness is stubborn and your barrier already handles actives. Buy lactic when dryness, KP-body goals, or glycolic sting history make a mid-size molecule wiser. See [lactic acid](/ingredients/lactic-acid).",
       },
       {
         question: "Can I use glycolic acid every night?",
@@ -417,12 +435,12 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
       {
         question: "What should I not mix with glycolic?",
         answer:
-          "Same-night retinoids, BHA (salicylic), other AHAs, and strong low-pH vitamin C. Keep those on alternate nights. Check combinations in the [ingredient checker](/tools/ingredient-checker).",
+          "Same-night retinoids, BHA (salicylic), other AHAs, and strong low-pH vitamin C. Keep those on alternate nights. Check pairs in the [ingredient checker](/tools/ingredient-checker).",
       },
       {
         question: "Do I need SPF after glycolic?",
         answer:
-          "Yes. AHAs raise sun sensitivity. Use broad-spectrum SPF 30+ every morning after a glycolic night — skipping SPF undercuts the whole experiment.",
+          "Yes. AHAs raise sun sensitivity. Use broad-spectrum SPF 30+ every morning after a glycolic night — skipping SPF undercuts the experiment and raises mark risk.",
       },
       {
         question: "Is this medical advice?",
@@ -459,33 +477,66 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
       { slug: "how-to-fix-dull-skin", label: "How to fix dull skin" },
       { slug: "skin-cycling-routine-for-beginners", label: "Skin cycling routine for beginners" },
     ],
+    sources: [
+      {
+        title: "Glycolic acid peel therapy — a current review",
+        url: "https://pubmed.ncbi.nlm.nih.gov/24399880/",
+        publisher: "PubMed",
+      },
+      {
+        title: "Alpha Hydroxy Acids",
+        url: "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids",
+        publisher: "U.S. Food and Drug Administration",
+      },
+      {
+        title: "Chemical peels",
+        url: "https://dermnetnz.org/topics/chemical-peels",
+        publisher: "DermNet NZ",
+      },
+      {
+        title: "The Ordinary Glycolic Acid 7% Exfoliating Toner — product page",
+        url: "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html",
+        publisher: "The Ordinary",
+      },
+      {
+        title: "How to select a sunscreen",
+        url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+        publisher: "American Academy of Dermatology",
+      },
+    ],
   },
   {
     slug: "lactic-acid",
     name: "Lactic acid",
     checkerIds: ["aha"],
-    alsoKnownAs: ["AHA", "alpha hydroxy acid", "mid-size AHA"],
+    alsoKnownAs: [
+      "AHA",
+      "alpha hydroxy acid",
+      "mid-size AHA (~90 g/mol)",
+    ],
     summary:
-      "A mid-size AHA — larger than glycolic, smaller than mandelic — often chosen when you want surface smoothing with more comfort than glycolic’s sharp bite. Face serums and body lotions both use it; neither replaces moisturizer or SPF.",
+      "Milk-associated AHA with a mid-size molecule — larger than glycolic, smaller than mandelic. GlowGuide positions lactic for dry, dehydrated, or KP-prone skin that wants surface smoothing with more comfort than glycolic’s sharp bite. Face serums and body lotions both use it; neither replaces moisturizer or SPF.",
     benefits: [
-      "Mid-molecule AHA that many dry or glycolic-sting-prone users tolerate better than glycolic",
-      "Useful for dull, rough face texture and for leave-on body lotions on KP-rough arms",
-      "Still a real exfoliant: cream after, SPF next morning",
+      "Mid-molecule comfort: many dry or glycolic-sting-prone users tolerate lactic better than the smallest AHA",
+      "Dual practical use — face leave-ons for dull, rough texture and lactic body lotions for KP-rough arms and legs",
+      "Humectant-adjacent reputation in many formulas (often paired with HA), while still needing a cream seal and morning SPF",
     ],
     suits:
-      "Dry, normal, or sensitive-leaning beginners who want an AHA after glycolic stung, plus people shopping lactic body lotions for rough arm texture. Skip during active barrier flares, open cracks, or if you already peel from another acid.",
+      "Dry, dehydrated, normal, or sensitive-leaning beginners who want an AHA after glycolic stung — plus anyone shopping lactic moisturizers for keratosis pilaris–rough body texture. Skip during active barrier flares, open cracks, eczema weeping, or if you already peel from another acid.",
     caution:
-      "Gentler than glycolic is not gentle forever — stacking with retinoids or BHA the same night still strips the barrier. Face percentages and body lotions are different products; do not treat AmLactin like a facial peel. SPF remains mandatory after leave-on use.",
+      "Gentler than glycolic is not “stack forever.” Same-night retinoids or BHA still strip the barrier. Face percentages (often 5–10%) and body lotions (lactic inside a moisturizer base) are different products — do not treat AmLactin like a facial peel. SPF remains mandatory after leave-on face use.",
     howToUse: {
       timing:
-        "Face: night, 2–3 times weekly to start, then moisturize. Body KP lotions: nightly on intact skin after bathing is common once tolerated. Keep facial retinoids on other nights. Morning SPF after face use.",
+        "Face: night, 2–3 times weekly to start, then moisturizer. Body KP lotions: nightly on intact skin after bathing once tolerated (AAD self-care for KP often includes gentle exfoliating moisturizers). Keep facial retinoids on other nights. Morning SPF after face use.",
       strength:
-        "Budget face leave-ons often use about 5–10% (The Ordinary Lactic Acid 10% + HA is a common starter serum — begin with a thin layer a few nights weekly, not nightly). Prestige treatments such as Sunday Riley Good Genes sit in the same acid family at a higher price. Body lotions like AmLactin use lactic in a moisturizer base for rough body texture, not as a face toner substitute.",
-      tips: "If 10% tingles hard, apply moisturizer first as a buffer or drop to fewer nights. Never layer lactic with glycolic or mandelic the same evening. Introduce niacinamide on separate mornings until each step is boring alone.",
+        "Budget face leave-ons often use about 5–10% (The Ordinary Lactic Acid 10% + HA is a common starter — thin layer, a few nights weekly, not nightly at first). Prestige treatments such as Sunday Riley Good Genes sit in the same acid family at a higher price. Body lotions like AmLactin use lactic in a cream base for rough body texture, not as a face toner substitute.",
+      tips: "If 10% tingles hard, buffer with moisturizer first or drop nights. Never layer lactic with glycolic or mandelic the same evening. For face dryness, pair with a ceramide cream; for KP, moisturize after bathing and avoid scrubbing raw skin.",
     },
     sideEffects:
-      "Tingling, dry flakes, tightness, and sun sensitivity. Body lotions can sting freshly shaved or cracked skin — pause until intact.",
+      "Tingling, dry flakes, tightness, and sun sensitivity on the face. Body lotions can sting freshly shaved, cracked, or eczema-prone skin — pause until intact. Over-exfoliated arms can look redder before they look smoother.",
     pregnancyNote: PREG_EXFOLIANT,
+    comparisonNote:
+      "Lactic’s job is mid-size comfort for dry, dehydrated, or KP-focused routines. Want maximum intensity on resilient, sun-dulled texture? See [glycolic acid](/ingredients/glycolic-acid). Want the largest, slowest AHA for sensitive or PIH-cautious skin? See [mandelic acid](/ingredients/mandelic-acid). Body KP context: [keratosis pilaris routine](/guides/keratosis-pilaris-routine).",
     faqs: [
       {
         question: "Is lactic acid hydrating or exfoliating?",
@@ -493,19 +544,19 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
           "It is an exfoliating AHA first. Formulas may include humectants (like HA in The Ordinary’s serum), but the sealing job still belongs to your moisturizer. Do not skip cream because the bottle mentions hydration.",
       },
       {
-        question: "Lactic vs glycolic — when is lactic the better first bottle?",
+        question: "What % should I start with on my face?",
         answer:
-          "When dryness, sting history, or a cautious barrier makes glycolic’s small-molecule intensity a bad first bet. Lactic sits in the middle for molecule size; mandelic is usually discussed as slower still. Shopping context: [Sunday Riley Good Genes dupe](/dupes/sunday-riley-good-genes-dupe).",
+          "Many beginners start around 5–10% leave-on, a few nights weekly. If 10% stings hard, buffer with cream or use fewer nights before chasing a higher percent. pH still matters — a poorly buffered low-pH leave-on can sting even at a modest percentage.",
       },
       {
-        question: "Lactic vs mandelic acid?",
+        question: "Lactic vs glycolic — when is lactic the better first bottle?",
         answer:
-          "Lactic is mid-size; mandelic is the largest of the three common AHAs and is often framed as the slowest, mildest start. If even lactic stings, try fewer nights, a buffer cream, or a non-AHA leave-on such as azelaic before forcing another acid.",
+          "When dryness, sting history, or a cautious barrier makes glycolic’s small-molecule intensity a bad first bet. Lactic sits in the middle for molecule size; mandelic is usually slower still. Shopping context: [Sunday Riley Good Genes dupe](/dupes/sunday-riley-good-genes-dupe).",
       },
       {
         question: "Can I use lactic acid on my body for KP?",
         answer:
-          "Leave-on lactic moisturizers (for example AmLactin) are a common OTC direction for rough, bumpy arm texture. Use on intact skin after bathing, not on open sores. See [keratosis pilaris routine](/guides/keratosis-pilaris-routine).",
+          "Leave-on lactic moisturizers (for example AmLactin) are a common OTC direction for rough, bumpy arm texture. Use on intact skin after bathing, not on open sores. AAD KP self-care also stresses gentle care and moisturizer. See [keratosis pilaris routine](/guides/keratosis-pilaris-routine).",
       },
       {
         question: "Can I mix lactic acid with niacinamide or retinol?",
@@ -556,48 +607,81 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
     relatedDupes: [
       { slug: "sunday-riley-good-genes-dupe", label: "Sunday Riley Good Genes dupe" },
     ],
+    sources: [
+      {
+        title: "Keratosis pilaris: self-care",
+        url: "https://www.aad.org/public/diseases/a-z/keratosis-pilaris-self-care",
+        publisher: "American Academy of Dermatology",
+      },
+      {
+        title: "Keratosis pilaris",
+        url: "https://dermnetnz.org/topics/keratosis-pilaris",
+        publisher: "DermNet NZ",
+      },
+      {
+        title: "Alpha Hydroxy Acids",
+        url: "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids",
+        publisher: "U.S. Food and Drug Administration",
+      },
+      {
+        title: "The Ordinary Lactic Acid 10% + HA — product page",
+        url: "https://theordinary.com/en-us/lactic-acid-10-ha-exfoliator-100420.html",
+        publisher: "The Ordinary",
+      },
+      {
+        title: "Dry skin: How to treat",
+        url: "https://www.aad.org/public/diseases/a-z/dry-skin-treatment",
+        publisher: "American Academy of Dermatology",
+      },
+    ],
   },
   {
     slug: "mandelic-acid",
     name: "Mandelic acid",
     checkerIds: ["aha"],
-    alsoKnownAs: ["AHA", "alpha hydroxy acid", "largest common AHA"],
+    alsoKnownAs: [
+      "AHA",
+      "alpha hydroxy acid",
+      "largest common AHA (~152 g/mol)",
+    ],
     summary:
-      "The largest of the three common AHAs. Its bigger molecule is known for slower penetration and a milder pace than glycolic or lactic — often picked when tone and texture matter but sting risk needs to stay low.",
+      "Almond-derived AHA with the largest molecule of the three common alpha hydroxy acids. That bigger size is why mandelic is framed for slower penetration and a milder pace — often chosen for sensitive, acne-prone, or deeper skin tones when the goal is texture and tone support with a lower irritation (and PIH) risk than glycolic.",
     benefits: [
-      "Largest-molecule AHA reputation: slower feel, often preferred when irritation marks are a worry",
-      "Targets dull surface texture and uneven tone without glycolic’s sharp intensity for many users",
-      "Still demands patch tests, moisturizer, and daily SPF — “gentle” is relative",
+      "Largest-molecule AHA: slower feel, often preferred when irritation-triggered marks are a worry",
+      "Useful for dull surface texture and uneven tone on sensitive or acne-adjacent routines that bounced off glycolic",
+      "Still a real acid — patch tests, moisturizer, and daily SPF stay mandatory; “gentle” is relative to glycolic, not to water",
     ],
     suits:
-      "Sensitive-curious beginners, people who bounced off glycolic (or even lactic), and tone-focused routines where slow, low-drama exfoliation beats speed. Skip if the barrier is actively broken, if you are mid-retinoid purge with peeling, or if a clinician has you pausing all acids.",
+      "Sensitive-curious beginners, acne-prone skin that wants a mild AHA, people who bounced off glycolic (or even lactic), and tone-focused routines on deeper skin tones where slow, low-drama exfoliation beats speed. Skip if the barrier is actively broken, if you are mid-retinoid purge with peeling, or if a clinician has you pausing all acids.",
     caution:
-      "Milder than glycolic does not mean stackable. Do not combine the same night with retinoids, BHA, glycolic, or lactic. Percentage marketing can still sting reactive skin. SPF every morning after use — especially if post-acne marks are part of why you chose mandelic.",
+      "Milder than glycolic does not mean stackable. Do not combine the same night with retinoids, BHA, glycolic, or lactic. Percentage marketing can still sting reactive skin. SPF every morning after use — especially if post-acne marks or PIH are why you chose mandelic. Irritation itself can worsen uneven tone.",
     howToUse: {
       timing:
-        "Night, 1–3 times weekly to start on clean, dry skin, then moisturizer. Hold retinoids and other acids for alternate evenings. Broad-spectrum SPF every morning.",
+        "Night, 1–3 times weekly to start on clean, dry skin, then moisturizer. Hold retinoids and other acids for alternate evenings. Broad-spectrum SPF every morning — non-negotiable when fading marks is part of the goal.",
       strength:
-        "Leave-on mandelic serums commonly land around 5–10% depending on brand; start with the lowest labeled leave-on and the least frequent schedule on the bottle. Frequency matters more than chasing a higher percent. If a dedicated mandelic serum is unavailable where you shop, a non-AHA leave-on such as azelaic is a calmer tone-support detour — not the same acid.",
-      tips: "Patch-test along the jaw for several nights. Apply a thin layer; more product does not equal faster glow. If you want pore congestion help instead of surface dullness, look at BHA rather than raising mandelic frequency.",
+        "Leave-on mandelic serums commonly land around 5–10% depending on brand; start with the lowest labeled leave-on and the least frequent schedule. Frequency matters more than chasing a higher percent. The Ordinary Mandelic Acid 10% + HA is a common measured leave-on when available. If mandelic is hard to find, do not auto-upgrade to glycolic — consider lactic cautiously or a non-AHA such as azelaic for redness and marks.",
+      tips: "Patch-test along the jaw for several nights. Apply a thin layer; more product does not equal faster clarity. If pores and blackheads are the main complaint, look at BHA rather than raising mandelic frequency. For post-acne marks, pair slow AHA nights with strict SPF — see dark-spot guides below.",
     },
     sideEffects:
-      "Usually milder sting than glycolic, but dryness, redness, and sun sensitivity still happen when overused. Irritation can worsen the marks you hoped to soften.",
+      "Usually milder sting than glycolic, but dryness, redness, and sun sensitivity still happen when overused. On PIH-prone skin, irritation can darken the marks you hoped to soften — that is a reason to go slower, not to layer more acids.",
     pregnancyNote: PREG_EXFOLIANT,
+    comparisonNote:
+      "Mandelic’s job is the slowest common AHA start for sensitive, acne-prone, or PIH-cautious skin. Need mid-size comfort for dryness or KP? See [lactic acid](/ingredients/lactic-acid). Need maximum intensity on resilient, sun-dulled texture? See [glycolic acid](/ingredients/glycolic-acid). Marks-focused reading: [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
     faqs: [
       {
         question: "Why do people say mandelic is gentler than glycolic?",
         answer:
-          "Mandelic has the largest molecular size of the three common AHAs, so it is often described as penetrating more slowly. That slower reputation is why many educators suggest it when glycolic felt too sharp — individual tolerance still varies.",
+          "Mandelic has the largest molecular size of the three common AHAs (~152 g/mol vs glycolic ~76), so it is often described as penetrating more slowly. That slower reputation is why many educators suggest it when glycolic felt too sharp — individual tolerance still varies.",
       },
       {
         question: "Is mandelic better for dark skin tones or PIH-prone skin?",
         answer:
-          "Some educators prefer larger AHAs when irritation-related marks are a concern, because aggressive stinging can trigger more uneven tone. Mandelic is still an acid: go slow and wear SPF. See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [best sunscreen for dark spots](/guides/best-sunscreen-for-dark-spots). This is not medical advice.",
+          "Educators often prefer larger AHAs when irritation-related marks are a concern, because aggressive stinging can trigger more uneven tone (see DermNet on post-inflammatory hyperpigmentation). Mandelic is still an acid: go slow and wear SPF. See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [best sunscreen for dark spots](/guides/best-sunscreen-for-dark-spots). This is not medical advice.",
       },
       {
         question: "Mandelic vs lactic vs glycolic — quick pick?",
         answer:
-          "Glycolic = smallest / most intense. Lactic = mid-size / comfort middle. Mandelic = largest / slowest start. Match the molecule to your barrier, not the highest percentage on the shelf.",
+          "Glycolic = smallest / most intense (resilient, textured, sun-dulled). Lactic = mid-size (dry, dehydrated, KP). Mandelic = largest / slowest start (sensitive, acne-prone, PIH-cautious). Match the molecule to your barrier, not the highest percentage on the shelf.",
       },
       {
         question: "Mandelic vs BHA (salicylic)?",
@@ -624,7 +708,7 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
         "Alt leave-on",
         "The Ordinary",
         "Azelaic Acid Suspension 10%",
-        "Non-AHA tone/redness leave-on when you want a gentler path than small-molecule AHAs.",
+        "Non-AHA tone/redness leave-on when mandelic is unavailable or you want a calmer path than small-molecule AHAs.",
         TO_AZELAIC,
       ),
       p(
@@ -654,6 +738,33 @@ export const ingredientGlossary: IngredientGlossaryEntry[] = [
       { slug: "best-sunscreen-for-dark-spots", label: "Best sunscreen for dark spots" },
       { slug: "best-azelaic-acid-for-beginners", label: "Best azelaic acid for beginners" },
       { slug: "sensitive-skin-routine", label: "Sensitive skin routine" },
+    ],
+    sources: [
+      {
+        title: "Postinflammatory hyperpigmentation",
+        url: "https://dermnetnz.org/topics/postinflammatory-hyperpigmentation",
+        publisher: "DermNet NZ",
+      },
+      {
+        title: "Alpha Hydroxy Acids",
+        url: "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids",
+        publisher: "U.S. Food and Drug Administration",
+      },
+      {
+        title: "Chemical peels",
+        url: "https://dermnetnz.org/topics/chemical-peels",
+        publisher: "DermNet NZ",
+      },
+      {
+        title: "The Ordinary Mandelic Acid 10% + HA — product page",
+        url: "https://theordinary.com/en-us/mandelic-acid-10-ha-serum-100422.html",
+        publisher: "The Ordinary",
+      },
+      {
+        title: "How to select a sunscreen",
+        url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+        publisher: "American Academy of Dermatology",
+      },
     ],
   },
   {
