@@ -15,7 +15,7 @@ function entry(published: string, reviewed?: string): PageDates {
 
 export const GUIDE_DATES: Record<string, PageDates> = {
   "acne-skincare-routine": entry("2026-11-30", "2026-12-16"),
-  "after-christmas-skincare-sales-2026": entry("2026-12-04"),
+  "after-christmas-skincare-sales-2026": entry("2026-12-04", "2026-12-24"),
   "aha-vs-bha-for-dull-skin": entry("2026-12-02", "2026-12-16"),
   "anti-aging-skincare-routine": entry("2026-11-30", "2026-12-16"),
   "azelaic-acid-and-vitamin-c": entry("2026-11-30", "2026-12-16"),
@@ -84,7 +84,7 @@ export const GUIDE_DATES: Record<string, PageDates> = {
   "best-tinted-sunscreen": entry("2026-11-30", "2026-12-16"),
   "best-vitamin-c-serum-for-beginners": entry("2026-11-30", "2026-12-16"),
   "body-and-back-acne-routine": entry("2026-12-04", "2026-12-16"),
-  "boxing-day-skincare-sales-2026": entry("2026-12-04"),
+  "boxing-day-skincare-sales-2026": entry("2026-12-04", "2026-12-24"),
   "can-you-use-niacinamide-with-retinol": entry("2026-11-30", "2026-12-16"),
   "canadian-skincare-brands": entry("2026-12-04", "2026-12-16"),
   "centella-vs-niacinamide-for-redness": entry("2026-12-02", "2026-12-16"),

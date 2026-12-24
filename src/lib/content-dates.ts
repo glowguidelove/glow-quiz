@@ -7,7 +7,7 @@
 export const SITE_CONTENT_UPDATED = "2026-12-14";
 export const LEGAL_UPDATED = "2026-12-04";
 /** Sales / situation batch ship — keep in sync when those pages revise. */
-export const SALES_GUIDES_UPDATED = "2026-12-04";
+export const SALES_GUIDES_UPDATED = "2026-12-24";
 
 /** Format ISO date as "December 4, 2026". */
 export function formatUpdatedDate(isoDate: string): string {
