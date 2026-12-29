@@ -39,10 +39,10 @@ export const salesGuides: Guide[] = [
     slug: "boxing-day-skincare-sales-2026",
     title: "Boxing Day skincare sales 2026 (Canada)",
     description:
-      "How to shop Boxing Day and late-December skincare sales in Canada — what usually goes on sale at Sephora CA, Shoppers, Amazon.ca, and Dermstore, what.",
+      "Canada Boxing Day skincare sales 2026: Dec 26 Shoppers/Sephora offers plus Dec 24 Amazon.ca price snapshots to restock by skin type.",
     eyebrow: "Sales guide",
     intro:
-      "Boxing Day skincare sales in Canada are useful when you already know what you will finish — not when you chase every red tag. This page covers what **usually** goes on sale after Christmas at Sephora Canada, Shoppers Drug Mart, Amazon.ca, and retailers like Dermstore that ship to Canada, which GlowGuide picks are worth watching by skin type, and how to tell a real deal from a fake markdown. When a sale is live, we update this guide. Log open dates in the [expiry checker](/tools/expiry-checker), check sealed backups in [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last), and verify SPF age via [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before you stock up. Pair with the [quiz](/quiz) if you still need a routine, and our [holiday gift guides](/guides#gift-guides) if you are shopping for someone else.",
+      "Boxing Day skincare sales in Canada are useful when you already know what you will finish — not when you chase every red tag. This page covers what **usually** goes on sale after Christmas at Sephora Canada, Shoppers Drug Mart, Amazon.ca, and retailers like Dermstore that ship to Canada, which GlowGuide picks are worth watching by skin type, and how to tell a real deal from a fake markdown. We include dated price snapshots checked manually on Dec 24, 2026, and prices were rechecked on Dec 26, 2026 (about 9:01–9:15 AM ET). Prices change fast — confirm the retailer page before you buy. Log open dates in the [expiry checker](/tools/expiry-checker), check sealed backups in [how long does unopened skincare last](/guides/how-long-does-unopened-skincare-last), and verify SPF age via [how long does sunscreen last](/guides/how-long-does-sunscreen-last) before you stock up. Pair with the [quiz](/quiz) if you still need a routine, and our [holiday gift guides](/guides#gift-guides) if you are shopping for someone else.",
     sections: [
       {
         heading: "What usually goes on sale",
@@ -79,10 +79,152 @@ export const salesGuides: Guide[] = [
         ],
       },
       {
-        heading: "We update this page as sales go live",
+        heading: "Checked Dec 26, 2026",
         paragraphs: [
-          "Retail calendars change. Until a retailer publishes terms, treat this as a planning guide — categories that usually discount, products worth watching, and deal hygiene — not a live price list.",
-          "When major Canadian Boxing Day windows are announced, we revise the updated date and add concrete watch-notes without fabricating percentages.",
+          "Most recent manual recheck: Saturday, Dec 26, 2026 (about 9:01–9:15 AM ET). These notes are dated snapshots, not a live price feed. Confirm the retailer page before you buy.",
+          "Shoppers Drug Mart homepage showed “TODAY ONLY! Get 20% off* select products online only with code BD20OFF at checkout.” The hero says it ends December 26. Also shown: “Boxing Week Deals online” (no end date shown), a 20x PC Optimum points event ending December 27, and “Get up to 20% off select skin care.” Checked CeraVe listings had no sale badge: CeraVe Hydrating Facial Cleanser at $22.79 plus tax; CeraVe Moisturizing Face & Body Cream listings at $33.99, $31.99, and $10.49 plus tax (sizes not confirmed). BD20OFF is for select products only — we did not check whether the watched CeraVe items qualify, so do not assume they do.",
+          "Sephora Canada showed “Extra 20% off‡ Sale Items. Use code ENJOY20. Ends 1/3.” It is described as a Beauty Insider exclusive, with free shipping on all orders (no minimum) and select brands excluded. This is not labeled as a Boxing Day sale. Visible sale markdowns (not proven new versus Dec 24): The Ordinary Sensitive Skin Set at $25.00 (was $27.60); The Ordinary Renewal Set at $34.00 (was $37.80). We did not see our watched single products marked down.",
+          "Amazon.ca was unchanged versus Dec 24 on the items below: CeraVe Moisturizing Cream, 57g (Travel Size) still a Limited-time deal at $7.64 CAD versus list $8.99 CAD (−15%), ending Dec 31, 2026 at 2:59 AM ET; The Ordinary Niacinamide 10% + Zinc 1% at $6.60 CAD; The Ordinary Hyaluronic Acid 2% + B5 at $12.00 CAD; Vanicream Gentle Facial Cleanser at $27.00 CAD (was $26.99 on Dec 24 — not a sale). EltaMD UV Clear SPF 46, Supergoop Unseen Sunscreen SPF 50, and CeraVe PM were still unavailable on Amazon.ca.",
+        ],
+        table: {
+          caption:
+            "Manual retailer snapshots from Dec 26, 2026. Confirm live price, size, and code eligibility before checkout.",
+          headers: ["Item", "Retailer", "Dec 26 finding", "Notes"],
+          rows: [
+            [
+              "BD20OFF — 20% off select products (online only)",
+              "Shoppers Drug Mart",
+              "Today only; hero ends Dec 26",
+              "Select products only — watched CeraVe eligibility not checked",
+            ],
+            [
+              "Boxing Week Deals online / up to 20% off select skin care",
+              "Shoppers Drug Mart",
+              "Shown on homepage",
+              "Boxing Week Deals: no end date shown; 20x PC Optimum ends Dec 27",
+            ],
+            [
+              "CeraVe Hydrating Facial Cleanser",
+              "Shoppers Drug Mart",
+              "$22.79 + tax",
+              "No sale badge on the listing we checked",
+            ],
+            [
+              "CeraVe Moisturizing Face & Body Cream (listings)",
+              "Shoppers Drug Mart",
+              "$33.99 / $31.99 / $10.49 + tax",
+              "No sale badge; sizes not confirmed",
+            ],
+            [
+              "ENJOY20 — Extra 20% off sale items",
+              "Sephora Canada",
+              "Ends 1/3; Beauty Insider exclusive",
+              "Free shipping, no minimum; select brands excluded — not a Boxing Day sale label",
+            ],
+            [
+              "The Ordinary Sensitive Skin Set / Renewal Set",
+              "Sephora Canada",
+              "$25.00 (was $27.60) / $34.00 (was $37.80)",
+              "Visible set markdowns; watched singles not seen marked down",
+            ],
+            [
+              "CeraVe Moisturizing Cream, 57g (Travel Size)",
+              "Amazon.ca",
+              "$7.64 CAD (list $8.99)",
+              "Unchanged vs Dec 24 Limited-time deal; ends Dec 31, 2026 at 2:59 AM ET",
+            ],
+            [
+              "The Ordinary Niacinamide / HA 2% + B5",
+              "Amazon.ca",
+              "$6.60 / $12.00 CAD",
+              "Unchanged vs Dec 24",
+            ],
+            [
+              "Vanicream Gentle Facial Cleanser, 8 oz",
+              "Amazon.ca",
+              "$27.00 CAD",
+              "Was $26.99 on Dec 24 — not a sale",
+            ],
+            [
+              "EltaMD UV Clear / Supergoop Unseen / CeraVe PM",
+              "Amazon.ca",
+              "Unavailable",
+              "Still unavailable on Dec 26",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Prices checked Dec 24, 2026",
+        paragraphs: [
+          "Earlier dated snapshots checked manually on Thursday, Dec 24, 2026 (about 9:02–9:08 AM ET). Kept for comparison. Prices were rechecked on Dec 26 — see the section above for current findings.",
+          "Active deal found on Dec 24: CeraVe Moisturizing Cream, 57g (Travel Size) on Amazon.ca at $7.64 CAD (list $8.99 CAD, 15% off), marked “Limited-time deal,” ending Dec 31, 2026 at 2:59 AM ET. Still live on the Dec 26 recheck.",
+          "Regular price / no deal badge on Amazon.ca as of Dec 24: The Ordinary Niacinamide 10% + Zinc 1%, 30 ml at $6.60 CAD (one-time); The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides), 30 ml at $12.00 CAD (one-time); Vanicream Gentle Facial Cleanser, 8 oz at $26.99 CAD.",
+          "Dermstore (ships to the US; check shipping for Canada): a sale event runs until Jan 31, 2027 at 11:59 PM PT, with an extra 10% off select items using code EXTRA10. None of our core watch-list single items were in the sale section on Dec 24, though select Paula’s Choice sets were included.",
+          "Unavailable on Amazon.ca on Dec 24: EltaMD UV Clear SPF 46, Supergoop Unseen Sunscreen SPF 50, and CeraVe PM. CeraVe Hydrating Facial Cleanser and La Roche-Posay Toleriane were also unavailable to verify on Amazon.ca on Dec 24 — check those store pages directly for current stock and price.",
+          "Sephora Canada / Shoppers Drug Mart on Dec 24: we had not yet verified a Boxing Day 2026 skincare promo on the public pages we checked that day. Sephora Canada showed holiday fragrance promos (for example, 20% off fragrance with code ALLSCENTS). Offers that were live on Dec 26 — including Shoppers BD20OFF and Sephora Canada ENJOY20 — are listed in the Dec 26 section above.",
+        ],
+        table: {
+          caption:
+            "Manual Amazon.ca / retailer snapshots from Dec 24, 2026. Prefer the Dec 26 section for the latest check.",
+          headers: ["Product", "Retailer", "Dec 24 price", "Notes"],
+          rows: [
+            [
+              "CeraVe Moisturizing Cream, 57g (Travel Size)",
+              "Amazon.ca",
+              "$7.64 CAD (list $8.99)",
+              "Active Limited-time deal, 15% off; ends Dec 31, 2026 at 2:59 AM ET",
+            ],
+            [
+              "The Ordinary Niacinamide 10% + Zinc 1%, 30 ml",
+              "Amazon.ca",
+              "$6.60 CAD (one-time)",
+              "Regular price / no deal badge",
+            ],
+            [
+              "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides), 30 ml",
+              "Amazon.ca",
+              "$12.00 CAD (one-time)",
+              "Regular price / no deal badge",
+            ],
+            [
+              "Vanicream Gentle Facial Cleanser, 8 oz",
+              "Amazon.ca",
+              "$26.99 CAD",
+              "Regular price / no deal badge (Dec 26: $27.00 CAD)",
+            ],
+            [
+              "Dermstore sale event (select items)",
+              "Dermstore",
+              "EXTRA10 on select sale items",
+              "Runs until Jan 31, 2027, 11:59 PM PT; core singles not in sale section on Dec 24",
+            ],
+            [
+              "EltaMD UV Clear SPF 46 / Supergoop Unseen / CeraVe PM",
+              "Amazon.ca",
+              "Unavailable",
+              "Could not verify stock or price on Dec 24",
+            ],
+            [
+              "CeraVe Hydrating Facial Cleanser / La Roche-Posay Toleriane",
+              "Amazon.ca",
+              "Unavailable to verify",
+              "Check the store page directly for current stock and price",
+            ],
+            [
+              "Sephora Canada / Shoppers Drug Mart",
+              "Sephora CA / Shoppers",
+              "No Boxing Day skincare promo verified that day",
+              "Fragrance promo ALLSCENTS seen Dec 24; see Dec 26 for BD20OFF / ENJOY20",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "We update this page during Boxing Week",
+        paragraphs: [
+          "Retail calendars change. This guide pairs usual late-December patterns and deal hygiene with dated price snapshots we check manually. Prices were rechecked on Dec 26, 2026.",
+          "When major Canadian Boxing Day windows change, we revise the reviewed date and add concrete watch-notes without inventing percentages or coupon codes.",
         ],
       },
       {
@@ -152,7 +294,7 @@ export const salesGuides: Guide[] = [
       {
         question: "When do Boxing Day skincare sales start in Canada?",
         answer:
-          "Dates vary by retailer and year. Check Sephora CA, Shoppers, Amazon.ca, and Dermstore when they publish terms, and watch our updated date.",
+          "Dates vary by retailer and year. On Dec 26, 2026, Shoppers Drug Mart showed a today-only BD20OFF code (ends Dec 26 per the hero) plus Boxing Week deals, and Sephora Canada showed ENJOY20 extra 20% off sale items through 1/3 (Beauty Insider exclusive — not labeled as a Boxing Day sale). Check retailers for current terms and watch our reviewed date.",
       },
       {
         question: "Should I buy a retinoid just because it is on sale?",
@@ -162,12 +304,12 @@ export const salesGuides: Guide[] = [
       {
         question: "Do you list live prices here?",
         answer:
-          "No. We describe what usually discounts and which staples are worth watching, then update when sales are live.",
+          "We list dated price snapshots checked manually — most recently Dec 26, 2026, with an earlier Dec 24, 2026 table kept for comparison. Prices change fast. Confirm the retailer page before you buy.",
       },
       {
         question: "Is Dermstore available in Canada?",
         answer:
-          "Dermstore often ships to Canada depending on the item and address. Confirm shipping and duties at checkout before you count on a deal.",
+          "Dermstore often ships to Canada depending on the item and address. As of Dec 24, 2026, Dermstore’s sale event runs until Jan 31, 2027 (11:59 PM PT), with EXTRA10 for an extra 10% off select items. Confirm shipping and duties at checkout before you count on a deal.",
       },
     ],
   },
@@ -175,10 +317,10 @@ export const salesGuides: Guide[] = [
     slug: "after-christmas-skincare-sales-2026",
     title: "After-Christmas skincare sales 2026 (US)",
     description:
-      "How to shop after-Christmas and late-December skincare sales in the US — what usually goes on sale, what is worth stocking by skin type, which.",
+      "US after-Christmas skincare sales 2026: Dec 26 Sephora and Paula's Choice checks plus Dec 24 Amazon price snapshots for restocking.",
     eyebrow: "Sales guide",
     intro:
-      "After-Christmas skincare sales in the US are for restocking what you finish — not for rebuilding a ten-step shelf in one cart. This guide covers what **usually** discounts after the holidays, what is worth buying by skin type, which GlowGuide staples to watch, and how to read a real deal. When major US promotions are announced, we update this page. Cross-shop Canada? See [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026). Still need a routine? Take the [quiz](/quiz).",
+      "After-Christmas skincare sales in the US are for restocking what you finish — not for rebuilding a ten-step shelf in one cart. This guide covers what **usually** discounts after the holidays, what is worth buying by skin type, which GlowGuide staples to watch, and how to read a real deal. We include dated price snapshots checked manually on Dec 24, 2026, and prices were rechecked on Dec 26, 2026 (about 9:01–9:15 AM ET). Prices change fast — confirm the retailer page before you buy. Cross-shop Canada? See [Boxing Day skincare sales 2026](/guides/boxing-day-skincare-sales-2026). Still need a routine? Take the [quiz](/quiz).",
     sections: [
       {
         heading: "What usually goes on sale after Christmas",
@@ -215,9 +357,170 @@ export const salesGuides: Guide[] = [
         ],
       },
       {
+        heading: "Checked Dec 26, 2026",
+        paragraphs: [
+          "Most recent manual recheck: Saturday, Dec 26, 2026 (about 9:01–9:15 AM ET). These notes are dated snapshots, not a live price feed. Confirm the retailer page before you buy.",
+          "Sephora US showed “Extra 20% off‡ Sale Items. Use code ENJOY20. Ends 1/3.” It is a Beauty Insider exclusive, with free shipping and select brands excluded. Sale heading: “Up to 50% Off Sale.” This is not labeled as an after-Christmas sale. Visible set prices: The Ordinary Mini Essentials Set at $12.78 (was $14.20); The Sensitive Skin Set at $17.91 (was $19.90).",
+          "Paula’s Choice banner: “20% Off Sitewide | 30% Off Orders $100+ with code YEAREND.” The 2% BHA Liquid Exfoliant, 4 fl oz, still shows “Current Price $37.00” with no crossed-out price. That $37.00 is not presented here as a marked-down price, and the 20% is not already included in the $37.00 display we saw.",
+          "Amazon.com CeraVe prices were unchanged versus Dec 24: Hydrating Cleanser, 16 oz at $15.97 (list $18.99); Moisturizing Cream, 8 oz at $13.52 (list $14.99); CeraVe PM, 3 oz at $13.62 (list $19.99). Vanicream Gentle Facial Cleanser was $9.97 on Dec 26 (was $9.99 on Dec 24). The $1.20 off coupon checkbox seen on Dec 24 was not shown on Dec 26.",
+          "Dermstore: watch-list prices unchanged; EXTRA10 extra 10% still runs until Jan 31, 2027 at 11:59 PM PT. Supergoop Unseen 1.7 oz stayed $38.00; the homepage now says “Ending Soon! Up to 40% off,” and the product page also showed “Limited Time Only: Spend $70+ and get a travel-size mineral gift!”",
+          "Ulta: the Dec 24 banner “Big Holiday Beauty Sale: Up to 40% off” was not visible on Dec 26. The sale page showed “Love Your Skin Event” and free same-day delivery on select orders $35+ through Dec 31. No Ulta product prices were recorded on this check.",
+        ],
+        table: {
+          caption:
+            "Manual retailer snapshots from Dec 26, 2026. Confirm live price, size, and code eligibility before checkout.",
+          headers: ["Item", "Retailer", "Dec 26 finding", "Notes"],
+          rows: [
+            [
+              "ENJOY20 — Extra 20% off sale items",
+              "Sephora US",
+              "Ends 1/3; Beauty Insider exclusive",
+              "Up to 50% Off Sale heading; free shipping; select brands excluded — not an after-Christmas sale label",
+            ],
+            [
+              "The Ordinary Mini Essentials / Sensitive Skin sets",
+              "Sephora US",
+              "$12.78 (was $14.20) / $17.91 (was $19.90)",
+              "Visible set markdowns only",
+            ],
+            [
+              "YEAREND — 20% sitewide / 30% off $100+",
+              "Paula's Choice",
+              "Banner live on Dec 26",
+              "2% BHA 4 fl oz still shows Current Price $37.00 with no strikethrough — 20% not shown as included",
+            ],
+            [
+              "CeraVe Hydrating / Cream / PM",
+              "Amazon.com",
+              "$15.97 / $13.52 / $13.62 USD",
+              "Unchanged vs Dec 24 list comparisons",
+            ],
+            [
+              "Vanicream Gentle Facial Cleanser, 8 fl oz",
+              "Amazon.com",
+              "$9.97 USD",
+              "Was $9.99 on Dec 24; $1.20 coupon not shown on Dec 26",
+            ],
+            [
+              "Dermstore EXTRA10",
+              "Dermstore",
+              "Extra 10% through 1/31/2027 11:59 PM PT",
+              "Watch-list prices unchanged",
+            ],
+            [
+              "Supergoop Unseen SPF 50, 1.7 oz",
+              "Supergoop",
+              "$38.00 USD",
+              "Homepage: Ending Soon! Up to 40% off; $70+ travel mineral gift on product page",
+            ],
+            [
+              "Ulta Love Your Skin Event",
+              "Ulta",
+              "Shown on Dec 26",
+              "Dec 24 Big Holiday Beauty Sale banner not visible; free same-day delivery $35+ through Dec 31; no product prices recorded",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Prices checked Dec 24, 2026",
+        paragraphs: [
+          "Earlier dated snapshots checked manually on Thursday, Dec 24, 2026 (about 9:02–9:08 AM ET). Kept for comparison. Prices were rechecked on Dec 26 — see the section above for current findings.",
+          "Below list price on Amazon.com on Dec 24 (no deal badge shown): CeraVe PM Daily Facial Moisturizer, 3 oz at $13.62 USD (list $19.99, 32% below list); CeraVe Hydrating Cleanser, 16 oz at $15.97 USD (list $18.99, 16% below list); CeraVe Moisturizing Cream, 8 fl oz at $13.52 USD (list $14.99, 10% below list). Those CeraVe prices were unchanged on Dec 26.",
+          "On Dec 24 only: Vanicream Gentle Facial Cleanser, 8 fl oz on Amazon.com at $9.99 USD with a $1.20 off coupon checkbox shown. On Dec 26 the price was $9.97 and that coupon was not shown.",
+          "Regular price as of Dec 24: The Ordinary Niacinamide 10% + Zinc 1% at $6.00 USD on Amazon.com; The Ordinary Hyaluronic Acid 2% + B5 at $9.90 USD on Amazon.com; La Roche-Posay Toleriane Double Repair Face Moisturizer at $24.99 USD on Amazon.com and Dermstore; EltaMD UV Clear SPF 46 at $46.00 USD on Amazon.com and Dermstore (Dermstore showed a gift-with-purchase of UV Daily 0.5 oz with $115+ EltaMD spend); Supergoop! Unseen Sunscreen SPF 50 at $38.00 USD for 1.7 oz / 50 ml on Amazon.com, Dermstore, and Supergoop.com (2.5 oz is $48.00 USD; Supergoop’s Unseen Sunscreen Trio was $114.00 USD under Super Steals, not the single tube); Paula’s Choice 2% BHA Liquid Exfoliant at $37.00 USD with no sale strikethrough seen.",
+          "Live retailer sale banners on Dec 24 (not Boxing Day-specific): Dermstore sale event through Jan 31, 2027 at 11:59 PM PT, with EXTRA10 for an extra 10% off select items (none of our core single watch-list products were discounted on Dec 24); Ulta “Big Holiday Beauty Sale: Up to 40% off” (no end date listed — that banner was not visible on Dec 26); Supergoop “Super Steals: Up to 40% off” (no end date listed on Dec 24).",
+        ],
+        table: {
+          caption:
+            "Manual Amazon.com / retailer snapshots from Dec 24, 2026. Prefer the Dec 26 section for the latest check.",
+          headers: ["Product", "Retailer", "Dec 24 price", "Notes"],
+          rows: [
+            [
+              "CeraVe PM Daily Facial Moisturizer, 3 oz",
+              "Amazon.com",
+              "$13.62 USD (list $19.99)",
+              "32% below list; no deal badge shown; unchanged on Dec 26",
+            ],
+            [
+              "CeraVe Hydrating Cleanser, 16 oz",
+              "Amazon.com",
+              "$15.97 USD (list $18.99)",
+              "16% below list; no deal badge shown; unchanged on Dec 26",
+            ],
+            [
+              "CeraVe Moisturizing Cream, 8 fl oz",
+              "Amazon.com",
+              "$13.52 USD (list $14.99)",
+              "10% below list; no deal badge shown; unchanged on Dec 26",
+            ],
+            [
+              "Vanicream Gentle Facial Cleanser, 8 fl oz",
+              "Amazon.com",
+              "$9.99 USD",
+              "$1.20 off coupon shown Dec 24 only — not shown on Dec 26 ($9.97)",
+            ],
+            [
+              "The Ordinary Niacinamide 10% + Zinc 1%",
+              "Amazon.com",
+              "$6.00 USD",
+              "Regular price as of Dec 24",
+            ],
+            [
+              "The Ordinary Hyaluronic Acid 2% + B5",
+              "Amazon.com",
+              "$9.90 USD",
+              "Regular price as of Dec 24",
+            ],
+            [
+              "La Roche-Posay Toleriane Double Repair Face Moisturizer",
+              "Amazon.com & Dermstore",
+              "$24.99 USD",
+              "Regular price as of Dec 24",
+            ],
+            [
+              "EltaMD UV Clear SPF 46",
+              "Amazon.com & Dermstore",
+              "$46.00 USD",
+              "Dermstore GWP: UV Daily 0.5 oz with $115+ EltaMD spend",
+            ],
+            [
+              "Supergoop! Unseen Sunscreen SPF 50, 1.7 oz / 50 ml",
+              "Amazon.com, Dermstore & Supergoop.com",
+              "$38.00 USD",
+              "2.5 oz $48.00; Unseen Trio $114.00 under Super Steals (not the single tube)",
+            ],
+            [
+              "Paula's Choice 2% BHA Liquid Exfoliant",
+              "Paula's Choice",
+              "$37.00 USD",
+              "Current Price $37.00; no strikethrough on Dec 24 or Dec 26",
+            ],
+            [
+              "Dermstore sale event (select items)",
+              "Dermstore",
+              "EXTRA10 on select sale items",
+              "Through Jan 31, 2027, 11:59 PM PT; core singles not discounted on Dec 24",
+            ],
+            [
+              "Ulta Big Holiday Beauty Sale",
+              "Ulta",
+              "Up to 40% off",
+              "Live on Dec 24; banner not visible on Dec 26 (see Love Your Skin Event)",
+            ],
+            [
+              "Supergoop Super Steals",
+              "Supergoop",
+              "Up to 40% off",
+              "Live on Dec 24; Dec 26 homepage said Ending Soon! Up to 40% off",
+            ],
+          ],
+        },
+      },
+      {
         heading: "We update this page as sales go live",
         paragraphs: [
-          "Until retailers publish terms, treat this as a strategy guide. We will revise the updated date and watch-list notes when major after-Christmas windows are public.",
+          "This page is a shopping strategy guide with dated price snapshots checked manually. Prices were rechecked on Dec 26, 2026. We revise the reviewed date and watch-list notes when major after-Christmas windows change, without inventing percentages or coupon codes.",
         ],
       },
       {
@@ -273,22 +576,22 @@ export const salesGuides: Guide[] = [
       {
         question: "When do after-Christmas skincare sales happen in the US?",
         answer:
-          "Timing varies by retailer. Check brand sites and major retailers when they announce terms, and watch our updated date.",
+          "Timing varies by retailer. On Dec 26, 2026, Sephora showed ENJOY20 extra 20% off sale items through 1/3 (Beauty Insider exclusive), Paula’s Choice showed YEAREND sitewide/order thresholds, Dermstore’s EXTRA10 still runs through Jan 31, 2027, and Ulta showed Love Your Skin Event instead of the Dec 24 Big Holiday Beauty Sale banner. Check brand sites for current terms and watch our reviewed date.",
       },
       {
         question: "Are gift sets always cheaper?",
         answer:
-          "Not per millilitre. Compare unit size and whether you will use every product.",
+          "Not per millilitre. Compare unit size and whether you will use every product. On Dec 24, Supergoop’s Unseen Sunscreen Trio was $114.00 USD under Super Steals, while the single 1.7 oz tube stayed $38.00 USD.",
       },
       {
         question: "Do you post live coupon codes here?",
         answer:
-          "No. We explain what usually goes on sale and what is worth watching, then update when promotions are live.",
+          "We include dated price snapshots and codes we verified manually — most recently Dec 26, 2026 (including Sephora ENJOY20, Paula’s Choice YEAREND, and Dermstore EXTRA10), with an earlier Dec 24 table kept for comparison. Prices and codes change fast. Confirm on the retailer page before you buy.",
       },
       {
         question: "Should I buy SPF on sale in winter?",
         answer:
-          "Yes if you will use it before expiry. UV does not take December off, especially with snow glare and travel.",
+          "Yes if you will use it before expiry. UV does not take December off, especially with snow glare and travel. On Dec 24 and Dec 26, Supergoop Unseen 1.7 oz was $38.00 USD; EltaMD UV Clear SPF 46 was $46.00 USD at Amazon.com and Dermstore on Dec 24.",
       },
     ],
   },
