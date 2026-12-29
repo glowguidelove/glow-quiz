@@ -81,8 +81,8 @@ export const salesGuides: Guide[] = [
       {
         heading: "Checked Dec 26, 2026",
         paragraphs: [
-          "Most recent manual recheck: Saturday, Dec 26, 2026 (about 9:01–9:15 AM ET). These notes are dated snapshots, not a live price feed. Confirm the retailer page before you buy.",
-          "Shoppers Drug Mart homepage showed “TODAY ONLY! Get 20% off* select products online only with code BD20OFF at checkout.” The hero says it ends December 26. Also shown: “Boxing Week Deals online” (no end date shown), a 20x PC Optimum points event ending December 27, and “Get up to 20% off select skin care.” Checked CeraVe listings had no sale badge: CeraVe Hydrating Facial Cleanser at $22.79 plus tax; CeraVe Moisturizing Face & Body Cream listings at $33.99, $31.99, and $10.49 plus tax (sizes not confirmed). BD20OFF is for select products only — we did not check whether the watched CeraVe items qualify, so do not assume they do.",
+          "Most recent manual recheck: Saturday, Dec 26, 2026 (about 9:01–9:15 AM ET). These notes are dated snapshots, not a live price feed. Confirm the retailer page before you buy. Status as of Dec 29, 2026: Shoppers BD20OFF and the 20x PC Optimum points event have ended; do not treat them as current.",
+          "Shoppers Drug Mart homepage on Dec 26 showed “TODAY ONLY! Get 20% off* select products online only with code BD20OFF at checkout.” The hero said it ends December 26 — that code has ended (Ended Dec 26). Also shown that day: “Boxing Week Deals online” (no end date shown), a 20x PC Optimum points event that ended December 27 (Ended Dec 27), and “Get up to 20% off select skin care.” Checked CeraVe listings had no sale badge: CeraVe Hydrating Facial Cleanser at $22.79 plus tax; CeraVe Moisturizing Face & Body Cream listings at $33.99, $31.99, and $10.49 plus tax (sizes not confirmed). BD20OFF was for select products only — we did not check whether the watched CeraVe items qualified.",
           "Sephora Canada showed “Extra 20% off‡ Sale Items. Use code ENJOY20. Ends 1/3.” It is described as a Beauty Insider exclusive, with free shipping on all orders (no minimum) and select brands excluded. This is not labeled as a Boxing Day sale. Visible sale markdowns (not proven new versus Dec 24): The Ordinary Sensitive Skin Set at $25.00 (was $27.60); The Ordinary Renewal Set at $34.00 (was $37.80). We did not see our watched single products marked down.",
           "Amazon.ca was unchanged versus Dec 24 on the items below: CeraVe Moisturizing Cream, 57g (Travel Size) still a Limited-time deal at $7.64 CAD versus list $8.99 CAD (−15%), ending Dec 31, 2026 at 2:59 AM ET; The Ordinary Niacinamide 10% + Zinc 1% at $6.60 CAD; The Ordinary Hyaluronic Acid 2% + B5 at $12.00 CAD; Vanicream Gentle Facial Cleanser at $27.00 CAD (was $26.99 on Dec 24 — not a sale). EltaMD UV Clear SPF 46, Supergoop Unseen Sunscreen SPF 50, and CeraVe PM were still unavailable on Amazon.ca.",
         ],
@@ -94,14 +94,20 @@ export const salesGuides: Guide[] = [
             [
               "BD20OFF — 20% off select products (online only)",
               "Shoppers Drug Mart",
-              "Today only; hero ends Dec 26",
-              "Select products only — watched CeraVe eligibility not checked",
+              "Ended Dec 26",
+              "Was today-only on Dec 26; select products only — eligibility was not checked; do not use as a current code",
+            ],
+            [
+              "20x PC Optimum points event",
+              "Shoppers Drug Mart",
+              "Ended Dec 27",
+              "Shown on Dec 26 homepage; no longer current",
             ],
             [
               "Boxing Week Deals online / up to 20% off select skin care",
               "Shoppers Drug Mart",
-              "Shown on homepage",
-              "Boxing Week Deals: no end date shown; 20x PC Optimum ends Dec 27",
+              "Shown on homepage Dec 26",
+              "Boxing Week Deals: no end date shown on Dec 26",
             ],
             [
               "CeraVe Hydrating Facial Cleanser",
@@ -162,7 +168,7 @@ export const salesGuides: Guide[] = [
           "Regular price / no deal badge on Amazon.ca as of Dec 24: The Ordinary Niacinamide 10% + Zinc 1%, 30 ml at $6.60 CAD (one-time); The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides), 30 ml at $12.00 CAD (one-time); Vanicream Gentle Facial Cleanser, 8 oz at $26.99 CAD.",
           "Dermstore (ships to the US; check shipping for Canada): a sale event runs until Jan 31, 2027 at 11:59 PM PT, with an extra 10% off select items using code EXTRA10. None of our core watch-list single items were in the sale section on Dec 24, though select Paula’s Choice sets were included.",
           "Unavailable on Amazon.ca on Dec 24: EltaMD UV Clear SPF 46, Supergoop Unseen Sunscreen SPF 50, and CeraVe PM. CeraVe Hydrating Facial Cleanser and La Roche-Posay Toleriane were also unavailable to verify on Amazon.ca on Dec 24 — check those store pages directly for current stock and price.",
-          "Sephora Canada / Shoppers Drug Mart on Dec 24: we had not yet verified a Boxing Day 2026 skincare promo on the public pages we checked that day. Sephora Canada showed holiday fragrance promos (for example, 20% off fragrance with code ALLSCENTS). Offers that were live on Dec 26 — including Shoppers BD20OFF and Sephora Canada ENJOY20 — are listed in the Dec 26 section above.",
+          "Sephora Canada / Shoppers Drug Mart on Dec 24: we had not yet verified a Boxing Day 2026 skincare promo on the public pages we checked that day. Sephora Canada showed holiday fragrance promos (for example, 20% off fragrance with code ALLSCENTS). Offers seen on Dec 26 — including Shoppers BD20OFF (Ended Dec 26), 20x PC Optimum (Ended Dec 27), and Sephora Canada ENJOY20 — are listed in the Dec 26 section above.",
         ],
         table: {
           caption:
@@ -294,7 +300,7 @@ export const salesGuides: Guide[] = [
       {
         question: "When do Boxing Day skincare sales start in Canada?",
         answer:
-          "Dates vary by retailer and year. On Dec 26, 2026, Shoppers Drug Mart showed a today-only BD20OFF code (ends Dec 26 per the hero) plus Boxing Week deals, and Sephora Canada showed ENJOY20 extra 20% off sale items through 1/3 (Beauty Insider exclusive — not labeled as a Boxing Day sale). Check retailers for current terms and watch our reviewed date.",
+          "Dates vary by retailer and year. On Dec 26, 2026, Shoppers Drug Mart showed a today-only BD20OFF code (Ended Dec 26) and a 20x PC Optimum points event (Ended Dec 27), plus Boxing Week deals with no end date shown. Sephora Canada showed ENJOY20 extra 20% off sale items through 1/3 (Beauty Insider exclusive — not labeled as a Boxing Day sale). Check retailers for current terms and watch our reviewed date.",
       },
       {
         question: "Should I buy a retinoid just because it is on sale?",
