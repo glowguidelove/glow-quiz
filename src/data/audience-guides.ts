@@ -47,12 +47,12 @@ function pick(
 export const audienceGuides: Guide[] = [
   {
     slug: "skincare-routine-for-men",
-    title: "Skincare routine for men",
+    title: "Simple Skincare Routine for Men",
     description:
-      "A practical men’s skincare routine with a beginner three-step path, AM/PM schedule, shaving-aware tips, drugstore picks, and facial SPF — without a.",
+      "A simple skincare routine for men: cleanser, moisturizer, and facial SPF first — plus an easy AM/PM schedule, shaving tips, and optional actives later.",
     eyebrow: "Audience",
     intro:
-      "GlowGuide keeps men’s skincare short on purpose. Most faces do better with four steps max: cleanse, one optional treatment, moisturize, and sunscreen. You do not need a gendered “for him” kit, a fragrance cloud, or a glass-skin checklist. If you are brand new — including anyone who landed here after looking for a simple beginners routine — start with three bottles only and stay there for a few weeks. Take the [quiz](/quiz) when you want a matched list by skin type. Gift overlap: [skincare gifts for him](/guides/skincare-gifts-for-him).",
+      "A simple skincare routine for men is three bottles most of the time: cleanser, moisturizer, and facial sunscreen. Add one optional treatment only for a named problem such as oil, clogged pores, or leftover marks. You do not need a gendered “for him” kit, a fragrance cloud, or a glass-skin checklist. Stay on the trio for two to four weeks before any serum. Take the [quiz](/quiz) for a matched list by skin type. Gift overlap: [skincare gifts for him](/guides/skincare-gifts-for-him). Breakouts as the real request? See the full [acne skincare routine](/guides/acne-skincare-routine).",
     quickPicks: [
       pick("Cleanser", "CeraVe", "Foaming Facial Cleanser", "No-story wash for oily or combo faces.", CERAVE_FOAMING),
       pick("Serum", "The Ordinary", "Niacinamide 10% + Zinc 1%", "Optional oil and pore-look step.", TO_NIACINAMIDE),
@@ -123,7 +123,7 @@ export const audienceGuides: Guide[] = [
         heading: "What to skip (and why routines fail)",
         paragraphs: [
           "Apricot scrubs, charcoal peel-off masks as a daily habit, and mystery “beard oil” blends you have not checked for pore-clogging ingredients waste money and often irritate. Run questionable leave-ons through the [pore-clogging checker](/tools/pore-clogging-checker). Ten-serum kits fail because irritation looks like “purging” and people quit — or because nobody remembers seven steps before coffee.",
-          "Marketing that says “for men” rarely changes the chemistry you need. Pick texture for oily versus dry skin. If breakouts are the real request, lean on an oily/acne-aware path rather than a cologne-scented gift set — see [oily skin routine](/guides/oily-skin-routine). Budget shortlists without the lecture: [skincare routine under $50](/guides/skincare-routine-under-50) and [best The Ordinary for beginners](/guides/best-the-ordinary-products-for-beginners).",
+          "Marketing that says “for men” rarely changes the chemistry you need. Pick texture for oily versus dry skin. If breakouts are the real request, lean on an oily/acne-aware path rather than a cologne-scented gift set — see [oily skin routine](/guides/oily-skin-routine) and the full [acne skincare routine](/guides/acne-skincare-routine). Budget shortlists without the lecture: [skincare routine under $50](/guides/skincare-routine-under-50) and [best The Ordinary for beginners](/guides/best-the-ordinary-products-for-beginners).",
         ],
       },
       {
@@ -144,11 +144,8 @@ export const audienceGuides: Guide[] = [
       },
     ],
     relatedGuides: [
-      {
-        slug: "skincare-routine-for-men",
-        label: "Skincare routine for men",
-      },
       { slug: "skincare-gifts-for-him", label: "Skincare gifts for him" },
+      { slug: "acne-skincare-routine", label: "Acne skincare routine" },
       { slug: "oily-skin-routine", label: "Oily skin routine" },
       { slug: "minimalist-3-step-skincare-routine", label: "Minimalist 3-step routine" },
       { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
@@ -158,6 +155,11 @@ export const audienceGuides: Guide[] = [
       { slug: "is-neutrogena-hydro-boost-worth-it", label: "Is Hydro Boost worth it?" },
     ],
     faqs: [
+      {
+        question: "What is a simple skincare routine for men?",
+        answer:
+          "Cleanser, moisturizer, and facial SPF. Use that trio every day for two to four weeks before adding niacinamide, BHA, or anything else. Optional treatments only for a named problem such as oil or clogged pores.",
+      },
       {
         question: "I am a complete beginner — what do I buy first?",
         answer:
@@ -332,12 +334,12 @@ export const audienceGuides: Guide[] = [
   },
   {
     slug: "skincare-routine-in-your-40s",
-    title: "Skincare routine in your 40s",
+    title: "Skincare Routine for Your 40s",
     description:
-      "A realistic 40s skincare routine: daily SPF, barrier-first moisture, optional vitamin C, and a slow retinoid — with age-specific concerns and an AM/PM.",
+      "Skincare routine for your 40s: daily SPF, barrier-first moisturizer, optional vitamin C, and a slow retinoid — clear AM/PM plan and realistic pacing.",
     eyebrow: "Audience",
     intro:
-      "In your 40s the highest-impact habits are still sunscreen every morning and a moisturizer your barrier can keep — then a retinoid at a pace that does not shred your face. GlowGuide skips the ten-serum shelf and the promise of a weekend transformation. Take the [quiz](/quiz). Beginner retinoid shortlist: [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40).",
+      "A skincare routine for your 40s still starts with sunscreen every morning and a moisturizer your barrier can keep — then a retinoid at a pace that does not shred your face. Optional morning vitamin C can support uneven tone once basics feel boring. GlowGuide skips the ten-serum shelf and the weekend-transformation promise. Take the [quiz](/quiz). Beginner retinoid shortlist: [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). Sun marks and blotchiness: [best The Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation).",
     quickPicks: [
       pick("Cleanser", "CeraVe", "Hydrating Facial Cleanser", "Non-stripping cleanse before actives.", CERAVE_HYDRATING),
       pick("Serum", "CeraVe", "Skin Brightening Vitamin C Serum", "Optional morning antioxidant step.", CERAVE_VIT_C),
@@ -397,6 +399,47 @@ export const audienceGuides: Guide[] = [
         },
       },
       {
+        heading: "AM / PM skincare routine for 40s",
+        paragraphs: [
+          "Keep mornings short so SPF actually happens. Nights do the paced retinoid work. Order still follows thin to thick — see [skincare routine order](/guides/skincare-routine-order).",
+        ],
+        table: {
+          caption:
+            "Sample skincare routine for your 40s. On irritation, delete the retinoid column for several nights and keep cream plus SPF.",
+          headers: ["Step", "Morning", "Night (retinoid)", "Night (recovery)", "How often"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Hydrating cleanser or water rinse",
+              "Hydrating cleanser once",
+              "Hydrating cleanser once",
+              "Daily",
+            ],
+            [
+              "2. Treat",
+              "Optional vitamin C when tolerated",
+              "Low-strength retinol, then wait a minute",
+              "—",
+              "Retinol 2× weekly at first",
+            ],
+            [
+              "3. Moisturize",
+              "Cream or lotion by dryness",
+              "Cream — buffer under/over if reactive",
+              "Cream only",
+              "Daily",
+            ],
+            [
+              "4. SPF",
+              "Facial SPF 30+ every outdoor morning",
+              "—",
+              "—",
+              "Every morning",
+            ],
+          ],
+        },
+      },
+      {
         heading: "Morning (AM)",
         paragraphs: [
           `Cleanse or rinse — CeraVe Hydrating Facial Cleanser ([shop on Amazon](${CERAVE_HYDRATING})). Optional: vitamin C such as CeraVe Skin Brightening Vitamin C Serum ([shop on Amazon](${CERAVE_VIT_C})) once your barrier feels steady. Moisturize with CeraVe cream or lotion based on dryness ([shop cream](${CERAVE_CREAM}); [shop PM](${CERAVE_PM})). SPF last every day — EltaMD UV Clear ([shop on Amazon](${ELTAMD})). Cloudy errands still count.`,
@@ -447,6 +490,11 @@ export const audienceGuides: Guide[] = [
       { slug: "is-supergoop-unseen-sunscreen-worth-it", label: "Is Supergoop Unseen worth it?" },
     ],
     faqs: [
+      {
+        question: "What should a skincare routine for 40s include?",
+        answer:
+          "Daily facial SPF, a moisturizer your barrier tolerates, a gentle cleanser, and — when skin is calm — a slow retinoid a few nights a week. Optional morning vitamin C can wait until that base feels boring.",
+      },
       {
         question: "Do I need peels in my 40s?",
         answer:

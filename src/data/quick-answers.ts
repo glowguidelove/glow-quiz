@@ -23,10 +23,10 @@ export const quickAnswers: Record<string, QuickAnswer> = {
   },
   "acne-skincare-routine": {
     summary:
-      "A useful acne routine stays short: one gentle cleanser, one leave-on treatment (often BHA a few nights a week), a light moisturizer, and sunscreen every morning. Stripping cleansers plus heavy cream rebound usually makes breakouts worse. You do not need a ten-step routine to clear skin.",
+      "A simple skincare routine for acne-prone skin and pimples stays short: gentle cleanse, one leave-on treatment (BHA for clogs, benzoyl peroxide for inflamed pimples), a light moisturizer, and SPF every morning. Stripping washes plus heavy cream rebound usually make breakouts worse.",
     takeaways: [
       "Cleanser + one leave-on + light moisturizer + daily SPF",
-      "Start BHA a few nights a week, not every night",
+      "Match BHA to clogged pores; BP to inflamed pimples",
       "Do not skip moisturizer just because skin is oily",
     ],
   },

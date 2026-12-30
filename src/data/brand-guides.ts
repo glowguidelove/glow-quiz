@@ -563,11 +563,11 @@ export const brandGuides: Guide[] = [
   },
   {
     slug: "best-the-ordinary-products-for-hyperpigmentation",
-    title: "Best The Ordinary products for hyperpigmentation",
+    title: "Best The Ordinary for Hyperpigmentation",
     description:
-      "The Ordinary shortlist for uneven tone and dark marks: Alpha Arbutin 2% + HA, Azelaic Acid Suspension 10%, Ascorbyl Glucoside 12%, and optional.",
+      "Best The Ordinary products for hyperpigmentation and dark spots: Alpha Arbutin, azelaic acid, ascorbyl glucoside, plus a simple AM/PM routine.",
     eyebrow: "Brand guide",
-    intro: `Uneven tone and dark marks ask for a short The Ordinary stack, not a crowded shelf. This page is for post-inflammatory marks, sun spots, and the blotchiness people try to quiet with budget serums — not a general beginners tour and not an anti-aging retinoid plan. Start with one pigment-focused leave-on, a calm moisturizer, and [daily sunscreen](/guides/best-sunscreen-for-dark-spots). Cross-check combinations in the [ingredient checker](/tools/ingredient-checker), build order in the [routine builder](/tools/routine-builder), and take the [quiz](/quiz) if you want a full matched routine. Mask-like cheek or upper-lip patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home) and a clinician for stubborn facial pigment that keeps returning after careful SPF.`,
+    intro: `The best The Ordinary products for hyperpigmentation are a short stack, not a crowded shelf: Alpha Arbutin 2% + HA for everyday uneven tone, Azelaic Acid Suspension 10% when marks sit next to leftover bumps, and Ascorbyl Glucoside Solution 12% for morning tone support under SPF. Glycolic Acid 7% is optional only after the barrier feels steady. Start with one leave-on, a calm moisturizer, and [daily sunscreen](/guides/best-sunscreen-for-dark-spots) — SPF protects the serum work. Cross-check mixes in the [ingredient checker](/tools/ingredient-checker), build order in the [routine builder](/tools/routine-builder), or take the [quiz](/quiz). Melasma-like patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home). Age-band habits that often include sun marks: [skincare routine in your 40s](/guides/skincare-routine-in-your-40s).`,
     quickPicks: [
       pick("Serum", "The Ordinary", "Alpha Arbutin 2% + HA", "Watery serum many people start with for uneven tone.", TO_ARB),
       pick("Treatment", "The Ordinary", "Azelaic Acid Suspension 10%", "Thick cream-gel when marks and leftover bumps overlap.", TO_AZE),
@@ -787,14 +787,24 @@ export const brandGuides: Guide[] = [
           "The most useful options are Alpha Arbutin 2% + HA, Azelaic Acid Suspension 10%, and Ascorbyl Glucoside Solution 12%. Glycolic Acid 7% Toning Solution is optional only after your barrier feels steady. Pair any pick with daily broad-spectrum SPF and start with one leave-on, not all four. Azelaic acid fits post-breakout marks with leftover bumps; arbutin or ascorbyl glucoside fit calmer skin that mainly wants tone support.",
       },
       {
+        question: "What is the best Ordinary serum for pigmentation?",
+        answer:
+          "Alpha Arbutin 2% + HA is the simplest watery serum for everyday pigmentation and uneven tone. Ascorbyl Glucoside Solution 12% is a morning alternative under SPF. Azelaic Acid Suspension 10% is thicker when dark spots sit next to leftover bumps. Give your pick several weeks with consistent sunscreen before switching.",
+      },
+      {
         question: "What is The Ordinary's best serum for dark spots?",
         answer:
           "There is no single winner. Alpha Arbutin 2% + HA is the simplest watery start. Ascorbyl Glucoside Solution 12% is a strong morning alternative under SPF. Azelaic Acid Suspension 10% is thicker when marks sit next to texture or mild breakouts. Give your pick several weeks with consistent sunscreen before switching — “best” without SPF is usually a wasted bottle.",
       },
       {
-        question: "What's the best skincare routine for hyperpigmentation?",
+        question: "What is The Ordinary hyperpigmentation routine?",
         answer:
-          "Gentle cleanse, one pigment-focused treatment (arbutin, azelaic, or ascorbyl glucoside), moisturizer, and broad-spectrum SPF every morning. At night, use treatment and moisturizer; add glycolic only on separate nights once basics are tolerated. Do not pick at marks or stack strong acids in week one. Melasma and changing spots deserve a dermatologist visit beside any drugstore plan.",
+          "Gentle cleanse, one pigment-focused Ordinary treatment (arbutin, azelaic, or ascorbyl glucoside), moisturizer, and broad-spectrum SPF every morning. At night, use treatment and moisturizer; add glycolic only on separate nights once basics are tolerated. Do not stack all four bottles in week one.",
+      },
+      {
+        question: "Which Ordinary products help pigmentation and dark spots?",
+        answer:
+          "Start with one: Alpha Arbutin 2% + HA for calm uneven tone, Azelaic Acid Suspension 10% for marks with leftover texture, or Ascorbyl Glucoside Solution 12% in the morning under SPF. Moisturizer and daily sunscreen complete the plan. Optional glycolic waits until the barrier feels steady.",
       },
       {
         question: "Can I use vitamin C and arbutin together?",
@@ -1517,7 +1527,7 @@ export const brandGuides: Guide[] = [
     description:
       "Drugstore map for sensitive skin: when to pick CeraVe, La Roche-Posay, Vanicream, or Neutrogena — with product examples, a comparison table, and how.",
     eyebrow: "Brand guide",
-    intro: `Fine lines respond better to a retinoid you finish than to a ten-serum shelf. This page paces Retinol 0.2% in Squalane with moisturizer and non-negotiable morning SPF — vitamin C is optional, not required on day one. Uneven tone and dark marks have their own Ordinary plan on [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation); do not treat this page as a brightening substitute. Confirm acid-and-retinoid conflicts in the [ingredient checker](/tools/ingredient-checker), and see [retinol routine for beginners](/guides/retinol-routine-for-beginners) for habit shape beyond the brand shortlist. Wider routine context: [anti-aging skincare routine](/guides/anti-aging-skincare-routine).`,
+    intro: `Fine lines respond better to a retinoid you finish than to a ten-serum shelf. This page paces Retinol 0.2% in Squalane with moisturizer and non-negotiable morning SPF — vitamin C is optional, not required on day one. Uneven tone and dark marks have their own Ordinary plan on [hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation); do not treat this page as a brightening substitute. Confirm acid-and-retinoid conflicts in the [ingredient checker](/tools/ingredient-checker), and see [retinol routine for beginners](/guides/retinol-routine-for-beginners) for habit shape beyond the brand shortlist. Wider routine context: [anti-aging skincare routine](/guides/anti-aging-skincare-routine). Decade habits: [skincare routine in your 40s](/guides/skincare-routine-in-your-40s).`,
     quickPicks: [
       pick("Treatment", "The Ordinary", "Retinol 0.2% in Squalane", "Lead night retinoid in a conditioning base.", TO_RET_02),
       pick("Hydrator", "The Ordinary", "Hyaluronic Acid 2% + B5 (with Ceramides)", "Comfort support under cream on retinol nights.", TO_HA),
@@ -3266,11 +3276,11 @@ export const brandGuides: Guide[] = [
   },
   {
     slug: "best-la-roche-posay-products-for-rosacea",
-    title: "Best La Roche-Posay products for rosacea",
+    title: "La Roche-Posay for Rosacea: Best Products",
     description:
-      "La Roche-Posay for rosacea-prone facial redness: Toleriane cleanse and lotion, Cicaplast during dry flares, mineral Anthelios SPF, trigger habits, and.",
+      "La Roche-Posay for rosacea-prone redness: Toleriane cleanser and lotion, Cicaplast for dry flares, and mineral Anthelios SPF — calm basics, not a cure.",
     eyebrow: "Brand guide",
-    intro: `Rosacea-prone skin is about patterned facial redness, flushing, and trigger management — not the same project as a general “sensitive” shelf that only stings after new products. If your main issue is barrier sting or fragrance reactions without flush patterns, use [LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin) instead. Here the job is calm basics (Toleriane, Cicaplast, mineral Anthelios), fewer actives during flares, and a clear line to a dermatologist when redness is persistent, spreading, or involves the eyes. Drugstore balms support comfort. They do not diagnose or treat rosacea.`,
+    intro: `Looking for La Roche-Posay for rosacea? Start with calm pharmacy basics, not an acne foaming gel. Rosacea-prone skin is patterned facial redness, flushing, and trigger management — Toleriane Hydrating Gentle Cleanser, Toleriane Double Repair, Cicaplast on dry flares, and mineral Anthelios SPF cover the usual shortlist. Skip Effaclar foams during redness. If your main issue is barrier sting without flush patterns, use [LRP for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin) instead. Full habit shape: [skincare routine for rosacea-prone skin](/guides/skincare-routine-for-rosacea-prone-skin). Drugstore balms support comfort. They do not diagnose or treat rosacea.`,
     quickPicks: [
       pick("Cleanser", "La Roche-Posay", "Toleriane Hydrating Gentle Facial Cleanser", "Creamy wash when foaming gels trigger flush.", LRP_TOLERIANE_CLEANSER),
       pick("Moisturizer", "La Roche-Posay", "Toleriane Double Repair Face Moisturizer", "Quiet ceramide lotion for redness-prone days.", LRP_TOLERIANE),
@@ -3293,13 +3303,50 @@ export const brandGuides: Guide[] = [
         ],
       },
       {
-        heading: "Rosacea-prone product shortlist",
+        heading: "La Roche-Posay rosacea product shortlist",
         paragraphs: [
           `${shopLine("La Roche-Posay Toleriane Hydrating Gentle Facial Cleanser", LRP_TOLERIANE_CLEANSER)}. Prefer this over Effaclar foaming gels while redness is active — foaming acne cleansers are a classic flush trigger even when the brand is familiar.`,
           `${shopLine("La Roche-Posay Toleriane Double Repair Face Moisturizer", LRP_TOLERIANE)}. Daily lotion; see [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin) and [is Toleriane worth it](/guides/is-la-roche-posay-toleriane-worth-it).`,
           `${shopLine("La Roche-Posay Cicaplast Balm B5", LRP_CICAPLAST)}. Patch balm for dry, angry areas during flares — not a prescription rosacea therapy and not a steroid.`,
           `${shopLine("La Roche-Posay Anthelios Mineral SPF 50", LRP_ANTH_MIN)}. Mineral SPF many redness-prone faces start with; patch test around the eyes and give white cast a fair trial before abandoning daytime protection.`,
         ],
+      },
+      {
+        heading: "AM / PM La Roche-Posay rosacea routine",
+        paragraphs: [
+          "Keep mornings bland and SPF-forward. At night, cleanse and moisturize; add azelaic only after a flare has settled. This is comfort support beside medical care — not a stand-alone rosacea protocol.",
+        ],
+        table: {
+          caption:
+            "Sample La Roche-Posay–centered schedule for rosacea-prone redness. Pause actives during a flush.",
+          headers: ["Step", "Morning", "Night", "Notes"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Toleriane Hydrating Gentle Cleanser (or water rinse)",
+              "Toleriane Hydrating Gentle Cleanser",
+              "Skip Effaclar foams during flares",
+            ],
+            [
+              "2. Treat (optional)",
+              "—",
+              "Azelaic a few nights/week only when calm",
+              "Stop if burning lasts",
+            ],
+            [
+              "3. Moisturize",
+              "Toleriane Double Repair",
+              "Toleriane; Cicaplast on dry patches",
+              "Balm is a patch, not a full-face mask for everyone",
+            ],
+            [
+              "4. SPF",
+              "Anthelios Mineral SPF 50",
+              "—",
+              "Daily — sun and heat are common triggers",
+            ],
+          ],
+        },
       },
       {
         heading: "Azelaic acid and niacinamide — later, not day one",
@@ -3327,6 +3374,10 @@ export const brandGuides: Guide[] = [
       },
     ],
     relatedGuides: [
+      {
+        slug: "skincare-routine-for-rosacea-prone-skin",
+        label: "Skincare routine for rosacea-prone skin",
+      },
       {
         slug: "best-la-roche-posay-products-for-sensitive-skin",
         label: "Best La Roche-Posay products for sensitive skin",
@@ -3361,6 +3412,11 @@ export const brandGuides: Guide[] = [
       },
     ],
     faqs: [
+      {
+        question: "What La Roche-Posay products are good for rosacea?",
+        answer:
+          "A common shortlist is Toleriane Hydrating Gentle Cleanser, Toleriane Double Repair moisturizer, Cicaplast Balm B5 on dry flare patches, and Anthelios Mineral SPF 50. Skip foaming acne cleansers during redness. These support comfort — they do not cure rosacea.",
+      },
       {
         question: "Can La Roche-Posay cure rosacea?",
         answer:

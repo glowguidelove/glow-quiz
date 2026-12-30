@@ -1188,7 +1188,7 @@ export const worthItGuides: Guide[] = [
         heading: "Who it fits",
         paragraphs: [
           "Sensitive, dry-to-normal, or post-irritation skin that wants ceramides and niacinamide in a lotion is the core fit. Combination faces often like it as an everyday moisturizer under SPF. Sensitive routine shape: [sensitive skin routine](/guides/sensitive-skin-routine). Ceramide shopping: [best ceramide moisturizer for sensitive skin](/guides/best-ceramide-moisturizer-for-sensitive-skin).",
-          "Brand cluster: [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Canada drugstore context: [best drugstore skincare in Canada](/guides/best-drugstore-skincare-in-canada). Barrier repair habits: [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
+          "Brand cluster: [best La Roche-Posay for sensitive skin](/guides/best-la-roche-posay-products-for-sensitive-skin). Flushing patterns: [best La Roche-Posay products for rosacea](/guides/best-la-roche-posay-products-for-rosacea). Canada drugstore context: [best drugstore skincare in Canada](/guides/best-drugstore-skincare-in-canada). Barrier repair habits: [skin barrier repair routine](/guides/skin-barrier-repair-routine).",
         ],
       },
       {
