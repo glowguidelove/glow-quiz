@@ -151,7 +151,7 @@ export const GUIDE_DATES: Record<string, PageDates> = {
   "makeup-over-red-dry-skin": entry("2026-11-30", "2026-12-16"),
   "mineral-vs-chemical-sunscreen-for-sensitive-skin": entry("2026-12-02", "2026-12-16"),
   "minimalist-3-step-skincare-routine": entry("2026-11-30", "2026-12-16"),
-  "new-year-skincare-reset": entry("2026-12-03"),
+  "new-year-skincare-reset": entry("2026-12-03", "2026-12-30"),
   "niacinamide-for-oily-skin-and-pores": entry("2026-11-30", "2026-12-16"),
   "niacinamide-routine": entry("2026-11-30", "2026-12-16"),
   "oily-skin-routine": entry("2026-11-30", "2026-12-16"),
@@ -159,7 +159,7 @@ export const GUIDE_DATES: Record<string, PageDates> = {
   "paulas-choice-bha-vs-ordinary-salicylic-acid": entry("2026-12-02", "2026-12-16"),
   "perioral-dermatitis-routine": entry("2026-12-04", "2026-12-16"),
   "pitted-acne-scars-vs-dark-marks": entry("2026-12-03", "2026-12-16"),
-  "post-holiday-skin-recovery": entry("2026-12-03"),
+  "post-holiday-skin-recovery": entry("2026-12-03", "2026-12-30"),
   "pregnancy-safe-skincare-routine": entry("2026-12-04", "2026-12-16"),
   "purging-vs-breakout": entry("2026-12-03", "2026-12-16"),
   "retinol-routine-for-beginners": entry("2026-11-30", "2026-12-16"),
@@ -195,7 +195,7 @@ export const GUIDE_DATES: Record<string, PageDates> = {
   "vitamin-c-vs-niacinamide-for-dull-skin": entry("2026-12-02", "2026-12-16"),
   "why-is-my-skin-peeling-after-retinol": entry("2026-11-30", "2026-12-16"),
   "windburn-and-red-cheeks": entry("2026-12-04", "2026-12-16"),
-  "winter-skin-barrier-repair": entry("2026-12-03"),
+  "winter-skin-barrier-repair": entry("2026-12-03", "2026-12-30"),
   "winter-skincare-routine-for-dry-skin": entry("2026-11-30", "2026-12-16"),
 };
 

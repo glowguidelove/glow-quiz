@@ -603,7 +603,7 @@ export const situationGuides: Guide[] = [
         paragraphs: [
           "Hard hotel water makes foaming cleansers feel squeaky. Keep contact short and moisturize on damp skin — full playbook in [skincare for hard water](/guides/skincare-for-hard-water).",
           "Hotel AC can mimic a dry heated apartment overnight even in a humid city. Use cream at night and a lighter lotion outside if the destination is sticky — see [skincare routine for humid weather](/guides/skincare-routine-for-humid-weather) and [skincare for dry heated apartments](/guides/skincare-for-dry-heated-apartments).",
-          "Right after a long flight: gentle cleanse, hydrating serum only if you already use one, then cream. Wait until the next morning — or until skin feels normal — before restarting retinoids or leave-on exfoliants.",
+          "Right after a long flight: gentle cleanse, hydrating serum only if you already use one, then cream. Wait until the next morning — or until skin feels normal — before restarting retinoids or leave-on exfoliants. For a full three-to-seven-day landing plan, use [post-holiday skin recovery](/guides/post-holiday-skin-recovery).",
           "Do not share jars with travel companions. Sink-edge travel pots pick up bacteria fast; pump or squeeze bottles travel cleaner.",
         ],
       },
@@ -634,6 +634,7 @@ export const situationGuides: Guide[] = [
     ],
     relatedGuides: [
       { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
+      { slug: "post-holiday-skin-recovery", label: "Post-holiday skin recovery" },
       {
         slug: "minimalist-3-step-skincare-routine",
         label: "Minimalist 3-step routine",
