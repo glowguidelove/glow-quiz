@@ -317,6 +317,7 @@ const guidesRaw: Guide[] = [
         heading: "Season shifts and when cream is not enough",
         paragraphs: [
           "In cold months, a [winter skincare routine for dry skin](/guides/winter-skincare-routine-for-dry-skin) with richer cream usually helps before any new active. Heated apartments pull moisture overnight — a slightly heavier night cream often beats buying a new serum. If lips crack, treat them as their own problem rather than rubbing face cream into them all day — see [how to heal chapped lips in winter](/guides/how-to-heal-chapped-lips-in-winter) when that is the loudest complaint.",
+          "If moisturizer already stings in cold weather, switch to [winter skin barrier repair](/guides/winter-skin-barrier-repair) instead of stacking richer oils. After holiday travel and late nights, a short [post-holiday skin recovery](/guides/post-holiday-skin-recovery) week helps before you rewrite the shelf. For a full January strip-back, use the [new year skincare reset 2027](/guides/new-year-skincare-reset).",
           "Cracking, weeping, persistent rash, or suspected eczema flares need a clinician. GlowGuide can match over-the-counter cleanser and cream direction. It cannot prescribe topical steroids or diagnose dermatitis. If tightness started suddenly with other symptoms, get in-person advice instead of adding oils.",
         ],
       },
@@ -360,6 +361,9 @@ const guidesRaw: Guide[] = [
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+      { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
+      { slug: "new-year-skincare-reset", label: "New year skincare reset 2027" },
+      { slug: "post-holiday-skin-recovery", label: "Post-holiday skin recovery" },
       { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
       { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe products for dry skin" },
       { slug: "keratosis-pilaris-routine", label: "Keratosis pilaris routine" },
@@ -463,7 +467,7 @@ const guidesRaw: Guide[] = [
         paragraphs: [
           "Towels, pillowcases, fragrance laundry detergent, and harsh office wipes can keep a “sensitive skincare” problem alive even when the cleanser is perfect. Change one household factor at a time the same way you patch test leave-ons. Lukewarm water beats hot showers aimed at the face.",
           "Hard water and mineral buildup can leave faces feeling tight and reactive after washing — see [skincare for hard water](/guides/skincare-for-hard-water) if that matches your apartment. Winter radiators pull water overnight; a slightly richer cream may fix what a new centella ampoule cannot. Travel mini kits with fragrance samples are a common flare after trips.",
-          "If you need actives later for acne or pigment, reintroduce them only after two calm weeks, starting every third night. The [skin barrier repair routine](/guides/skin-barrier-repair-routine) is the better temporary page when stinging is the main symptom. GlowGuide shopping pages are not a substitute for patch testing ordered by a clinician when contact allergy is suspected.",
+          "If you need actives later for acne or pigment, reintroduce them only after two calm weeks, starting every third night. The [skin barrier repair routine](/guides/skin-barrier-repair-routine) is the better temporary page when stinging is the main symptom. In cold weather with a stinging cream, use [winter skin barrier repair](/guides/winter-skin-barrier-repair). After holiday chaos, a [new year skincare reset 2027](/guides/new-year-skincare-reset) keeps the shelf short. GlowGuide shopping pages are not a substitute for patch testing ordered by a clinician when contact allergy is suspected.",
         ],
       },
       {
@@ -495,6 +499,8 @@ const guidesRaw: Guide[] = [
       { slug: "scarf-and-mask-irritation", label: "Scarf and mask irritation" },
       { slug: "how-to-get-rid-of-milia", label: "How to get rid of milia" },
       { slug: "skincare-for-dry-heated-apartments", label: "Skincare for dry heated apartments" },
+      { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
+      { slug: "new-year-skincare-reset", label: "New year skincare reset 2027" },
       { slug: "best-cerave-products-for-dry-skin", label: "Best CeraVe for dry skin" },
       { slug: "boxing-day-skincare-sales-2026", label: "Boxing Day skincare sales 2026" },
       { slug: "rough-elbows-and-knees", label: "Rough elbows and knees" },
@@ -971,6 +977,7 @@ const guidesRaw: Guide[] = [
         heading: "Peel, purge, and when to stop",
         paragraphs: [
           "Mild dryness and light flaking in the first weeks can happen. Painful cracking, swelling, or a rash that worsens means stop and repair with cleanser, cream, and SPF only. New bumps in your usual breakout zones may be purge; bumps in brand-new places with itching may be irritation — see [purging vs breakout](/guides/purging-vs-breakout).",
+          "In cold weather, treat a stinging retinoid pause like [winter skin barrier repair](/guides/winter-skin-barrier-repair) rather than climbing to a stronger percentage. If the whole shelf feels chaotic after the holidays, strip back with the [new year skincare reset 2027](/guides/new-year-skincare-reset) before you restart retinol.",
           "Pregnant or trying to conceive? Skip retinoids and ask a clinician for approved alternatives — see [pregnancy-safe skincare routine](/guides/pregnancy-safe-skincare-routine). Changing moles or lesions are dermatologist territory, not a retinol shopping problem. Take the [quiz](/quiz) to match moisturizer and SPF around your first retinoid.",
         ],
       },
@@ -1010,6 +1017,8 @@ const guidesRaw: Guide[] = [
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
       { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
       { slug: "can-you-use-niacinamide-with-retinol", label: "Can you use niacinamide with retinol" },
+      { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
+      { slug: "new-year-skincare-reset", label: "New year skincare reset 2027" },
     ],
     faqs: [
       {
@@ -1471,7 +1480,7 @@ const guidesRaw: Guide[] = [
     ],
     relatedGuides: [
       { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
-      { slug: "new-year-skincare-reset", label: "New year skincare reset" },
+      { slug: "new-year-skincare-reset", label: "New year skincare reset 2027" },
       { slug: "dry-skin-routine", label: "A skincare routine for dry, tight skin" },
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "how-to-use-hyaluronic-acid-on-dry-skin", label: "How to use hyaluronic acid on dry skin" },
@@ -2165,7 +2174,7 @@ const guidesRaw: Guide[] = [
       "How to pick a ceramide moisturizer for reactive skin: the right ceramide ratio, fragrance-free formulas, and what to avoid.",
     eyebrow: "Ceramides",
     intro:
-      "Ceramides are the lipids your skin barrier needs to hold itself together. If your skin is sensitive, reactive, or prone to redness, a ceramide moisturizer can help rebuild your barrier and calm your skin. Flush-prone shoppers may also want the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin). The best options for sensitive skin are fragrance-free, have the right ceramide ratio, and do not include unnecessary irritants. This guide covers what to look for and which products work. If you are building a full routine, our quiz can match the rest of your steps. Splurge vs drugstore cream context: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe).",
+      "Ceramides are the lipids your skin barrier needs to hold itself together. If your skin is sensitive, reactive, or prone to redness, a ceramide moisturizer can help rebuild your barrier and calm your skin. Flush-prone shoppers may also want the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin). The best options for sensitive skin are fragrance-free, have the right ceramide ratio, and do not include unnecessary irritants. This guide covers what to look for and which products work. If cream already stings in cold weather, pair this shopping page with [winter skin barrier repair](/guides/winter-skin-barrier-repair). If you are building a full routine, our quiz can match the rest of your steps. Splurge vs drugstore cream context: [La Mer Moisturizing Cream dupe](/dupes/la-mer-moisturizing-cream-dupe).",
     sections: [
       {
         heading: "What ceramides do",
@@ -2246,6 +2255,7 @@ const guidesRaw: Guide[] = [
       { slug: "best-gentle-cleanser-for-sensitive-skin", label: "Best gentle cleanser for sensitive skin" },
       { slug: "best-moisturizer-for-rosacea-prone-skin", label: "Best moisturizer for rosacea-prone skin" },
       { slug: "how-to-calm-irritated-red-skin", label: "How to calm irritated red skin" },
+      { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
     ],
   },
   {
@@ -2498,7 +2508,7 @@ const guidesRaw: Guide[] = [
         heading: "Common mistakes with minimalist routines",
         paragraphs: [
           "Skipping sunscreen because you are indoors is a mistake. UV rays come through windows, and they cause cumulative damage even when you are not outside. Apply sunscreen every morning, even if you are working from home. If you are indoors all day, one application is enough. If you are outside, reapply every two hours.",
-          "Adding too many products too fast is another mistake. If you start with a minimalist routine and then add a serum, an exfoliant, and a treatment all in the same week, you are no longer minimalist. Add one product at a time, give it a month to show you how your skin responds, then decide if you need to add something else.",
+          "Adding too many products too fast is another mistake. If you start with a minimalist routine and then add a serum, an exfoliant, and a treatment all in the same week, you are no longer minimalist. Add one product at a time, give it a month to show you how your skin responds, then decide if you need to add something else. January is a common time to overcorrect — use the [new year skincare reset 2027](/guides/new-year-skincare-reset) when the shelf already feels chaotic.",
           "Using harsh products because you think simple means weak is a third error. A minimalist routine is not about using the strongest products you can find. It is about using gentle, effective products that keep your skin healthy without irritation. A gentle cleanser, a simple moisturizer, and a good sunscreen are enough for most people.",
         ],
       },
@@ -2544,6 +2554,7 @@ const guidesRaw: Guide[] = [
       { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
       { slug: "best-niacinamide-serum-for-beginners", label: "Best niacinamide serum for beginners" },
       { slug: "how-to-double-cleanse", label: "How to double cleanse" },
+      { slug: "new-year-skincare-reset", label: "New year skincare reset 2027" },
       { slug: "how-long-does-cleanser-last", label: "How long does cleanser last?" },
       { slug: "how-long-does-moisturizer-last", label: "How long does moisturizer last?" },
       { slug: "how-long-does-sunscreen-last", label: "How long does sunscreen last?" },
@@ -2574,7 +2585,7 @@ const guidesRaw: Guide[] = [
           "Apply it to damp skin. After you cleanse, pat your face with a towel until it is about 70% dry. Your skin should still feel slightly damp. Then apply the hyaluronic acid serum. The water on your skin gives the hyaluronic acid something to bind to. If you apply it to completely dry skin, it will pull water from deeper layers of your skin, which can make your skin feel tight.",
           "Use a few drops, not a lot. Hyaluronic acid is very concentrated, so you only need a small amount. Three to five drops is enough for your whole face. Apply it gently, and do not rub too hard. Let it absorb for a minute, then move on to the next step.",
           "Follow it with a moisturizer. Hyaluronic acid hydrates, but it does not seal in the hydration. You need a moisturizer on top to lock in the water and prevent it from evaporating. If you skip the moisturizer, the hyaluronic acid will dry out and pull water out of your skin. The moisturizer is what keeps the hyaluronic acid working.",
-          "If you live in a very dry climate or you are using it in the winter when the air is dry, consider using a humidifier in your bedroom. Hyaluronic acid works better in humid environments because it has more water in the air to pull onto your skin. If the air is very dry, it will pull water from your skin instead.",
+          "If you live in a very dry climate or you are using it in the winter when the air is dry, consider using a humidifier in your bedroom. Hyaluronic acid works better in humid environments because it has more water in the air to pull onto your skin. If the air is very dry, it will pull water from your skin instead. When cream already stings in cold weather, pause the serum stack and follow [winter skin barrier repair](/guides/winter-skin-barrier-repair) before you fine-tune hyaluronic acid technique.",
         ],
       },
       {
@@ -2646,6 +2657,7 @@ const guidesRaw: Guide[] = [
       { slug: "best-moisturizer-for-dry-skin", label: "Best moisturizer for dry skin" },
       { slug: "best-hydrating-toner-for-dry-skin", label: "Best hydrating toner for dry skin" },
       { slug: "winter-skincare-routine-for-dry-skin", label: "Winter skincare routine for dry skin" },
+      { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
       { slug: "best-hyaluronic-acid-serum", label: "Best hyaluronic acid serum" },
       { slug: "best-sunscreen-for-dry-skin", label: "Best sunscreen for dry skin" },
 
@@ -3598,7 +3610,7 @@ const guidesRaw: Guide[] = [
         heading: "What to pause until spring",
         paragraphs: [
           "Daily physical scrubs, strong peel pads, and alcohol toners. They remove the little barrier you have left.",
-          "Multiple new actives in one week. Winter is a bad season for product tourism. Patch test anything new before full-face use.",
+          "Multiple new actives in one week. Winter is a bad season for product tourism. Patch test anything new before full-face use. If moisturizer already burns, leave this dry-skin texture guide and follow [winter skin barrier repair](/guides/winter-skin-barrier-repair).",
           "Skipping moisturizer because sunscreen feels rich. Most people still need a cream under SPF when heaters are running.",
         ],
       },
@@ -3606,7 +3618,7 @@ const guidesRaw: Guide[] = [
         heading: "A sample cold-week schedule",
         paragraphs: [
           "Days 1 to 3: cream cleanser at night, hydrating serum, richer cream, daytime SPF. No new acids.",
-          "Days 4 to 7: if skin is calmer, reintroduce one active you already tolerate, two nights only. Keep mornings boring.",
+          "Days 4 to 7: if skin is calmer, reintroduce one active you already tolerate, two nights only. Keep mornings boring. After holiday travel into cold weather, [post-holiday skin recovery](/guides/post-holiday-skin-recovery) covers the first landing week.",
           "Ongoing: run a bedroom humidifier if you can. It helps topical products work instead of evaporating into dry air.",
           "If cracking, bleeding, or spreading rash appears, stop experimenting and see a clinician. Home routines are not treatment for dermatologic disease.",
         ],
@@ -7717,7 +7729,7 @@ const guidesRaw: Guide[] = [
           "Follow the skin barrier repair routine once you can tolerate moisturizer without burning.",
           "Reintroduce one product every one to two weeks.",
           "Keep a written list of what you paused so you do not accidentally restart three acids together.",
-          "If flakes return with every active, stay on fragrance-free basics longer.",
+          "If flakes return with every active, stay on fragrance-free basics longer. In cold weather, use [winter skin barrier repair](/guides/winter-skin-barrier-repair). After holiday stress without a full barrier emergency, [post-holiday skin recovery](/guides/post-holiday-skin-recovery) covers the short calm week.",
         ],
       },
       {
@@ -7766,6 +7778,8 @@ const guidesRaw: Guide[] = [
       { slug: "fragrance-free-skincare-routine-for-sensitive-skin", label: "Fragrance-free sensitive-skin routine" },
       { slug: "makeup-over-red-dry-skin", label: "Makeup over red, dry skin" },
       { slug: "why-is-my-skin-peeling-after-retinol", label: "Why is my skin peeling after retinol" },
+      { slug: "winter-skin-barrier-repair", label: "Winter skin barrier repair" },
+      { slug: "post-holiday-skin-recovery", label: "Post-holiday skin recovery" },
     ],
   },
   {
@@ -8568,7 +8582,7 @@ const guidesRaw: Guide[] = [
           "Week one: cleanser, moisturizer, SPF only. Photograph once in the same window light.",
           "Week two: add either niacinamide or a mild vitamin C — not both — if the barrier feels calm.",
           "Week three: consider one AHA or BHA night if texture still looks flat.",
-          "Skip ten-step glass-skin hauls until this short path is boring and consistent.",
+          "Skip ten-step glass-skin hauls until this short path is boring and consistent. After holiday travel and late nights, start with [post-holiday skin recovery](/guides/post-holiday-skin-recovery). For a full January strip-back of a chaotic shelf, use the [new year skincare reset 2027](/guides/new-year-skincare-reset).",
         ],
       },
       {
@@ -8625,6 +8639,8 @@ const guidesRaw: Guide[] = [
       { slug: "vitamin-c-vs-niacinamide-for-dull-skin", label: "Vitamin C vs niacinamide for dull skin" },
       { slug: "aha-vs-bha-for-dull-skin", label: "AHA vs BHA for dull skin" },
       { slug: "best-drugstore-vitamin-c-serum", label: "Best drugstore vitamin C serum" },
+      { slug: "post-holiday-skin-recovery", label: "Post-holiday skin recovery" },
+      { slug: "new-year-skincare-reset", label: "New year skincare reset 2027" },
     ],
   },
   {
@@ -12575,6 +12591,7 @@ const guidesRaw: Guide[] = [
           "Prescription tretinoin users should follow their clinician’s schedule, not swap blindly into a blog cycle.",
           "Pregnant or breastfeeding people should ask a clinician before retinoids.",
           "If you only want one active, use retinoid nights and keep other nights recovery — you do not have to run both A and B.",
+          "If January already feels like product overload, pause cycling and run the [new year skincare reset 2027](/guides/new-year-skincare-reset) before you schedule exfoliant and retinoid nights again.",
         ],
       },
       {
@@ -12648,6 +12665,7 @@ const guidesRaw: Guide[] = [
       { slug: "how-to-patch-test-skincare", label: "How to patch test skincare" },
       { slug: "skincare-routine-order", label: "What order to apply skincare" },
       { slug: "cerave-resurfacing-retinol-vs-paulas-choice-1-retinol", label: "CeraVe vs Paula's Choice retinol" },
+      { slug: "new-year-skincare-reset", label: "New year skincare reset 2027" },
     ],
     faqs: [
       {

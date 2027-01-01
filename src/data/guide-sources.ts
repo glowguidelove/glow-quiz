@@ -3744,6 +3744,114 @@ export const GUIDE_SOURCES: Record<string, GuideSource[]> = {
     },
   ],
 
+  "new-year-skincare-reset": [
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title:
+        "The Skin Barrier and Moisturization: Function, Disruption, and Mechanisms of Repair",
+      url: "https://pubmed.ncbi.nlm.nih.gov/37717558/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Emollients",
+      url: "https://www.nhs.uk/conditions/emollients/",
+      publisher: "NHS",
+    },
+    {
+      title: "The effect of 2% niacinamide on facial sebum production",
+      url: "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+      publisher: "PubMed",
+    },
+  ],
+
+  "post-holiday-skin-recovery": [
+    {
+      title: "Dermatologists' tips for relieving dry skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Face washing 101",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title:
+        "The Skin Barrier and Moisturization: Function, Disruption, and Mechanisms of Repair",
+      url: "https://pubmed.ncbi.nlm.nih.gov/37717558/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Hyaluronic acid: A key molecule in skin aging",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583886/",
+      publisher: "PMC",
+    },
+    {
+      title: "Emollients",
+      url: "https://www.nhs.uk/conditions/emollients/",
+      publisher: "NHS",
+    },
+    {
+      title: "How to select a sunscreen",
+      url: "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+      publisher: "American Academy of Dermatology",
+    },
+  ],
+
+  "winter-skin-barrier-repair": [
+    {
+      title: "Dry skin: How to relieve dry skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dry-skin-relief",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Dermatologists' tips for relieving dry skin",
+      url: "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+      publisher: "American Academy of Dermatology",
+    },
+    {
+      title: "Ceramides and skin function",
+      url: "https://pubmed.ncbi.nlm.nih.gov/12553851/",
+      publisher: "PubMed",
+    },
+    {
+      title:
+        "The Skin Barrier and Moisturization: Function, Disruption, and Mechanisms of Repair",
+      url: "https://pubmed.ncbi.nlm.nih.gov/37717558/",
+      publisher: "PubMed",
+    },
+    {
+      title: "Emollients",
+      url: "https://www.nhs.uk/conditions/emollients/",
+      publisher: "NHS",
+    },
+    {
+      title: "Atopic eczema",
+      url: "https://www.nhs.uk/conditions/atopic-eczema/",
+      publisher: "NHS",
+    },
+    {
+      title:
+        "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety",
+      url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699641/",
+      publisher: "PMC",
+    },
+  ],
+
 };
 
 export function getGuideSources(slug: string): GuideSource[] | undefined {
