@@ -161,25 +161,93 @@ const guidesRaw: Guide[] = [
   },
   {
     slug: "acne-skincare-routine",
-    title: "A simple skincare routine for acne-prone skin",
+    title: "Skincare Routine for Acne-Prone Skin",
     description:
-      "How to choose a first niacinamide serum: strength, texture, fragrance, and beginner-friendly shoppable options GlowGuide compares fit, texture, and.",
+      "Simple AM/PM skincare routine for acne-prone skin and pimples: gentle cleanse, one leave-on, light moisturizer, and daily SPF — no ten-step shelf.",
     eyebrow: "Acne",
     intro:
-      "Breakouts get worse when a routine strips the skin and then piles on heavy cream to compensate. The useful version is short: one cleanser, one leave-on exfoliant, a light moisturizer, and sunscreen every morning. For leave-on acid shopping, see [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners), and check bottle age in [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last). If a new active brings bumps, read [purging vs breakout](/guides/purging-vs-breakout). For leftover dents versus flat marks, see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks).",
+      "A useful skincare routine for acne-prone skin stays short on purpose. For clogged pores and everyday pimples, four steps cover most people: a gentle cleanser, one leave-on treatment (often salicylic acid a few nights a week, or benzoyl peroxide when inflamed pimples dominate), a light oil-free moisturizer, and sunscreen every morning. Stripping washes plus heavy cream rebound usually make breakouts worse — not better. Build order in the [routine builder](/tools/routine-builder), or take the [quiz](/quiz) for a matched stack. Leave-on acid shopping: [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners). If a new active brings a wave of bumps, sort [purging vs breakout](/guides/purging-vs-breakout) before you panic-buy another bottle.",
     sections: [
       {
-        heading: "What to use, in order",
+        heading: "Simple skincare routine for acne-prone skin",
         paragraphs: [
-          "Morning: rinse or use a gentle cleanser, apply a niacinamide serum if oil and pores are the main issue, then an oil-free moisturizer and a sunscreen that does not clog pores. Clear gel finishes such as Supergoop Unseen Sunscreen SPF 50 are a common oily-acne pick when chemical filters are fine — see [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). Sunscreen matters because many acne treatments make skin more sensitive to the sun. If you are building from scratch, see which cleansers work for oily acne-prone skin.",
-          "Night: cleanse, then a leave-on salicylic acid (BHA) treatment a few nights a week. Salicylic acid dissolves oil inside the pore. If your face stings or flakes, drop back to every other night and keep the moisturizer. If inflamed pimples dominate instead of clogs, compare salicylic acid vs benzoyl peroxide before you stack both. If your question is which leave-on BHA bottle to buy, see Paula's Choice BHA vs Ordinary salicylic acid.",
-          "Skip physical scrubs and stacking several strong acids on the same night. One active, used consistently, beats a 10-step shelf.",
+          "Keep the shelf boring while skin is angry. One cleanser, one leave-on, one moisturizer, and SPF is a complete cosmetic plan. Extra toners, peels, and “clarifying” kits rarely clear skin faster; they often strip the barrier so oil and irritation rebound together.",
+          "Match the treatment to the breakout pattern instead of stacking everything. Clogged pores and blackheads usually start with a leave-on BHA. Inflamed, pus-filled pimples often lean benzoyl peroxide. Compare those forks in [salicylic acid vs benzoyl peroxide for acne](/guides/salicylic-acid-vs-benzoyl-peroxide-for-acne) before you use both on night one.",
+          "Wash shopping belongs beside the routine, not instead of it: [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin). Moisture still matters on oily faces — see [best moisturizer for acne-prone skin](/guides/best-moisturizer-for-acne-prone-skin). Prefer a short gendered-marketing-free starter? See [skincare routine for men](/guides/skincare-routine-for-men).",
+        ],
+      },
+      {
+        heading: "AM / PM routine for pimples",
+        paragraphs: [
+          "Use this table as a weekday template for acne-prone skin and pimples. Morning SPF is non-negotiable — many acne actives make skin more sun-sensitive, and UV also deepens leftover marks. At night, one leave-on treatment is enough while you are still learning what your face tolerates.",
+        ],
+        table: {
+          caption:
+            "Sample acne-aware schedule. Drop treatment frequency if you sting, flake, or look freshly inflamed. Spot treatments can sit on individual pimples without replacing the whole-face plan.",
+          headers: ["Step", "Morning", "Night", "Notes"],
+          rows: [
+            [
+              "1. Cleanse",
+              "Gentle foam or water rinse if dry",
+              "Full cleanse once",
+              "Skip squeaky, stripping washes",
+            ],
+            [
+              "2. Treatment",
+              "Optional niacinamide if oil/pores bother you",
+              "Leave-on BHA a few nights/week, or BP on inflamed zones",
+              "Do not debut BHA and BP the same week",
+            ],
+            [
+              "3. Moisturizer",
+              "Light oil-free lotion or gel-cream",
+              "Same — especially after treatment nights",
+              "Skipping cream often worsens rebound oil",
+            ],
+            [
+              "4. SPF",
+              "Non-greasy facial SPF 30+",
+              "—",
+              "Clear gel finishes suit many oily-acne days",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Skincare routine for pimples vs clogged pores",
+        paragraphs: [
+          "Inflamed pimples (red, tender, sometimes pus-filled) and clogged pores are not the same shopping problem. For pimples that look angry, a thin layer of benzoyl peroxide on active spots or short-contact cleansing is a common over-the-counter start — moisturize after, and keep colored towels away because BP can bleach fabric. For blackheads, whiteheads, and closed bumps, a leave-on salicylic acid a few nights a week is usually the better first experiment.",
+          "Spot care can sit on top of a short routine without becoming a five-acid night. See [best acne spot treatment](/guides/best-acne-spot-treatment) when you need a targeted option. If leftover flat marks remain after the pimple settles, treat color separately with SPF and a tone plan — [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots) and [best The Ordinary products for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation) — rather than scrubbing the mark.",
+          "Body and back breakouts need their own wash rhythm, not more face scrubbing: [body and back acne routine](/guides/body-and-back-acne-routine). Tiny, uniform, itchy bumps that look unlike ordinary pimples may be a different pattern — see [fungal acne safe routine](/guides/fungal-acne-safe-routine) and get a clinician check if you are unsure.",
+        ],
+      },
+      {
+        heading: "Product direction that stays short",
+        paragraphs: [
+          "Cleanser: a light foaming wash such as CeraVe Foaming Facial Cleanser is a common oily-acne default; switch to something gentler if your face feels tight after washing. Details: [best cleanser for oily acne-prone skin](/guides/best-cleanser-for-oily-acne-prone-skin).",
+          "Leave-on: Paula's Choice 2% BHA Liquid is a paced congestion option for many beginners — start a few nights a week, then moisturizer. Shopping forks: [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners) and [Paula's Choice BHA vs Ordinary salicylic acid](/guides/paulas-choice-bha-vs-ordinary-salicylic-acid). Brand clusters: [best The Ordinary products for acne](/guides/best-the-ordinary-products-for-acne), [best CeraVe for oily acne-prone skin](/guides/best-cerave-products-for-oily-acne-prone-skin), [best COSRX products for acne](/guides/best-cosrx-products-for-acne).",
+          "Moisturizer and SPF: keep textures light and oil-free while breakouts are active — [best moisturizer for acne-prone skin](/guides/best-moisturizer-for-acne-prone-skin). Clear gel SPF finishes such as Supergoop Unseen are a frequent oily-acne pick when chemical filters are fine; see [best sunscreen for acne-prone skin](/guides/best-sunscreen-for-acne-prone-skin) and [best Supergoop sunscreens by skin type](/guides/best-supergoop-sunscreens-by-skin-type). Check open bottles in the [expiry checker](/tools/expiry-checker) — acids age; see [how long do exfoliating acids last](/guides/how-long-does-exfoliating-acids-last).",
+        ],
+      },
+      {
+        heading: "Mistakes that keep acne-prone skin stuck",
+        paragraphs: [
+          "Scrubbing pimples, stacking BHA plus benzoyl peroxide plus a new retinoid in week one, and skipping moisturizer to “dry out” oil are the usual setbacks. Irritation can look like new breakouts and deepen dark marks, especially on deeper skin tones.",
+          "Harsh cleansers that leave the face squeaky train oil glands to rebound by noon. If skin stings from water alone, pause actives and rebuild with a gentle wash, cream, and SPF before you add another treatment. For leftover dents versus flat color, read [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks) so you shop the right problem.",
+          "Budget frames that still stay short: [skincare routine under $50](/guides/skincare-routine-under-50) and [skincare routine under $25](/guides/skincare-routine-under-25). Teen-adjacent pacing lives in [teen skincare routine](/guides/teen-skincare-routine).",
         ],
       },
       {
         heading: "When this is not enough",
         paragraphs: [
-          "Painful cysts, scarring, or acne that has not moved after a couple of months of a consistent routine are reasons to see a dermatologist. A quiz can match over-the-counter products. It cannot diagnose your skin. If your breakouts look like tiny, uniform, itchy bumps, they might be fungal acne, not bacterial acne. Some people layer benzoyl peroxide and retinol to clear stubborn acne, but they need to be used carefully to avoid irritation.",
+          "Painful cysts, scarring, or acne that has not moved after a couple of months of a consistent routine are reasons to see a dermatologist. A quiz can match over-the-counter products. It cannot diagnose your skin.",
+          "Some people eventually use benzoyl peroxide and a retinoid in a carefully paced plan for stubborn acne, but that is an advanced stack — not a week-one experiment. Read [benzoyl peroxide and retinol](/guides/benzoyl-peroxide-and-retinol) before you layer them. GlowGuide stays cosmetic shopping and routine education, not a clinic protocol.",
+        ],
+      },
+      {
+        heading: "Affiliate disclosure",
+        paragraphs: [
+          "Affiliate disclosure: Amazon Associates links use US tag glowguidelove-20 (Amazon.ca glowguidelo0a-20 when a CA helper link is used). Paula's Choice and Supergoop links may earn commissions through their networks. The price you pay stays the same.",
         ],
       },
     ],
@@ -204,35 +272,39 @@ const guidesRaw: Guide[] = [
       { slug: "best-bha-exfoliant-for-beginners", label: "Best BHA exfoliant for beginners" },
       { slug: "salicylic-acid-vs-benzoyl-peroxide-for-acne", label: "Salicylic acid vs benzoyl peroxide for acne" },
       { slug: "best-cleanser-for-oily-acne-prone-skin", label: "Best cleanser for oily acne prone skin" },
+      { slug: "best-moisturizer-for-acne-prone-skin", label: "Best moisturizer for acne-prone skin" },
       { slug: "purging-vs-breakout", label: "Purging vs breakout" },
       { slug: "best-the-ordinary-products-for-acne", label: "Best The Ordinary products for acne" },
-      { slug: "how-long-does-exfoliating-acids-last", label: "How long do exfoliating acids last?" },
-      { slug: "how-long-does-retinol-last", label: "How long does retinol last?" },
+      { slug: "best-the-ordinary-products-for-hyperpigmentation", label: "Best The Ordinary for hyperpigmentation" },
+      { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
       { slug: "best-cerave-products-for-oily-acne-prone-skin", label: "Best CeraVe for oily acne-prone skin" },
       { slug: "best-cosrx-products-for-acne", label: "Best COSRX products for acne" },
       { slug: "body-and-back-acne-routine", label: "Body and back acne routine" },
-      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
-      { slug: "skincare-routine-under-25", label: "Skincare routine under $25" },
-      { slug: "best-the-ordinary-products-for-beginners", label: "Best The Ordinary for beginners" },
-      { slug: "best-inkey-list-products-for-beginners", label: "Best Inkey List for beginners" },
-      { slug: "skincare-routine-for-travel", label: "Skincare routine for travel" },
-      { slug: "is-skin1004-centella-ampoule-worth-it", label: "Is SKIN1004 centella ampoule worth it?" },
-      { slug: "is-glow-recipe-dew-drops-worth-it", label: "Is Glow Recipe Dew Drops worth it?" },
       { slug: "skincare-routine-for-men", label: "Skincare routine for men" },
-      { slug: "is-laneige-lip-sleeping-mask-worth-it", label: "Is Laneige lip sleeping mask worth it?" },
       { slug: "teen-skincare-routine", label: "Teen skincare routine" },
-      { slug: "is-cosrx-snail-mucin-worth-it", label: "Is COSRX snail mucin worth it?" },
+      { slug: "skincare-routine-under-50", label: "Skincare routine under $50" },
+      { slug: "fungal-acne-safe-routine", label: "Fungal acne safe routine" },
     ],
     faqs: [
       {
+        question: "What is a simple skincare routine for acne-prone skin?",
+        answer:
+          "Gentle cleanse, one leave-on treatment (often BHA a few nights a week), a light oil-free moisturizer, and sunscreen every morning. That four-step plan covers most clogged pores and everyday pimples without a ten-step shelf.",
+      },
+      {
+        question: "What skincare routine helps with pimples?",
+        answer:
+          "Keep the base short, then match the treatment: leave-on salicylic acid for clogged pores, or benzoyl peroxide on inflamed pimples. Moisturize after actives, wear SPF daily, and avoid scrubbing. Spot treatments can sit on individual pimples without replacing the whole routine.",
+      },
+      {
         question: "Do I need a ten-step routine for acne?",
         answer:
-          "No. A cleanser, one leave-on treatment, a light moisturizer, and daily sunscreen cover most people. Extra bottles rarely clear skin faster.",
+          "No. A cleanser, one leave-on treatment, a light moisturizer, and daily sunscreen cover most people. Extra bottles rarely clear skin faster and often cause irritation that looks like new breakouts.",
       },
       {
         question: "Should I skip moisturizer if my skin is oily?",
         answer:
-          "Usually no. Skipping moisturizer can leave skin tight, which often leads to more midday blotting and heavier makeup. Use a light, oil-free cream instead.",
+          "Usually no. Skipping moisturizer can leave skin tight, which often leads to more midday oil and heavier makeup. Use a light, oil-free cream instead.",
       },
       {
         question: "How often should I use a BHA leave-on?",
@@ -407,7 +479,7 @@ const guidesRaw: Guide[] = [
         heading: "Sensitive vs “my acid burned once”",
         paragraphs: [
           "True reactive skin flushes, stings, or turns blotchy with products most people shrug off — including fragrance, high-foam cleansers, and alcohol-heavy toners. A one-time peel from starting retinol too fast is irritation from an active, not the same as a face that never tolerates more than three bottles. If you only react to strong actives, you may still build a retinoid later; if water burns, you need barrier quiet time first.",
-          "Rosacea-prone redness, perioral flares, and contact allergy can look similar to sensitive shopping language. Persistent burning, eye-area swelling, or a rash that spreads needs a clinician. For mouth-area specific patterns, see [perioral dermatitis routine](/guides/perioral-dermatitis-routine). Scarf and mask friction is another common flare source — see [scarf and mask irritation](/guides/scarf-and-mask-irritation).",
+          "Rosacea-prone redness, perioral flares, and contact allergy can look similar to sensitive shopping language. Persistent burning, eye-area swelling, or a rash that spreads needs a clinician. For patterned flushing and pharmacy picks, see [best La Roche-Posay products for rosacea](/guides/best-la-roche-posay-products-for-rosacea). For mouth-area specific patterns, see [perioral dermatitis routine](/guides/perioral-dermatitis-routine). Scarf and mask friction is another common flare source — see [scarf and mask irritation](/guides/scarf-and-mask-irritation).",
         ],
       },
       {
@@ -535,7 +607,7 @@ const guidesRaw: Guide[] = [
       "How to pick a fragrance-free moisturizer when redness-prone or rosacea-prone skin is the concern: textures, ceramides, what to avoid, and shoppable.",
     eyebrow: "Dark spots",
     intro:
-      "Dark spots fade slowly on GlowGuide timelines, and they come back if the skin keeps getting UV. A brightening serum without daily sunscreen is how people spend a year seeing no change. The useful routine is sunscreen every morning, one pigment-focused serum, and patience measured in weeks — not a five-acid shelf. Stubborn mask-like patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home). Pits are not the same as flat color marks — see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks). For leftover acne color specifically, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
+      "Dark spots fade slowly on GlowGuide timelines, and they come back if the skin keeps getting UV. A brightening serum without daily sunscreen is how people spend a year seeing no change. The useful routine is sunscreen every morning, one pigment-focused serum, and patience measured in weeks — not a five-acid shelf. Stubborn mask-like patches need different expectations — see [how to approach melasma at home](/guides/how-to-get-rid-of-melasma-at-home). Pits are not the same as flat color marks — see [pitted acne scars vs dark marks](/guides/pitted-acne-scars-vs-dark-marks). For leftover acne color specifically, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots). Age-band habits that often include sun marks: [skincare routine in your 40s](/guides/skincare-routine-in-your-40s).",
     sections: [
       {
         heading: "Name the mark before you buy the serum",
@@ -669,7 +741,7 @@ const guidesRaw: Guide[] = [
         heading: "Shine, dehydration, and breakouts are not the same job",
         paragraphs: [
           "Midday gloss with almost no breakouts is mostly a sebum and finish problem. Congested pores and blackheads ask for a leave-on BHA a few nights a week. Inflamed pimples may need a different acne plan — see the [acne skincare routine](/guides/acne-skincare-routine) — rather than scrubbing harder. Shine with tightness after washing is often dehydrated oily skin: the surface looks greasy while the barrier is thirsty.",
-          "Stripping cleansers and skipping moisturizer commonly backfire. Skin feels tight by noon, then oilier by afternoon as you blot and pile on powder. A gel cream plus blotting papers beats apricot scrub every time. Congestion shoppers can also read [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners).",
+          "Stripping cleansers and skipping moisturizer commonly backfire. Skin feels tight by noon, then oilier by afternoon as you blot and pile on powder. A gel cream plus blotting papers beats apricot scrub every time. Congestion shoppers can also read [best BHA exfoliant for beginners](/guides/best-bha-exfoliant-for-beginners). Prefer a short beginner path without gendered marketing? See [simple skincare routine for men](/guides/skincare-routine-for-men).",
         ],
       },
       {
@@ -919,7 +991,7 @@ const guidesRaw: Guide[] = [
       "When to use a retinol, how often to start, and which step it replaces — GlowGuide beginner pacing, AM/PM table, and peel troubleshooting.",
     eyebrow: "Retinol",
     intro:
-      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. GlowGuide beginners start twice a week at night and keep the rest of the routine boring. If you are over 40 and want a gentler first bottle, see the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40). For an all-ages starter shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Deciding between retinol and a plant alternative? See [retinol vs bakuchiol](/guides/retinol-vs-bakuchiol). If new bumps show up, read [purging vs breakout](/guides/purging-vs-breakout). If you flake, see [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
+      "A retinol routine fails when someone uses it every night from the start, skips moisturizer, and then quits because they are peeling. GlowGuide beginners start twice a week at night and keep the rest of the routine boring. If you are over 40 and want a gentler first bottle, see the [best retinol for beginners over 40](/guides/best-retinol-for-beginners-over-40); if you are in that decade, see [skincare routine in your 40s](/guides/skincare-routine-in-your-40s). For an all-ages starter shortlist, see [best retinol for beginners](/guides/best-retinol-for-beginners). Deciding between retinol and a plant alternative? See [retinol vs bakuchiol](/guides/retinol-vs-bakuchiol). If new bumps show up, read [purging vs breakout](/guides/purging-vs-breakout). If you flake, see [why is my skin peeling after retinol](/guides/why-is-my-skin-peeling-after-retinol).",
     sections: [
       {
         heading: "What beginners get wrong first",
@@ -1499,7 +1571,7 @@ const guidesRaw: Guide[] = [
       "How to pick a face moisturizer that hydrates without clogging pores, and what to look for in the ingredient list Affiliate links may earn a commission;",
     eyebrow: "Moisturizer",
     intro:
-      "Skipping moisturizer does not make acne-prone skin less oily. It just leaves the barrier weak, which then tells your oil glands to produce more sebum to compensate. The right moisturizer for breakout-prone skin is light, oil-free, and pairs with your treatment actives instead of fighting them. This guide covers what to look for and which products work. If you are building a full acne routine, our quiz can match the rest of your steps.",
+      "Skipping moisturizer does not make acne-prone skin less oily. It just leaves the barrier weak, which then tells your oil glands to produce more sebum to compensate. The right moisturizer for breakout-prone skin is light, oil-free, and pairs with your treatment actives instead of fighting them. This guide covers what to look for and which products work. If you are building a full [acne skincare routine](/guides/acne-skincare-routine), our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What to look for",
@@ -1685,7 +1757,7 @@ const guidesRaw: Guide[] = [
       "What closed comedones are, why regular cleansing does not clear them, and the routine that actually works: salicylic acid, patience, and a light.",
     eyebrow: "Closed comedones",
     intro:
-      "Closed comedones are the small, flesh-colored bumps that do not hurt, do not come to a head, and do not go away with regular cleansing. They are clogged pores with a layer of skin over them, which is why scrubbing harder does not help. The fix is a leave-on exfoliant, a light moisturizer, and a few weeks of consistency. This guide covers what works. If you are building a full routine, our quiz can match the rest of your steps.",
+      "Closed comedones are the small, flesh-colored bumps that do not hurt, do not come to a head, and do not go away with regular cleansing. They are clogged pores with a layer of skin over them, which is why scrubbing harder does not help. The fix is a leave-on exfoliant, a light moisturizer, and a few weeks of consistency — see the broader [acne skincare routine](/guides/acne-skincare-routine) for AM/PM placement. This guide covers what works. If you are building a full routine, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What they are",
@@ -2368,7 +2440,7 @@ const guidesRaw: Guide[] = [
       "How to pick a face cleanser that removes oil without stripping your skin, and which drugstore options actually work for acne.",
     eyebrow: "Cleanser",
     intro:
-      "The right cleanser for oily, acne-prone skin removes excess oil, sunscreen, and the day without stripping your barrier or leaving your face tight. After you fix the wash, [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone) covers the rest of the day. Harsh cleansers make acne worse by weakening your skin and triggering more oil production. The best options are gentle, effective, and do not cost a fortune. This guide covers what to look for and which products work. If you are stuck between two drugstore classics, see CeraVe vs Cetaphil cleanser. If you are building a full routine, our quiz can match the rest of your steps.",
+      "The right cleanser for oily, acne-prone skin removes excess oil, sunscreen, and the day without stripping your barrier or leaving your face tight. After you fix the wash, [how to control an oily T-zone](/guides/how-to-control-an-oily-t-zone) covers the rest of the day — then place that wash in an [acne skincare routine](/guides/acne-skincare-routine). Harsh cleansers make acne worse by weakening your skin and triggering more oil production. The best options are gentle, effective, and do not cost a fortune. This guide covers what to look for and which products work. If you are stuck between two drugstore classics, see CeraVe vs Cetaphil cleanser. If you are building a full routine, our quiz can match the rest of your steps.",
     sections: [
       {
         heading: "What makes a good cleanser for acne-prone skin",
@@ -2466,7 +2538,7 @@ const guidesRaw: Guide[] = [
       "The simplest effective routine: cleanser, moisturizer, sunscreen. What you need, what you can skip, and when to add more.",
     eyebrow: "Minimalist",
     intro:
-      "A minimalist skincare routine is three steps: cleanser, moisturizer, sunscreen. That is enough for most people most of the time. Everything else is optional. This guide covers what each step does, how to pick products that work, and when to add a fourth step if you need one. Track open dates in the [expiry checker](/tools/expiry-checker), estimate spend in the [routine cost calculator](/tools/routine-cost-calculator), and see [how long does cleanser last](/guides/how-long-does-cleanser-last) when the wash bottle is half forgotten. If you want help matching products to your skin, our quiz can do that.",
+      "A minimalist skincare routine is three steps: cleanser, moisturizer, sunscreen. That is enough for most people most of the time. Everything else is optional. This guide covers what each step does, how to pick products that work, and when to add a fourth step if you need one — the same practical starter used on [skincare routine for men](/guides/skincare-routine-for-men). Track open dates in the [expiry checker](/tools/expiry-checker), estimate spend in the [routine cost calculator](/tools/routine-cost-calculator), and see [how long does cleanser last](/guides/how-long-does-cleanser-last) when the wash bottle is half forgotten. If you want help matching products to your skin, our quiz can do that.",
     sections: [
       {
         heading: "The three steps",
@@ -3237,7 +3309,7 @@ const guidesRaw: Guide[] = [
       "A gentle, short routine for redness-prone skin: what to use, what to avoid, and how to add products without guessing Written for everyday shoppers.",
     eyebrow: "Redness-prone",
     intro:
-      "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. For moisturizer shopping alone, see the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin). For flare days, see [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin). For a fragrance-free rebuild, see a [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). If you are choosing between azelaic acid and niacinamide as a first active, read azelaic acid vs niacinamide for redness. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
+      "A skincare routine for rosacea-prone skin should stay short, fragrance-light, and boring on purpose. This is not a diagnosis or a treatment plan for rosacea. It is a conservative over-the-counter approach for skin that flushes and stings easily. For moisturizer shopping alone, see the [best moisturizer for rosacea-prone skin](/guides/best-moisturizer-for-rosacea-prone-skin). Pharmacy shortlist: [best La Roche-Posay products for rosacea](/guides/best-la-roche-posay-products-for-rosacea). For flare days, see [how to calm irritated red skin](/guides/how-to-calm-irritated-red-skin). For a fragrance-free rebuild, see a [fragrance-free skincare routine for sensitive skin](/guides/fragrance-free-skincare-routine-for-sensitive-skin). If you are choosing between azelaic acid and niacinamide as a first active, read azelaic acid vs niacinamide for redness. If redness is painful, eye-related, or getting worse, see a clinician. For product matching after you know your triggers, take the quiz.",
     sections: [
       {
         heading: "Start with fewer steps",
@@ -3904,7 +3976,7 @@ const guidesRaw: Guide[] = [
         heading: "One brightening step at a time",
         paragraphs: [
           "Niacinamide can support a more even look and barrier comfort. The Ordinary Niacinamide 10% + Zinc 1% is a budget Amazon option ([shop on Amazon](https://www.amazon.com/dp/B01MDTVZTZ?tag=glowguidelove-20)). Glow Recipe Watermelon Glow Niacinamide Dew Drops offer a lower-strength, glowy texture via Awin if you prefer that finish and accept light fragrance ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fwatermelon-glow-niacinamide-dew-drops)).",
-          "Alpha arbutin is another tone-focused option. The Ordinary Alpha Arbutin 2% + HA is widely available on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). For a head-to-head with another popular pigment ingredient, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). Use it as your single brightening serum while you learn tolerance.",
+          "Alpha arbutin is another tone-focused option. The Ordinary Alpha Arbutin 2% + HA is widely available on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). For a head-to-head with another popular pigment ingredient, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). Brand map: [best The Ordinary products for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). Use it as your single brightening serum while you learn tolerance.",
           "Azelaic acid is a frequent choice when marks and breakouts overlap. The Ordinary Azelaic Acid Suspension 10% is on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)); texture is thick and some faces sting. Patch test first.",
           "Vitamin C can sit in the morning for antioxidant support. Keep the stack short. Layering niacinamide and vitamin C is optional and should follow the separate layering guide if you attempt both.",
         ],
@@ -4047,7 +4119,7 @@ const guidesRaw: Guide[] = [
       "Which over-the-counter acne ingredient to try first, how they differ, and how to use them without wrecking your barrier.",
     eyebrow: "Acne actives",
     intro:
-      "Salicylic acid vs benzoyl peroxide for acne is less about a winner and more about matching the tool to the breakout pattern. This guide compares how each is commonly used, who starts where, and how to avoid stacking them into irritation. It sits beside the acne skincare routine and the benzoyl peroxide with retinol guide rather than replacing them. It is general skincare information, not a prescription. Severe or scarring acne needs a clinician. For a routine match, take the quiz.",
+      "Salicylic acid vs benzoyl peroxide for acne is less about a winner and more about matching the tool to the breakout pattern. This guide compares how each is commonly used, who starts where, and how to avoid stacking them into irritation. It sits beside the [acne skincare routine](/guides/acne-skincare-routine) and the benzoyl peroxide with retinol guide rather than replacing them. It is general skincare information, not a prescription. Severe or scarring acne needs a clinician. For a routine match, take the quiz.",
     sections: [
       {
         heading: "What each one is for",
@@ -5148,7 +5220,7 @@ const guidesRaw: Guide[] = [
       "A realistic anti-aging routine for your 30s: sunscreen daily, slow retinoid nights, optional vitamin C, and moisturizer — without ten-step overload.",
     eyebrow: "Anti-aging",
     intro:
-      "How to build an anti-aging routine in your 30s is less about luxury jars and more about habits you can keep: daily sunscreen, a slow retinoid schedule, moisturizer that your barrier likes, and optional morning antioxidants. This guide is for people who want prevention and early texture support without copying a 10-step influencer shelf. It sits beside the general anti-aging guide and the drugstore routine for your 20s with a thirties focus. It is not medical advice. Take the quiz for product matching.",
+      "How to build an anti-aging routine in your 30s is less about luxury jars and more about habits you can keep: daily sunscreen, a slow retinoid schedule, moisturizer that your barrier likes, and optional morning antioxidants. This guide is for people who want prevention and early texture support without copying a 10-step influencer shelf. It sits beside the general anti-aging guide and the drugstore routine for your 20s with a thirties focus. Next decade: [skincare routine in your 40s](/guides/skincare-routine-in-your-40s). It is not medical advice. Take the quiz for product matching.",
     sections: [
       {
         heading: "What actually earns a spot in your 30s",
@@ -6242,7 +6314,7 @@ const guidesRaw: Guide[] = [
       "Tranexamic acid vs alpha arbutin for the appearance of dark spots: quick verdict, comparison table, who should pick which, and honest FAQ.",
     eyebrow: "Comparison",
     intro:
-      "Tranexamic acid vs alpha arbutin is a common dark-spot serum fork. This page compares Good Molecules Discoloration Correcting Serum (tranexamic acid derivative plus niacinamide) on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20)) with The Ordinary Alpha Arbutin 2% + HA on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). Glow Recipe Guava Vitamin C Dark Spot Serum via Awin is noted as another tranexamic-containing option ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)). This is shopping guidance for the appearance of uneven tone, not a melasma cure. Take the quiz for a full routine.",
+      "Tranexamic acid vs alpha arbutin is a common dark-spot serum fork. This page compares Good Molecules Discoloration Correcting Serum (tranexamic acid derivative plus niacinamide) on Amazon ([shop on Amazon](https://www.amazon.com/dp/B08RJ4ZHXJ?tag=glowguidelove-20)) with The Ordinary Alpha Arbutin 2% + HA on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06XCZFCFZ?tag=glowguidelove-20)). Glow Recipe Guava Vitamin C Dark Spot Serum via Awin is noted as another tranexamic-containing option ([shop on Glow Recipe](https://www.awin1.com/cread.php?awinmid=64616&awinaffid=2849591&ued=https%3A%2F%2Fwww.glowrecipe.com%2Fproducts%2Fguava-vitamin-c-dark-spot-serum)). For the wider [Ordinary hyperpigmentation shortlist](/guides/best-the-ordinary-products-for-hyperpigmentation), start with one leave-on plus SPF. This is shopping guidance for the appearance of uneven tone, not a melasma cure. Take the quiz for a full routine.",
     sections: [
       {
         heading: "Quick verdict",
@@ -6424,7 +6496,7 @@ const guidesRaw: Guide[] = [
       "Careful at-home habits for visible melasma: daily SPF, gentle brighteners, what not to do, and when to see a dermatologist.",
     eyebrow: "Dark spots",
     intro:
-      "How to get rid of melasma at home is a search full of overpromises. Melasma is a pigment pattern that often needs professional care, and over-the-counter products alone may only support visible tone while sun protection does the real prevention work. This guide covers conservative habits, gentle shoppable brighteners, and clear cues to see a dermatologist. It is not a diagnosis, prescription plan, or guarantee of clearance. Take the quiz for general routine matching after you understand the limits.",
+      "How to get rid of melasma at home is a search full of overpromises. Melasma is a pigment pattern that often needs professional care, and over-the-counter products alone may only support visible tone while sun protection does the real prevention work. This guide covers conservative habits, gentle shoppable brighteners, and clear cues to see a dermatologist. For budget tone support around the edges of a plan, see [best The Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). It is not a diagnosis, prescription plan, or guarantee of clearance. Take the quiz for general routine matching after you understand the limits.",
     sections: [
       {
         heading: "Start with honesty, not a miracle serum",
@@ -6592,7 +6664,7 @@ const guidesRaw: Guide[] = [
       "How to start retinol after 40: slower schedules, gentler drugstore options, moisturizer and SPF, and when 1% is too strong.",
     eyebrow: "Anti-aging",
     intro:
-      "The best retinol for beginners over 40 is usually a gentle, encapsulated or low-strength formula you can schedule two to three nights a week — not the strongest bottle on day one. This guide leads with CeraVe Resurfacing Retinol Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). The Ordinary Retinol 0.2% in Squalane (Amazon ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20)) is a backup beginner option when that listing is in stock. Paula's Choice CLINICAL 1% Retinol Treatment via CJ is a later step ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1-percent-retinol-treatment%2F801.html)). Moisturizer and sunscreen keep the plan wearable. It builds on the retinol beginners guide with an over-40 focus. See also [best retinol for beginners](/guides/best-retinol-for-beginners) for the all-ages shortlist. It is not medical advice. Take the quiz for a full match.",
+      "The best retinol for beginners over 40 is usually a gentle, encapsulated or low-strength formula you can schedule two to three nights a week — not the strongest bottle on day one. This guide leads with CeraVe Resurfacing Retinol Serum on Amazon ([shop on Amazon](https://www.amazon.com/dp/B09NM9TFF2?tag=glowguidelove-20)). The Ordinary Retinol 0.2% in Squalane (Amazon ([shop on Amazon](https://www.amazon.com/dp/B077DWJ4H5?tag=glowguidelove-20)) is a backup beginner option when that listing is in stock. Paula's Choice CLINICAL 1% Retinol Treatment via CJ is a later step ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2Fclinical-1-percent-retinol-treatment%2F801.html)). Moisturizer and sunscreen keep the plan wearable. It builds on the retinol beginners guide with an over-40 focus — wider decade habits: [skincare routine in your 40s](/guides/skincare-routine-in-your-40s). See also [best retinol for beginners](/guides/best-retinol-for-beginners) for the all-ages shortlist. It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "What changes after 40 for beginners",
@@ -7139,7 +7211,7 @@ const guidesRaw: Guide[] = [
       "How to pick a fragrance-free moisturizer when redness-prone or rosacea-prone skin is the concern: textures, ceramides, what to avoid, and shoppable.",
     eyebrow: "Redness-prone",
     intro:
-      "The best moisturizer for rosacea-prone skin is usually a fragrance-free cream or lotion you will actually finish — not a cooling gel packed with menthol or essential oils. This guide covers what to look for, drugstore picks such as CeraVe Moisturizing Cream and La Roche-Posay Toleriane Double Repair on Amazon, and how moisturizer fits a short routine. It complements the rosacea-prone skincare routine and is not a diagnosis or treatment plan. When the barrier is calm enough for one treatment, see [how to use azelaic acid for redness](/guides/how-to-use-azelaic-acid-for-redness). Persistent flushing, eye symptoms, or painful flares deserve a dermatologist. Take the quiz for a full match.",
+      "The best moisturizer for rosacea-prone skin is usually a fragrance-free cream or lotion you will actually finish — not a cooling gel packed with menthol or essential oils. This guide covers what to look for, drugstore picks such as CeraVe Moisturizing Cream and La Roche-Posay Toleriane Double Repair on Amazon, and how moisturizer fits a short routine. It complements the rosacea-prone skincare routine and the [La Roche-Posay rosacea guide](/guides/best-la-roche-posay-products-for-rosacea), and is not a diagnosis or treatment plan. When the barrier is calm enough for one treatment, see [how to use azelaic acid for redness](/guides/how-to-use-azelaic-acid-for-redness). Persistent flushing, eye symptoms, or painful flares deserve a dermatologist. Take the quiz for a full match.",
     sections: [
       {
         heading: "Start with honesty about rosacea language",
@@ -7299,7 +7371,7 @@ const guidesRaw: Guide[] = [
       "A careful plan for trying 10% azelaic acid when redness is the goal: schedule, buffering, product options, and when to see a dermatologist.",
     eyebrow: "Redness-prone",
     intro:
-      "How to use azelaic acid for redness is a search full of before-and-after promises. Over-the-counter 10% azelaic acid may support the appearance of redness and uneven tone for some people, but it is not a cure for rosacea and it is not the same as prescription strengths. This guide covers a slow start with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) and Paula's Choice 10% Azelaic Acid Booster via CJ ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html); [also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)), plus sunscreen habits. It complements azelaic acid vs niacinamide for redness and the azelaic beginners routine. It is not medical advice. Take the quiz for a full match.",
+      "How to use azelaic acid for redness is a search full of before-and-after promises. Over-the-counter 10% azelaic acid may support the appearance of redness and uneven tone for some people, but it is not a cure for rosacea and it is not the same as prescription strengths. Keep a bland pharmacy base first — [best La Roche-Posay products for rosacea](/guides/best-la-roche-posay-products-for-rosacea) — before you add azelaic. This guide covers a slow start with The Ordinary Azelaic Acid Suspension 10% on Amazon ([shop on Amazon](https://www.amazon.com/dp/B06WD5J8KY?tag=glowguidelove-20)) and Paula's Choice 10% Azelaic Acid Booster via CJ ([shop Paula's Choice](https://www.anrdoezrs.net/click-101724771-15259361?sid=glowguide&url=https%3A%2F%2Fwww.paulaschoice.com%2F10pct-azelaic-acid-booster%2F775.html); [also on Amazon](https://www.amazon.com/dp/B00V4PNAI4?tag=glowguidelove-20)), plus sunscreen habits. It complements azelaic acid vs niacinamide for redness and the azelaic beginners routine. It is not medical advice. Take the quiz for a full match.",
     sections: [
       {
         heading: "What azelaic acid is doing in plain language",
@@ -11067,6 +11139,7 @@ const guidesRaw: Guide[] = [
           "See [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots).",
           "See [dark spots routine](/guides/dark-spots-routine).",
           "See [acne skincare routine](/guides/acne-skincare-routine).",
+          "See [best The Ordinary products for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation).",
           "See [best azelaic acid for beginners](/guides/best-azelaic-acid-for-beginners).",
         ],
       },
@@ -11096,6 +11169,7 @@ const guidesRaw: Guide[] = [
       { slug: "how-to-fade-acne-dark-spots", label: "How to fade acne dark spots" },
       { slug: "dark-spots-routine", label: "Dark spots routine" },
       { slug: "acne-skincare-routine", label: "Acne skincare routine" },
+      { slug: "best-the-ordinary-products-for-hyperpigmentation", label: "Best The Ordinary for hyperpigmentation" },
       { slug: "best-azelaic-acid-for-beginners", label: "Best azelaic acid for beginners" },
       { slug: "tranexamic-acid-vs-alpha-arbutin", label: "Tranexamic acid vs alpha arbutin" },
       { slug: "how-long-does-it-take-for-skincare-to-work", label: "How long does skincare take to work" },
@@ -12162,7 +12236,7 @@ const guidesRaw: Guide[] = [
       "How to choose a dark-spot serum: niacinamide, alpha arbutin, vitamin C, azelaic acid, and tranexamic options with shoppable beginner picks.",
     eyebrow: "Serums",
     intro:
-      "The best serum for dark spots is usually one tone-focused bottle you will use consistently with daily sunscreen — not three brighteners on night one. This is a product roundup for the appearance of uneven tone and post-blemish marks. For the step-by-step fading plan, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots). For a head-to-head on two popular paths, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice or a melasma cure. Take the quiz for a full match. Prestige vitamin C context: [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
+      "The best serum for dark spots is usually one tone-focused bottle you will use consistently with daily sunscreen — not three brighteners on night one. This is a product roundup for the appearance of uneven tone and post-blemish marks. For the step-by-step fading plan, see [how to fade acne dark spots](/guides/how-to-fade-acne-dark-spots). For a drugstore Ordinary shortlist, see [best The Ordinary for hyperpigmentation](/guides/best-the-ordinary-products-for-hyperpigmentation). For a head-to-head on two popular paths, see [tranexamic acid vs alpha arbutin](/guides/tranexamic-acid-vs-alpha-arbutin). It is not medical advice or a melasma cure. Take the quiz for a full match. Prestige vitamin C context: [SkinCeuticals CE Ferulic dupe](/dupes/skinceuticals-ce-ferulic-dupe).",
     sections: [
       {
         heading: "How to choose a dark-spot serum",

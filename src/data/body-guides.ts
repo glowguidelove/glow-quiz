@@ -762,7 +762,7 @@ export const bodyGuides: Guide[] = [
     description:
       "How to calm razor bumps and ingrown hairs: shave technique, soothing aftercare, careful exfoliation, and when bumps need a dermatologist.",
     eyebrow: "Body care",
-    intro: `Razor bumps — often called pseudofolliculitis when hair curls back into the skin — and classic ingrowns are largely mechanical problems with an irritation overlay. GlowGuide focuses on shave technique, calm aftercare, and careful between-shave exfoliation rather than digging hairs out with dirty tools. Coarse or curly hair, close shaves that cut below the surface, and dull blades raise the odds. This guide covers habits that lower risk, products that soothe without clogging the plan, and when scarring or infection means it is time for a dermatologist — including conversations about laser hair reduction for chronic cases. ${TOOLS_BLURB}`,
+    intro: `Razor bumps — often called pseudofolliculitis when hair curls back into the skin — and classic ingrowns are largely mechanical problems with an irritation overlay. GlowGuide focuses on shave technique, calm aftercare, and careful between-shave exfoliation rather than digging hairs out with dirty tools. Coarse or curly hair, close shaves that cut below the surface, and dull blades raise the odds. This guide covers habits that lower risk, products that soothe without clogging the plan, and when scarring or infection means it is time for a dermatologist — including conversations about laser hair reduction for chronic cases. Face routine around shaving: [skincare routine for men](/guides/skincare-routine-for-men). ${TOOLS_BLURB}`,
     sections: [
       {
         heading: "The mechanical story under the bump",

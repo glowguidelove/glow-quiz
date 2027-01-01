@@ -684,7 +684,7 @@ export const giftGuides: Guide[] = [
       "Simple skincare gifts men will actually use \u2014 short routines, fragrance-light cleansers, light moisturizers, and SPF without a ten-step lecture.",
     eyebrow: "Gift guide",
     intro:
-      "Most men want fewer steps, not a vanity tray. Gift a cleanser, a light moisturizer, and SPF — or one serum that solves a named problem like oil or dryness. Keep fragrance low. Approximate ranges only. This is the main gifts-for-him list for holidays and Valentine's (the old Valentine's-only URL redirects here). For acne-leaning picks see [gifts for acne-prone skin](/guides/skincare-gifts-for-acne-prone-skin). Couples sharing a bathroom shelf: [couples skincare gift ideas](/guides/couples-skincare-gift-ideas). Check mystery “beard oils” in the [pore-clogging checker](/tools/pore-clogging-checker) before you wrap them.",
+      "Most men want fewer steps, not a vanity tray. Gift a cleanser, a light moisturizer, and SPF — or one serum that solves a named problem like oil or dryness. Keep fragrance low. Approximate ranges only. This is the main gifts-for-him list for holidays and Valentine's (the old Valentine's-only URL redirects here). Routine shape: [skincare routine for men](/guides/skincare-routine-for-men). For acne-leaning picks see [gifts for acne-prone skin](/guides/skincare-gifts-for-acne-prone-skin). Couples sharing a bathroom shelf: [couples skincare gift ideas](/guides/couples-skincare-gift-ideas). Check mystery “beard oils” in the [pore-clogging checker](/tools/pore-clogging-checker) before you wrap them.",
     sections: [
       {
         heading: "Keep the routine short",

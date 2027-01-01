@@ -181,6 +181,56 @@ export default function QuizPage() {
           <ul className="mt-4 space-y-2 text-foreground/80">
             <li>
               <Link
+                href="/guides/acne-skincare-routine"
+                className="font-semibold text-primary-ink hover:underline"
+              >
+                Skincare routine for acne-prone skin
+              </Link>
+              {" — "}
+              a short AM/PM plan for clogged pores and everyday pimples.
+            </li>
+            <li>
+              <Link
+                href="/guides/best-the-ordinary-products-for-hyperpigmentation"
+                className="font-semibold text-primary-ink hover:underline"
+              >
+                Best The Ordinary for hyperpigmentation
+              </Link>
+              {" — "}
+              budget tone and dark-mark options in a short stack.
+            </li>
+            <li>
+              <Link
+                href="/guides/best-la-roche-posay-products-for-rosacea"
+                className="font-semibold text-primary-ink hover:underline"
+              >
+                La Roche-Posay for rosacea
+              </Link>
+              {" — "}
+              Toleriane basics when flushing and triggers lead.
+            </li>
+            <li>
+              <Link
+                href="/guides/skincare-routine-in-your-40s"
+                className="font-semibold text-primary-ink hover:underline"
+              >
+                Skincare routine for your 40s
+              </Link>
+              {" — "}
+              SPF, barrier cream, and a slow retinoid for that decade.
+            </li>
+            <li>
+              <Link
+                href="/guides/skincare-routine-for-men"
+                className="font-semibold text-primary-ink hover:underline"
+              >
+                Simple skincare routine for men
+              </Link>
+              {" — "}
+              cleanser, moisturizer, and facial SPF without a ten-step shelf.
+            </li>
+            <li>
+              <Link
                 href="/guides/retinol-routine-for-beginners"
                 className="font-semibold text-primary-ink hover:underline"
               >
@@ -188,26 +238,6 @@ export default function QuizPage() {
               </Link>
               {" — "}
               pacing, buffer nights, and sunscreen habits before you ramp up.
-            </li>
-            <li>
-              <Link
-                href="/guides/best-the-ordinary-products-for-hyperpigmentation"
-                className="font-semibold text-primary-ink hover:underline"
-              >
-                Best The Ordinary products for hyperpigmentation
-              </Link>
-              {" — "}
-              budget tone and dark-mark options in a short stack.
-            </li>
-            <li>
-              <Link
-                href="/guides/best-la-roche-posay-products-for-sensitive-skin"
-                className="font-semibold text-primary-ink hover:underline"
-              >
-                Best La Roche-Posay for sensitive skin
-              </Link>
-              {" — "}
-              pharmacy picks when fragrance and sting are the main worry.
             </li>
           </ul>
           <p className="mt-4 text-foreground/80 leading-relaxed">
